@@ -152,12 +152,41 @@ export function App() {
   };
 
   const handleAutoSaveDraft = useCallback(
-    async (answers: Record<string, OptionKey>, timeSpentSeconds: number) => {
-      if (!activeAttempt || activeAttempt.status === 'submitted') return;
-      await api.saveAttemptDraft(activeAttempt.id, answers, timeSpentSeconds);
+    async (attemptId: string, answers: Record<string, OptionKey>, timeSpentSeconds: number) => {
+      await api.saveAttemptDraft(attemptId, answers, timeSpentSeconds);
+      setActiveAttempt((prev) =>
+        prev && prev.id === attemptId && prev.status === 'in_progress'
+          ? { ...prev, answers, time_spent_seconds: timeSpentSeconds }
+          : prev
+      );
+      setAttempts((prev) =>
+        prev.map((a) =>
+          a.id === attemptId && a.status === 'in_progress'
+            ? { ...a, answers, time_spent_seconds: timeSpentSeconds }
+            : a
+        )
+      );
     },
-    [activeAttempt]
+    []
   );
+
+  const handleExitExam = async (
+    answers: Record<string, OptionKey>,
+    timeSpentSeconds: number
+  ) => {
+    if (activeAttempt && activeAttempt.status === 'in_progress') {
+      try {
+        await handleAutoSaveDraft(activeAttempt.id, answers, timeSpentSeconds);
+        showToast('Đã lưu tiến độ và mốc thời gian bài làm dở');
+      } catch (e: any) {
+        showToast(e.message || 'Không thể lưu nháp trước khi thoát');
+      }
+    }
+    if (user) {
+      refreshUserData(user.id).catch(console.error);
+    }
+    setActiveTab('dashboard');
+  };
 
   const handleOpenAttempt = async (attemptId: string) => {
     try {
@@ -217,6 +246,7 @@ export function App() {
   const isAdmin = user.role === 'admin';
   const isFocusExam = activeTab === 'exam' && Boolean(activeAttempt);
   const submittedCount = attempts.filter((a) => a.status === 'submitted').length;
+  const latestInProgress = attempts.find((a) => a.status === 'in_progress') || null;
 
   const navItems: Array<{
     key: TabKey;
@@ -236,22 +266,22 @@ export function App() {
 
   const renderSidebarContent = () => (
     <div className="flex flex-col h-full">
-      {/* Brand Row */}
-      <div className="h-16 px-4 flex items-center justify-between border-b border-hairline shrink-0">
+      {/* Brand Row — Logo căn giữa */}
+      <div className="h-16 px-4 flex items-center justify-center relative border-b border-hairline shrink-0">
         <button
           type="button"
           onClick={() => {
             setActiveTab('dashboard');
             setMobileNavOpen(false);
           }}
-          className="hover:opacity-85 transition-opacity duration-150 min-w-0"
+          className="hover:opacity-85 transition-opacity duration-150 flex items-center justify-center"
         >
           <BrandLogo />
         </button>
         <button
           type="button"
           onClick={() => setMobileNavOpen(false)}
-          className="lg:hidden p-1.5 rounded-lg text-ink-muted hover:bg-paper-hover transition-colors duration-150"
+          className="lg:hidden absolute right-3 p-1.5 rounded-lg text-ink-muted hover:bg-paper-hover transition-colors duration-150"
           aria-label="Đóng menu"
         >
           <X size={16} strokeWidth={1.5} />
@@ -329,13 +359,10 @@ export function App() {
             </button>
           )}
 
-          {activeAttempt && (
+          {latestInProgress && (
             <button
               type="button"
-              onClick={() => {
-                setActiveTab('exam');
-                setMobileNavOpen(false);
-              }}
+              onClick={() => handleOpenAttempt(latestInProgress.id)}
               className={`w-full h-9 px-2.5 rounded-lg text-sm flex items-center justify-between transition-colors duration-150 ${
                 activeTab === 'exam'
                   ? 'bg-paper-card text-ink font-medium border border-hairline shadow-paper'
@@ -347,12 +374,14 @@ export function App() {
                   <FileText
                     size={16}
                     strokeWidth={1.5}
-                    className={activeTab === 'exam' ? 'text-accent' : 'text-ink-muted'}
+                    className="text-semantic-flag"
                   />
                 </span>
-                <span className="truncate">Bài đang mở</span>
+                <span className="truncate">Bài đang làm dở</span>
               </span>
-              <span className="w-2 h-2 rounded-full bg-accent shrink-0" />
+              <span className="font-mono text-xs text-semantic-flag tabular-nums shrink-0">
+                {Object.keys(latestInProgress.answers || {}).length}/{latestInProgress.total_questions}
+              </span>
             </button>
           )}
         </nav>
@@ -502,12 +531,9 @@ export function App() {
               submitting={submitting}
               theme={theme}
               onToggleTheme={toggleTheme}
-              onAutoSave={handleAutoSaveDraft}
+              onAutoSave={(ans, sec) => handleAutoSaveDraft(activeAttempt.id, ans, sec)}
               onSubmit={handleSubmitAttempt}
-              onBack={() => {
-                refreshUserData(user.id).catch(console.error);
-                setActiveTab('dashboard');
-              }}
+              onExit={handleExitExam}
             />
           )}
 

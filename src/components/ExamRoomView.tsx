@@ -20,7 +20,7 @@ interface ExamRoomViewProps {
   onToggleTheme: () => void;
   onAutoSave: (answers: Record<string, OptionKey>, timeSpentSeconds: number) => Promise<void>;
   onSubmit: (answers: Record<string, OptionKey>, timeSpentSeconds: number) => void;
-  onBack: () => void;
+  onExit: (answers: Record<string, OptionKey>, timeSpentSeconds: number) => Promise<void>;
 }
 
 const OPTION_KEYS: OptionKey[] = ['A', 'B', 'C', 'D'];
@@ -48,41 +48,55 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
   onToggleTheme,
   onAutoSave,
   onSubmit,
-  onBack,
+  onExit,
 }) => {
   const isSubmitted = attempt.status === 'submitted';
   const [answers, setAnswers] = useState<Record<string, OptionKey>>(attempt.answers || {});
   const [flagged, setFlagged] = useState<Record<number, boolean>>({});
   const [elapsed, setElapsed] = useState<number>(attempt.time_spent_seconds || 0);
   const [showConfirmModal, setShowConfirmModal] = useState(false);
+  const [showExitModal, setShowExitModal] = useState(false);
+  const [exiting, setExiting] = useState(false);
   const [saveLabel, setSaveLabel] = useState<string>('');
-  const latestRef = React.useRef({ answers: attempt.answers || {}, elapsed: attempt.time_spent_seconds || 0 });
+  const hasInteractedRef = React.useRef(false);
+  const onAutoSaveRef = React.useRef(onAutoSave);
+  onAutoSaveRef.current = onAutoSave;
+  const latestRef = React.useRef({
+    answers: attempt.answers || {},
+    elapsed: attempt.time_spent_seconds || 0,
+  });
   latestRef.current = { answers, elapsed };
 
   const totalSeconds = attempt.duration_minutes * 60;
   const remaining = Math.max(0, totalSeconds - elapsed);
 
+  // Sync only when switching to a different attempt or after submitting
   useEffect(() => {
     setAnswers(attempt.answers || {});
     setElapsed(attempt.time_spent_seconds || 0);
     setFlagged({});
     setShowConfirmModal(false);
+    setShowExitModal(false);
+    setExiting(false);
     setSaveLabel('');
+    hasInteractedRef.current = false;
   }, [attempt.id, attempt.status]);
 
+  // Countdown timer (paused while confirmation/exit modals are open)
   useEffect(() => {
-    if (isSubmitted) return;
+    if (isSubmitted || showExitModal || showConfirmModal || exiting) return;
     const id = window.setInterval(() => {
-      setElapsed((prev) => prev + 1);
+      setElapsed((prev) => Math.min(totalSeconds, prev + 1));
     }, 1000);
     return () => window.clearInterval(id);
-  }, [isSubmitted, attempt.id]);
+  }, [isSubmitted, showExitModal, showConfirmModal, exiting, attempt.id, totalSeconds]);
 
-  // Debounced auto-save when student picks an option
+  // Debounced auto-save when student selects an option
   useEffect(() => {
-    if (isSubmitted) return;
+    if (isSubmitted || !hasInteractedRef.current) return;
     const timer = window.setTimeout(() => {
-      onAutoSave(latestRef.current.answers, latestRef.current.elapsed)
+      onAutoSaveRef
+        .current(latestRef.current.answers, latestRef.current.elapsed)
         .then(() => {
           const now = new Date();
           setSaveLabel(
@@ -90,18 +104,30 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
           );
         })
         .catch(() => {});
-    }, 800);
+    }, 600);
     return () => window.clearTimeout(timer);
-  }, [answers, isSubmitted, attempt.id, onAutoSave]);
+  }, [answers, isSubmitted, attempt.id]);
 
-  // Periodic time auto-save every 20 seconds
+  // Periodic time auto-save every 10 seconds so remaining time stays fresh even on reload
+  useEffect(() => {
+    if (isSubmitted || showExitModal || showConfirmModal) return;
+    const id = window.setInterval(() => {
+      onAutoSaveRef.current(latestRef.current.answers, latestRef.current.elapsed).catch(() => {});
+    }, 10000);
+    return () => window.clearInterval(id);
+  }, [isSubmitted, showExitModal, showConfirmModal, attempt.id]);
+
+  // Warn before accidentally closing/reloading tab mid-exam
   useEffect(() => {
     if (isSubmitted) return;
-    const id = window.setInterval(() => {
-      onAutoSave(latestRef.current.answers, latestRef.current.elapsed).catch(() => {});
-    }, 20000);
-    return () => window.clearInterval(id);
-  }, [isSubmitted, attempt.id, onAutoSave]);
+    const handleBeforeUnload = (e: BeforeUnloadEvent) => {
+      onAutoSaveRef.current(latestRef.current.answers, latestRef.current.elapsed).catch(() => {});
+      e.preventDefault();
+      e.returnValue = '';
+    };
+    window.addEventListener('beforeunload', handleBeforeUnload);
+    return () => window.removeEventListener('beforeunload', handleBeforeUnload);
+  }, [isSubmitted]);
 
   const allQuestions = useMemo(() => {
     const list: RenderedQuestion[] = [];
@@ -120,6 +146,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
 
   const selectOption = (qNum: number, opt: OptionKey) => {
     if (isSubmitted) return;
+    hasInteractedRef.current = true;
     setAnswers((prev) => ({ ...prev, [String(qNum)]: opt }));
   };
 
@@ -134,20 +161,41 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
     }
   };
 
-  // Lock scroll & support Escape key when confirmation modal is open
+  // Lock scroll & support Escape key when any modal is open
   useEffect(() => {
-    if (!showConfirmModal) return;
+    if (!showConfirmModal && !showExitModal) return;
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setShowConfirmModal(false);
+      if (e.key === 'Escape' && !exiting) {
+        setShowConfirmModal(false);
+        setShowExitModal(false);
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => {
       document.body.style.overflow = prevOverflow;
       window.removeEventListener('keydown', onKeyDown);
     };
-  }, [showConfirmModal]);
+  }, [showConfirmModal, showExitModal, exiting]);
+
+  const handleRequestExit = () => {
+    if (isSubmitted) {
+      onExit(answers, elapsed);
+      return;
+    }
+    setShowExitModal(true);
+  };
+
+  const handleConfirmExit = async () => {
+    setExiting(true);
+    try {
+      await onExit(latestRef.current.answers, latestRef.current.elapsed);
+    } finally {
+      setExiting(false);
+      setShowExitModal(false);
+    }
+  };
 
   const handleConfirmSubmit = () => {
     setShowConfirmModal(false);
@@ -161,11 +209,11 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
         <div className="flex items-center gap-3 min-w-0">
           <button
             type="button"
-            onClick={onBack}
+            onClick={handleRequestExit}
             className="h-8 px-2.5 rounded-lg text-sm text-ink-secondary hover:text-ink hover:bg-paper-raised inline-flex items-center gap-1.5 transition-colors duration-150 shrink-0"
           >
             <ArrowLeft size={16} strokeWidth={1.5} />
-            <span className="hidden sm:inline">Bàn học</span>
+            <span className="hidden sm:inline">{isSubmitted ? 'Bàn học' : 'Thoát'}</span>
           </button>
           <div className="h-4 w-px bg-ink/10 hidden sm:block" />
           <div className="min-w-0">
@@ -715,6 +763,60 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
           )}
         </aside>
       </div>
+
+      {/* Confirm Exit Modal — rendered via Portal, saves exact answers + remaining timer */}
+      {showExitModal &&
+        createPortal(
+          <div
+            className="fixed inset-0 z-[100] bg-ink/40 backdrop-blur-[1px] flex items-center justify-center p-4"
+            onClick={(e) => {
+              if (e.target === e.currentTarget && !exiting) setShowExitModal(false);
+            }}
+          >
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="confirm-exit-title"
+              className="bg-paper-card rounded-2xl max-w-md w-full p-6 shadow-float border border-hairline-strong"
+            >
+              <h3 id="confirm-exit-title" className="text-base font-medium text-ink">
+                Tạm dừng và thoát bài làm
+              </h3>
+              <p className="mt-2 text-sm text-ink-secondary leading-relaxed">
+                Bạn đã chọn{' '}
+                <span className="font-mono font-medium text-ink tabular-nums">
+                  {answeredCount}/{attempt.total_questions}
+                </span>{' '}
+                câu và còn lại{' '}
+                <span className="font-mono font-medium text-ink tabular-nums">
+                  {formatTimer(remaining)}
+                </span>
+                . Toàn bộ đáp án và mốc thời gian hiện tại sẽ được lưu vào mục{' '}
+                <span className="font-medium text-ink">Bài đang làm dở</span> để bạn tiếp tục bất cứ lúc nào.
+              </p>
+
+              <div className="mt-6 flex items-center justify-end gap-2">
+                <button
+                  type="button"
+                  disabled={exiting}
+                  onClick={() => setShowExitModal(false)}
+                  className="h-9 px-4 rounded-lg border border-hairline-strong bg-paper-card hover:bg-paper-raised text-ink text-sm font-medium transition-colors duration-150 disabled:opacity-60"
+                >
+                  Ở lại làm tiếp
+                </button>
+                <button
+                  type="button"
+                  disabled={exiting}
+                  onClick={handleConfirmExit}
+                  className="h-9 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium transition-colors duration-150 disabled:opacity-60"
+                >
+                  {exiting ? 'Đang lưu tiến độ' : 'Lưu và thoát'}
+                </button>
+              </div>
+            </div>
+          </div>,
+          document.body
+        )}
 
       {/* Confirm Submit Modal — rendered via Portal directly on document.body so it ALWAYS centers in viewport */}
       {showConfirmModal &&

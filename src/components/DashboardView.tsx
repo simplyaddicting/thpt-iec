@@ -19,9 +19,17 @@ interface DashboardViewProps {
 }
 
 function formatDuration(sec: number): string {
-  const m = Math.floor(sec / 60);
-  const s = sec % 60;
-  return `${m}p ${String(s).padStart(2, '0')}s`;
+  const s = Math.max(0, sec);
+  const m = Math.floor(s / 60);
+  const rem = s % 60;
+  return `${m}p ${String(rem).padStart(2, '0')}s`;
+}
+
+function formatClock(sec: number): string {
+  const s = Math.max(0, sec);
+  const m = Math.floor(s / 60);
+  const rem = s % 60;
+  return `${String(m).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
 }
 
 function getLast14Days(): Array<{ iso: string; dayNum: string; isToday: boolean }> {
@@ -57,6 +65,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   const [shuffleOptions, setShuffleOptions] = useState(true);
 
   const submitted = attempts.filter((a) => a.status === 'submitted');
+  const latestInProgress = attempts.find((a) => a.status === 'in_progress') || null;
   const fullSubmitted = submitted.filter((a) => a.mode === 'random_full');
   const avgScore =
     submitted.length > 0
@@ -125,6 +134,38 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           </label>
         </div>
       </header>
+
+      {/* Resume In-Progress Exam Strip (persisted answers + exact remaining time) */}
+      {latestInProgress && (
+        <section className="bg-paper-card rounded-xl border border-semantic-flag/35 p-4 sm:p-5 shadow-paper flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <span className="inline-block w-2 h-2 rounded-full bg-semantic-flag" />
+              <span className="font-medium text-semantic-flag">Bài đang làm dở</span>
+              <span className="text-ink-muted">·</span>
+              <span className="font-mono text-ink-secondary tabular-nums">
+                Đã chọn {Object.keys(latestInProgress.answers || {}).length}/{latestInProgress.total_questions} câu
+              </span>
+              <span className="text-ink-muted">·</span>
+              <span className="font-mono text-ink tabular-nums">
+                Còn {formatClock(latestInProgress.duration_minutes * 60 - (latestInProgress.time_spent_seconds || 0))}
+              </span>
+            </div>
+            <h2 className="mt-1 text-base font-medium text-ink truncate">
+              {latestInProgress.title}
+            </h2>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => onOpenAttempt(latestInProgress.id)}
+            className="h-9 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium inline-flex items-center justify-center gap-2 shrink-0 transition-colors duration-150 active:scale-[0.98]"
+          >
+            <span>Tiếp tục làm bài</span>
+            <ArrowRight size={15} strokeWidth={1.5} />
+          </button>
+        </section>
+      )}
 
       {/* 4 Compact Stat Cards — Numbers Only, Equal Height & Padding */}
       <section className="grid grid-cols-2 lg:grid-cols-4 gap-4">
@@ -427,7 +468,9 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                             ? `${att.correct_count}/${att.total_questions} · ${formatDuration(
                                 att.time_spent_seconds
                               )}`
-                            : `${att.total_questions} câu · Đang làm`}
+                            : `${Object.keys(att.answers || {}).length}/${att.total_questions} · còn ${formatClock(
+                                att.duration_minutes * 60 - (att.time_spent_seconds || 0)
+                              )}`}
                         </div>
                       </div>
                       <span
