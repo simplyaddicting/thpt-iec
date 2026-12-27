@@ -5,12 +5,15 @@ import {
   LayoutGrid,
   LogOut,
   Menu,
+  Moon,
   RotateCcw,
   Shuffle,
+  Sun,
   Upload,
   X,
 } from 'lucide-react';
 import { api } from './api/client';
+import { useTheme } from './lib/theme';
 import { BrandLogo } from './components/BrandLogo';
 import { LoginView } from './components/LoginView';
 import { DashboardView } from './components/DashboardView';
@@ -28,6 +31,7 @@ import type {
 type TabKey = 'dashboard' | 'exam' | 'bank' | 'upload';
 
 export function App() {
+  const { theme, toggleTheme } = useTheme();
   const [user, setUser] = useState<UserProfile | null>(null);
   const [booting, setBooting] = useState(true);
   const [activeTab, setActiveTab] = useState<TabKey>('dashboard');
@@ -207,7 +211,7 @@ export function App() {
   }
 
   if (!user) {
-    return <LoginView onSuccess={handleLoginSuccess} />;
+    return <LoginView onSuccess={handleLoginSuccess} theme={theme} onToggleTheme={toggleTheme} />;
   }
 
   const isAdmin = user.role === 'admin';
@@ -260,7 +264,7 @@ export function App() {
           type="button"
           disabled={generating}
           onClick={() => handleStartRandomExam(true)}
-          className="w-full h-9 px-3 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-sm font-medium flex items-center justify-center gap-2 shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+          className="w-full h-9 px-3 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium flex items-center justify-center gap-2 shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
         >
           <Shuffle size={16} strokeWidth={1.5} />
           <span>{generating ? 'Đang lắp đề' : 'Đề ngẫu nhiên'}</span>
@@ -377,9 +381,27 @@ export function App() {
         </div>
       </div>
 
-      {/* User Footer */}
-      <div className="p-3 border-t border-hairline shrink-0">
-        <div className="flex items-center justify-between gap-2 px-2 py-1.5">
+      {/* User Footer + Theme Toggle */}
+      <div className="p-3 border-t border-hairline shrink-0 space-y-2">
+        <button
+          type="button"
+          onClick={toggleTheme}
+          className="w-full h-8 px-2.5 rounded-lg text-xs text-ink-secondary hover:text-ink hover:bg-paper-hover/70 flex items-center justify-between transition-colors duration-150"
+        >
+          <span className="inline-flex items-center gap-2">
+            {theme === 'dark' ? (
+              <Sun size={15} strokeWidth={1.5} className="text-ink-muted" />
+            ) : (
+              <Moon size={15} strokeWidth={1.5} className="text-ink-muted" />
+            )}
+            <span>{theme === 'dark' ? 'Giao diện sáng' : 'Giao diện tối'}</span>
+          </span>
+          <span className="font-mono text-[11px] text-ink-muted">
+            {theme === 'dark' ? 'Dark' : 'Light'}
+          </span>
+        </button>
+
+        <div className="flex items-center justify-between gap-2 px-2 py-1">
           <div className="min-w-0">
             <div className="text-sm font-medium text-ink truncate">{user.name}</div>
             <div className="text-xs text-ink-muted">
@@ -437,9 +459,18 @@ export function App() {
               <Menu size={16} strokeWidth={1.5} />
             </button>
             <BrandLogo compact />
-            <span className="font-mono text-xs text-accent tabular-nums">
-              {user.current_streak}d
-            </span>
+            <button
+              type="button"
+              onClick={toggleTheme}
+              title={theme === 'dark' ? 'Chuyển giao diện sáng' : 'Chuyển giao diện tối'}
+              className="w-9 h-9 rounded-lg flex items-center justify-center text-ink-secondary hover:bg-paper-raised transition-colors duration-150"
+            >
+              {theme === 'dark' ? (
+                <Sun size={16} strokeWidth={1.5} />
+              ) : (
+                <Moon size={16} strokeWidth={1.5} />
+              )}
+            </button>
           </header>
         )}
 
@@ -469,6 +500,8 @@ export function App() {
             <ExamRoomView
               attempt={activeAttempt}
               submitting={submitting}
+              theme={theme}
+              onToggleTheme={toggleTheme}
               onAutoSave={handleAutoSaveDraft}
               onSubmit={handleSubmitAttempt}
               onBack={() => {

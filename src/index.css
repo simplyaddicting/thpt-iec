@@ -3,16 +3,71 @@
 @tailwind utilities;
 
 :root {
+  color-scheme: light;
+  --c-paper: 247 244 238;
+  --c-paper-sidebar: 239 234 224;
+  --c-paper-card: 253 251 247;
+  --c-paper-raised: 239 233 223;
+  --c-paper-hover: 232 225 213;
+
+  --c-ink: 31 27 22;
+  --c-ink-secondary: 94 85 74;
+  --c-ink-muted: 118 109 97;
+
+  --c-accent: 27 77 62;
+  --c-accent-hover: 20 59 47;
+  --c-accent-soft: 231 239 234;
+  --c-accent-fg: 253 251 247;
+
+  --c-correct: 22 101 52;
+  --c-correct-soft: 234 243 236;
+  --c-wrong: 185 28 28;
+  --c-wrong-soft: 249 236 236;
+  --c-flag: 154 91 19;
+  --c-flag-soft: 247 239 226;
+
   --hairline: rgba(31, 27, 22, 0.09);
   --hairline-strong: rgba(31, 27, 22, 0.16);
+  --shadow-paper: 0 1px 2px rgba(31, 27, 22, 0.05);
+  --shadow-float: 0 8px 24px rgba(31, 27, 22, 0.08);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.dark {
+  color-scheme: dark;
+  --c-paper: 22 21 19;
+  --c-paper-sidebar: 18 17 15;
+  --c-paper-card: 28 26 24;
+  --c-paper-raised: 38 36 33;
+  --c-paper-hover: 48 45 41;
+
+  --c-ink: 239 233 222;
+  --c-ink-secondary: 170 163 152;
+  --c-ink-muted: 138 132 122;
+
+  --c-accent: 62 162 128;
+  --c-accent-hover: 51 143 111;
+  --c-accent-soft: 28 45 39;
+  --c-accent-fg: 18 17 15;
+
+  --c-correct: 76 195 138;
+  --c-correct-soft: 25 46 36;
+  --c-wrong: 229 72 77;
+  --c-wrong-soft: 52 26 27;
+  --c-flag: 229 169 60;
+  --c-flag-soft: 49 38 20;
+
+  --hairline: rgba(239, 233, 222, 0.09);
+  --hairline-strong: rgba(239, 233, 222, 0.17);
+  --shadow-paper: none;
+  --shadow-float: 0 10px 30px rgba(0, 0, 0, 0.45);
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #F7F4EE;
-    color: #1F1B16;
+    background-color: rgb(var(--c-paper));
+    color: rgb(var(--c-ink));
   }
 
   body {
@@ -20,7 +75,7 @@
   }
 
   *:focus-visible {
-    outline: 2px solid #1B4D3E;
+    outline: 2px solid rgb(var(--c-accent));
     outline-offset: 2px;
   }
 }
@@ -40,9 +95,9 @@
   padding: 0 8px;
   margin: 0 2px;
   border-radius: 6px;
-  background-color: #EFE9DF;
-  border: 1px solid rgba(31, 27, 22, 0.14);
-  color: #1B4D3E;
+  background-color: rgb(var(--c-paper-raised));
+  border: 1px solid var(--hairline-strong);
+  color: rgb(var(--c-accent));
   font-family: "IBM Plex Mono", ui-monospace, monospace;
   font-size: 0.86em;
   font-weight: 500;
@@ -55,7 +110,7 @@
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
-  text-decoration-color: #1B4D3E;
+  text-decoration-color: rgb(var(--c-accent));
   font-weight: 500;
 }
 

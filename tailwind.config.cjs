@@ -1,33 +1,35 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  darkMode: 'class',
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
       colors: {
         paper: {
-          DEFAULT: '#F7F4EE',
-          sidebar: '#EFEAE0',
-          card: '#FDFBF7',
-          raised: '#EFE9DF',
-          hover: '#E8E1D5',
+          DEFAULT: 'rgb(var(--c-paper) / <alpha-value>)',
+          sidebar: 'rgb(var(--c-paper-sidebar) / <alpha-value>)',
+          card: 'rgb(var(--c-paper-card) / <alpha-value>)',
+          raised: 'rgb(var(--c-paper-raised) / <alpha-value>)',
+          hover: 'rgb(var(--c-paper-hover) / <alpha-value>)',
         },
         ink: {
-          DEFAULT: '#1F1B16',
-          secondary: '#5E554A',
-          muted: '#766D61',
+          DEFAULT: 'rgb(var(--c-ink) / <alpha-value>)',
+          secondary: 'rgb(var(--c-ink-secondary) / <alpha-value>)',
+          muted: 'rgb(var(--c-ink-muted) / <alpha-value>)',
         },
         accent: {
-          DEFAULT: '#1B4D3E',
-          hover: '#143B2F',
-          soft: '#E7EFEA',
+          DEFAULT: 'rgb(var(--c-accent) / <alpha-value>)',
+          hover: 'rgb(var(--c-accent-hover) / <alpha-value>)',
+          soft: 'rgb(var(--c-accent-soft) / <alpha-value>)',
+          fg: 'rgb(var(--c-accent-fg) / <alpha-value>)',
         },
         semantic: {
-          correct: '#166534',
-          'correct-soft': '#EAF3EC',
-          wrong: '#B91C1C',
-          'wrong-soft': '#F9ECEC',
-          flag: '#9A5B13',
-          'flag-soft': '#F7EFE2',
+          correct: 'rgb(var(--c-correct) / <alpha-value>)',
+          'correct-soft': 'rgb(var(--c-correct-soft) / <alpha-value>)',
+          wrong: 'rgb(var(--c-wrong) / <alpha-value>)',
+          'wrong-soft': 'rgb(var(--c-wrong-soft) / <alpha-value>)',
+          flag: 'rgb(var(--c-flag) / <alpha-value>)',
+          'flag-soft': 'rgb(var(--c-flag-soft) / <alpha-value>)',
         },
       },
       fontFamily: {
@@ -36,8 +38,8 @@ module.exports = {
         mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       boxShadow: {
-        paper: '0 1px 2px rgba(31, 27, 22, 0.05)',
-        float: '0 8px 24px rgba(31, 27, 22, 0.07)',
+        paper: 'var(--shadow-paper)',
+        float: 'var(--shadow-float)',
       },
       transitionTimingFunction: {
         out: 'cubic-bezier(0.22, 1, 0.36, 1)',

@@ -50,7 +50,7 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
           <button
             type="button"
             onClick={onGoUpload}
-            className="h-10 px-4 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-sm font-medium inline-flex items-center gap-2 shadow-paper transition-colors duration-150 self-start sm:self-auto"
+            className="h-10 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium inline-flex items-center gap-2 shadow-paper transition-colors duration-150 self-start sm:self-auto"
           >
             <Upload size={16} strokeWidth={1.5} />
             <span>Nhập đề chuẩn hóa</span>
@@ -149,7 +149,7 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
                 <button
                   type="button"
                   onClick={() => onPracticeSection(activePool.section_type)}
-                  className="h-9 px-3.5 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-xs font-medium inline-flex items-center gap-1.5 transition-colors duration-150"
+                  className="h-9 px-3.5 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-xs font-medium inline-flex items-center gap-1.5 transition-colors duration-150"
                 >
                   <Play size={14} strokeWidth={1.5} />
                   <span>Luyện kho này</span>
@@ -197,7 +197,7 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
                     <img
                       src={g.media_url}
                       alt={g.id}
-                      className="h-28 w-auto object-contain rounded-lg border border-hairline bg-paper-card p-2"
+                      className="h-28 w-auto object-contain rounded-lg border border-hairline-strong bg-[#FDFBF7] p-2"
                     />
                   )}
 

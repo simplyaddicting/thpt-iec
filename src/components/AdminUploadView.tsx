@@ -416,7 +416,7 @@ export const AdminUploadView: React.FC<AdminUploadViewProps> = ({ onImportSucces
                 type="button"
                 disabled={importing}
                 onClick={handleImport}
-                className="w-full h-10 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-sm font-medium shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+                className="w-full h-10 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
               >
                 {importing ? 'Đang lưu vào kho' : 'Xác nhận nạp vào 11 kho dạng bài'}
               </button>

@@ -108,7 +108,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               type="button"
               disabled={generating}
               onClick={() => onStartRandomExam(shuffleOptions)}
-              className="h-10 px-4 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-sm font-medium inline-flex items-center gap-2 shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+              className="h-10 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium inline-flex items-center gap-2 shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
             >
               <Shuffle size={16} strokeWidth={1.5} />
               <span>{generating ? 'Đang lắp đề' : 'Tạo đề ngẫu nhiên'}</span>
@@ -343,7 +343,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                     title={`${d.iso}${done ? ' — Đã luyện tập' : ''}`}
                     className={`h-9 rounded-md font-mono text-xs flex items-center justify-center tabular-nums border ${
                       done
-                        ? 'bg-accent text-paper-card border-accent'
+                        ? 'bg-accent text-accent-fg border-accent'
                         : d.isToday
                         ? 'bg-paper border-accent/60 text-accent'
                         : 'bg-paper border-hairline text-ink-muted'

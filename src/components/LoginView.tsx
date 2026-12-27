@@ -1,14 +1,17 @@
 import React, { useState } from 'react';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Moon, Sun } from 'lucide-react';
 import { api } from '../api/client';
+import type { ThemeMode } from '../lib/theme';
 import { BrandLogo } from './BrandLogo';
 import type { UserProfile } from '../types/exam';
 
 interface LoginViewProps {
   onSuccess: (user: UserProfile) => void;
+  theme: ThemeMode;
+  onToggleTheme: () => void;
 }
 
-export const LoginView: React.FC<LoginViewProps> = ({ onSuccess }) => {
+export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggleTheme }) => {
   const [mode, setMode] = useState<'login' | 'register'>('login');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('hocsinh@eng10.vn');
@@ -65,9 +68,9 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess }) => {
       {/* Left Side: Editorial Desk & Real Printed Exam Specimen */}
       <div className="lg:w-7/12 bg-paper-sidebar border-b lg:border-b-0 lg:border-r border-hairline px-6 py-8 sm:px-12 lg:px-16 lg:py-12 flex flex-col justify-between">
         <div>
-          <BrandLogo />
+          <BrandLogo size="hero" />
 
-          <h1 className="mt-10 lg:mt-14 font-serif text-3xl sm:text-4xl lg:text-[44px] font-normal leading-[1.12] tracking-[-0.02em] text-ink max-w-xl">
+          <h1 className="mt-8 lg:mt-10 font-serif text-3xl sm:text-4xl lg:text-[44px] font-normal leading-[1.12] tracking-[-0.02em] text-ink max-w-xl">
             Ôn thi vào 10 Cô Hòa
           </h1>
           <p className="mt-2 text-base font-medium text-accent">
@@ -111,7 +114,7 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess }) => {
                       <span
                         className={`w-5 h-5 rounded-full font-mono text-xs flex items-center justify-center shrink-0 ${
                           opt.active
-                            ? 'bg-accent text-paper-card'
+                            ? 'bg-accent text-accent-fg'
                             : 'border border-hairline-strong text-ink-muted'
                         }`}
                       >
@@ -152,7 +155,7 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess }) => {
                   key={num}
                   className={`w-6 h-6 rounded-md font-mono text-[11px] flex items-center justify-center tabular-nums ${
                     idx === 0 || idx === 2
-                      ? 'bg-accent text-paper-card'
+                      ? 'bg-accent text-accent-fg'
                       : 'bg-paper-raised text-ink-muted'
                   }`}
                 >
@@ -169,8 +172,23 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess }) => {
       </div>
 
       {/* Right Side: Quiet Auth Form */}
-      <div className="lg:w-5/12 flex items-center justify-center px-6 py-10 sm:px-12">
-        <div className="w-full max-w-sm animate-enter">
+      <div className="lg:w-5/12 flex flex-col justify-center px-6 py-8 sm:px-12 relative">
+        <div className="flex justify-end mb-6 lg:mb-0 lg:absolute lg:top-6 lg:right-8">
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            className="h-8 px-3 rounded-lg bg-paper-card hover:bg-paper-raised border border-hairline text-xs text-ink-secondary hover:text-ink inline-flex items-center gap-1.5 transition-colors duration-150"
+          >
+            {theme === 'dark' ? (
+              <Sun size={14} strokeWidth={1.5} />
+            ) : (
+              <Moon size={14} strokeWidth={1.5} />
+            )}
+            <span>{theme === 'dark' ? 'Chế độ sáng' : 'Chế độ tối'}</span>
+          </button>
+        </div>
+
+        <div className="w-full max-w-sm mx-auto animate-enter">
           <div className="flex items-center gap-6 border-b border-hairline mb-6">
             <button
               type="button"
@@ -279,7 +297,7 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess }) => {
             <button
               type="submit"
               disabled={loading}
-              className="w-full h-10 px-4 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-sm font-medium shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+              className="w-full h-10 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
             >
               {loading ? 'Đang xử lý' : mode === 'login' ? 'Tiếp tục' : 'Tạo tài khoản'}
             </button>

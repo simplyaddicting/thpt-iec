@@ -5,14 +5,19 @@ import {
   Check,
   Clock,
   Flag,
+  Moon,
+  Sun,
   X,
 } from 'lucide-react';
 import { SECTION_MAP } from '../config/blueprint';
+import type { ThemeMode } from '../lib/theme';
 import type { ExamAttempt, OptionKey, RenderedQuestion } from '../types/exam';
 
 interface ExamRoomViewProps {
   attempt: ExamAttempt;
   submitting: boolean;
+  theme: ThemeMode;
+  onToggleTheme: () => void;
   onAutoSave: (answers: Record<string, OptionKey>, timeSpentSeconds: number) => Promise<void>;
   onSubmit: (answers: Record<string, OptionKey>, timeSpentSeconds: number) => void;
   onBack: () => void;
@@ -39,6 +44,8 @@ function formatTimer(seconds: number): string {
 export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
   attempt,
   submitting,
+  theme,
+  onToggleTheme,
   onAutoSave,
   onSubmit,
   onBack,
@@ -171,7 +178,20 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
           </div>
         </div>
 
-        <div className="flex items-center gap-3 shrink-0">
+        <div className="flex items-center gap-2.5 shrink-0">
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            title={theme === 'dark' ? 'Chuyển giao diện sáng' : 'Chuyển giao diện tối'}
+            className="w-8 h-8 rounded-lg border border-hairline bg-paper hover:bg-paper-raised text-ink-secondary hover:text-ink flex items-center justify-center transition-colors duration-150"
+          >
+            {theme === 'dark' ? (
+              <Sun size={15} strokeWidth={1.5} />
+            ) : (
+              <Moon size={15} strokeWidth={1.5} />
+            )}
+          </button>
+
           <div
             className={`h-8 px-3 rounded-lg border font-mono text-sm tabular-nums inline-flex items-center gap-2 ${
               isSubmitted
@@ -190,7 +210,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
               type="button"
               disabled={submitting}
               onClick={() => setShowConfirmModal(true)}
-              className="h-8 px-4 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-sm font-medium transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+              className="h-8 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
             >
               {submitting ? 'Đang chấm' : 'Nộp bài'}
             </button>
@@ -454,10 +474,10 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                                 )}
                               </div>
 
-                              {/* Real Sign/Notice Image or Text Notice Box */}
+                              {/* Real Sign/Notice Image or Text Notice Box (light paper plate keeps scanned signs crisp in Dark mode) */}
                               {group.media_url && (
                                 <div className="mt-4 flex justify-center">
-                                  <div className="p-3 rounded-lg bg-paper border border-hairline inline-flex">
+                                  <div className="p-3 rounded-lg bg-[#FDFBF7] border border-hairline-strong inline-flex">
                                     <img
                                       src={group.media_url}
                                       alt={`Hình minh họa câu ${q.question_number}`}
@@ -502,7 +522,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                                       cls =
                                         'border-semantic-wrong bg-semantic-wrong text-paper-card';
                                     } else if (isPicked) {
-                                      cls = 'border-accent bg-accent text-paper-card';
+                                      cls = 'border-accent bg-accent text-accent-fg';
                                     } else if (usedElsewhere) {
                                       cls =
                                         'border-dashed border-hairline-strong bg-paper text-ink-muted hover:text-ink';
@@ -556,7 +576,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                                       } else if (isPicked) {
                                         cardCls =
                                           'border-accent/50 bg-accent-soft text-ink font-medium';
-                                        bubbleCls = 'border-accent bg-accent text-paper-card';
+                                        bubbleCls = 'border-accent bg-accent text-accent-fg';
                                       }
 
                                       return (
@@ -632,7 +652,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                     ? 'bg-semantic-correct text-paper-card border-semantic-correct'
                     : 'bg-semantic-wrong text-paper-card border-semantic-wrong';
               } else if (sel) {
-                cls = 'bg-accent text-paper-card border-accent';
+                cls = 'bg-accent text-accent-fg border-accent';
               }
 
               return (
@@ -688,7 +708,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
               type="button"
               disabled={submitting}
               onClick={() => setShowConfirmModal(true)}
-              className="mt-4 w-full h-10 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-sm font-medium transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+              className="mt-4 w-full h-10 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
             >
               Nộp bài và chấm điểm
             </button>
@@ -740,7 +760,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                   type="button"
                   disabled={submitting}
                   onClick={handleConfirmSubmit}
-                  className="h-9 px-4 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-sm font-medium transition-colors duration-150"
+                  className="h-9 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium transition-colors duration-150"
                 >
                   {submitting ? 'Đang chấm' : 'Nộp bài'}
                 </button>
