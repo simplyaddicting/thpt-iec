@@ -23,6 +23,10 @@ module.exports = {
           soft: 'rgb(var(--c-accent-soft) / <alpha-value>)',
           fg: 'rgb(var(--c-accent-fg) / <alpha-value>)',
         },
+        pop: {
+          DEFAULT: 'rgb(var(--c-pop) / <alpha-value>)',
+          soft: 'rgb(var(--c-pop-soft) / <alpha-value>)',
+        },
         semantic: {
           correct: 'rgb(var(--c-correct) / <alpha-value>)',
           'correct-soft': 'rgb(var(--c-correct-soft) / <alpha-value>)',
@@ -34,7 +38,7 @@ module.exports = {
       },
       fontFamily: {
         sans: ['"Be Vietnam Pro"', 'system-ui', '-apple-system', 'sans-serif'],
-        serif: ['"Newsreader"', 'Georgia', 'serif'],
+        display: ['"Plus Jakarta Sans"', '"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
         mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       boxShadow: {

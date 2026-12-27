@@ -4,63 +4,72 @@
 
 :root {
   color-scheme: light;
-  --c-paper: 247 244 238;
-  --c-paper-sidebar: 239 234 224;
-  --c-paper-card: 253 251 247;
-  --c-paper-raised: 239 233 223;
-  --c-paper-hover: 232 225 213;
+  --c-paper: 244 247 252;
+  --c-paper-sidebar: 255 255 255;
+  --c-paper-card: 255 255 255;
+  --c-paper-raised: 238 243 250;
+  --c-paper-hover: 226 235 247;
 
-  --c-ink: 31 27 22;
-  --c-ink-secondary: 94 85 74;
-  --c-ink-muted: 118 109 97;
+  --c-ink: 15 23 42;
+  --c-ink-secondary: 71 85 105;
+  --c-ink-muted: 100 116 139;
 
-  --c-accent: 27 77 62;
-  --c-accent-hover: 20 59 47;
-  --c-accent-soft: 231 239 234;
-  --c-accent-fg: 253 251 247;
+  /* Fresh Royal Cobalt Blue (harmonizes with IEC logo blue) */
+  --c-accent: 37 99 235;
+  --c-accent-hover: 29 78 216;
+  --c-accent-soft: 239 246 255;
+  --c-accent-fg: 255 255 255;
 
-  --c-correct: 22 101 52;
-  --c-correct-soft: 234 243 236;
-  --c-wrong: 185 28 28;
-  --c-wrong-soft: 249 236 236;
-  --c-flag: 154 91 19;
-  --c-flag-soft: 247 239 226;
+  /* Energetic Sunrise Orange (harmonizes with IEC logo orange for streaks & badges) */
+  --c-pop: 234 88 12;
+  --c-pop-soft: 255 247 237;
 
-  --hairline: rgba(31, 27, 22, 0.09);
-  --hairline-strong: rgba(31, 27, 22, 0.16);
-  --shadow-paper: 0 1px 2px rgba(31, 27, 22, 0.05);
-  --shadow-float: 0 8px 24px rgba(31, 27, 22, 0.08);
+  /* Fresh readable semantic colors */
+  --c-correct: 5 150 105;
+  --c-correct-soft: 236 253 245;
+  --c-wrong: 220 38 38;
+  --c-wrong-soft: 254 242 242;
+  --c-flag: 217 119 6;
+  --c-flag-soft: 255 251 235;
+
+  --hairline: rgba(15, 23, 42, 0.08);
+  --hairline-strong: rgba(15, 23, 42, 0.15);
+  --shadow-paper: 0 2px 10px rgba(15, 23, 42, 0.04);
+  --shadow-float: 0 12px 32px rgba(15, 23, 42, 0.10);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 html.dark {
   color-scheme: dark;
-  --c-paper: 22 21 19;
-  --c-paper-sidebar: 18 17 15;
-  --c-paper-card: 28 26 24;
-  --c-paper-raised: 38 36 33;
-  --c-paper-hover: 48 45 41;
+  --c-paper: 15 20 31;
+  --c-paper-sidebar: 20 27 41;
+  --c-paper-card: 26 34 51;
+  --c-paper-raised: 35 46 68;
+  --c-paper-hover: 44 57 84;
 
-  --c-ink: 239 233 222;
-  --c-ink-secondary: 170 163 152;
-  --c-ink-muted: 138 132 122;
+  --c-ink: 241 245 249;
+  --c-ink-secondary: 203 213 225;
+  --c-ink-muted: 148 163 184;
 
-  --c-accent: 62 162 128;
-  --c-accent-hover: 51 143 111;
-  --c-accent-soft: 28 45 39;
-  --c-accent-fg: 18 17 15;
+  --c-accent: 96 165 250;
+  --c-accent-hover: 59 130 246;
+  --c-accent-soft: 30 50 82;
+  --c-accent-fg: 11 17 32;
 
-  --c-correct: 76 195 138;
-  --c-correct-soft: 25 46 36;
-  --c-wrong: 229 72 77;
-  --c-wrong-soft: 52 26 27;
-  --c-flag: 229 169 60;
-  --c-flag-soft: 49 38 20;
+  --c-pop: 251 146 60;
+  --c-pop-soft: 59 35 20;
 
-  --hairline: rgba(239, 233, 222, 0.09);
-  --hairline-strong: rgba(239, 233, 222, 0.17);
-  --shadow-paper: none;
-  --shadow-float: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --c-correct: 52 211 153;
+  --c-correct-soft: 16 51 42;
+  --c-wrong: 248 113 113;
+  --c-wrong-soft: 59 27 34;
+  --c-flag: 251 191 36;
+  --c-flag-soft: 58 44 18;
+
+  --hairline: rgba(241, 245, 249, 0.09);
+  --hairline-strong: rgba(241, 245, 249, 0.17);
+  --shadow-paper: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-float: 0 14px 36px rgba(0, 0, 0, 0.48);
 }
 
 @layer base {
@@ -71,7 +80,7 @@ html.dark {
   }
 
   body {
-    font-feature-settings: "cv02", "cv03", "cv04";
+    line-height: 1.6;
   }
 
   *:focus-visible {
@@ -88,46 +97,45 @@ html.dark {
   border-color: var(--hairline-strong);
 }
 
-/* Signature detail: inline dynamic blank token inside Cloze & Removed Phrases passages */
+/* Inline dynamic blank pill inside Cloze & Removed Phrases passages */
 .exam-blank-badge {
   display: inline-flex;
   align-items: center;
-  padding: 0 8px;
+  padding: 1px 10px;
   margin: 0 2px;
-  border-radius: 6px;
-  background-color: rgb(var(--c-paper-raised));
-  border: 1px solid var(--hairline-strong);
+  border-radius: 9999px;
+  background-color: rgb(var(--c-accent-soft));
+  border: 1px solid rgb(var(--c-accent) / 0.28);
   color: rgb(var(--c-accent));
   font-family: "IBM Plex Mono", ui-monospace, monospace;
   font-size: 0.86em;
-  font-weight: 500;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 
-/* Signature detail: crisp academic ink underline for pronunciation targets & reading keywords */
+/* Crisp underline for pronunciation targets & reading keywords */
 .rich-exam-text u {
   text-decoration: underline;
-  text-decoration-thickness: 2px;
+  text-decoration-thickness: 2.5px;
   text-underline-offset: 3px;
-  text-decoration-color: rgb(var(--c-accent));
-  font-weight: 500;
-}
-
-.rich-exam-text b {
+  text-decoration-color: rgb(var(--c-pop));
   font-weight: 600;
 }
 
+.rich-exam-text b {
+  font-weight: 700;
+}
+
 .exam-passage p {
-  margin-bottom: 12px;
-  line-height: 1.75;
+  margin-bottom: 14px;
+  line-height: 1.8;
 }
 
 .exam-passage p:last-child {
   margin-bottom: 0;
 }
 
-/* Single calm entrance animation */
 @keyframes pageEnter {
   from {
     opacity: 0;
@@ -140,5 +148,5 @@ html.dark {
 }
 
 .animate-enter {
-  animation: pageEnter 320ms var(--ease-out) both;
+  animation: pageEnter 280ms var(--ease-out) both;
 }

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, Moon, Sun } from 'lucide-react';
+import { ArrowRight, Award, CheckCircle2, Flame, Moon, Sun, Target } from 'lucide-react';
 import { api } from '../api/client';
 import type { ThemeMode } from '../lib/theme';
 import { BrandLogo } from './BrandLogo';
@@ -65,35 +65,58 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
 
   return (
     <div className="min-h-screen bg-paper text-ink flex flex-col lg:flex-row">
-      {/* Left Side: Editorial Desk & Real Printed Exam Specimen */}
-      <div className="lg:w-7/12 bg-paper-sidebar border-b lg:border-b-0 lg:border-r border-hairline px-6 py-8 sm:px-12 lg:px-16 lg:py-12 flex flex-col justify-between">
+      {/* Left Side: Fresh Student Showcase & Live Interactive Specimen */}
+      <div className="lg:w-7/12 bg-paper-card border-b lg:border-b-0 lg:border-r border-hairline px-6 py-8 sm:px-12 lg:px-16 lg:py-12 flex flex-col justify-between">
         <div>
           <BrandLogo size="hero" />
 
-          <h1 className="mt-8 lg:mt-10 font-serif text-3xl sm:text-4xl lg:text-[44px] font-normal leading-[1.12] tracking-[-0.02em] text-ink max-w-xl">
-            Ôn thi vào 10 Cô Hòa
-          </h1>
-          <p className="mt-2 text-base font-medium text-accent">
-            Kho đề luyện thi vào 10 Tiếng Anh
-          </p>
-          <p className="mt-3 text-sm sm:text-base text-ink-secondary leading-relaxed max-w-lg">
-            Chia bộ đề ôn luyện thành 11 kho dạng bài độc lập. Mỗi lần bấm tạo đề, hệ thống lắp ghép ngẫu nhiên đúng khung 40 câu trong 60 phút, ưu tiên phần bạn chưa làm hoặc từng sai.
-          </p>
-        </div>
-
-        {/* The Moment: Real Coded Printed Exam Sheet Specimen */}
-        <div className="mt-10 lg:mt-12 bg-paper-card rounded-2xl border border-hairline-strong shadow-float p-6 max-w-xl">
-          <div className="flex items-center justify-between pb-3 border-b border-hairline text-xs text-ink-muted">
-            <span className="font-mono tabular-nums">Khung chuẩn 2025 · 40 câu · 60 phút</span>
-            <span className="font-mono text-accent">Đề lắp ngẫu nhiên</span>
+          <div className="mt-8 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-soft text-accent text-xs font-bold">
+            <Target size={14} strokeWidth={2} />
+            <span>Chuẩn cấu trúc thi vào 10 · 40 câu · 60 phút</span>
           </div>
 
-          {/* Sample Question 01 (Pronunciation — Signature underline) */}
+          <h1 className="mt-4 font-display text-3xl sm:text-4xl lg:text-[42px] font-extrabold leading-[1.18] tracking-[-0.02em] text-ink max-w-xl">
+            Ôn thi vào 10 Cô Hòa
+          </h1>
+          <p className="mt-2 text-base sm:text-lg font-bold text-pop">
+            Kho đề luyện thi vào 10 Tiếng Anh mỗi ngày
+          </p>
+          <p className="mt-3 text-sm sm:text-base text-ink-secondary leading-7 max-w-lg">
+            Chia 16 bộ đề chuẩn hóa thành 11 kho dạng bài riêng. Mỗi lần bấm luyện đề, hệ thống lắp ngay đề mới 40 câu theo khung chuẩn và ưu tiên phần bạn cần cải thiện nhất.
+          </p>
+
+          {/* Compact Student Benefit Badges */}
+          <div className="mt-6 flex flex-wrap gap-2.5 text-xs font-semibold">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-pop-soft text-pop">
+              <Flame size={14} strokeWidth={2} /> Giữ chuỗi luyện mỗi ngày
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-semantic-correct-soft text-semantic-correct">
+              <CheckCircle2 size={14} strokeWidth={2} /> Chấm điểm & giải thích ngay
+            </span>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-accent-soft text-accent">
+              <Award size={14} strokeWidth={2} /> Mở khóa huy hiệu học tập
+            </span>
+          </div>
+        </div>
+
+        {/* Live Exam Preview Card */}
+        <div className="mt-9 bg-paper rounded-3xl border border-hairline-strong shadow-paper p-6 max-w-xl">
+          <div className="flex items-center justify-between pb-3.5 border-b border-hairline text-xs">
+            <span className="font-mono font-semibold text-ink-secondary tabular-nums">
+              Đề mẫu trực quan · 11 dạng bài
+            </span>
+            <span className="px-2.5 py-0.5 rounded-full bg-semantic-correct-soft text-semantic-correct font-bold">
+              640 câu sẵn sàng
+            </span>
+          </div>
+
           <div className="pt-4 pb-4 border-b border-hairline">
             <div className="flex items-baseline gap-3">
-              <span className="font-mono text-xs text-ink-muted tabular-nums shrink-0">01</span>
+              <span className="font-mono text-xs font-bold text-accent bg-accent-soft px-2 py-0.5 rounded-lg tabular-nums shrink-0">
+                01
+              </span>
               <div className="flex-1 min-w-0">
-                <p className="text-sm text-ink-secondary">
+                <p className="text-sm font-medium text-ink-secondary leading-relaxed">
                   Chọn từ có phần gạch chân phát âm khác với ba từ còn lại
                 </p>
                 <div className="mt-3 grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm">
@@ -105,17 +128,17 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
                   ].map((opt) => (
                     <div
                       key={opt.k}
-                      className={`px-2.5 py-1.5 rounded-lg border flex items-center gap-2 ${
+                      className={`px-2.5 py-2 rounded-xl border flex items-center gap-2 ${
                         opt.active
-                          ? 'bg-accent-soft border-accent/40 text-ink'
-                          : 'bg-paper border-hairline text-ink-secondary'
+                          ? 'bg-accent-soft border-accent/40 text-ink font-semibold'
+                          : 'bg-paper-card border-hairline text-ink-secondary'
                       }`}
                     >
                       <span
-                        className={`w-5 h-5 rounded-full font-mono text-xs flex items-center justify-center shrink-0 ${
+                        className={`w-5 h-5 rounded-full font-mono text-xs font-bold flex items-center justify-center shrink-0 ${
                           opt.active
                             ? 'bg-accent text-accent-fg'
-                            : 'border border-hairline-strong text-ink-muted'
+                            : 'bg-paper-raised text-ink-muted'
                         }`}
                       >
                         {opt.k}
@@ -131,32 +154,16 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
             </div>
           </div>
 
-          {/* Sample Question 13 (Short Cloze dynamic blank) */}
-          <div className="pt-4 pb-4 border-b border-hairline">
-            <div className="flex items-baseline gap-3">
-              <span className="font-mono text-xs text-ink-muted tabular-nums shrink-0">13</span>
-              <p className="text-sm text-ink leading-relaxed">
-                Make sure your loved ones are fine; check to see if there is{' '}
-                <span className="exam-blank-badge">(13) ______</span> damage after the storm.
-              </p>
-            </div>
-          </div>
-
-          {/* Sample OMR Answer Strip */}
-          <div className="pt-4 flex flex-wrap items-center justify-between gap-3 text-xs text-ink-muted">
-            <div className="flex items-center gap-4 font-mono tabular-nums">
-              <span>11 kho dạng bài</span>
-              <span>·</span>
-              <span>Lưu lịch sử từng đề</span>
-            </div>
+          <div className="pt-4 flex items-center justify-between gap-3 text-xs text-ink-muted">
+            <span className="font-medium text-ink-secondary">Tự lưu tiến độ · Ôn lại câu hay sai</span>
             <div className="flex items-center gap-1.5" aria-hidden="true">
               {['01', '02', '03', '04', '05'].map((num, idx) => (
                 <span
                   key={num}
-                  className={`w-6 h-6 rounded-md font-mono text-[11px] flex items-center justify-center tabular-nums ${
+                  className={`w-7 h-7 rounded-xl font-mono text-[11px] font-bold flex items-center justify-center tabular-nums ${
                     idx === 0 || idx === 2
                       ? 'bg-accent text-accent-fg'
-                      : 'bg-paper-raised text-ink-muted'
+                      : 'bg-paper-card border border-hairline text-ink-muted'
                   }`}
                 >
                   {num}
@@ -166,40 +173,40 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
           </div>
         </div>
 
-        <div className="mt-8 text-xs text-ink-muted">
-          Cấu trúc 40 câu theo chương trình Tiếng Anh THCS 2018 · Hà Nội 2025
+        <div className="mt-7 text-xs text-ink-muted">
+          Trung tâm Ngoại ngữ IEC · Luyện thi vào lớp 10 Tiếng Anh theo chương trình GDPT 2018
         </div>
       </div>
 
-      {/* Right Side: Quiet Auth Form */}
+      {/* Right Side: Rounded Student Auth Card */}
       <div className="lg:w-5/12 flex flex-col justify-center px-6 py-8 sm:px-12 relative">
         <div className="flex justify-end mb-6 lg:mb-0 lg:absolute lg:top-6 lg:right-8">
           <button
             type="button"
             onClick={onToggleTheme}
-            className="h-8 px-3 rounded-lg bg-paper-card hover:bg-paper-raised border border-hairline text-xs text-ink-secondary hover:text-ink inline-flex items-center gap-1.5 transition-colors duration-150"
+            className="h-9 px-3.5 rounded-full bg-paper-card hover:bg-paper-raised border border-hairline text-xs font-semibold text-ink-secondary hover:text-ink inline-flex items-center gap-1.5 shadow-paper transition-colors duration-150"
           >
             {theme === 'dark' ? (
-              <Sun size={14} strokeWidth={1.5} />
+              <Sun size={15} strokeWidth={1.85} className="text-pop" />
             ) : (
-              <Moon size={14} strokeWidth={1.5} />
+              <Moon size={15} strokeWidth={1.85} className="text-accent" />
             )}
-            <span>{theme === 'dark' ? 'Chế độ sáng' : 'Chế độ tối'}</span>
+            <span>{theme === 'dark' ? 'Nền sáng' : 'Nền tối'}</span>
           </button>
         </div>
 
-        <div className="w-full max-w-sm mx-auto animate-enter">
-          <div className="flex items-center gap-6 border-b border-hairline mb-6">
+        <div className="w-full max-w-md mx-auto bg-paper-card rounded-3xl border border-hairline shadow-paper p-7 sm:p-8 animate-enter">
+          <div className="grid grid-cols-2 p-1 rounded-2xl bg-paper-raised mb-6">
             <button
               type="button"
               onClick={() => {
                 setMode('login');
                 setError('');
               }}
-              className={`pb-3 text-sm font-medium border-b-2 -mb-px transition-colors duration-150 ${
+              className={`h-10 rounded-xl text-sm font-bold transition-colors duration-150 ${
                 mode === 'login'
-                  ? 'border-accent text-ink'
-                  : 'border-transparent text-ink-muted hover:text-ink'
+                  ? 'bg-paper-card text-accent shadow-paper'
+                  : 'text-ink-muted hover:text-ink'
               }`}
             >
               Đăng nhập
@@ -210,70 +217,72 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
                 setMode('register');
                 setError('');
               }}
-              className={`pb-3 text-sm font-medium border-b-2 -mb-px transition-colors duration-150 ${
+              className={`h-10 rounded-xl text-sm font-bold transition-colors duration-150 ${
                 mode === 'register'
-                  ? 'border-accent text-ink'
-                  : 'border-transparent text-ink-muted hover:text-ink'
+                  ? 'bg-paper-card text-accent shadow-paper'
+                  : 'text-ink-muted hover:text-ink'
               }`}
             >
               Tạo tài khoản
             </button>
           </div>
 
-          <h2 className="text-xl font-medium text-ink">
-            {mode === 'login' ? 'Đăng nhập vào bàn học' : 'Tạo tài khoản học sinh'}
+          <h2 className="font-display text-2xl font-extrabold text-ink">
+            {mode === 'login' ? 'Vào góc học tập' : 'Bắt đầu hành trình lớp 10'}
           </h2>
-          <p className="mt-1 text-sm text-ink-secondary">
+          <p className="mt-1.5 text-sm text-ink-secondary leading-relaxed">
             {mode === 'login'
-              ? 'Lưu kết quả làm bài, lịch sử đề và chuỗi ngày ôn tập'
-              : 'Bắt đầu làm đề ngẫu nhiên và theo dõi tiến độ 11 dạng bài'}
+              ? 'Đăng nhập để giữ chuỗi ngày học và xem lại kết quả các đề đã làm'
+              : 'Chỉ mất 15 giây để tạo tài khoản và làm đề ngẫu nhiên đầu tiên'}
           </p>
 
           <form onSubmit={handleSubmit} className="mt-6 space-y-4">
             {mode === 'register' && (
               <div>
-                <label className="block text-xs text-ink-secondary mb-1.5">Họ và tên</label>
+                <label className="block text-xs font-semibold text-ink-secondary mb-1.5">
+                  Họ và tên của bạn
+                </label>
                 <input
                   type="text"
                   required
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  placeholder="Trần Gia Bảo"
-                  className="w-full h-10 px-3 rounded-lg bg-paper-card border border-hairline-strong text-sm text-ink placeholder:text-ink-muted focus:border-accent"
+                  placeholder="VD: Nguyễn Minh Anh"
+                  className="w-full h-11 px-4 rounded-xl bg-paper border border-hairline-strong text-sm text-ink placeholder:text-ink-muted focus:border-accent"
                 />
               </div>
             )}
 
             <div>
-              <label className="block text-xs text-ink-secondary mb-1.5">Email</label>
+              <label className="block text-xs font-semibold text-ink-secondary mb-1.5">Email</label>
               <input
                 type="email"
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="hocsinh@eng10.vn"
-                className="w-full h-10 px-3 rounded-lg bg-paper-card border border-hairline-strong text-sm text-ink placeholder:text-ink-muted focus:border-accent"
+                placeholder="tenban@gmail.com"
+                className="w-full h-11 px-4 rounded-xl bg-paper border border-hairline-strong text-sm text-ink placeholder:text-ink-muted focus:border-accent"
               />
             </div>
 
             <div>
-              <label className="block text-xs text-ink-secondary mb-1.5">Mật khẩu</label>
+              <label className="block text-xs font-semibold text-ink-secondary mb-1.5">Mật khẩu</label>
               <input
                 type="password"
                 required
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Nhập mật khẩu"
-                className="w-full h-10 px-3 rounded-lg bg-paper-card border border-hairline-strong text-sm text-ink placeholder:text-ink-muted focus:border-accent"
+                className="w-full h-11 px-4 rounded-xl bg-paper border border-hairline-strong text-sm text-ink placeholder:text-ink-muted focus:border-accent"
               />
             </div>
 
             {mode === 'register' && (
-              <div>
-                <div className="flex items-center justify-between text-xs mb-1.5">
-                  <span className="text-ink-secondary">Mục tiêu điểm vào 10</span>
-                  <span className="font-mono font-medium text-accent tabular-nums">
-                    {targetScore.toFixed(1)}
+              <div className="p-3.5 rounded-2xl bg-paper-raised/70 border border-hairline">
+                <div className="flex items-center justify-between text-xs font-semibold mb-2">
+                  <span className="text-ink-secondary">Mục tiêu điểm Tiếng Anh vào 10</span>
+                  <span className="font-mono font-bold text-accent px-2 py-0.5 rounded-full bg-accent-soft tabular-nums">
+                    {targetScore.toFixed(1)} điểm
                   </span>
                 </div>
                 <input
@@ -289,7 +298,7 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
             )}
 
             {error && (
-              <div className="px-3 py-2.5 rounded-lg bg-semantic-wrong-soft border border-semantic-wrong/25 text-semantic-wrong text-xs">
+              <div className="px-4 py-3 rounded-xl bg-semantic-wrong-soft border border-semantic-wrong/25 text-semantic-wrong text-xs font-medium">
                 {error}
               </div>
             )}
@@ -297,16 +306,16 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
             <button
               type="submit"
               disabled={loading}
-              className="w-full h-10 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+              className="w-full h-11 px-5 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-bold shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
             >
-              {loading ? 'Đang xử lý' : mode === 'login' ? 'Tiếp tục' : 'Tạo tài khoản'}
+              {loading ? 'Đang xử lý...' : mode === 'login' ? 'Đăng nhập ngay' : 'Tạo tài khoản & học ngay'}
             </button>
 
             <button
               type="button"
               disabled={loading}
               onClick={handleGoogleLogin}
-              className="w-full h-10 px-4 rounded-lg bg-paper-card hover:bg-paper-raised border border-hairline-strong text-ink text-sm font-medium inline-flex items-center justify-center gap-2 transition-colors duration-150 disabled:opacity-60"
+              className="w-full h-11 px-5 rounded-xl bg-paper hover:bg-paper-raised border border-hairline-strong text-ink text-sm font-semibold inline-flex items-center justify-center gap-2.5 transition-colors duration-150 disabled:opacity-60"
             >
               <svg viewBox="0 0 18 18" className="w-4 h-4 shrink-0" aria-hidden="true">
                 <path
@@ -330,44 +339,46 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
             </button>
           </form>
 
-          {/* Demo Accounts (Local Mode only) */}
           {!api.isCloudMode ? (
-            <div className="mt-8 pt-6 border-t border-hairline space-y-2">
+            <div className="mt-6 pt-5 border-t border-hairline space-y-2">
               <div className="flex items-center justify-between text-xs text-ink-muted mb-2">
-                <span>Tài khoản dùng thử</span>
-                <span className="font-mono">Chế độ cục bộ</span>
+                <span className="font-semibold">Vào nhanh để thử nghiệm</span>
+                <span className="font-mono">Local</span>
               </div>
 
               <button
                 type="button"
                 disabled={loading}
                 onClick={() => quickLogin('hocsinh@eng10.vn')}
-                className="w-full px-3.5 py-2.5 rounded-lg bg-paper-card hover:bg-paper-raised border border-hairline flex items-center justify-between text-left transition-colors duration-150"
+                className="w-full px-4 py-3 rounded-2xl bg-paper hover:bg-paper-raised border border-hairline flex items-center justify-between text-left transition-colors duration-150"
               >
                 <div>
-                  <div className="text-sm font-medium text-ink">Học sinh lớp 9A</div>
-                  <div className="text-xs text-ink-muted">Làm đề ngẫu nhiên và xem lịch sử</div>
+                  <div className="text-sm font-bold text-ink">Học sinh lớp 9A</div>
+                  <div className="text-xs text-ink-muted">Làm đề ngẫu nhiên và theo dõi chuỗi ngày</div>
                 </div>
-                <ArrowRight size={16} strokeWidth={1.5} className="text-ink-muted shrink-0" />
+                <ArrowRight size={16} strokeWidth={2} className="text-accent shrink-0" />
               </button>
 
               <button
                 type="button"
                 disabled={loading}
                 onClick={() => quickLogin('giaovien@eng10.vn')}
-                className="w-full px-3.5 py-2.5 rounded-lg bg-paper-card hover:bg-paper-raised border border-hairline flex items-center justify-between text-left transition-colors duration-150"
+                className="w-full px-4 py-3 rounded-2xl bg-paper hover:bg-paper-raised border border-hairline flex items-center justify-between text-left transition-colors duration-150"
               >
                 <div>
-                  <div className="text-sm font-medium text-ink">Giáo viên quản trị</div>
+                  <div className="text-sm font-bold text-ink">Giáo viên quản trị</div>
                   <div className="text-xs text-ink-muted">Duyệt 11 kho đề và nhập file JSON</div>
                 </div>
-                <ArrowRight size={16} strokeWidth={1.5} className="text-ink-muted shrink-0" />
+                <ArrowRight size={16} strokeWidth={2} className="text-pop shrink-0" />
               </button>
             </div>
           ) : (
             <div className="mt-6 pt-4 border-t border-hairline flex items-center justify-between text-xs text-ink-muted">
-              <span>Xác thực Supabase</span>
-              <span className="font-mono text-accent">Cloud đang bật</span>
+              <span>Đồng bộ dữ liệu học tập</span>
+              <span className="inline-flex items-center gap-1.5 font-semibold text-semantic-correct">
+                <span className="w-2 h-2 rounded-full bg-semantic-correct" />
+                Cloud sẵn sàng
+              </span>
             </div>
           )}
         </div>

@@ -143,6 +143,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
 
   const answeredCount = Object.keys(answers).length;
   const unansweredCount = attempt.total_questions - answeredCount;
+  const progressPct = Math.round((answeredCount / Math.max(1, attempt.total_questions)) * 100);
 
   const selectOption = (qNum: number, opt: OptionKey) => {
     if (isSubmitted) return;
@@ -204,84 +205,114 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
 
   return (
     <div className="space-y-6 pb-12">
-      {/* Sticky Quiet Exam Focus Header */}
-      <header className="sticky top-4 z-30 bg-paper-card/95 backdrop-blur-sm border border-hairline-strong rounded-xl px-4 h-14 shadow-paper flex items-center justify-between gap-4">
-        <div className="flex items-center gap-3 min-w-0">
-          <button
-            type="button"
-            onClick={handleRequestExit}
-            className="h-8 px-2.5 rounded-lg text-sm text-ink-secondary hover:text-ink hover:bg-paper-raised inline-flex items-center gap-1.5 transition-colors duration-150 shrink-0"
-          >
-            <ArrowLeft size={16} strokeWidth={1.5} />
-            <span className="hidden sm:inline">{isSubmitted ? 'Bàn học' : 'Thoát'}</span>
-          </button>
-          <div className="h-4 w-px bg-ink/10 hidden sm:block" />
-          <div className="min-w-0">
-            <h1 className="text-sm font-medium text-ink truncate">{attempt.title}</h1>
-            <p className="font-mono text-xs text-ink-muted tabular-nums">
-              {isSubmitted
-                ? `${attempt.score_10.toFixed(2)} / 10.00 · ${attempt.correct_count}/${attempt.total_questions} câu đúng`
-                : `Đã chọn ${answeredCount}/${attempt.total_questions} câu${saveLabel ? ` · ${saveLabel}` : ''}`}
-            </p>
-          </div>
-        </div>
-
-        <div className="flex items-center gap-2.5 shrink-0">
-          <button
-            type="button"
-            onClick={onToggleTheme}
-            title={theme === 'dark' ? 'Chuyển giao diện sáng' : 'Chuyển giao diện tối'}
-            className="w-8 h-8 rounded-lg border border-hairline bg-paper hover:bg-paper-raised text-ink-secondary hover:text-ink flex items-center justify-center transition-colors duration-150"
-          >
-            {theme === 'dark' ? (
-              <Sun size={15} strokeWidth={1.5} />
-            ) : (
-              <Moon size={15} strokeWidth={1.5} />
-            )}
-          </button>
-
-          <div
-            className={`h-8 px-3 rounded-lg border font-mono text-sm tabular-nums inline-flex items-center gap-2 ${
-              isSubmitted
-                ? 'bg-paper-raised border-hairline text-ink-secondary'
-                : remaining <= 300
-                ? 'bg-semantic-wrong-soft border-semantic-wrong/30 text-semantic-wrong'
-                : 'bg-paper border-hairline text-ink'
-            }`}
-          >
-            <Clock size={16} strokeWidth={1.5} className="text-ink-muted" />
-            <span>{isSubmitted ? formatTimer(attempt.time_spent_seconds) : formatTimer(remaining)}</span>
-          </div>
-
-          {!isSubmitted && (
+      {/* Sticky Exam Focus Header with Live Progress Bar */}
+      <header className="sticky top-4 z-30 bg-paper-card/95 backdrop-blur-md border border-hairline-strong rounded-2xl shadow-paper overflow-hidden">
+        <div className="px-4 h-16 flex items-center justify-between gap-4">
+          <div className="flex items-center gap-3 min-w-0">
             <button
               type="button"
-              disabled={submitting}
-              onClick={() => setShowConfirmModal(true)}
-              className="h-8 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+              onClick={handleRequestExit}
+              className="h-9 px-3 rounded-xl text-sm font-semibold text-ink-secondary hover:text-ink hover:bg-paper-raised inline-flex items-center gap-1.5 transition-colors duration-150 shrink-0"
             >
-              {submitting ? 'Đang chấm' : 'Nộp bài'}
+              <ArrowLeft size={16} strokeWidth={2} />
+              <span className="hidden sm:inline">{isSubmitted ? 'Về góc học tập' : 'Thoát'}</span>
             </button>
-          )}
+            <div className="h-5 w-px bg-ink/10 hidden sm:block" />
+            <div className="min-w-0">
+              <h1 className="font-display text-sm sm:text-base font-bold text-ink truncate">
+                {attempt.title}
+              </h1>
+              <p className="font-mono text-xs text-ink-muted tabular-nums">
+                {isSubmitted
+                  ? `${attempt.score_10.toFixed(2)} / 10.00 · ${attempt.correct_count}/${attempt.total_questions} câu đúng`
+                  : `Đã làm ${answeredCount}/${attempt.total_questions} câu (${progressPct}%)${
+                      saveLabel ? ` · ${saveLabel}` : ''
+                    }`}
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-2.5 shrink-0">
+            <button
+              type="button"
+              onClick={onToggleTheme}
+              title={theme === 'dark' ? 'Chuyển nền sáng' : 'Chuyển nền tối'}
+              className="w-9 h-9 rounded-xl border border-hairline bg-paper hover:bg-paper-raised text-ink-secondary hover:text-ink flex items-center justify-center transition-colors duration-150"
+            >
+              {theme === 'dark' ? (
+                <Sun size={16} strokeWidth={1.85} className="text-pop" />
+              ) : (
+                <Moon size={16} strokeWidth={1.85} className="text-accent" />
+              )}
+            </button>
+
+            <div
+              className={`h-9 px-3.5 rounded-xl border font-mono text-sm font-bold tabular-nums inline-flex items-center gap-2 ${
+                isSubmitted
+                  ? 'bg-paper-raised border-hairline text-ink-secondary'
+                  : remaining <= 300
+                  ? 'bg-semantic-wrong-soft border-semantic-wrong/30 text-semantic-wrong'
+                  : 'bg-accent-soft border-accent/25 text-accent'
+              }`}
+            >
+              <Clock size={16} strokeWidth={2} />
+              <span>{isSubmitted ? formatTimer(attempt.time_spent_seconds) : formatTimer(remaining)}</span>
+            </div>
+
+            {!isSubmitted && (
+              <button
+                type="button"
+                disabled={submitting}
+                onClick={() => setShowConfirmModal(true)}
+                className="h-9 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-bold transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+              >
+                {submitting ? 'Đang chấm...' : 'Nộp bài'}
+              </button>
+            )}
+          </div>
         </div>
+
+        {/* Live Exam Completion Progress Bar */}
+        {!isSubmitted && (
+          <div className="h-1.5 bg-paper-raised w-full">
+            <div
+              className="h-full bg-accent transition-all duration-300"
+              style={{ width: `${progressPct}%` }}
+            />
+          </div>
+        )}
       </header>
 
       {/* Submitted Result Summary */}
       {isSubmitted && (
-        <section className="bg-paper-card rounded-2xl border border-hairline p-6 shadow-paper space-y-5">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-5 border-b border-hairline">
+        <section className="bg-paper-card rounded-3xl border border-hairline p-6 sm:p-7 shadow-paper space-y-5">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-hairline">
             <div>
-              <p className="text-xs text-ink-muted">Kết quả đã lưu vào lịch sử luyện tập</p>
-              <div className="mt-2 flex items-baseline gap-4">
-                <span className="font-mono text-4xl font-medium text-accent tabular-nums">
+              <span
+                className={`inline-flex items-center px-3 py-1 rounded-full text-xs font-bold ${
+                  attempt.score_10 >= 8
+                    ? 'bg-semantic-correct-soft text-semantic-correct'
+                    : attempt.score_10 >= 6
+                    ? 'bg-accent-soft text-accent'
+                    : 'bg-pop-soft text-pop'
+                }`}
+              >
+                {attempt.score_10 >= 8
+                  ? 'Xuất sắc! Phong độ rất tốt'
+                  : attempt.score_10 >= 6
+                  ? 'Khá tốt! Xem lại các câu sai để bứt lên 8+'
+                  : 'Cố lên! Đọc kỹ giải thích bên dưới để vá lỗ hổng'}
+              </span>
+              <div className="mt-3 flex items-baseline gap-4">
+                <span className="font-mono text-4xl sm:text-5xl font-bold text-accent tabular-nums">
                   {attempt.score_10.toFixed(2)}
                 </span>
-                <span className="text-sm text-ink-secondary font-mono tabular-nums">
+                <span className="text-sm font-semibold text-ink-secondary font-mono tabular-nums">
                   / 10.00 điểm · Đúng {attempt.correct_count}/{attempt.total_questions} câu
                 </span>
               </div>
             </div>
-            <div className="font-mono text-xs text-ink-muted tabular-nums">
+            <div className="font-mono text-xs font-semibold px-3.5 py-2 rounded-2xl bg-paper-raised text-ink-secondary tabular-nums self-start sm:self-center">
               Thời gian làm bài: {formatTimer(attempt.time_spent_seconds)}
             </div>
           </div>
@@ -293,29 +324,29 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
               return (
                 <div
                   key={st.section_type}
-                  className="p-3 rounded-lg bg-paper border border-hairline space-y-2"
+                  className="p-3.5 rounded-2xl bg-paper border border-hairline space-y-2"
                 >
-                  <div className="flex items-center justify-between gap-2 text-xs">
+                  <div className="flex items-center justify-between gap-2 text-xs font-semibold">
                     <span className="text-ink truncate">{meta?.short_label || st.section_type}</span>
                     <span
-                      className={`font-mono tabular-nums shrink-0 ${
+                      className={`font-mono font-bold tabular-nums shrink-0 ${
                         pct >= 80
                           ? 'text-semantic-correct'
                           : pct >= 50
-                          ? 'text-ink-secondary'
+                          ? 'text-accent'
                           : 'text-semantic-wrong'
                       }`}
                     >
                       {st.correct}/{st.total}
                     </span>
                   </div>
-                  <div className="h-1 rounded-full bg-paper-raised overflow-hidden">
+                  <div className="h-2 rounded-full bg-paper-raised overflow-hidden">
                     <div
-                      className={`h-full ${
+                      className={`h-full rounded-full ${
                         pct >= 80
-                          ? 'bg-accent'
+                          ? 'bg-semantic-correct'
                           : pct >= 50
-                          ? 'bg-ink/40'
+                          ? 'bg-accent'
                           : 'bg-semantic-wrong'
                       }`}
                       style={{ width: `${pct}%` }}
@@ -335,18 +366,18 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
           {attempt.sections.map((section) => (
             <section
               key={`${section.section_type}-${section.start_q}`}
-              className="bg-paper-card rounded-2xl border border-hairline shadow-paper overflow-hidden"
+              className="bg-paper-card rounded-3xl border border-hairline shadow-paper overflow-hidden"
             >
               {/* Section Header */}
-              <div className="px-6 py-4 bg-paper-raised/55 border-b border-hairline">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <div className="flex items-baseline gap-2.5">
-                    <span className="font-mono text-xs text-accent font-medium tabular-nums">
+              <div className="px-6 py-4 bg-paper-raised/60 border-b border-hairline">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2.5">
+                    <span className="px-2.5 py-0.5 rounded-full bg-accent text-accent-fg font-mono text-xs font-bold tabular-nums">
                       Phần {String(section.part_number).padStart(2, '0')}
                     </span>
-                    <h2 className="text-base font-medium text-ink">{section.title_vi}</h2>
+                    <h2 className="font-display text-base font-bold text-ink">{section.title_vi}</h2>
                   </div>
-                  <span className="font-mono text-xs text-ink-muted tabular-nums">
+                  <span className="font-mono text-xs font-semibold px-2.5 py-0.5 rounded-full bg-paper-card border border-hairline text-ink-secondary tabular-nums">
                     {section.start_q === section.end_q
                       ? `Câu ${String(section.start_q).padStart(2, '0')}`
                       : `Câu ${String(section.start_q).padStart(2, '0')}–${String(
@@ -354,7 +385,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                         ).padStart(2, '0')}`}
                   </span>
                 </div>
-                <p className="mt-1.5 text-sm text-ink-secondary leading-relaxed">
+                <p className="mt-2 text-sm text-ink-secondary leading-relaxed">
                   {section.instruction_en}
                 </p>
               </div>
@@ -380,7 +411,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                     <div key={group.group_id} className="space-y-4">
                       {/* Shared Passage */}
                       {group.passage_html && (
-                        <div className="rounded-xl p-5 bg-paper border border-hairline">
+                        <div className="rounded-2xl p-5 bg-paper border border-hairline">
                           <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
                             <div className="flex items-baseline gap-2.5">
                               {group.passage_genre && (
@@ -454,11 +485,11 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                             <div
                               key={q.question_id}
                               id={`exam-q-${q.question_number}`}
-                              className={`rounded-xl border p-4 transition-colors duration-150 ${
+                              className={`rounded-2xl border p-4 sm:p-5 transition-colors duration-150 ${
                                 isSubmitted
                                   ? isCorrect
-                                    ? 'border-semantic-correct/30 bg-semantic-correct-soft/35'
-                                    : 'border-semantic-wrong/30 bg-semantic-wrong-soft/35'
+                                    ? 'border-semantic-correct/35 bg-semantic-correct-soft/35'
+                                    : 'border-semantic-wrong/35 bg-semantic-wrong-soft/35'
                                   : 'border-hairline bg-paper-card'
                               }`}
                             >
@@ -633,7 +664,7 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                                           type="button"
                                           disabled={isSubmitted}
                                           onClick={() => selectOption(q.question_number, opt)}
-                                          className={`flex items-start gap-2.5 px-3 py-2.5 rounded-lg border text-left text-sm transition-colors duration-150 ${cardCls}`}
+                                          className={`flex items-start gap-2.5 px-3.5 py-2.5 rounded-xl border text-left text-sm transition-colors duration-150 ${cardCls}`}
                                         >
                                           <span
                                             className={`w-6 h-6 rounded-full font-mono text-xs flex items-center justify-center shrink-0 mt-0.5 ${bubbleCls}`}
@@ -680,10 +711,10 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
         </div>
 
         {/* Right: Sticky OMR Answer Sheet Palette */}
-        <aside className="lg:col-span-4 xl:col-span-3 lg:sticky lg:top-24 bg-paper-card rounded-2xl border border-hairline p-5 shadow-paper">
-          <div className="flex items-baseline justify-between mb-4">
-            <h3 className="text-sm font-medium text-ink">Phiếu tô đáp án</h3>
-            <span className="font-mono text-xs text-ink-muted tabular-nums">
+        <aside className="lg:col-span-4 xl:col-span-3 lg:sticky lg:top-24 bg-paper-card rounded-3xl border border-hairline p-5 shadow-paper">
+          <div className="flex items-center justify-between mb-4">
+            <h3 className="font-display text-sm font-bold text-ink">Phiếu tô đáp án</h3>
+            <span className="font-mono text-xs font-bold px-2.5 py-0.5 rounded-full bg-accent-soft text-accent tabular-nums">
               {answeredCount}/{attempt.total_questions}
             </span>
           </div>
@@ -692,13 +723,13 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
             {allQuestions.map((q) => {
               const sel = answers[String(q.question_number)];
               const isFlag = Boolean(flagged[q.question_number]);
-              let cls = 'bg-paper text-ink-secondary border-hairline hover:border-hairline-strong';
+              let cls = 'bg-paper text-ink-secondary border-hairline hover:border-accent/50';
 
               if (isSubmitted) {
                 cls =
                   sel === q.correct_answer
-                    ? 'bg-semantic-correct text-paper-card border-semantic-correct'
-                    : 'bg-semantic-wrong text-paper-card border-semantic-wrong';
+                    ? 'bg-semantic-correct text-white border-semantic-correct'
+                    : 'bg-semantic-wrong text-white border-semantic-wrong';
               } else if (sel) {
                 cls = 'bg-accent text-accent-fg border-accent';
               }
@@ -708,11 +739,11 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                   key={q.question_number}
                   type="button"
                   onClick={() => scrollToQuestion(q.question_number)}
-                  className={`relative h-9 rounded-lg border font-mono text-xs tabular-nums transition-colors duration-150 ${cls}`}
+                  className={`relative h-9 rounded-xl border font-mono text-xs font-bold tabular-nums transition-colors duration-150 ${cls}`}
                 >
                   {String(q.question_number).padStart(2, '0')}
                   {isFlag && !isSubmitted && (
-                    <span className="absolute top-1 right-1 w-1.5 h-1.5 rounded-full bg-semantic-flag" />
+                    <span className="absolute top-1 right-1 w-2 h-2 rounded-full bg-semantic-flag" />
                   )}
                 </button>
               );
@@ -756,9 +787,9 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
               type="button"
               disabled={submitting}
               onClick={() => setShowConfirmModal(true)}
-              className="mt-4 w-full h-10 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+              className="mt-4 w-full h-11 rounded-2xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-bold shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
             >
-              Nộp bài và chấm điểm
+              Nộp bài & xem điểm ngay
             </button>
           )}
         </aside>
@@ -777,30 +808,30 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
               role="dialog"
               aria-modal="true"
               aria-labelledby="confirm-exit-title"
-              className="bg-paper-card rounded-2xl max-w-md w-full p-6 shadow-float border border-hairline-strong"
+              className="bg-paper-card rounded-3xl max-w-md w-full p-6 shadow-float border border-hairline-strong"
             >
-              <h3 id="confirm-exit-title" className="text-base font-medium text-ink">
-                Tạm dừng và thoát bài làm
+              <h3 id="confirm-exit-title" className="font-display text-lg font-bold text-ink">
+                Tạm dừng và thoát bài làm?
               </h3>
               <p className="mt-2 text-sm text-ink-secondary leading-relaxed">
                 Bạn đã chọn{' '}
-                <span className="font-mono font-medium text-ink tabular-nums">
+                <span className="font-mono font-bold text-ink tabular-nums">
                   {answeredCount}/{attempt.total_questions}
                 </span>{' '}
                 câu và còn lại{' '}
-                <span className="font-mono font-medium text-ink tabular-nums">
+                <span className="font-mono font-bold text-accent tabular-nums">
                   {formatTimer(remaining)}
                 </span>
                 . Toàn bộ đáp án và mốc thời gian hiện tại sẽ được lưu vào mục{' '}
-                <span className="font-medium text-ink">Bài đang làm dở</span> để bạn tiếp tục bất cứ lúc nào.
+                <span className="font-bold text-ink">Bài đang làm dở</span> để bạn quay lại làm tiếp bất cứ lúc nào.
               </p>
 
-              <div className="mt-6 flex items-center justify-end gap-2">
+              <div className="mt-6 flex items-center justify-end gap-2.5">
                 <button
                   type="button"
                   disabled={exiting}
                   onClick={() => setShowExitModal(false)}
-                  className="h-9 px-4 rounded-lg border border-hairline-strong bg-paper-card hover:bg-paper-raised text-ink text-sm font-medium transition-colors duration-150 disabled:opacity-60"
+                  className="h-10 px-4 rounded-xl border border-hairline-strong bg-paper hover:bg-paper-raised text-ink text-sm font-semibold transition-colors duration-150 disabled:opacity-60"
                 >
                   Ở lại làm tiếp
                 </button>
@@ -808,9 +839,9 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
                   type="button"
                   disabled={exiting}
                   onClick={handleConfirmExit}
-                  className="h-9 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium transition-colors duration-150 disabled:opacity-60"
+                  className="h-10 px-5 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-bold transition-colors duration-150 disabled:opacity-60"
                 >
-                  {exiting ? 'Đang lưu tiến độ' : 'Lưu và thoát'}
+                  {exiting ? 'Đang lưu tiến độ...' : 'Lưu & thoát'}
                 </button>
               </div>
             </div>
@@ -831,40 +862,40 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
               role="dialog"
               aria-modal="true"
               aria-labelledby="confirm-submit-title"
-              className="bg-paper-card rounded-2xl max-w-md w-full p-6 shadow-float border border-hairline-strong"
+              className="bg-paper-card rounded-3xl max-w-md w-full p-6 shadow-float border border-hairline-strong"
             >
-              <h3 id="confirm-submit-title" className="text-base font-medium text-ink">
-                Xác nhận nộp bài
+              <h3 id="confirm-submit-title" className="font-display text-lg font-bold text-ink">
+                Nộp bài và xem điểm ngay?
               </h3>
               <p className="mt-2 text-sm text-ink-secondary leading-relaxed">
                 Bạn đã chọn đáp án cho{' '}
-                <span className="font-mono font-medium text-ink tabular-nums">
+                <span className="font-mono font-bold text-ink tabular-nums">
                   {answeredCount}/{attempt.total_questions}
                 </span>{' '}
                 câu hỏi.
                 {unansweredCount > 0 && (
-                  <span className="text-semantic-flag">
+                  <span className="text-semantic-flag font-semibold">
                     {' '}
                     Hiện còn {unansweredCount} câu chưa trả lời.
                   </span>
                 )}
               </p>
 
-              <div className="mt-6 flex items-center justify-end gap-2">
+              <div className="mt-6 flex items-center justify-end gap-2.5">
                 <button
                   type="button"
                   onClick={() => setShowConfirmModal(false)}
-                  className="h-9 px-4 rounded-lg border border-hairline-strong bg-paper-card hover:bg-paper-raised text-ink text-sm font-medium transition-colors duration-150"
+                  className="h-10 px-4 rounded-xl border border-hairline-strong bg-paper hover:bg-paper-raised text-ink text-sm font-semibold transition-colors duration-150"
                 >
-                  Làm tiếp
+                  Kiểm tra lại
                 </button>
                 <button
                   type="button"
                   disabled={submitting}
                   onClick={handleConfirmSubmit}
-                  className="h-9 px-4 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium transition-colors duration-150"
+                  className="h-10 px-5 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-bold transition-colors duration-150"
                 >
-                  {submitting ? 'Đang chấm' : 'Nộp bài'}
+                  {submitting ? 'Đang chấm...' : 'Nộp bài ngay'}
                 </button>
               </div>
             </div>

@@ -128,13 +128,13 @@ export const AdminUploadView: React.FC<AdminUploadViewProps> = ({ onImportSucces
   return (
     <div className="space-y-6 animate-enter">
       {/* Page Header */}
-      <header className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-6 border-b border-hairline">
+      <header className="bg-paper-card rounded-3xl border border-hairline p-6 shadow-paper flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div>
-          <p className="text-xs text-ink-muted">
-            Phân bổ tự động câu đơn và cụm bài đọc vào 11 kho độc lập
-          </p>
-          <h1 className="mt-1 font-serif text-3xl sm:text-4xl font-normal tracking-[-0.02em] text-ink leading-[1.15]">
-            Nhập đề chuẩn hóa
+          <span className="inline-flex items-center px-3 py-1 rounded-full bg-pop-soft text-pop text-xs font-bold">
+            Quản trị kho đề · Tự động chia vào 11 dạng bài
+          </span>
+          <h1 className="mt-2.5 font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.02em] text-ink leading-snug">
+            Nhập đề chuẩn hóa (JSON)
           </h1>
         </div>
 
@@ -142,26 +142,26 @@ export const AdminUploadView: React.FC<AdminUploadViewProps> = ({ onImportSucces
           <button
             type="button"
             onClick={handleLoadSample}
-            className="h-9 px-3.5 rounded-lg bg-paper-card hover:bg-paper-raised border border-hairline-strong text-ink text-xs font-medium inline-flex items-center gap-1.5 transition-colors duration-150"
+            className="h-10 px-4 rounded-xl bg-paper hover:bg-paper-raised border border-hairline-strong text-ink text-xs font-bold inline-flex items-center gap-1.5 transition-colors duration-150"
           >
-            <FileJson size={16} strokeWidth={1.5} className="text-ink-muted" />
-            <span>Nạp gói mẫu PT4</span>
+            <FileJson size={16} strokeWidth={1.85} className="text-accent" />
+            <span>Nạp gói mẫu</span>
           </button>
           <button
             type="button"
             onClick={handleDownloadSample}
-            className="h-9 px-3.5 rounded-lg bg-paper-card hover:bg-paper-raised border border-hairline-strong text-ink text-xs font-medium inline-flex items-center gap-1.5 transition-colors duration-150"
+            className="h-10 px-4 rounded-xl bg-paper hover:bg-paper-raised border border-hairline-strong text-ink text-xs font-bold inline-flex items-center gap-1.5 transition-colors duration-150"
           >
-            <Download size={16} strokeWidth={1.5} className="text-ink-muted" />
+            <Download size={16} strokeWidth={1.85} className="text-ink-muted" />
             <span>Tải file mẫu</span>
           </button>
           <button
             type="button"
             onClick={() => setShowSchemaGuide((v) => !v)}
-            className="h-9 px-3.5 rounded-lg bg-paper-raised hover:bg-paper-hover text-ink text-xs font-medium inline-flex items-center gap-1.5 transition-colors duration-150"
+            className="h-10 px-4 rounded-xl bg-paper-raised hover:bg-paper-hover text-ink text-xs font-bold inline-flex items-center gap-1.5 transition-colors duration-150"
           >
-            <Code2 size={16} strokeWidth={1.5} className="text-ink-muted" />
-            <span>{showSchemaGuide ? 'Ẩn quy ước schema' : 'Quy ước schema'}</span>
+            <Code2 size={16} strokeWidth={1.85} className="text-ink-muted" />
+            <span>{showSchemaGuide ? 'Ẩn quy ước' : 'Xem quy ước'}</span>
           </button>
         </div>
       </header>
@@ -206,8 +206,8 @@ export const AdminUploadView: React.FC<AdminUploadViewProps> = ({ onImportSucces
       {/* 2-Column Upload + Preview */}
       <div className="grid lg:grid-cols-12 gap-6 items-start">
         {/* Left: Input */}
-        <div className="lg:col-span-6 bg-paper-card rounded-2xl border border-hairline p-5 shadow-paper space-y-4">
-          <label className="flex flex-col items-center justify-center p-6 rounded-xl border border-dashed border-hairline-strong bg-paper hover:bg-paper-raised/60 cursor-pointer transition-colors duration-150 text-center">
+        <div className="lg:col-span-6 bg-paper-card rounded-3xl border border-hairline p-6 shadow-paper space-y-4">
+          <label className="flex flex-col items-center justify-center p-6 rounded-2xl border-2 border-dashed border-accent/30 bg-accent-soft/40 hover:bg-accent-soft/70 cursor-pointer transition-colors duration-150 text-center">
             <Upload size={18} strokeWidth={1.5} className="text-ink-muted mb-2" />
             <span className="text-sm font-medium text-ink">Chọn file .json chuẩn hóa từ máy</span>
             <span className="text-xs text-ink-muted mt-1">
@@ -325,9 +325,9 @@ export const AdminUploadView: React.FC<AdminUploadViewProps> = ({ onImportSucces
         </div>
 
         {/* Right: Live Distribution Preview */}
-        <div className="lg:col-span-6 bg-paper-card rounded-2xl border border-hairline p-5 shadow-paper space-y-4">
+        <div className="lg:col-span-6 bg-paper-card rounded-3xl border border-hairline p-6 shadow-paper space-y-4">
           <div className="flex items-baseline justify-between gap-2 pb-3 border-b border-hairline">
-            <h2 className="text-sm font-medium text-ink">Xem trước phân bổ vào 11 kho</h2>
+            <h2 className="font-display text-base font-bold text-ink">Xem trước phân bổ vào 11 kho</h2>
             {parsed && (
               <span className="font-mono text-xs text-semantic-correct tabular-nums">
                 Hợp lệ · {parsed.groups.length} nhóm
@@ -416,9 +416,9 @@ export const AdminUploadView: React.FC<AdminUploadViewProps> = ({ onImportSucces
                 type="button"
                 disabled={importing}
                 onClick={handleImport}
-                className="w-full h-10 rounded-lg bg-accent hover:bg-accent-hover text-accent-fg text-sm font-medium shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
+                className="w-full h-11 rounded-2xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-bold shadow-paper transition-colors duration-150 active:scale-[0.98] disabled:opacity-60"
               >
-                {importing ? 'Đang lưu vào kho' : 'Xác nhận nạp vào 11 kho dạng bài'}
+                {importing ? 'Đang lưu vào kho...' : 'Xác nhận nạp vào 11 kho dạng bài'}
               </button>
             </>
           )}
