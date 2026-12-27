@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   ArrowLeft,
   Check,
@@ -126,13 +127,28 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
     }
   };
 
+  // Lock scroll & support Escape key when confirmation modal is open
+  useEffect(() => {
+    if (!showConfirmModal) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setShowConfirmModal(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [showConfirmModal]);
+
   const handleConfirmSubmit = () => {
     setShowConfirmModal(false);
     onSubmit(answers, elapsed);
   };
 
   return (
-    <div className="space-y-6 pb-12 animate-enter">
+    <div className="space-y-6 pb-12">
       {/* Sticky Quiet Exam Focus Header */}
       <header className="sticky top-4 z-30 bg-paper-card/95 backdrop-blur-sm border border-hairline-strong rounded-xl px-4 h-14 shadow-paper flex items-center justify-between gap-4">
         <div className="flex items-center gap-3 min-w-0">
@@ -680,45 +696,59 @@ export const ExamRoomView: React.FC<ExamRoomViewProps> = ({
         </aside>
       </div>
 
-      {/* Confirm Submit Modal */}
-      {showConfirmModal && (
-        <div className="fixed inset-0 z-50 bg-ink/35 flex items-center justify-center p-4">
-          <div className="bg-paper-card rounded-2xl max-w-md w-full p-6 shadow-float border border-hairline-strong animate-enter">
-            <h3 className="text-base font-medium text-ink">Xác nhận nộp bài</h3>
-            <p className="mt-2 text-sm text-ink-secondary leading-relaxed">
-              Bạn đã chọn đáp án cho{' '}
-              <span className="font-mono font-medium text-ink tabular-nums">
-                {answeredCount}/{attempt.total_questions}
-              </span>{' '}
-              câu hỏi.
-              {unansweredCount > 0 && (
-                <span className="text-semantic-flag">
-                  {' '}
-                  Hiện còn {unansweredCount} câu chưa trả lời.
-                </span>
-              )}
-            </p>
+      {/* Confirm Submit Modal — rendered via Portal directly on document.body so it ALWAYS centers in viewport */}
+      {showConfirmModal &&
+        createPortal(
+          <div
+            className="fixed inset-0 z-[100] bg-ink/40 backdrop-blur-[1px] flex items-center justify-center p-4"
+            onClick={(e) => {
+              if (e.target === e.currentTarget) setShowConfirmModal(false);
+            }}
+          >
+            <div
+              role="dialog"
+              aria-modal="true"
+              aria-labelledby="confirm-submit-title"
+              className="bg-paper-card rounded-2xl max-w-md w-full p-6 shadow-float border border-hairline-strong"
+            >
+              <h3 id="confirm-submit-title" className="text-base font-medium text-ink">
+                Xác nhận nộp bài
+              </h3>
+              <p className="mt-2 text-sm text-ink-secondary leading-relaxed">
+                Bạn đã chọn đáp án cho{' '}
+                <span className="font-mono font-medium text-ink tabular-nums">
+                  {answeredCount}/{attempt.total_questions}
+                </span>{' '}
+                câu hỏi.
+                {unansweredCount > 0 && (
+                  <span className="text-semantic-flag">
+                    {' '}
+                    Hiện còn {unansweredCount} câu chưa trả lời.
+                  </span>
+                )}
+              </p>
 
-            <div className="mt-6 flex items-center justify-end gap-2">
-              <button
-                type="button"
-                onClick={() => setShowConfirmModal(false)}
-                className="h-9 px-4 rounded-lg border border-hairline-strong bg-paper-card hover:bg-paper-raised text-ink text-sm font-medium transition-colors duration-150"
-              >
-                Làm tiếp
-              </button>
-              <button
-                type="button"
-                disabled={submitting}
-                onClick={handleConfirmSubmit}
-                className="h-9 px-4 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-sm font-medium transition-colors duration-150"
-              >
-                {submitting ? 'Đang chấm' : 'Nộp bài'}
-              </button>
+              <div className="mt-6 flex items-center justify-end gap-2">
+                <button
+                  type="button"
+                  onClick={() => setShowConfirmModal(false)}
+                  className="h-9 px-4 rounded-lg border border-hairline-strong bg-paper-card hover:bg-paper-raised text-ink text-sm font-medium transition-colors duration-150"
+                >
+                  Làm tiếp
+                </button>
+                <button
+                  type="button"
+                  disabled={submitting}
+                  onClick={handleConfirmSubmit}
+                  className="h-9 px-4 rounded-lg bg-accent hover:bg-accent-hover text-paper-card text-sm font-medium transition-colors duration-150"
+                >
+                  {submitting ? 'Đang chấm' : 'Nộp bài'}
+                </button>
+              </div>
             </div>
-          </div>
-        </div>
-      )}
+          </div>,
+          document.body
+        )}
     </div>
   );
 };

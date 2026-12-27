@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { api } from '../api/client';
-import { BrandMark } from '../App';
+import { BrandLogo } from './BrandLogo';
 import type { UserProfile } from '../types/exam';
 
 interface LoginViewProps {
@@ -65,15 +65,15 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess }) => {
       {/* Left Side: Editorial Desk & Real Printed Exam Specimen */}
       <div className="lg:w-7/12 bg-paper-sidebar border-b lg:border-b-0 lg:border-r border-hairline px-6 py-8 sm:px-12 lg:px-16 lg:py-12 flex flex-col justify-between">
         <div>
-          <div className="flex items-center gap-2.5 text-ink">
-            <BrandMark className="w-5 h-5 text-accent" />
-            <span className="text-[16px] font-medium tracking-tight">Eng10 Lab</span>
-          </div>
+          <BrandLogo />
 
           <h1 className="mt-10 lg:mt-14 font-serif text-3xl sm:text-4xl lg:text-[44px] font-normal leading-[1.12] tracking-[-0.02em] text-ink max-w-xl">
-            Kho đề chuẩn hóa cho kỳ thi Tiếng Anh vào lớp 10
+            Ôn thi vào 10 Cô Hòa
           </h1>
-          <p className="mt-4 text-base text-ink-secondary leading-relaxed max-w-lg">
+          <p className="mt-2 text-base font-medium text-accent">
+            Kho đề luyện thi vào 10 Tiếng Anh
+          </p>
+          <p className="mt-3 text-sm sm:text-base text-ink-secondary leading-relaxed max-w-lg">
             Chia bộ đề ôn luyện thành 11 kho dạng bài độc lập. Mỗi lần bấm tạo đề, hệ thống lắp ghép ngẫu nhiên đúng khung 40 câu trong 60 phút, ưu tiên phần bạn chưa làm hoặc từng sai.
           </p>
         </div>

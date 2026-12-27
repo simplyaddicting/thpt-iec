@@ -249,7 +249,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                             ? 'bg-accent'
                             : hasMasteryData && pct === null
                             ? 'bg-paper-raised border border-hairline'
-                            : 'bg-ink/20 group-hover:bg-ink/35'
+                            : 'bg-ink/30 group-hover:bg-ink/45'
                         }`}
                         style={{ height: `${heightPct}%` }}
                       />

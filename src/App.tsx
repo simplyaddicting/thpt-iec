@@ -11,6 +11,7 @@ import {
   X,
 } from 'lucide-react';
 import { api } from './api/client';
+import { BrandLogo } from './components/BrandLogo';
 import { LoginView } from './components/LoginView';
 import { DashboardView } from './components/DashboardView';
 import { ExamRoomView } from './components/ExamRoomView';
@@ -25,22 +26,6 @@ import type {
 } from './types/exam';
 
 type TabKey = 'dashboard' | 'exam' | 'bank' | 'upload';
-
-/** Flat geometric booklet mark in one solid color (no gradient tile, no sparkle) */
-export const BrandMark: React.FC<{ className?: string }> = ({ className = 'w-5 h-5' }) => (
-  <svg
-    viewBox="0 0 20 20"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-    className={className}
-    aria-hidden="true"
-  >
-    <rect x="2.5" y="2.5" width="15" height="15" rx="3" stroke="currentColor" strokeWidth="1.5" />
-    <path d="M6.5 7H13.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    <path d="M6.5 10.5H11.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
-    <circle cx="13" cy="13.5" r="1.5" fill="currentColor" />
-  </svg>
-);
 
 export function App() {
   const [user, setUser] = useState<UserProfile | null>(null);
@@ -216,7 +201,7 @@ export function App() {
   if (booting) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-paper text-ink-muted text-sm">
-        Đang tải kho đề Eng10 Lab
+        Đang tải kho đề Ôn thi vào 10 Cô Hòa
       </div>
     );
   }
@@ -248,17 +233,16 @@ export function App() {
   const renderSidebarContent = () => (
     <div className="flex flex-col h-full">
       {/* Brand Row */}
-      <div className="h-14 px-4 flex items-center justify-between border-b border-hairline shrink-0">
+      <div className="h-16 px-4 flex items-center justify-between border-b border-hairline shrink-0">
         <button
           type="button"
           onClick={() => {
             setActiveTab('dashboard');
             setMobileNavOpen(false);
           }}
-          className="flex items-center gap-2.5 text-ink hover:opacity-80 transition-opacity duration-150"
+          className="hover:opacity-85 transition-opacity duration-150 min-w-0"
         >
-          <BrandMark className="w-5 h-5 text-accent" />
-          <span className="text-[16px] font-medium tracking-tight leading-none">Eng10 Lab</span>
+          <BrandLogo />
         </button>
         <button
           type="button"
@@ -452,10 +436,7 @@ export function App() {
             >
               <Menu size={16} strokeWidth={1.5} />
             </button>
-            <span className="flex items-center gap-2 text-sm font-medium text-ink">
-              <BrandMark className="w-4 h-4 text-accent" />
-              Eng10 Lab
-            </span>
+            <BrandLogo compact />
             <span className="font-mono text-xs text-accent tabular-nums">
               {user.current_streak}d
             </span>
