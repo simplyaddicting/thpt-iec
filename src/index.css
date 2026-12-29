@@ -37,6 +37,7 @@
   --shadow-paper: 0 2px 10px rgba(15, 23, 42, 0.04);
   --shadow-float: 0 12px 32px rgba(15, 23, 42, 0.10);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-pop: cubic-bezier(0.34, 1.38, 0.64, 1);
 }
 
 html.dark {
@@ -149,4 +150,132 @@ html.dark {
 
 .animate-enter {
   animation: pageEnter 280ms var(--ease-out) both;
+}
+
+/* ============================================================================
+   Landing Page Smooth Motion Primitives (GPU-only transform + opacity)
+   ============================================================================ */
+@keyframes lpHeroRise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes lpHeroPop {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.lp-hero-rise {
+  animation: lpHeroRise 620ms var(--ease-out) both;
+}
+
+.lp-hero-pop {
+  animation: lpHeroPop 560ms var(--ease-pop) both;
+}
+
+/* Scroll-triggered reveal states (smooth fade/slide/pop in & out) */
+.lp-reveal {
+  will-change: transform, opacity;
+  transition:
+    opacity 580ms var(--ease-out),
+    transform 620ms var(--ease-out);
+}
+
+.lp-reveal[data-variant='pop'] {
+  transition:
+    opacity 480ms var(--ease-out),
+    transform 560ms var(--ease-pop);
+}
+
+.lp-reveal[data-visible='false'][data-variant='fade-up'] {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+.lp-reveal[data-visible='false'][data-variant='slide-left'] {
+  opacity: 0;
+  transform: translateX(-24px);
+}
+
+.lp-reveal[data-visible='false'][data-variant='slide-right'] {
+  opacity: 0;
+  transform: translateX(24px);
+}
+
+.lp-reveal[data-visible='false'][data-variant='pop'] {
+  opacity: 0;
+  transform: translateY(14px) scale(0.94);
+}
+
+.lp-reveal[data-visible='true'] {
+  opacity: 1;
+  transform: none;
+}
+
+/* Smooth bidirectional expand/collapse (fade + slide in/out) */
+.lp-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    grid-template-rows 320ms var(--ease-out),
+    opacity 260ms var(--ease-out),
+    transform 300ms var(--ease-out);
+  pointer-events: none;
+}
+
+.lp-collapse[data-open='true'] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.lp-collapse > div {
+  overflow: hidden;
+}
+
+/* Interactive card subtle hover lift */
+.lp-card {
+  transition:
+    transform 280ms var(--ease-out),
+    box-shadow 280ms var(--ease-out),
+    border-color 220ms var(--ease-out),
+    background-color 220ms var(--ease-out);
+}
+
+.lp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-float);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-enter,
+  .lp-hero-rise,
+  .lp-hero-pop {
+    animation: none !important;
+  }
+  .lp-reveal,
+  .lp-collapse,
+  .lp-card {
+    transition: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+  .lp-collapse[data-open='false'] {
+    display: none;
+  }
 }
