@@ -1,10 +1,11 @@
-import { EXAM_BLUEPRINT_2025 } from '../config/blueprint';
+import { EXAM_BLUEPRINT_2025, SECTION_MAP, STUDY_TRACKS_IEC } from '../config/blueprint';
 import type {
   ExamAttempt,
   OptionKey,
   QuestionGroup,
   RenderedSectionBlock,
   SectionType,
+  StudyTrackId,
 } from '../types/exam';
 
 export interface SimpleAnswerLog {
@@ -252,6 +253,75 @@ export function buildRandomFullExamSections(
   }
 
   return { sections, totalQuestions: qCounter - 1 };
+}
+
+export function buildTrackPracticeSections(
+  allGroups: QuestionGroup[],
+  userLogs: SimpleAnswerLog[],
+  trackId: StudyTrackId
+): { sections: RenderedSectionBlock[]; totalQuestions: number; title: string; duration_minutes: number } {
+  const track = STUDY_TRACKS_IEC.find((t) => t.id === trackId);
+  if (!track) {
+    throw new Error('Phân khu học tập không hợp lệ');
+  }
+  if (trackId === 'mock_exam') {
+    const full = buildRandomFullExamSections(allGroups, userLogs, true);
+    return {
+      ...full,
+      title: 'Đề thi tổng hợp vào 10',
+      duration_minutes: 60,
+    };
+  }
+
+  const sections: RenderedSectionBlock[] = [];
+  let qCounter = 1;
+
+  for (const plan of track.drillPlan) {
+    const slot = SECTION_MAP[plan.section_type];
+    const allInSection = allGroups.filter((g) => g.section_type === plan.section_type);
+    let chosen: QuestionGroup[] = [];
+
+    if (slot.sub_slots && slot.sub_slots.length > 0 && plan.groups === slot.blueprint_groups) {
+      for (const sub of slot.sub_slots) {
+        const subCandidates = allInSection.filter((g) => g.sub_type === sub.sub_type);
+        chosen.push(...smartPickGroups(subCandidates, sub.count, userLogs));
+      }
+      if (chosen.length < plan.groups) {
+        const chosenIds = new Set(chosen.map((c) => c.id));
+        const fallback = allInSection.filter((g) => !chosenIds.has(g.id));
+        chosen.push(...smartPickGroups(fallback, plan.groups - chosen.length, userLogs));
+      }
+    } else {
+      chosen = smartPickGroups(allInSection, plan.groups, userLogs);
+    }
+
+    if (chosen.length === 0) continue;
+    const startQ = qCounter;
+    const { renderedGroups, nextQuestionNumber } = renderSectionGroups(
+      plan.section_type,
+      chosen,
+      qCounter,
+      true
+    );
+    qCounter = nextQuestionNumber;
+
+    sections.push({
+      section_type: slot.section_type,
+      part_number: slot.part_number,
+      title_vi: slot.title_vi,
+      instruction_en: slot.instruction_en,
+      start_q: startQ,
+      end_q: qCounter - 1,
+      groups: renderedGroups,
+    });
+  }
+
+  return {
+    sections,
+    totalQuestions: qCounter - 1,
+    title: `Combo: ${track.title}`,
+    duration_minutes: track.duration_minutes,
+  };
 }
 
 export function buildWrongReviewSections(

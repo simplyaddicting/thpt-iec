@@ -5,7 +5,13 @@ import type { Plugin } from 'vite';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { EXAM_BLUEPRINT_2025 } from '../src/config/blueprint';
 import {
+  DEFAULT_PAYMENT_SETTINGS,
+  PACKAGE_LABELS,
+  getPackagePrice,
+} from '../src/config/packages';
+import {
   buildRandomFullExamSections,
+  buildTrackPracticeSections,
   buildWrongReviewSections,
   computeStreak,
   getActiveWrongGroupIds,
@@ -15,12 +21,29 @@ import {
   smartPickGroups,
 } from '../src/lib/examEngine';
 import type {
+  ActivationCodeRecord,
+  BankPaymentSettings,
+  ClassAnalyticsResponse,
+  Classroom,
+  EducationLevel,
   ExamAttempt,
+  InteractiveLesson,
+  LessonCategory,
+  LessonProgressRecord,
   OptionKey,
+  OrderRecord,
+  PackageCode,
   QuestionGroup,
   SectionType,
   StandardizedExamPackage,
+  StandardizedLessonPackage,
+  StandardizedVocabPackage,
+  StudentProgressRow,
+  StudyTrackId,
+  UserEntitlements,
   UserProfile,
+  VocabDeck,
+  VocabMasteryStatus,
 } from '../src/types/exam';
 
 interface StoredUser extends UserProfile {
@@ -36,15 +59,60 @@ interface AnswerLog {
   answered_at: string;
 }
 
+interface ClassMembership {
+  class_id: string;
+  student_id: string;
+  joined_at: string;
+}
+
+interface StoredVocabProgress {
+  user_id: string;
+  deck_id: string;
+  card_id: string;
+  status: VocabMasteryStatus;
+  updated_at: string;
+}
+
+interface StoredLessonProgress extends LessonProgressRecord {
+  user_id: string;
+}
+
+interface StoredUserPackage {
+  user_id: string;
+  package_code: PackageCode;
+  source: string;
+  expires_at: string | null;
+  created_at: string;
+}
+
 interface LocalDatabase {
   users: StoredUser[];
   groups: QuestionGroup[];
   attempts: ExamAttempt[];
   answer_logs: AnswerLog[];
+  classes?: Classroom[];
+  class_members?: ClassMembership[];
+  vocab_decks?: VocabDeck[];
+  interactive_lessons?: InteractiveLesson[];
+  vocab_progress?: StoredVocabProgress[];
+  lesson_progress?: StoredLessonProgress[];
+  user_packages?: StoredUserPackage[];
+  activation_codes?: ActivationCodeRecord[];
+  orders?: OrderRecord[];
+  payment_settings?: BankPaymentSettings;
 }
 
 const VALID_SECTIONS = new Set<SectionType>(EXAM_BLUEPRINT_2025.map((b) => b.section_type));
+const VALID_PACKAGES = new Set<PackageCode>(['vocab_grammar', 'reading', 'exam_bank', 'combo']);
 const OPTION_KEYS: OptionKey[] = ['A', 'B', 'C', 'D'];
+const FREE_PREVIEW_GROUP_IDS = new Set([
+  'pt1-reading',
+  'pt1-short-cloze',
+  'pt1-sign-1',
+  'pt1-notice-1',
+  'pt1-ordering',
+  'pt1-removed',
+]);
 
 function sanitizeUser(u: StoredUser): UserProfile {
   const { password: _pw, ...profile } = u;
@@ -61,7 +129,7 @@ function readJsonBody(req: IncomingMessage): Promise<any> {
     let raw = '';
     req.on('data', (chunk) => {
       raw += chunk;
-      if (raw.length > 15 * 1024 * 1024) {
+      if (raw.length > 25 * 1024 * 1024) {
         reject(new Error('Payload too large'));
       }
     });
@@ -82,11 +150,83 @@ function sendJson(res: ServerResponse, status: number, payload: unknown) {
   res.end(JSON.stringify(payload));
 }
 
+function computeLocalEntitlements(db: LocalDatabase, userId: string): UserEntitlements {
+  const user = db.users.find((u) => u.id === userId);
+  if (user && (user.role === 'admin' || user.role === 'teacher')) {
+    return {
+      unlocked: ['vocab_grammar', 'reading', 'exam_bank', 'combo'],
+      has_vocab_grammar: true,
+      has_reading: true,
+      has_exam_bank: true,
+      has_combo: true,
+      sources: [
+        {
+          package_code: 'combo',
+          via: 'admin',
+          label: user.role === 'admin' ? 'Tài khoản Quản trị viên IEC' : 'Tài khoản Giáo viên IEC',
+          expires_at: null,
+        },
+      ],
+    };
+  }
+
+  const unlockedSet = new Set<PackageCode>();
+  const sources: UserEntitlements['sources'] = [];
+  const now = Date.now();
+
+  for (const up of db.user_packages || []) {
+    if (up.user_id !== userId) continue;
+    if (up.expires_at && new Date(up.expires_at).getTime() < now) continue;
+    unlockedSet.add(up.package_code);
+    sources.push({
+      package_code: up.package_code,
+      via: 'direct',
+      label: up.source.startsWith('voucher:')
+        ? `Kích hoạt bằng mã ${up.source.replace('voucher:', '')}`
+        : up.source.startsWith('order:')
+          ? `Mua gói (${up.source.replace('order:', '')})`
+          : 'Trung tâm IEC cấp quyền',
+      expires_at: up.expires_at,
+    });
+  }
+
+  const myClassIds = new Set(
+    (db.class_members || []).filter((m) => m.student_id === userId).map((m) => m.class_id)
+  );
+  for (const cls of db.classes || []) {
+    if (!myClassIds.has(cls.id)) continue;
+    for (const pkg of cls.granted_packages || []) {
+      if (VALID_PACKAGES.has(pkg)) {
+        unlockedSet.add(pkg);
+        sources.push({
+          package_code: pkg,
+          via: 'class',
+          label: `Cấp theo lớp ${cls.name}`,
+          expires_at: null,
+        });
+      }
+    }
+  }
+
+  const hasCombo = unlockedSet.has('combo');
+  return {
+    unlocked: Array.from(unlockedSet),
+    has_vocab_grammar: hasCombo || unlockedSet.has('vocab_grammar'),
+    has_reading: hasCombo || unlockedSet.has('reading'),
+    has_exam_bank: hasCombo || unlockedSet.has('exam_bank'),
+    has_combo: hasCombo,
+    sources,
+  };
+}
+
 function createSampleUploadPack(): StandardizedExamPackage {
   return {
     schema_version: '1.0',
+    content_type: 'exam',
     exam_code: 'SAMPLE-EXTRA',
     exam_title: 'Gói câu hỏi mở rộng (Mẫu kiểm tra Upload)',
+    level: 'thcs',
+    scope: 'both',
     source_file: 'sample-upload',
     groups: [
       {
@@ -138,7 +278,7 @@ function createSampleUploadPack(): StandardizedExamPackage {
               D: 'Only use mobile phones for studying.',
             },
             correct_answer: 'B',
-            explanation: "Thông báo yêu cầu giữ im lặng và tắt điện thoại di động trước khi vào thư viện.",
+            explanation: 'Thông báo yêu cầu giữ im lặng và tắt điện thoại di động trước khi vào thư viện.',
             shuffle_options: true,
           },
         ],
@@ -153,43 +293,156 @@ export function localApiPlugin(projectRoot: string): Plugin {
   const publicMediaDir = path.join(projectRoot, 'public', 'exam-media');
   const dbPath = path.join(dataDir, 'db.json');
 
-  function loadAllStandardizedGroups(): QuestionGroup[] {
+  function loadStandardizedResources(): {
+    groups: QuestionGroup[];
+    vocabDecks: VocabDeck[];
+    lessons: InteractiveLesson[];
+  } {
     const groups: QuestionGroup[] = [];
-    if (!fs.existsSync(standardizedDir)) return groups;
+    const vocabDecks: VocabDeck[] = [];
+    const lessons: InteractiveLesson[] = [];
+
+    if (!fs.existsSync(standardizedDir)) return { groups, vocabDecks, lessons };
+
     const files = fs
       .readdirSync(standardizedDir)
       .filter((f) => f.endsWith('.json'))
       .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+
     for (const file of files) {
       try {
-        const pkg = JSON.parse(
-          fs.readFileSync(path.join(standardizedDir, file), 'utf-8')
-        ) as StandardizedExamPackage;
-        if (Array.isArray(pkg.groups)) {
-          groups.push(...pkg.groups);
+        const raw = JSON.parse(fs.readFileSync(path.join(standardizedDir, file), 'utf-8'));
+        if (raw?.content_type === 'vocab' && Array.isArray(raw.decks)) {
+          vocabDecks.push(...(raw as StandardizedVocabPackage).decks);
+        } else if (raw?.content_type === 'lesson' && Array.isArray(raw.lessons)) {
+          lessons.push(...(raw as StandardizedLessonPackage).lessons);
+        } else if (Array.isArray(raw?.groups)) {
+          const pkg = raw as StandardizedExamPackage;
+          for (const g of pkg.groups) {
+            groups.push({
+              ...g,
+              scope: g.scope || 'both',
+              is_free_preview: g.is_free_preview ?? FREE_PREVIEW_GROUP_IDS.has(g.id),
+            });
+          }
         }
       } catch (e) {
-        console.warn(`[Eng10] Skip unreadable file ${file}:`, e);
+        console.warn(`[IEC] Skip unreadable file ${file}:`, e);
       }
     }
-    return groups;
+    return { groups, vocabDecks, lessons };
   }
 
   function loadOrSeedDb(): LocalDatabase {
-    const standardizedGroups = loadAllStandardizedGroups();
+    const {
+      groups: standardizedGroups,
+      vocabDecks: sampleDecks,
+      lessons: sampleLessons,
+    } = loadStandardizedResources();
 
     if (fs.existsSync(dbPath)) {
       const parsed = JSON.parse(fs.readFileSync(dbPath, 'utf-8')) as LocalDatabase;
-      // Auto-sync any newly added standardized JSON files into db.json without wiping user data
+      let mutated = false;
+
+      if (!Array.isArray(parsed.classes)) {
+        parsed.classes = [
+          {
+            id: 'cls-9a1-dongtac',
+            name: 'Lớp 9A1 — Cơ sở Đông Tác',
+            level: 'thcs',
+            description: 'Lớp luyện đề vào 10 mục tiêu 8.5+ (Cô Hòa phụ trách)',
+            join_code: 'IEC9A1',
+            teacher_id: 'u-admin-demo',
+            granted_packages: [],
+            created_at: new Date().toISOString(),
+          },
+        ];
+        mutated = true;
+      }
+      if (!Array.isArray(parsed.class_members)) {
+        parsed.class_members = [
+          {
+            class_id: 'cls-9a1-dongtac',
+            student_id: 'u-student-demo',
+            joined_at: new Date().toISOString(),
+          },
+        ];
+        mutated = true;
+      }
+      if (!Array.isArray(parsed.vocab_decks)) {
+        parsed.vocab_decks = sampleDecks;
+        mutated = true;
+      } else {
+        const existingDeckIds = new Set(parsed.vocab_decks.map((d) => d.id));
+        for (const d of sampleDecks) {
+          if (!existingDeckIds.has(d.id)) {
+            parsed.vocab_decks.push(d);
+            mutated = true;
+          }
+        }
+      }
+      if (!Array.isArray(parsed.interactive_lessons)) {
+        parsed.interactive_lessons = sampleLessons;
+        mutated = true;
+      } else {
+        const existingLesIds = new Set(parsed.interactive_lessons.map((l) => l.id));
+        for (const l of sampleLessons) {
+          if (!existingLesIds.has(l.id)) {
+            parsed.interactive_lessons.push(l);
+            mutated = true;
+          }
+        }
+      }
+      if (!Array.isArray(parsed.vocab_progress)) {
+        parsed.vocab_progress = [];
+        mutated = true;
+      }
+      if (!Array.isArray(parsed.lesson_progress)) {
+        parsed.lesson_progress = [];
+        mutated = true;
+      }
+      if (!Array.isArray(parsed.user_packages)) {
+        parsed.user_packages = [];
+        mutated = true;
+      }
+      if (!Array.isArray(parsed.activation_codes)) {
+        parsed.activation_codes = [
+          {
+            code: 'IEC-DEMO-COMBO',
+            package_code: 'combo',
+            max_uses: 50,
+            used_count: 0,
+            note: 'Mã kích hoạt dùng thử toàn bộ gói Combo trên bản Demo',
+            is_active: true,
+            created_at: new Date().toISOString(),
+          },
+        ];
+        mutated = true;
+      }
+      if (!Array.isArray(parsed.orders)) {
+        parsed.orders = [];
+        mutated = true;
+      }
+      if (!parsed.payment_settings) {
+        parsed.payment_settings = { ...DEFAULT_PAYMENT_SETTINGS };
+        mutated = true;
+      }
+
       const existingIds = new Set(parsed.groups.map((g) => g.id));
-      let addedNew = false;
       for (const g of standardizedGroups) {
         if (!existingIds.has(g.id)) {
           parsed.groups.push(g);
-          addedNew = true;
+          mutated = true;
         }
       }
-      if (addedNew) {
+      for (const g of parsed.groups) {
+        if (g.is_free_preview === undefined && FREE_PREVIEW_GROUP_IDS.has(g.id)) {
+          g.is_free_preview = true;
+          mutated = true;
+        }
+      }
+
+      if (mutated) {
         fs.writeFileSync(dbPath, JSON.stringify(parsed, null, 2), 'utf-8');
       }
       return parsed;
@@ -222,7 +475,7 @@ export function localApiPlugin(projectRoot: string): Plugin {
           id: 'u-admin-demo',
           email: 'giaovien@eng10.vn',
           password: '123456',
-          name: 'Cô Lan Anh (Quản trị)',
+          name: 'Cô Hòa (Quản trị IEC)',
           role: 'admin',
           target_score: 10.0,
           current_streak: 3,
@@ -233,6 +486,43 @@ export function localApiPlugin(projectRoot: string): Plugin {
       groups: standardizedGroups,
       attempts: [],
       answer_logs: [],
+      classes: [
+        {
+          id: 'cls-9a1-dongtac',
+          name: 'Lớp 9A1 — Cơ sở Đông Tác',
+          level: 'thcs',
+          description: 'Lớp luyện đề vào 10 mục tiêu 8.5+ (Cô Hòa phụ trách)',
+          join_code: 'IEC9A1',
+          teacher_id: 'u-admin-demo',
+          granted_packages: [],
+          created_at: new Date().toISOString(),
+        },
+      ],
+      class_members: [
+        {
+          class_id: 'cls-9a1-dongtac',
+          student_id: 'u-student-demo',
+          joined_at: new Date().toISOString(),
+        },
+      ],
+      vocab_decks: sampleDecks,
+      interactive_lessons: sampleLessons,
+      vocab_progress: [],
+      lesson_progress: [],
+      user_packages: [],
+      activation_codes: [
+        {
+          code: 'IEC-DEMO-COMBO',
+          package_code: 'combo',
+          max_uses: 50,
+          used_count: 0,
+          note: 'Mã kích hoạt dùng thử toàn bộ gói Combo trên bản Demo',
+          is_active: true,
+          created_at: new Date().toISOString(),
+        },
+      ],
+      orders: [],
+      payment_settings: { ...DEFAULT_PAYMENT_SETTINGS },
     };
 
     fs.mkdirSync(dataDir, { recursive: true });
@@ -309,6 +599,363 @@ export function localApiPlugin(projectRoot: string): Plugin {
             return sendJson(res, 200, { user: sanitizeUser(user) });
           }
 
+          // --- LEARNING: VOCAB FLASHCARDS ---
+          if (pathname === '/api/learning/vocab' && method === 'GET') {
+            const userId = urlObj.searchParams.get('userId') || '';
+            const decks = [...(db.vocab_decks || [])].sort(
+              (a, b) => (a.order_index || 0) - (b.order_index || 0)
+            );
+            const progress: Record<string, Record<string, VocabMasteryStatus>> = {};
+            if (userId) {
+              for (const row of db.vocab_progress || []) {
+                if (row.user_id !== userId) continue;
+                if (!progress[row.deck_id]) progress[row.deck_id] = {};
+                progress[row.deck_id][row.card_id] = row.status;
+              }
+            }
+            return sendJson(res, 200, { decks, progress });
+          }
+
+          if (pathname === '/api/learning/vocab/progress' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const userId = String(body.userId || '');
+            const deckId = String(body.deck_id || '');
+            const cardId = String(body.card_id || '');
+            const status = (body.status || 'learning') as VocabMasteryStatus;
+            if (!userId || !deckId || !cardId) {
+              return sendJson(res, 400, { error: 'Thiếu thông tin lưu tiến độ từ vựng' });
+            }
+            db.vocab_progress = db.vocab_progress || [];
+            const idx = db.vocab_progress.findIndex(
+              (p) => p.user_id === userId && p.deck_id === deckId && p.card_id === cardId
+            );
+            const record: StoredVocabProgress = {
+              user_id: userId,
+              deck_id: deckId,
+              card_id: cardId,
+              status,
+              updated_at: new Date().toISOString(),
+            };
+            if (idx >= 0) db.vocab_progress[idx] = record;
+            else db.vocab_progress.push(record);
+            saveDb(db);
+            return sendJson(res, 200, { ok: true, record });
+          }
+
+          // --- LEARNING: INTERACTIVE LESSONS ---
+          if (pathname === '/api/learning/lessons' && method === 'GET') {
+            const userId = urlObj.searchParams.get('userId') || '';
+            const category = urlObj.searchParams.get('category') as LessonCategory | null;
+            const lessons = [...(db.interactive_lessons || [])]
+              .filter((l) => (!category ? true : l.category === category))
+              .sort((a, b) => (a.order_index || 0) - (b.order_index || 0));
+            const progress: Record<string, LessonProgressRecord> = {};
+            if (userId) {
+              for (const row of db.lesson_progress || []) {
+                if (row.user_id !== userId) continue;
+                progress[row.lesson_id] = {
+                  lesson_id: row.lesson_id,
+                  category: row.category,
+                  completed: row.completed,
+                  checked_answers: row.checked_answers || {},
+                  correct_checks: row.correct_checks || 0,
+                  total_checks: row.total_checks || 0,
+                  updated_at: row.updated_at,
+                };
+              }
+            }
+            return sendJson(res, 200, { lessons, progress });
+          }
+
+          if (pathname === '/api/learning/lessons/progress' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const userId = String(body.userId || '');
+            const lessonId = String(body.lesson_id || '');
+            const category = (body.category || 'grammar') as LessonCategory;
+            if (!userId || !lessonId) {
+              return sendJson(res, 400, { error: 'Thiếu thông tin lưu tiến độ bài học' });
+            }
+            db.lesson_progress = db.lesson_progress || [];
+            const idx = db.lesson_progress.findIndex(
+              (p) => p.user_id === userId && p.lesson_id === lessonId
+            );
+            const record: StoredLessonProgress = {
+              user_id: userId,
+              lesson_id: lessonId,
+              category,
+              completed: Boolean(body.completed),
+              checked_answers: body.checked_answers || {},
+              correct_checks: Number(body.correct_checks) || 0,
+              total_checks: Number(body.total_checks) || 0,
+              updated_at: new Date().toISOString(),
+            };
+            if (idx >= 0) db.lesson_progress[idx] = record;
+            else db.lesson_progress.push(record);
+            saveDb(db);
+            return sendJson(res, 200, { ok: true, record });
+          }
+
+          if (pathname === '/api/learning/done-groups' && method === 'GET') {
+            const userId = urlObj.searchParams.get('userId') || '';
+            const set = new Set<string>();
+            for (const l of db.answer_logs || []) {
+              if (l.user_id === userId) set.add(l.group_id);
+            }
+            return sendJson(res, 200, { groupIds: Array.from(set) });
+          }
+
+          // --- PACKAGES, ENTITLEMENTS, ORDERS & VOUCHERS ---
+          if (pathname === '/api/packages/settings' && method === 'GET') {
+            return sendJson(res, 200, {
+              settings: db.payment_settings || DEFAULT_PAYMENT_SETTINGS,
+            });
+          }
+
+          if (pathname === '/api/admin/packages/settings' && method === 'PUT') {
+            const body = await readJsonBody(req);
+            db.payment_settings = {
+              ...DEFAULT_PAYMENT_SETTINGS,
+              ...(db.payment_settings || {}),
+              ...body,
+              prices: {
+                ...DEFAULT_PAYMENT_SETTINGS.prices,
+                ...(body.prices || {}),
+              },
+            };
+            saveDb(db);
+            return sendJson(res, 200, { settings: db.payment_settings });
+          }
+
+          if (pathname === '/api/packages/entitlements' && method === 'GET') {
+            const userId = urlObj.searchParams.get('userId') || '';
+            return sendJson(res, 200, {
+              entitlements: computeLocalEntitlements(db, userId),
+            });
+          }
+
+          if (pathname === '/api/packages/redeem' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const userId = String(body.userId || '');
+            const cleanCode = String(body.code || '').trim().toUpperCase();
+            if (!userId) return sendJson(res, 401, { error: 'Vui lòng đăng nhập trước khi nhập mã' });
+            if (!cleanCode) return sendJson(res, 400, { error: 'Vui lòng nhập mã kích hoạt' });
+
+            const voucher = (db.activation_codes || []).find(
+              (v) => v.code.toUpperCase() === cleanCode && v.is_active
+            );
+            if (!voucher) {
+              return sendJson(res, 404, {
+                error: `Mã kích hoạt "${cleanCode}" không tồn tại hoặc đã bị khóa`,
+              });
+            }
+            if (voucher.used_count >= voucher.max_uses) {
+              return sendJson(res, 400, { error: `Mã kích hoạt "${cleanCode}" đã hết lượt sử dụng` });
+            }
+
+            db.user_packages = db.user_packages || [];
+            const existingIdx = db.user_packages.findIndex(
+              (p) => p.user_id === userId && p.package_code === voucher.package_code
+            );
+            const rec: StoredUserPackage = {
+              user_id: userId,
+              package_code: voucher.package_code,
+              source: `voucher:${voucher.code}`,
+              expires_at: null,
+              created_at: new Date().toISOString(),
+            };
+            if (existingIdx >= 0) db.user_packages[existingIdx] = rec;
+            else db.user_packages.push(rec);
+
+            voucher.used_count += 1;
+            saveDb(db);
+            return sendJson(res, 200, { package_code: voucher.package_code, code: voucher.code });
+          }
+
+          if (pathname === '/api/payment/create-payos' && method === 'POST') {
+            return sendJson(res, 200, {
+              configured: false,
+              provider: 'vietqr_manual',
+              message: 'Chế độ Local Demo sử dụng VietQR thủ công + duyệt 1 chạm trong Quản trị.',
+            });
+          }
+
+          if (pathname === '/api/orders' && method === 'GET') {
+            const userId = urlObj.searchParams.get('userId') || '';
+            const orders = (db.orders || []).filter((o) => o.user_id === userId);
+            return sendJson(res, 200, { orders });
+          }
+
+          if (pathname === '/api/orders' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const userId = String(body.user_id || '');
+            const pkgCode = body.package_code as PackageCode;
+            if (!userId || !VALID_PACKAGES.has(pkgCode)) {
+              return sendJson(res, 400, { error: 'Thông tin gói học không hợp lệ' });
+            }
+            const amount = getPackagePrice(pkgCode, db.payment_settings);
+            const orderCode = `IEC${crypto.randomBytes(3).toString('hex').toUpperCase()}`;
+            const order: OrderRecord = {
+              id: `ord-${crypto.randomBytes(4).toString('hex')}`,
+              order_code: orderCode,
+              user_id: userId,
+              user_name: String(body.user_name || ''),
+              user_email: String(body.user_email || ''),
+              package_code: pkgCode,
+              amount_vnd: amount,
+              payment_method: 'vietqr_manual',
+              status: 'pending',
+              note: String(body.note || ''),
+              created_at: new Date().toISOString(),
+              paid_at: null,
+            };
+            db.orders = db.orders || [];
+            db.orders.unshift(order);
+            saveDb(db);
+            return sendJson(res, 201, { order });
+          }
+
+          if (pathname === '/api/admin/orders' && method === 'GET') {
+            return sendJson(res, 200, { orders: db.orders || [] });
+          }
+
+          const approveMatch = pathname.match(/^\/api\/admin\/orders\/([^/]+)\/approve$/);
+          if (approveMatch && method === 'POST') {
+            const oid = decodeURIComponent(approveMatch[1]);
+            const order = (db.orders || []).find((o) => o.id === oid);
+            if (!order) return sendJson(res, 404, { error: 'Không tìm thấy đơn hàng' });
+            order.status = 'paid';
+            order.paid_at = new Date().toISOString();
+            db.user_packages = db.user_packages || [];
+            const idx = db.user_packages.findIndex(
+              (p) => p.user_id === order.user_id && p.package_code === order.package_code
+            );
+            const rec: StoredUserPackage = {
+              user_id: order.user_id,
+              package_code: order.package_code,
+              source: `order:${order.order_code}`,
+              expires_at: null,
+              created_at: new Date().toISOString(),
+            };
+            if (idx >= 0) db.user_packages[idx] = rec;
+            else db.user_packages.push(rec);
+            saveDb(db);
+            return sendJson(res, 200, { order });
+          }
+
+          const cancelMatch = pathname.match(/^\/api\/admin\/orders\/([^/]+)\/cancel$/);
+          if (cancelMatch && method === 'POST') {
+            const oid = decodeURIComponent(cancelMatch[1]);
+            const order = (db.orders || []).find((o) => o.id === oid);
+            if (!order) return sendJson(res, 404, { error: 'Không tìm thấy đơn hàng' });
+            order.status = 'cancelled';
+            saveDb(db);
+            return sendJson(res, 200, { order });
+          }
+
+          if (pathname === '/api/admin/vouchers' && method === 'GET') {
+            return sendJson(res, 200, { vouchers: db.activation_codes || [] });
+          }
+
+          if (pathname === '/api/admin/vouchers' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const pkgCode = body.package_code as PackageCode;
+            if (!VALID_PACKAGES.has(pkgCode)) {
+              return sendJson(res, 400, { error: 'Loại gói học không hợp lệ' });
+            }
+            const maxUses = Math.max(1, Number(body.max_uses) || 1);
+            const count = Math.min(20, Math.max(1, Number(body.count) || 1));
+            const note = String(body.note || '').trim();
+            const customCode = String(body.custom_code || '')
+              .trim()
+              .toUpperCase()
+              .replace(/[^A-Z0-9-]/g, '');
+            const prefix = String(body.prefix || 'IEC')
+              .trim()
+              .toUpperCase()
+              .replace(/[^A-Z0-9]/g, '') || 'IEC';
+
+            db.activation_codes = db.activation_codes || [];
+            const created: ActivationCodeRecord[] = [];
+            for (let i = 0; i < count; i++) {
+              const code =
+                count === 1 && customCode
+                  ? customCode
+                  : `${prefix}-${crypto.randomBytes(2).toString('hex').toUpperCase()}-${crypto
+                      .randomBytes(2)
+                      .toString('hex')
+                      .toUpperCase()}`;
+              if (db.activation_codes.some((v) => v.code.toUpperCase() === code)) {
+                return sendJson(res, 409, { error: `Mã "${code}" đã tồn tại` });
+              }
+              const rec: ActivationCodeRecord = {
+                code,
+                package_code: pkgCode,
+                max_uses: maxUses,
+                used_count: 0,
+                note: note || `Mã mở ${PACKAGE_LABELS[pkgCode]}`,
+                is_active: true,
+                created_at: new Date().toISOString(),
+              };
+              db.activation_codes.unshift(rec);
+              created.push(rec);
+            }
+            saveDb(db);
+            return sendJson(res, 201, { vouchers: created });
+          }
+
+          const delVoucherMatch = pathname.match(/^\/api\/admin\/vouchers\/([^/]+)$/);
+          if (delVoucherMatch && method === 'DELETE') {
+            const code = decodeURIComponent(delVoucherMatch[1]).toUpperCase();
+            db.activation_codes = (db.activation_codes || []).filter(
+              (v) => v.code.toUpperCase() !== code
+            );
+            saveDb(db);
+            return sendJson(res, 200, { deleted: code });
+          }
+
+          if (pathname === '/api/admin/users' && method === 'GET') {
+            const students = db.users
+              .filter((u) => u.role === 'student')
+              .map((u) => ({
+                id: u.id,
+                name: u.name,
+                email: u.email,
+                role: u.role,
+                packages: (db.user_packages || [])
+                  .filter((p) => p.user_id === u.id)
+                  .map((p) => p.package_code),
+              }));
+            return sendJson(res, 200, { students });
+          }
+
+          if (pathname === '/api/admin/user-packages' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const userId = String(body.user_id || '');
+            const pkgCode = body.package_code as PackageCode;
+            const granted = Boolean(body.granted);
+            if (!userId || !VALID_PACKAGES.has(pkgCode)) {
+              return sendJson(res, 400, { error: 'Dữ liệu không hợp lệ' });
+            }
+            db.user_packages = db.user_packages || [];
+            if (granted) {
+              if (!db.user_packages.some((p) => p.user_id === userId && p.package_code === pkgCode)) {
+                db.user_packages.push({
+                  user_id: userId,
+                  package_code: pkgCode,
+                  source: 'admin',
+                  expires_at: null,
+                  created_at: new Date().toISOString(),
+                });
+              }
+            } else {
+              db.user_packages = db.user_packages.filter(
+                (p) => !(p.user_id === userId && p.package_code === pkgCode)
+              );
+            }
+            saveDb(db);
+            return sendJson(res, 200, { ok: true });
+          }
+
           // --- POOLS ---
           if (pathname === '/api/pools' && method === 'GET') {
             const pools = EXAM_BLUEPRINT_2025.map((slot) => {
@@ -346,8 +993,9 @@ export function localApiPlugin(projectRoot: string): Plugin {
             const shuffleOptionsFlag = body.shuffleOptions !== false;
             const userLogs = db.answer_logs.filter((l) => l.user_id === userId);
 
+            const examEligible = db.groups.filter((g) => g.scope !== 'reading_only');
             const { sections, totalQuestions } = buildRandomFullExamSections(
-              db.groups,
+              examEligible,
               userLogs,
               shuffleOptionsFlag
             );
@@ -361,6 +1009,61 @@ export function localApiPlugin(projectRoot: string): Plugin {
               duration_minutes: 60,
               total_questions: totalQuestions,
               sections,
+              answers: {},
+              status: 'in_progress',
+              correct_count: 0,
+              score_10: 0,
+              section_stats: {},
+              time_spent_seconds: 0,
+              started_at: new Date().toISOString(),
+              submitted_at: null,
+            };
+
+            db.attempts.unshift(attempt);
+            saveDb(db);
+            return sendJson(res, 201, { attempt });
+          }
+
+          // --- GENERATE SINGLE GROUP PRACTICE (từ Gói Đọc hiểu) ---
+          if (pathname === '/api/exams/practice-group' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const userId = String(body.userId || 'u-student-demo');
+            const groupId = String(body.groupId || '');
+            const group = db.groups.find((g) => g.id === groupId);
+            if (!group) return sendJson(res, 404, { error: 'Không tìm thấy bài đọc này' });
+            const slot = EXAM_BLUEPRINT_2025.find((b) => b.section_type === group.section_type);
+            if (!slot) return sendJson(res, 400, { error: 'Dạng bài không hợp lệ' });
+
+            const { renderedGroups, nextQuestionNumber } = renderSectionGroups(
+              group.section_type,
+              [group],
+              1,
+              false
+            );
+            const totalQuestions = nextQuestionNumber - 1;
+            const label =
+              group.passage_title ||
+              group.notice_box?.title ||
+              `${slot.short_label} (${group.source_exam})`;
+
+            const attempt: ExamAttempt = {
+              id: `att-${crypto.randomBytes(5).toString('hex')}`,
+              user_id: userId,
+              mode: 'section_practice',
+              title: `Đọc hiểu: ${label}`,
+              duration_minutes: Math.max(8, Math.ceil(totalQuestions * 2)),
+              total_questions: totalQuestions,
+              sections: [
+                {
+                  section_type: slot.section_type,
+                  part_number: slot.part_number,
+                  title_vi: slot.title_vi,
+                  instruction_en: slot.instruction_en,
+                  start_q: 1,
+                  end_q: totalQuestions,
+                  groups: renderedGroups,
+                },
+              ],
               answers: {},
               status: 'in_progress',
               correct_count: 0,
@@ -433,6 +1136,288 @@ export function localApiPlugin(projectRoot: string): Plugin {
             db.attempts.unshift(attempt);
             saveDb(db);
             return sendJson(res, 201, { attempt });
+          }
+
+          // --- GENERATE STUDY TRACK COMBO PRACTICE ---
+          if (pathname === '/api/exams/practice-track' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const userId = String(body.userId || 'u-student-demo');
+            const trackId = body.trackId as StudyTrackId;
+            const userLogs = db.answer_logs.filter((l) => l.user_id === userId);
+            const built = buildTrackPracticeSections(db.groups, userLogs, trackId);
+
+            const userAttemptsCount = db.attempts.filter((a) => a.user_id === userId).length;
+            const attempt: ExamAttempt = {
+              id: `att-${crypto.randomBytes(5).toString('hex')}`,
+              user_id: userId,
+              mode: trackId === 'mock_exam' ? 'random_full' : 'section_practice',
+              title:
+                trackId === 'mock_exam'
+                  ? `Đề ngẫu nhiên #${userAttemptsCount + 1}`
+                  : built.title,
+              duration_minutes: built.duration_minutes,
+              total_questions: built.totalQuestions,
+              sections: built.sections,
+              answers: {},
+              status: 'in_progress',
+              correct_count: 0,
+              score_10: 0,
+              section_stats: {},
+              time_spent_seconds: 0,
+              started_at: new Date().toISOString(),
+              submitted_at: null,
+            };
+
+            db.attempts.unshift(attempt);
+            saveDb(db);
+            return sendJson(res, 201, { attempt });
+          }
+
+          // --- CLASSES & TEACHER ANALYTICS ---
+          if (pathname === '/api/classes/my' && method === 'GET') {
+            const userId = urlObj.searchParams.get('userId') || '';
+            const memberships = (db.class_members || []).filter((m) => m.student_id === userId);
+            const classIds = new Set(memberships.map((m) => m.class_id));
+            const classes = (db.classes || []).filter((c) => classIds.has(c.id));
+            return sendJson(res, 200, { classes });
+          }
+
+          if (pathname === '/api/classes/join' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const userId = String(body.userId || '');
+            const code = String(body.code || '').trim().toUpperCase();
+            if (!code) return sendJson(res, 400, { error: 'Vui lòng nhập mã lớp' });
+            const cls = (db.classes || []).find((c) => c.join_code.toUpperCase() === code);
+            if (!cls) return sendJson(res, 404, { error: `Không tìm thấy lớp học với mã "${code}"` });
+            db.class_members = db.class_members || [];
+            if (!db.class_members.some((m) => m.class_id === cls.id && m.student_id === userId)) {
+              db.class_members.push({
+                class_id: cls.id,
+                student_id: userId,
+                joined_at: new Date().toISOString(),
+              });
+              saveDb(db);
+            }
+            return sendJson(res, 200, { classroom: cls });
+          }
+
+          if (pathname === '/api/classes/leave' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const userId = String(body.userId || '');
+            const classId = String(body.classId || '');
+            db.class_members = (db.class_members || []).filter(
+              (m) => !(m.class_id === classId && m.student_id === userId)
+            );
+            saveDb(db);
+            return sendJson(res, 200, { ok: true });
+          }
+
+          if (pathname === '/api/teacher/classes' && method === 'GET') {
+            const classes = (db.classes || []).map((c) => ({
+              ...c,
+              granted_packages: c.granted_packages || [],
+              member_count: (db.class_members || []).filter((m) => m.class_id === c.id).length,
+            }));
+            return sendJson(res, 200, { classes });
+          }
+
+          if (pathname === '/api/teacher/classes' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const name = String(body.name || '').trim();
+            if (!name) return sendJson(res, 400, { error: 'Vui lòng nhập tên lớp học' });
+            const level = (body.level || 'thcs') as EducationLevel;
+            const description = String(body.description || '').trim();
+            const teacher_id = String(body.teacher_id || 'u-admin-demo');
+            const granted_packages = Array.isArray(body.granted_packages)
+              ? body.granted_packages.filter((p: any) => VALID_PACKAGES.has(p))
+              : [];
+            const rawCode = String(body.join_code || '')
+              .trim()
+              .toUpperCase()
+              .replace(/[^A-Z0-9-]/g, '');
+            const join_code =
+              rawCode || `IEC${crypto.randomBytes(2).toString('hex').toUpperCase()}`;
+
+            db.classes = db.classes || [];
+            if (db.classes.some((c) => c.join_code.toUpperCase() === join_code)) {
+              return sendJson(res, 409, { error: `Mã lớp "${join_code}" đã tồn tại` });
+            }
+            const classroom: Classroom = {
+              id: `cls-${crypto.randomBytes(4).toString('hex')}`,
+              name,
+              level,
+              description,
+              join_code,
+              teacher_id,
+              granted_packages,
+              created_at: new Date().toISOString(),
+              member_count: 0,
+            };
+            db.classes.unshift(classroom);
+            saveDb(db);
+            return sendJson(res, 201, { classroom });
+          }
+
+          const patchClassMatch = pathname.match(/^\/api\/teacher\/classes\/([^/]+)$/);
+          if (patchClassMatch && method === 'PATCH') {
+            const cid = decodeURIComponent(patchClassMatch[1]);
+            const cls = (db.classes || []).find((c) => c.id === cid);
+            if (!cls) return sendJson(res, 404, { error: 'Không tìm thấy lớp học' });
+            const body = await readJsonBody(req);
+            if (Array.isArray(body.granted_packages)) {
+              cls.granted_packages = body.granted_packages.filter((p: any) => VALID_PACKAGES.has(p));
+            }
+            saveDb(db);
+            return sendJson(res, 200, { classroom: cls });
+          }
+
+          if (patchClassMatch && method === 'DELETE') {
+            const cid = decodeURIComponent(patchClassMatch[1]);
+            db.classes = (db.classes || []).filter((c) => c.id !== cid);
+            db.class_members = (db.class_members || []).filter((m) => m.class_id !== cid);
+            saveDb(db);
+            return sendJson(res, 200, { deleted: cid });
+          }
+
+          const removeMemberMatch = pathname.match(/^\/api\/teacher\/classes\/([^/]+)\/members\/([^/]+)$/);
+          if (removeMemberMatch && method === 'DELETE') {
+            const cid = decodeURIComponent(removeMemberMatch[1]);
+            const sid = decodeURIComponent(removeMemberMatch[2]);
+            db.class_members = (db.class_members || []).filter(
+              (m) => !(m.class_id === cid && m.student_id === sid)
+            );
+            saveDb(db);
+            return sendJson(res, 200, { ok: true });
+          }
+
+          if (pathname === '/api/teacher/analytics' && method === 'GET') {
+            const classId = urlObj.searchParams.get('classId') || 'ALL';
+            const today = getTodayISO();
+            const classInfo =
+              classId === 'ALL'
+                ? null
+                : (db.classes || []).find((c) => c.id === classId) || null;
+
+            let targetUsers: StoredUser[];
+            if (classId === 'ALL') {
+              targetUsers = db.users.filter((u) => u.role === 'student');
+            } else {
+              const memberIds = new Set(
+                (db.class_members || [])
+                  .filter((m) => m.class_id === classId)
+                  .map((m) => m.student_id)
+              );
+              targetUsers = db.users.filter((u) => memberIds.has(u.id));
+            }
+
+            const classSectionAgg: Record<string, { correct: number; total: number }> = {};
+            const students: StudentProgressRow[] = targetUsers.map((u) => {
+              const safe = sanitizeUser(u);
+              const uAttempts = db.attempts.filter((a) => a.user_id === u.id);
+              const uSubmitted = uAttempts.filter((a) => a.status === 'submitted');
+              const uInProg = uAttempts.filter((a) => a.status === 'in_progress');
+              const uLogs = db.answer_logs.filter((l) => l.user_id === u.id);
+              const masteredVocab = (db.vocab_progress || []).filter(
+                (v) => v.user_id === u.id && v.status === 'mastered'
+              ).length;
+              const completedLessons = (db.lesson_progress || []).filter(
+                (l) => l.user_id === u.id && l.completed
+              ).length;
+              const ent = computeLocalEntitlements(db, u.id);
+
+              const secMap: Record<string, { correct: number; total: number }> = {};
+              for (const l of uLogs) {
+                if (!secMap[l.section_type]) secMap[l.section_type] = { correct: 0, total: 0 };
+                secMap[l.section_type].total += 1;
+                if (l.is_correct) secMap[l.section_type].correct += 1;
+
+                if (!classSectionAgg[l.section_type]) {
+                  classSectionAgg[l.section_type] = { correct: 0, total: 0 };
+                }
+                classSectionAgg[l.section_type].total += 1;
+                if (l.is_correct) classSectionAgg[l.section_type].correct += 1;
+              }
+
+              let weakestSec: SectionType | null = null;
+              let weakestPct: number | null = null;
+              for (const [st, val] of Object.entries(secMap)) {
+                const p = Math.round((val.correct / val.total) * 100);
+                if (weakestPct === null || p < weakestPct) {
+                  weakestPct = p;
+                  weakestSec = st as SectionType;
+                }
+              }
+
+              const avg =
+                uSubmitted.length > 0
+                  ? Math.round(
+                      (uSubmitted.reduce((s, a) => s + a.score_10, 0) / uSubmitted.length) * 100
+                    ) / 100
+                  : null;
+              const best =
+                uSubmitted.length > 0
+                  ? Math.max(...uSubmitted.map((a) => a.score_10))
+                  : null;
+
+              return {
+                student_id: u.id,
+                full_name: safe.name,
+                email: safe.email,
+                target_score: safe.target_score,
+                current_streak: safe.current_streak,
+                longest_streak: safe.longest_streak,
+                practiced_today: (u.practice_dates || []).includes(today),
+                submitted_count: uSubmitted.length,
+                in_progress_count: uInProg.length,
+                avg_score: avg,
+                best_score: best,
+                last_submitted_at: uSubmitted[0]?.submitted_at || null,
+                weakest_section: weakestSec,
+                weakest_pct: weakestPct,
+                mastered_vocab_count: masteredVocab,
+                completed_lessons_count: completedLessons,
+                unlocked_packages: ent.unlocked,
+                recent_attempts: uAttempts.slice(0, 5).map((a) => ({
+                  id: a.id,
+                  title: a.title,
+                  status: a.status,
+                  score_10: a.score_10,
+                  correct_count: a.correct_count,
+                  total_questions: a.total_questions,
+                  started_at: a.started_at,
+                })),
+              };
+            });
+
+            const scored = students.filter((s) => s.avg_score !== null);
+            const avgClass =
+              scored.length > 0
+                ? Math.round(
+                    (scored.reduce((acc, s) => acc + (s.avg_score || 0), 0) / scored.length) * 100
+                  ) / 100
+                : null;
+
+            const weakestSections = Object.entries(classSectionAgg)
+              .map(([st, v]) => ({
+                section_type: st as SectionType,
+                correct: v.correct,
+                total: v.total,
+                pct: Math.round((v.correct / v.total) * 100),
+              }))
+              .sort((a, b) => a.pct - b.pct);
+
+            const payload: ClassAnalyticsResponse = {
+              class_info: classInfo,
+              students,
+              summary: {
+                total_students: students.length,
+                practiced_today_count: students.filter((s) => s.practiced_today).length,
+                avg_class_score: avgClass,
+                total_submitted_attempts: students.reduce((s, r) => s + r.submitted_count, 0),
+                weakest_sections: weakestSections,
+              },
+            };
+            return sendJson(res, 200, payload);
           }
 
           // --- GENERATE WRONG-QUESTIONS REVIEW ---
@@ -585,19 +1570,111 @@ export function localApiPlugin(projectRoot: string): Plugin {
               });
             }
             const ext = m[1].toLowerCase() === 'jpeg' ? 'jpg' : m[1].toLowerCase();
-            const safeBase = rawName
-              .replace(/\.[^.]+$/, '')
-              .toLowerCase()
-              .replace(/[^a-z0-9-_]+/g, '-')
-              .replace(/^-+|-+$/g, '')
-              .slice(0, 48) || 'media';
+            const safeBase =
+              rawName
+                .replace(/\.[^.]+$/, '')
+                .toLowerCase()
+                .replace(/[^a-z0-9-_]+/g, '-')
+                .replace(/^-+|-+$/g, '')
+                .slice(0, 48) || 'media';
             const finalName = `${safeBase}-${Date.now().toString(36)}.${ext}`;
             fs.mkdirSync(publicMediaDir, { recursive: true });
             fs.writeFileSync(path.join(publicMediaDir, finalName), Buffer.from(m[2], 'base64'));
             return sendJson(res, 200, { url: `/exam-media/${finalName}`, fileName: finalName });
           }
 
-          // --- ADMIN IMPORT STANDARDIZED JSON ---
+          // --- ADMIN BULK IMPORT (exam | vocab | lesson) ---
+          if (pathname === '/api/admin/bulk-import' && method === 'POST') {
+            const body = await readJsonBody(req);
+            const contentType = body.content_type as 'exam' | 'vocab' | 'lesson';
+            const items = Array.isArray(body.items) ? body.items : [];
+            if (items.length === 0) {
+              return sendJson(res, 400, { error: 'Chưa có dữ liệu hợp lệ để nạp hàng loạt' });
+            }
+
+            let added = 0;
+            let updated = 0;
+            let totalSubItems = 0;
+
+            if (contentType === 'exam') {
+              for (const pkg of items as StandardizedExamPackage[]) {
+                for (const g of pkg.groups || []) {
+                  const normalizedGroup: QuestionGroup = {
+                    ...g,
+                    source_exam: g.source_exam || pkg.exam_title || pkg.exam_code || 'Uploaded Pack',
+                  };
+                  const idx = db.groups.findIndex((x) => x.id === normalizedGroup.id);
+                  if (idx >= 0) {
+                    db.groups[idx] = normalizedGroup;
+                    updated++;
+                  } else {
+                    db.groups.push(normalizedGroup);
+                    added++;
+                  }
+                  totalSubItems += normalizedGroup.questions.length;
+                }
+              }
+              saveDb(db);
+              return sendJson(res, 200, {
+                importedCount: added,
+                updatedCount: updated,
+                totalSubItems,
+                message: `Đã nạp ${added} nhóm mới & cập nhật ${updated} nhóm (${totalSubItems} câu hỏi)`,
+              });
+            }
+
+            if (contentType === 'vocab') {
+              db.vocab_decks = db.vocab_decks || [];
+              for (const pkg of items as StandardizedVocabPackage[]) {
+                for (const deck of pkg.decks || []) {
+                  const idx = db.vocab_decks.findIndex((d) => d.id === deck.id);
+                  if (idx >= 0) {
+                    db.vocab_decks[idx] = deck;
+                    updated++;
+                  } else {
+                    db.vocab_decks.push(deck);
+                    added++;
+                  }
+                  totalSubItems += deck.cards.length;
+                }
+              }
+              saveDb(db);
+              return sendJson(res, 200, {
+                importedCount: added,
+                updatedCount: updated,
+                totalSubItems,
+                message: `Đã nạp ${added} bộ Flashcard mới & cập nhật ${updated} bộ (${totalSubItems} thẻ từ vựng)`,
+              });
+            }
+
+            if (contentType === 'lesson') {
+              db.interactive_lessons = db.interactive_lessons || [];
+              for (const pkg of items as StandardizedLessonPackage[]) {
+                for (const les of pkg.lessons || []) {
+                  const idx = db.interactive_lessons.findIndex((l) => l.id === les.id);
+                  if (idx >= 0) {
+                    db.interactive_lessons[idx] = les;
+                    updated++;
+                  } else {
+                    db.interactive_lessons.push(les);
+                    added++;
+                  }
+                  totalSubItems += les.blocks.length;
+                }
+              }
+              saveDb(db);
+              return sendJson(res, 200, {
+                importedCount: added,
+                updatedCount: updated,
+                totalSubItems,
+                message: `Đã nạp ${added} bài học mới & cập nhật ${updated} bài (${totalSubItems} khối tương tác)`,
+              });
+            }
+
+            return sendJson(res, 400, { error: 'content_type không hợp lệ' });
+          }
+
+          // --- ADMIN IMPORT STANDARDIZED JSON (Single legacy route) ---
           if (pathname === '/api/admin/import' && method === 'POST') {
             const body = await readJsonBody(req);
             const pkg = body as StandardizedExamPackage;
@@ -663,7 +1740,7 @@ export function localApiPlugin(projectRoot: string): Plugin {
             });
           }
 
-          // --- ADMIN DELETE GROUP ---
+          // --- ADMIN DELETE GROUP / VOCAB / LESSON ---
           const delMatch = pathname.match(/^\/api\/admin\/groups\/([^/]+)$/);
           if (delMatch && method === 'DELETE') {
             const gid = decodeURIComponent(delMatch[1]);
@@ -676,6 +1753,22 @@ export function localApiPlugin(projectRoot: string): Plugin {
             return sendJson(res, 200, { deleted: gid });
           }
 
+          const delVocabMatch = pathname.match(/^\/api\/admin\/vocab\/([^/]+)$/);
+          if (delVocabMatch && method === 'DELETE') {
+            const did = decodeURIComponent(delVocabMatch[1]);
+            db.vocab_decks = (db.vocab_decks || []).filter((d) => d.id !== did);
+            saveDb(db);
+            return sendJson(res, 200, { deleted: did });
+          }
+
+          const delLessonMatch = pathname.match(/^\/api\/admin\/lessons\/([^/]+)$/);
+          if (delLessonMatch && method === 'DELETE') {
+            const lid = decodeURIComponent(delLessonMatch[1]);
+            db.interactive_lessons = (db.interactive_lessons || []).filter((l) => l.id !== lid);
+            saveDb(db);
+            return sendJson(res, 200, { deleted: lid });
+          }
+
           // --- SAMPLE STANDARDIZED JSON ---
           if (pathname === '/api/sample-upload' && method === 'GET') {
             return sendJson(res, 200, createSampleUploadPack());
@@ -683,7 +1776,7 @@ export function localApiPlugin(projectRoot: string): Plugin {
 
           return sendJson(res, 404, { error: 'API route not found' });
         } catch (err: any) {
-          console.error('[Eng10 API Error]', err);
+          console.error('[IEC API Error]', err);
           return sendJson(res, 500, { error: err?.message || 'Internal Server Error' });
         }
       });

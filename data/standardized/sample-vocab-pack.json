@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "content_type": "vocab",
+  "decks": [
+    {
+      "id": "vocab-u1-local-community",
+      "title": "Unit 1: Local Community (Cộng đồng địa phương)",
+      "topic": "Local Community",
+      "level": "thcs",
+      "description": "Bộ từ vựng trọng tâm Unit 1 Tiếng Anh 9 (Global Success) thường xuất hiện trong câu trắc nghiệm, đọc điền và viết câu thi vào 10.",
+      "is_free_preview": true,
+      "order_index": 1,
+      "cards": [
+        {
+          "id": "vc-u1-1",
+          "word": "artisan",
+          "phonetic": "/ˌɑː.tɪˈzæn/",
+          "part_of_speech": "n",
+          "meaning_vi": "nghệ nhân, thợ làm nghề thủ công lành nghề",
+          "example_en": "The artisans in Bat Trang village make beautiful ceramic vases by hand.",
+          "example_vi": "Các nghệ nhân ở làng Bát Tràng làm những bình gốm rất đẹp bằng tay.",
+          "collocations": ["skilled artisan", "local artisan", "artisan craft"],
+          "tip": "Hay xuất hiện cùng từ 'handicraft' (đồ thủ công) và 'craft village' (làng nghề)."
+        },
+        {
+          "id": "vc-u1-2",
+          "word": "handicraft",
+          "phonetic": "/ˈhæn.di.krɑːft/",
+          "part_of_speech": "n",
+          "meaning_vi": "sản phẩm thủ công mỹ nghệ",
+          "example_en": "Tourists love buying traditional handicrafts as souvenirs.",
+          "example_vi": "Du khách rất thích mua đồ thủ công truyền thống làm quà lưu niệm.",
+          "collocations": ["traditional handicraft", "make handicrafts", "handicraft market"],
+          "tip": "Trọng âm rơi vào âm tiết thứ 1 (/ˈhæn-/)."
+        },
+        {
+          "id": "vc-u1-3",
+          "word": "preserve",
+          "phonetic": "/prɪˈzɜːv/",
+          "part_of_speech": "v",
+          "meaning_vi": "bảo tồn, gìn giữ",
+          "example_en": "We should preserve our traditional crafts for future generations.",
+          "example_vi": "Chúng ta nên bảo tồn các nghề thủ công truyền thống cho thế hệ tương lai.",
+          "collocations": ["preserve heritage", "preserve traditions", "preservation (n)"],
+          "tip": "Thường gặp trong câu đồng nghĩa (CLOSEST in meaning = protect / maintain)."
+        },
+        {
+          "id": "vc-u1-4",
+          "word": "speciality",
+          "phonetic": "/ˌspeʃ.iˈæl.ə.ti/",
+          "part_of_speech": "n",
+          "meaning_vi": "đặc sản (địa phương)",
+          "example_en": "Bun cha and pho are famous specialities of Ha Noi.",
+          "example_vi": "Bún chả và phở là những đặc sản nổi tiếng của Hà Nội.",
+          "collocations": ["local speciality", "regional speciality"],
+          "tip": "Anh-Anh viết 'speciality', Anh-Mỹ viết 'specialty'."
+        },
+        {
+          "id": "vc-u1-5",
+          "word": "facility",
+          "phonetic": "/fəˈsɪl.ə.ti/",
+          "part_of_speech": "n",
+          "meaning_vi": "cơ sở vật chất, tiện ích công cộng",
+          "example_en": "Our neighbourhood has modern sports facilities and a public library.",
+          "example_vi": "Khu phố chúng tôi có các cơ sở thể thao hiện đại và thư viện công cộng.",
+          "collocations": ["public facilities", "sports facilities", "medical facilities"],
+          "tip": "Thường dùng ở dạng số nhiều 'facilities'."
+        },
+        {
+          "id": "vc-u1-6",
+          "word": "garbage collector",
+          "phonetic": "/ˈɡɑː.bɪdʒ kəˌlek.tər/",
+          "part_of_speech": "n",
+          "meaning_vi": "nhân viên thu gom rác",
+          "example_en": "The garbage collector takes our rubbish away every evening.",
+          "example_vi": "Nhân viên thu gom rác mang rác đi vào mỗi buổi tối.",
+          "collocations": ["take rubbish away", "community helper"],
+          "tip": "Gặp trực tiếp ở đề Practice Test 3 câu dựng câu từ gợi ý!"
+        },
+        {
+          "id": "vc-u1-7",
+          "word": "pass down",
+          "phonetic": "/pɑːs daʊn/",
+          "part_of_speech": "phr.v",
+          "meaning_vi": "truyền lại (cho thế hệ sau)",
+          "example_en": "This pottery technique has been passed down through four generations.",
+          "example_vi": "Kỹ thuật làm gốm này đã được truyền lại qua bốn thế hệ.",
+          "collocations": ["pass down a craft", "pass down traditions"],
+          "tip": "Cụm động từ cực hay thi vào 10 — phân biệt với 'hand down' (đồng nghĩa)."
+        },
+        {
+          "id": "vc-u1-8",
+          "word": "get on with",
+          "phonetic": "/ɡet ɒn wɪð/",
+          "part_of_speech": "phr.v",
+          "meaning_vi": "hòa thuận, có quan hệ tốt với ai",
+          "example_en": "I get on well with all of my neighbours.",
+          "example_vi": "Tôi sống hòa thuận với tất cả hàng xóm của mình.",
+          "collocations": ["get on well with sb", "get along with sb"],
+          "tip": "Đồng nghĩa với 'have a good relationship with'."
+        }
+      ]
+    }
+  ]
+}

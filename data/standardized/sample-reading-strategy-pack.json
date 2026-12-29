@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "read-strat-6q-and-removed",
+      "category": "reading_strategy",
+      "title": "Chiến thuật ăn trọn 6 câu Đọc hiểu (31–36) & 4 câu Điền cụm từ (37–40)",
+      "subtitle": "Phương pháp đọc nhanh không cần dịch hết từng chữ — tiết kiệm 15 phút và tránh bẫy NOT TRUE",
+      "level": "thcs",
+      "estimated_minutes": 7,
+      "is_free_preview": true,
+      "order_index": 1,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Quy trình 3 bước làm bài Đọc hiểu 6 câu (Câu 31–36)",
+          "body": "Sai lầm phổ biến nhất của học sinh lớp 9 là đọc từ đầu đến cuối bài đọc trước rồi mới xem câu hỏi, khiến vừa tốn thời gian vừa quên chi tiết. Hãy đảo ngược thứ tự:",
+          "bullets": [
+            "Bước 1 (Làm trước): Xử lý ngay các câu từ vựng CLOSEST / OPPOSITE và câu quy chiếu ('The word which/they refers to...') — chỉ cần đọc đúng 1 câu chứa từ gạch chân và câu ngay trước nó.",
+            "Bước 2 (Scanning): Làm các câu hỏi chi tiết (According to the passage / NOT TRUE) bằng cách gạch từ khóa (tên riêng, năm, danh từ chính) và dò thẳng vào đoạn chứa từ khóa.",
+            "Bước 3 (Làm cuối cùng): Câu 'Main idea' (Ý chính) hoặc 'Best title' (Tiêu đề hay nhất) — lúc này bạn đã nắm toàn bộ ý bài đọc nên chọn chính xác 100%."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Mẹo xử lý nhanh dạng Điền 4 câu/cụm bị lược bỏ (Câu 37–40)",
+          "columns": ["Dấu hiệu ngữ pháp ngay chỗ trống", "Loại đáp án cần tìm ngay"],
+          "rows": [
+            ["Trước chỗ trống là dấu chấm (.), chỗ trống đầu câu", "Chọn đáp án viết HOA chữ cái đầu và là một mệnh đề hoàn chỉnh"],
+            ["Trước chỗ trống là dấu phẩy (,) hoặc không có dấu câu", "Chọn cụm bắt đầu bằng chữ thường (and..., to V..., which..., that...)"],
+            ["Câu sau có 'It / They / This / These...'", "Đối chiếu xem đại từ đó đang thay cho danh từ nào ở đáp án A–D"]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Bẫy kinh điển ở câu hỏi NOT TRUE",
+          "content": "Đề thi vào 10 rất hay gài các từ tuyệt đối như 'no longer' (không còn nữa), 'only' (chỉ), 'never', 'completely replaced' vào đáp án sai. Khi gặp câu hỏi NOT TRUE, hãy kiểm tra các phương án chứa từ tuyệt đối này đầu tiên!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-read-1",
+          "question": "Trong bài đọc có câu: 'Public transportation, like buses or trains, is now widely available, (40) ______.' Dựa vào dấu phẩy trước chỗ trống, phương án nào có cấu trúc khớp nhất?",
+          "options": {
+            "A": "Cars are becoming more common too.",
+            "B": "Boats were used a lot in rivers.",
+            "C": "and countries like Viet Nam are developing metro systems in major cities",
+            "D": "City life surely has a lot of advantages."
+          },
+          "correct_answer": "C",
+          "explanation": "Trước chỗ trống là dấu phẩy (chưa kết thúc câu) nên cần cụm nối viết thường 'and countries like Viet Nam...'."
+        }
+      ]
+    }
+  ]
+}

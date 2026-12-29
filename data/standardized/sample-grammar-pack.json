@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-wish-conditionals",
+      "category": "grammar",
+      "title": "Câu ước với WISH & Câu điều kiện (Loại 1, Loại 2)",
+      "subtitle": "Chuyên đề ngữ pháp xuất hiện gần như 100% trong đề thi vào 10 (câu trắc nghiệm + viết lại câu đồng nghĩa)",
+      "level": "thcs",
+      "estimated_minutes": 8,
+      "is_free_preview": true,
+      "order_index": 1,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Khi nào dùng câu ước với WISH ở chương trình lớp 9?",
+          "body": "Trong đề thi vào 10, câu ước WISH chủ yếu kiểm tra mong ước trái với thực tế ở hiện tại (ví dụ: hiện tại không có xe đạp điện, hiện tại trời đang mưa...). Nguyên tắc vàng là: LÙI MỘT THÌ so với hiện tại.",
+          "bullets": [
+            "Động từ thường: chia ở Quá khứ đơn (V-ed / cột 2) hoặc phủ định dùng didn't + V.",
+            "Động từ to be: ưu tiên dùng WERE cho tất cả các ngôi (I, he, she, it đều dùng were).",
+            "Động từ khuyết thiếu: can → could, will → would."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức câu ước ở hiện tại",
+          "formula": "S1 + wish(es) + S2 + V2/ed  (to be → were | can → could)",
+          "note": "Tuyệt đối KHÔNG dùng will / am / is / are / have sau wish khi ước cho hiện tại.",
+          "examples": [
+            {
+              "en": "I wish I had an electric bike right now.",
+              "vi": "Ước gì bây giờ mình có một chiếc xe đạp điện."
+            },
+            {
+              "en": "I wish I were in the countryside right now.",
+              "vi": "Ước gì lúc này mình đang ở vùng quê."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-wish-1",
+          "question": "Kiểm tra nhanh: I wish I ______ taller so I could join the school basketball team.",
+          "options": {
+            "A": "am",
+            "B": "were",
+            "C": "will be",
+            "D": "have been"
+          },
+          "correct_answer": "B",
+          "explanation": "Ước điều trái với hiện tại dùng 'were' cho mọi ngôi (kể cả ngôi 'I')."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Phân biệt nhanh Câu điều kiện Loại 1 & Loại 2 (và UNLESS)",
+          "columns": ["Điều kiện Loại 1 (Có thể xảy ra)", "Điều kiện Loại 2 (Không có thật ở hiện tại)"],
+          "rows": [
+            ["If + S + V(hiện tại đơn), S + will/can/may + V", "If + S + V2/ed (were), S + would/could + V"],
+            ["If it rains, we will stay at home.", "If I were you, I would study harder."],
+            ["Unless = If ... not (Unless you pass = If you don't pass)", "Thường gặp câu tường thuật khuyên bảo: 'If I were you...' → advised sb to V"]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy khi viết lại câu với UNLESS",
+          "content": "Trong mệnh đề sau 'Unless' KHÔNG BAO GIỜ dùng phủ định (không viết 'Unless you don't pass'). Đề cho 'without + V-ing' (VD: You won't get into secondary school without passing your exam) → đổi thành 'Unless you pass your exam, you can't get into secondary school'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cond-2",
+          "question": "Chọn câu đồng nghĩa: You won't pass the entrance exam without revising carefully.",
+          "options": {
+            "A": "Unless you don't revise carefully, you won't pass the entrance exam.",
+            "B": "If you revise carefully, you won't pass the entrance exam.",
+            "C": "Unless you revise carefully, you won't pass the entrance exam.",
+            "D": "Unless you revised carefully, you won't pass the entrance exam."
+          },
+          "correct_answer": "C",
+          "explanation": "'without revising carefully' = 'Unless you revise carefully' (sau Unless động từ chia ở thể khẳng định Hiện tại đơn)."
+        }
+      ]
+    }
+  ]
+}

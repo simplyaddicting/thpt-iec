@@ -27,7 +27,7 @@ create table if not exists public.profiles (
   id uuid primary key references auth.users(id) on delete cascade,
   email text,
   full_name text not null default 'Học sinh',
-  role text not null default 'student' check (role in ('student', 'admin')),
+  role text not null default 'student' check (role in ('student', 'teacher', 'admin')),
   target_score numeric(4,2) not null default 8.5,
   current_streak int not null default 0,
   longest_streak int not null default 0,
@@ -73,6 +73,18 @@ as $$
   );
 $$;
 
+create or replace function public.is_staff()
+returns boolean
+language sql
+stable
+security definer set search_path = public
+as $$
+  select exists (
+    select 1 from public.profiles
+    where id = auth.uid() and role in ('admin', 'teacher')
+  );
+$$;
+
 create or replace function public.current_user_role()
 returns text
 language sql
@@ -87,6 +99,7 @@ create table if not exists public.question_groups (
   id text primary key,
   section_type section_type_enum not null,
   sub_type text,
+  level text not null default 'thcs',
   source_exam text not null,
   passage_title text,
   passage_genre text,

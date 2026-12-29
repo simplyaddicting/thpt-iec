@@ -1,4 +1,4 @@
-import { SectionType } from '../types/exam';
+import { EducationLevel, SectionType, StudyTrackId } from '../types/exam';
 
 export interface BlueprintSlot {
   section_type: SectionType;
@@ -163,3 +163,102 @@ export const SECTION_MAP: Record<SectionType, BlueprintSlot> = EXAM_BLUEPRINT_20
   },
   {} as Record<SectionType, BlueprintSlot>
 );
+
+export interface EducationLevelInfo {
+  id: EducationLevel;
+  label: string;
+  shortDesc: string;
+  curriculumNote: string;
+  isLive: boolean;
+}
+
+export const EDUCATION_LEVELS: EducationLevelInfo[] = [
+  {
+    id: 'thcs',
+    label: 'THCS & Vào 10',
+    shortDesc: 'Chuyên đề lớp 6–9 và bộ đề thi vào 10 chuẩn 2025',
+    curriculumNote: 'Đầy đủ 4 phân khu học tập và 16 bộ đề chuẩn cấu trúc thi vào lớp 10 Tiếng Anh.',
+    isLive: true,
+  },
+  {
+    id: 'thpt',
+    label: 'THPT',
+    shortDesc: 'Chuyên đề lớp 10–12 và luyện thi tốt nghiệp THPT',
+    curriculumNote: 'Đang chuẩn hóa ngân hàng đề THPT theo cấu trúc mới của Bộ GD&ĐT.',
+    isLive: false,
+  },
+];
+
+export interface StudyTrackConfig {
+  id: StudyTrackId;
+  order: number;
+  title: string;
+  badge: string;
+  subtitle: string;
+  cta: string;
+  sections: SectionType[];
+  /** Number of groups to pull per section when practicing this combo track */
+  drillPlan: Array<{ section_type: SectionType; groups: number }>;
+  duration_minutes: number;
+}
+
+export const STUDY_TRACKS_IEC: StudyTrackConfig[] = [
+  {
+    id: 'vocab_grammar',
+    order: 1,
+    title: 'Từ vựng + Ngữ pháp',
+    badge: 'Combo chuyên đề THCS',
+    subtitle: 'Trắc nghiệm ngôn ngữ, điền từ thông báo và đọc điền đoạn văn',
+    cta: 'Luyện combo ngay',
+    sections: ['language_focus', 'short_cloze', 'long_cloze'],
+    drillPlan: [
+      { section_type: 'language_focus', groups: 8 },
+      { section_type: 'short_cloze', groups: 1 },
+      { section_type: 'long_cloze', groups: 1 },
+    ],
+    duration_minutes: 25,
+  },
+  {
+    id: 'phonetics_reading',
+    order: 2,
+    title: 'Ngữ âm + Đọc hiểu',
+    badge: 'Combo chuyên đề THCS',
+    subtitle: 'Phát âm, trọng âm, biển báo, đọc hiểu 6 câu và ghép 4 cụm từ',
+    cta: 'Luyện combo ngay',
+    sections: ['pronunciation', 'stress', 'sign_notice', 'reading_comp', 'removed_phrases'],
+    drillPlan: [
+      { section_type: 'pronunciation', groups: 2 },
+      { section_type: 'stress', groups: 2 },
+      { section_type: 'sign_notice', groups: 2 },
+      { section_type: 'reading_comp', groups: 1 },
+      { section_type: 'removed_phrases', groups: 1 },
+    ],
+    duration_minutes: 25,
+  },
+  {
+    id: 'writing_focus',
+    order: 3,
+    title: 'Chuyên đề Viết',
+    badge: 'Luyện kỹ năng viết câu & đoạn',
+    subtitle: 'Viết lại câu đồng nghĩa, dựng câu từ gợi ý và sắp xếp mạch đoạn văn',
+    cta: 'Luyện viết ngay',
+    sections: ['sentence_transform', 'sentence_building', 'ordering_pair'],
+    drillPlan: [
+      { section_type: 'sentence_transform', groups: 3 },
+      { section_type: 'sentence_building', groups: 3 },
+      { section_type: 'ordering_pair', groups: 2 },
+    ],
+    duration_minutes: 20,
+  },
+  {
+    id: 'mock_exam',
+    order: 4,
+    title: 'Đề thi tổng hợp',
+    badge: 'Mô phỏng thi vào 10 thật',
+    subtitle: 'Lắp ngẫu nhiên đủ 11 dạng bài đúng khung chuẩn 40 câu trong 60 phút',
+    cta: 'Thi thử 40 câu',
+    sections: EXAM_BLUEPRINT_2025.map((s) => s.section_type),
+    drillPlan: [],
+    duration_minutes: 60,
+  },
+];

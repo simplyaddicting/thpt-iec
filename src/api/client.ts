@@ -1,6 +1,12 @@
 import { EXAM_BLUEPRINT_2025 } from '../config/blueprint';
 import {
+  DEFAULT_PAYMENT_SETTINGS,
+  PACKAGE_LABELS,
+  getPackagePrice,
+} from '../config/packages';
+import {
   buildRandomFullExamSections,
+  buildTrackPracticeSections,
   buildWrongReviewSections,
   computeStreak,
   getActiveWrongGroupIds,
@@ -12,16 +18,34 @@ import {
 } from '../lib/examEngine';
 import { isSupabaseConfigured, supabase } from '../lib/supabase';
 import type {
+  ActivationCodeRecord,
+  BankPaymentSettings,
+  ClassAnalyticsResponse,
+  Classroom,
+  EducationLevel,
   ExamAttempt,
+  InteractiveLesson,
+  LessonCategory,
+  LessonProgressRecord,
   OptionKey,
+  OrderRecord,
+  PackageCode,
   PoolSummary,
   QuestionGroup,
   SectionType,
   StandardizedExamPackage,
+  StandardizedLessonPackage,
+  StandardizedVocabPackage,
+  StudentProgressRow,
+  StudyTrackId,
+  UserEntitlements,
   UserProfile,
+  VocabDeck,
+  VocabMasteryStatus,
 } from '../types/exam';
 
 const STORAGE_USER_KEY = 'eng10_user_id';
+const VALID_PACKAGES = new Set<PackageCode>(['vocab_grammar', 'reading', 'exam_bank', 'combo']);
 
 async function localRequest<T>(url: string, options?: RequestInit): Promise<T> {
   const res = await fetch(url, {
@@ -37,17 +61,30 @@ async function localRequest<T>(url: string, options?: RequestInit): Promise<T> {
   return data as T;
 }
 
+export function emptyEntitlements(): UserEntitlements {
+  return {
+    unlocked: [],
+    has_vocab_grammar: false,
+    has_reading: false,
+    has_exam_bank: false,
+    has_combo: false,
+    sources: [],
+  };
+}
+
 // ============================================================================
 // SUPABASE CLOUD HELPERS
 // ============================================================================
 function mapSupabaseProfile(row: any): UserProfile {
   const dates: string[] = Array.isArray(row.practice_dates) ? row.practice_dates : [];
   const streak = computeStreak(dates);
+  const role: UserProfile['role'] =
+    row.role === 'admin' ? 'admin' : row.role === 'teacher' ? 'teacher' : 'student';
   return {
     id: row.id,
     email: row.email || '',
     name: row.full_name || row.email || 'Học sinh',
-    role: row.role === 'admin' ? 'admin' : 'student',
+    role,
     target_score: Number(row.target_score) || 8.5,
     current_streak: streak.current,
     longest_streak: Math.max(Number(row.longest_streak) || 0, streak.longest),
@@ -67,6 +104,9 @@ async function fetchSupabaseGroups(): Promise<QuestionGroup[]> {
     id: g.id,
     section_type: g.section_type,
     sub_type: g.sub_type,
+    level: g.level || 'thcs',
+    scope: g.scope || 'both',
+    is_free_preview: Boolean(g.is_free_preview),
     source_exam: g.source_exam,
     media_url: g.media_url,
     notice_box: g.notice_box,
@@ -227,6 +267,748 @@ export const api = {
     localStorage.removeItem(STORAGE_USER_KEY);
   },
 
+  // ============================================================================
+  // LEARNING: VOCABULARY FLASHCARDS & INTERACTIVE LESSONS
+  // ============================================================================
+  async getVocabDecks(userId?: string): Promise<{
+    decks: VocabDeck[];
+    progress: Record<string, Record<string, VocabMasteryStatus>>;
+  }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data: deckRows, error } = await supabase
+        .from('vocab_decks')
+        .select('*')
+        .order('order_index', { ascending: true });
+      if (error) {
+        return { decks: [], progress: {} };
+      }
+      const progress: Record<string, Record<string, VocabMasteryStatus>> = {};
+      if (userId) {
+        const { data: progRows } = await supabase
+          .from('vocab_progress')
+          .select('deck_id, card_id, status')
+          .eq('user_id', userId);
+        for (const row of progRows || []) {
+          if (!progress[row.deck_id]) progress[row.deck_id] = {};
+          progress[row.deck_id][row.card_id] = row.status as VocabMasteryStatus;
+        }
+      }
+      const decks: VocabDeck[] = (deckRows || []).map((d: any) => ({
+        id: d.id,
+        title: d.title,
+        topic: d.topic,
+        level: d.level || 'thcs',
+        description: d.description || '',
+        is_free_preview: Boolean(d.is_free_preview),
+        order_index: Number(d.order_index) || 1,
+        cards: Array.isArray(d.cards) ? d.cards : [],
+      }));
+      return { decks, progress };
+    }
+
+    const qs = userId ? `?userId=${encodeURIComponent(userId)}` : '';
+    return localRequest(`/api/learning/vocab${qs}`);
+  },
+
+  async saveVocabProgress(
+    userId: string,
+    deckId: string,
+    cardId: string,
+    status: VocabMasteryStatus
+  ): Promise<void> {
+    if (isSupabaseConfigured && supabase) {
+      const { error } = await supabase.from('vocab_progress').upsert(
+        {
+          user_id: userId,
+          deck_id: deckId,
+          card_id: cardId,
+          status,
+          updated_at: new Date().toISOString(),
+        },
+        { onConflict: 'user_id,deck_id,card_id' }
+      );
+      if (error) console.warn('saveVocabProgress:', error.message);
+      return;
+    }
+
+    await localRequest('/api/learning/vocab/progress', {
+      method: 'POST',
+      body: JSON.stringify({ userId, deck_id: deckId, card_id: cardId, status }),
+    });
+  },
+
+  async getInteractiveLessons(
+    category?: LessonCategory,
+    userId?: string
+  ): Promise<{
+    lessons: InteractiveLesson[];
+    progress: Record<string, LessonProgressRecord>;
+  }> {
+    if (isSupabaseConfigured && supabase) {
+      let query = supabase
+        .from('interactive_lessons')
+        .select('*')
+        .order('order_index', { ascending: true });
+      if (category) query = query.eq('category', category);
+      const { data: rows, error } = await query;
+      if (error) {
+        return { lessons: [], progress: {} };
+      }
+
+      const progress: Record<string, LessonProgressRecord> = {};
+      if (userId) {
+        const { data: progRows } = await supabase
+          .from('lesson_progress')
+          .select('*')
+          .eq('user_id', userId);
+        for (const r of progRows || []) {
+          progress[r.lesson_id] = {
+            lesson_id: r.lesson_id,
+            category: r.category as LessonCategory,
+            completed: Boolean(r.completed),
+            checked_answers: r.checked_answers || {},
+            correct_checks: Number(r.correct_checks) || 0,
+            total_checks: Number(r.total_checks) || 0,
+            updated_at: r.updated_at,
+          };
+        }
+      }
+
+      const lessons: InteractiveLesson[] = (rows || []).map((l: any) => ({
+        id: l.id,
+        category: l.category as LessonCategory,
+        title: l.title,
+        subtitle: l.subtitle || '',
+        level: l.level || 'thcs',
+        estimated_minutes: Number(l.estimated_minutes) || 8,
+        is_free_preview: Boolean(l.is_free_preview),
+        order_index: Number(l.order_index) || 1,
+        blocks: Array.isArray(l.blocks) ? l.blocks : [],
+      }));
+      return { lessons, progress };
+    }
+
+    const params = new URLSearchParams();
+    if (category) params.set('category', category);
+    if (userId) params.set('userId', userId);
+    const qs = params.toString() ? `?${params.toString()}` : '';
+    return localRequest(`/api/learning/lessons${qs}`);
+  },
+
+  async saveLessonProgress(
+    userId: string,
+    payload: Omit<LessonProgressRecord, 'updated_at'>
+  ): Promise<void> {
+    if (isSupabaseConfigured && supabase) {
+      const { error } = await supabase.from('lesson_progress').upsert(
+        {
+          user_id: userId,
+          lesson_id: payload.lesson_id,
+          category: payload.category,
+          completed: payload.completed,
+          checked_answers: payload.checked_answers,
+          correct_checks: payload.correct_checks,
+          total_checks: payload.total_checks,
+          updated_at: new Date().toISOString(),
+        },
+        { onConflict: 'user_id,lesson_id' }
+      );
+      if (error) console.warn('saveLessonProgress:', error.message);
+      return;
+    }
+
+    await localRequest('/api/learning/lessons/progress', {
+      method: 'POST',
+      body: JSON.stringify({ userId, ...payload }),
+    });
+  },
+
+  async getDoneGroupIds(userId: string): Promise<string[]> {
+    if (!userId) return [];
+    if (isSupabaseConfigured && supabase) {
+      try {
+        const logs = await fetchSupabaseAnswerLogs(userId);
+        return Array.from(new Set(logs.map((l) => l.group_id)));
+      } catch {
+        return [];
+      }
+    }
+    const res = await localRequest<{ groupIds: string[] }>(
+      `/api/learning/done-groups?userId=${encodeURIComponent(userId)}`
+    );
+    return res.groupIds || [];
+  },
+
+  // ============================================================================
+  // PACKAGES, ENTITLEMENTS, ORDERS, VOUCHERS & PAYMENT SETTINGS
+  // ============================================================================
+  async getPaymentSettings(): Promise<{ settings: BankPaymentSettings }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data, error } = await supabase
+        .from('site_settings')
+        .select('value')
+        .eq('key', 'payment_config')
+        .single();
+      if (error || !data?.value) {
+        return { settings: DEFAULT_PAYMENT_SETTINGS };
+      }
+      return {
+        settings: {
+          ...DEFAULT_PAYMENT_SETTINGS,
+          ...(data.value as Partial<BankPaymentSettings>),
+          prices: {
+            ...DEFAULT_PAYMENT_SETTINGS.prices,
+            ...((data.value as any)?.prices || {}),
+          },
+        },
+      };
+    }
+
+    return localRequest('/api/packages/settings');
+  },
+
+  async savePaymentSettings(settings: BankPaymentSettings): Promise<{ settings: BankPaymentSettings }> {
+    if (isSupabaseConfigured && supabase) {
+      const { error } = await supabase.from('site_settings').upsert(
+        {
+          key: 'payment_config',
+          value: settings,
+          updated_at: new Date().toISOString(),
+        },
+        { onConflict: 'key' }
+      );
+      if (error) throw new Error(error.message);
+      return { settings };
+    }
+
+    return localRequest('/api/admin/packages/settings', {
+      method: 'PUT',
+      body: JSON.stringify(settings),
+    });
+  },
+
+  async getUserEntitlements(user: UserProfile | null): Promise<{ entitlements: UserEntitlements }> {
+    if (!user) return { entitlements: emptyEntitlements() };
+
+    if (user.role === 'admin' || user.role === 'teacher') {
+      return {
+        entitlements: {
+          unlocked: ['vocab_grammar', 'reading', 'exam_bank', 'combo'],
+          has_vocab_grammar: true,
+          has_reading: true,
+          has_exam_bank: true,
+          has_combo: true,
+          sources: [
+            {
+              package_code: 'combo',
+              via: 'admin',
+              label:
+                user.role === 'admin'
+                  ? 'Tài khoản Quản trị viên IEC'
+                  : 'Tài khoản Giáo viên IEC',
+              expires_at: null,
+            },
+          ],
+        },
+      };
+    }
+
+    if (isSupabaseConfigured && supabase) {
+      const unlockedSet = new Set<PackageCode>();
+      const sources: UserEntitlements['sources'] = [];
+      const now = Date.now();
+
+      const [pkgRes, memRes] = await Promise.all([
+        supabase.from('user_packages').select('*').eq('user_id', user.id),
+        supabase.from('class_members').select('class_id').eq('student_id', user.id),
+      ]);
+
+      for (const row of pkgRes.data || []) {
+        if (row.expires_at && new Date(row.expires_at).getTime() < now) continue;
+        const code = row.package_code as PackageCode;
+        if (!VALID_PACKAGES.has(code)) continue;
+        unlockedSet.add(code);
+        const src = String(row.source || 'admin');
+        sources.push({
+          package_code: code,
+          via: 'direct',
+          label: src.startsWith('voucher:')
+            ? `Kích hoạt bằng mã ${src.replace('voucher:', '')}`
+            : src.startsWith('payos:')
+              ? `Thanh toán PayOS (${src.replace('payos:', '')})`
+              : src.startsWith('sepay:')
+                ? `Thanh toán tự động (${src.replace('sepay:', '')})`
+                : src.startsWith('order:')
+                  ? `Đơn hàng ${src.replace('order:', '')}`
+                  : 'Trung tâm IEC cấp quyền',
+          expires_at: row.expires_at || null,
+        });
+      }
+
+      const classIds = (memRes.data || []).map((m: any) => m.class_id);
+      if (classIds.length > 0) {
+        const { data: clsRows } = await supabase
+          .from('classes')
+          .select('id, name, granted_packages')
+          .in('id', classIds);
+        for (const cls of clsRows || []) {
+          for (const code of (cls.granted_packages || []) as PackageCode[]) {
+            if (!VALID_PACKAGES.has(code)) continue;
+            unlockedSet.add(code);
+            sources.push({
+              package_code: code,
+              via: 'class',
+              label: `Cấp theo lớp ${cls.name}`,
+              expires_at: null,
+            });
+          }
+        }
+      }
+
+      const hasCombo = unlockedSet.has('combo');
+      return {
+        entitlements: {
+          unlocked: Array.from(unlockedSet),
+          has_vocab_grammar: hasCombo || unlockedSet.has('vocab_grammar'),
+          has_reading: hasCombo || unlockedSet.has('reading'),
+          has_exam_bank: hasCombo || unlockedSet.has('exam_bank'),
+          has_combo: hasCombo,
+          sources,
+        },
+      };
+    }
+
+    return localRequest(`/api/packages/entitlements?userId=${encodeURIComponent(user.id)}`);
+  },
+
+  async redeemVoucher(
+    userId: string,
+    code: string
+  ): Promise<{ package_code: PackageCode; code: string }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data, error } = await supabase.rpc('redeem_activation_code', {
+        p_code: code.trim().toUpperCase(),
+      });
+      if (error) throw new Error(error.message);
+      return data as { package_code: PackageCode; code: string };
+    }
+
+    return localRequest('/api/packages/redeem', {
+      method: 'POST',
+      body: JSON.stringify({ userId, code }),
+    });
+  },
+
+  async getMyOrders(userId: string): Promise<{ orders: OrderRecord[] }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data, error } = await supabase
+        .from('orders')
+        .select('*')
+        .eq('user_id', userId)
+        .order('created_at', { ascending: false });
+      if (error) return { orders: [] };
+      return { orders: (data || []) as OrderRecord[] };
+    }
+
+    return localRequest(`/api/orders?userId=${encodeURIComponent(userId)}`);
+  },
+
+  async createOrder(payload: {
+    user: UserProfile;
+    package_code: PackageCode;
+    note?: string;
+  }): Promise<{ order: OrderRecord }> {
+    if (isSupabaseConfigured && supabase) {
+      const { settings } = await this.getPaymentSettings();
+      const amount = getPackagePrice(payload.package_code, settings);
+      const orderCode = `IEC${Math.random().toString(36).slice(2, 8).toUpperCase()}`;
+      const row = {
+        id: `ord-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 5)}`,
+        order_code: orderCode,
+        user_id: payload.user.id,
+        user_name: payload.user.name,
+        user_email: payload.user.email,
+        package_code: payload.package_code,
+        amount_vnd: amount,
+        payment_method: 'vietqr_manual' as const,
+        status: 'pending' as const,
+        note: payload.note || '',
+      };
+      const { data, error } = await supabase.from('orders').insert(row).select('*').single();
+      if (error) throw new Error(error.message);
+      return { order: data as OrderRecord };
+    }
+
+    return localRequest('/api/orders', {
+      method: 'POST',
+      body: JSON.stringify({
+        user_id: payload.user.id,
+        user_name: payload.user.name,
+        user_email: payload.user.email,
+        package_code: payload.package_code,
+        note: payload.note || '',
+      }),
+    });
+  },
+
+  async tryPayosCheckout(order: OrderRecord): Promise<{
+    configured: boolean;
+    checkoutUrl?: string;
+    qrCode?: string;
+    error?: string;
+  }> {
+    try {
+      const res = await fetch('/api/payment/create-payos', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          order_code: order.order_code,
+          amount_vnd: order.amount_vnd,
+          description: `${order.order_code} IEC ${order.package_code.replace('_', ' ').toUpperCase()}`.slice(0, 25),
+        }),
+      });
+      if (!res.ok) return { configured: false };
+      return await res.json();
+    } catch {
+      return { configured: false };
+    }
+  },
+
+  // --- ADMIN: ORDERS, VOUCHERS, STUDENT PACKAGES & BULK IMPORT ---
+  async getAdminOrders(): Promise<{ orders: OrderRecord[] }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data, error } = await supabase
+        .from('orders')
+        .select('*')
+        .order('created_at', { ascending: false });
+      if (error) return { orders: [] };
+      return { orders: (data || []) as OrderRecord[] };
+    }
+    return localRequest('/api/admin/orders');
+  },
+
+  async approveOrder(orderId: string): Promise<{ order: OrderRecord }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data: order, error: fErr } = await supabase
+        .from('orders')
+        .select('*')
+        .eq('id', orderId)
+        .single();
+      if (fErr || !order) throw new Error(fErr?.message || 'Không tìm thấy đơn hàng');
+
+      const paidAt = new Date().toISOString();
+      const { data: updated, error: uErr } = await supabase
+        .from('orders')
+        .update({ status: 'paid', paid_at: paidAt })
+        .eq('id', orderId)
+        .select('*')
+        .single();
+      if (uErr) throw new Error(uErr.message);
+
+      const { error: pErr } = await supabase.from('user_packages').upsert(
+        {
+          user_id: order.user_id,
+          package_code: order.package_code,
+          source: `order:${order.order_code}`,
+        },
+        { onConflict: 'user_id,package_code' }
+      );
+      if (pErr) throw new Error(pErr.message);
+      return { order: updated as OrderRecord };
+    }
+
+    return localRequest(`/api/admin/orders/${encodeURIComponent(orderId)}/approve`, {
+      method: 'POST',
+    });
+  },
+
+  async cancelOrder(orderId: string): Promise<{ order: OrderRecord }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data, error } = await supabase
+        .from('orders')
+        .update({ status: 'cancelled' })
+        .eq('id', orderId)
+        .select('*')
+        .single();
+      if (error) throw new Error(error.message);
+      return { order: data as OrderRecord };
+    }
+
+    return localRequest(`/api/admin/orders/${encodeURIComponent(orderId)}/cancel`, {
+      method: 'POST',
+    });
+  },
+
+  async getAdminVouchers(): Promise<{ vouchers: ActivationCodeRecord[] }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data, error } = await supabase
+        .from('activation_codes')
+        .select('*')
+        .order('created_at', { ascending: false });
+      if (error) return { vouchers: [] };
+      return { vouchers: (data || []) as ActivationCodeRecord[] };
+    }
+    return localRequest('/api/admin/vouchers');
+  },
+
+  async createAdminVouchers(payload: {
+    package_code: PackageCode;
+    max_uses: number;
+    count: number;
+    prefix?: string;
+    custom_code?: string;
+    note?: string;
+  }): Promise<{ vouchers: ActivationCodeRecord[] }> {
+    if (isSupabaseConfigured && supabase) {
+      const count = Math.min(20, Math.max(1, payload.count || 1));
+      const prefix = (payload.prefix || 'IEC')
+        .trim()
+        .toUpperCase()
+        .replace(/[^A-Z0-9]/g, '') || 'IEC';
+      const custom = (payload.custom_code || '')
+        .trim()
+        .toUpperCase()
+        .replace(/[^A-Z0-9-]/g, '');
+
+      const rows = Array.from({ length: count }, () => ({
+        code:
+          count === 1 && custom
+            ? custom
+            : `${prefix}-${Math.random().toString(36).slice(2, 6).toUpperCase()}-${Math.random()
+                .toString(36)
+                .slice(2, 6)
+                .toUpperCase()}`,
+        package_code: payload.package_code,
+        max_uses: Math.max(1, payload.max_uses || 1),
+        used_count: 0,
+        note: payload.note?.trim() || `Mã mở ${PACKAGE_LABELS[payload.package_code]}`,
+        is_active: true,
+      }));
+      const { data, error } = await supabase
+        .from('activation_codes')
+        .insert(rows)
+        .select('*');
+      if (error) throw new Error(error.message);
+      return { vouchers: (data || []) as ActivationCodeRecord[] };
+    }
+
+    return localRequest('/api/admin/vouchers', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+  },
+
+  async deleteAdminVoucher(code: string): Promise<void> {
+    if (isSupabaseConfigured && supabase) {
+      const { error } = await supabase.from('activation_codes').delete().eq('code', code);
+      if (error) throw new Error(error.message);
+      return;
+    }
+    await localRequest(`/api/admin/vouchers/${encodeURIComponent(code)}`, { method: 'DELETE' });
+  },
+
+  async getAdminStudentsWithPackages(): Promise<{
+    students: Array<{ id: string; name: string; email: string; role: string; packages: PackageCode[] }>;
+  }> {
+    if (isSupabaseConfigured && supabase) {
+      const [profRes, pkgRes] = await Promise.all([
+        supabase
+          .from('profiles')
+          .select('id, full_name, email, role')
+          .eq('role', 'student')
+          .order('created_at', { ascending: false }),
+        supabase.from('user_packages').select('user_id, package_code'),
+      ]);
+      if (profRes.error) return { students: [] };
+      const map: Record<string, PackageCode[]> = {};
+      for (const p of pkgRes.data || []) {
+        if (!map[p.user_id]) map[p.user_id] = [];
+        map[p.user_id].push(p.package_code as PackageCode);
+      }
+      return {
+        students: (profRes.data || []).map((u: any) => ({
+          id: u.id,
+          name: u.full_name || u.email || 'Học sinh',
+          email: u.email || '',
+          role: u.role,
+          packages: map[u.id] || [],
+        })),
+      };
+    }
+
+    return localRequest('/api/admin/users');
+  },
+
+  async setStudentPackage(
+    userId: string,
+    packageCode: PackageCode,
+    granted: boolean
+  ): Promise<void> {
+    if (isSupabaseConfigured && supabase) {
+      if (granted) {
+        const { error } = await supabase.from('user_packages').upsert(
+          { user_id: userId, package_code: packageCode, source: 'admin' },
+          { onConflict: 'user_id,package_code' }
+        );
+        if (error) throw new Error(error.message);
+      } else {
+        const { error } = await supabase
+          .from('user_packages')
+          .delete()
+          .eq('user_id', userId)
+          .eq('package_code', packageCode);
+        if (error) throw new Error(error.message);
+      }
+      return;
+    }
+
+    await localRequest('/api/admin/user-packages', {
+      method: 'POST',
+      body: JSON.stringify({ user_id: userId, package_code: packageCode, granted }),
+    });
+  },
+
+  async bulkImportContent(payload: {
+    content_type: 'exam' | 'vocab' | 'lesson';
+    items: any[];
+  }): Promise<{
+    importedCount: number;
+    updatedCount: number;
+    totalSubItems: number;
+    message: string;
+  }> {
+    if (isSupabaseConfigured && supabase) {
+      if (payload.content_type === 'exam') {
+        const pkgs = payload.items as StandardizedExamPackage[];
+        const groupRows = pkgs.flatMap((pkg) =>
+          (pkg.groups || []).map((g) => ({
+            id: g.id,
+            section_type: g.section_type,
+            sub_type: g.sub_type,
+            level: g.level || pkg.level || 'thcs',
+            scope: g.scope || pkg.scope || 'both',
+            is_free_preview: Boolean(g.is_free_preview),
+            source_exam: g.source_exam || pkg.exam_title || pkg.exam_code || 'Uploaded Pack',
+            passage_title: g.passage_title,
+            passage_genre: g.passage_genre,
+            passage_html: g.passage_html,
+            media_url: g.media_url,
+            notice_box: g.notice_box,
+            shared_options: g.shared_options,
+            is_published: true,
+          }))
+        );
+        const questionRows = pkgs.flatMap((pkg) =>
+          (pkg.groups || []).flatMap((g) =>
+            g.questions.map((q) => ({
+              id: q.id,
+              group_id: g.id,
+              order_in_group: q.order_in_group,
+              prompt: q.prompt,
+              options: q.options,
+              correct_answer: q.correct_answer,
+              explanation: q.explanation,
+              shuffle_options: q.shuffle_options !== false,
+            }))
+          )
+        );
+        const { error: gErr } = await supabase
+          .from('question_groups')
+          .upsert(groupRows, { onConflict: 'id' });
+        if (gErr) throw new Error(gErr.message);
+        const { error: qErr } = await supabase
+          .from('questions')
+          .upsert(questionRows, { onConflict: 'id' });
+        if (qErr) throw new Error(qErr.message);
+        return {
+          importedCount: groupRows.length,
+          updatedCount: 0,
+          totalSubItems: questionRows.length,
+          message: `Đã nạp hàng loạt ${groupRows.length} nhóm (${questionRows.length} câu hỏi) lên Supabase`,
+        };
+      }
+
+      if (payload.content_type === 'vocab') {
+        const pkgs = payload.items as StandardizedVocabPackage[];
+        const rows = pkgs.flatMap((pkg) =>
+          (pkg.decks || []).map((d) => ({
+            id: d.id,
+            title: d.title,
+            topic: d.topic,
+            level: d.level || 'thcs',
+            description: d.description || '',
+            is_free_preview: Boolean(d.is_free_preview),
+            order_index: d.order_index || 1,
+            cards: d.cards,
+          }))
+        );
+        const { error } = await supabase.from('vocab_decks').upsert(rows, { onConflict: 'id' });
+        if (error) throw new Error(error.message);
+        const totalCards = rows.reduce((s, d) => s + d.cards.length, 0);
+        return {
+          importedCount: rows.length,
+          updatedCount: 0,
+          totalSubItems: totalCards,
+          message: `Đã nạp hàng loạt ${rows.length} bộ Flashcard (${totalCards} thẻ) lên Supabase`,
+        };
+      }
+
+      if (payload.content_type === 'lesson') {
+        const pkgs = payload.items as StandardizedLessonPackage[];
+        const rows = pkgs.flatMap((pkg) =>
+          (pkg.lessons || []).map((l) => ({
+            id: l.id,
+            category: l.category,
+            title: l.title,
+            subtitle: l.subtitle || '',
+            level: l.level || 'thcs',
+            estimated_minutes: l.estimated_minutes || 8,
+            is_free_preview: Boolean(l.is_free_preview),
+            order_index: l.order_index || 1,
+            blocks: l.blocks,
+          }))
+        );
+        const { error } = await supabase
+          .from('interactive_lessons')
+          .upsert(rows, { onConflict: 'id' });
+        if (error) throw new Error(error.message);
+        const totalBlocks = rows.reduce((s, l) => s + l.blocks.length, 0);
+        return {
+          importedCount: rows.length,
+          updatedCount: 0,
+          totalSubItems: totalBlocks,
+          message: `Đã nạp hàng loạt ${rows.length} bài học tương tác (${totalBlocks} khối) lên Supabase`,
+        };
+      }
+    }
+
+    return localRequest('/api/admin/bulk-import', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+  },
+
+  async deleteVocabDeck(deckId: string): Promise<void> {
+    if (isSupabaseConfigured && supabase) {
+      const { error } = await supabase.from('vocab_decks').delete().eq('id', deckId);
+      if (error) throw new Error(error.message);
+      return;
+    }
+    await localRequest(`/api/admin/vocab/${encodeURIComponent(deckId)}`, { method: 'DELETE' });
+  },
+
+  async deleteInteractiveLesson(lessonId: string): Promise<void> {
+    if (isSupabaseConfigured && supabase) {
+      const { error } = await supabase.from('interactive_lessons').delete().eq('id', lessonId);
+      if (error) throw new Error(error.message);
+      return;
+    }
+    await localRequest(`/api/admin/lessons/${encodeURIComponent(lessonId)}`, { method: 'DELETE' });
+  },
+
+  // ============================================================================
+  // POOLS & EXAMS
+  // ============================================================================
   async getPools(): Promise<{
     pools: PoolSummary[];
     totalGroups: number;
@@ -271,9 +1053,17 @@ export const api = {
       const [groups, logs, countRes] = await Promise.all([
         fetchSupabaseGroups(),
         fetchSupabaseAnswerLogs(userId),
-        supabase.from('exam_attempts').select('id', { count: 'exact', head: true }).eq('user_id', userId),
+        supabase
+          .from('exam_attempts')
+          .select('id', { count: 'exact', head: true })
+          .eq('user_id', userId),
       ]);
-      const { sections, totalQuestions } = buildRandomFullExamSections(groups, logs, shuffleOptions);
+      const eligible = groups.filter((g) => g.scope !== 'reading_only');
+      const { sections, totalQuestions } = buildRandomFullExamSections(
+        eligible,
+        logs,
+        shuffleOptions
+      );
       const attempt: ExamAttempt = {
         id: makeAttemptId(),
         user_id: userId,
@@ -302,6 +1092,67 @@ export const api = {
     });
   },
 
+  async generateSingleGroupPractice(
+    userId: string,
+    groupId: string
+  ): Promise<{ attempt: ExamAttempt }> {
+    if (isSupabaseConfigured && supabase) {
+      const groups = await fetchSupabaseGroups();
+      const group = groups.find((g) => g.id === groupId);
+      if (!group) throw new Error('Không tìm thấy bài đọc này');
+      const slot = EXAM_BLUEPRINT_2025.find((b) => b.section_type === group.section_type);
+      if (!slot) throw new Error('Dạng bài không hợp lệ');
+
+      const { renderedGroups, nextQuestionNumber } = renderSectionGroups(
+        group.section_type,
+        [group],
+        1,
+        false
+      );
+      const totalQuestions = nextQuestionNumber - 1;
+      const label =
+        group.passage_title ||
+        group.notice_box?.title ||
+        `${slot.short_label} (${group.source_exam})`;
+
+      const attempt: ExamAttempt = {
+        id: makeAttemptId(),
+        user_id: userId,
+        mode: 'section_practice',
+        title: `Đọc hiểu: ${label}`,
+        duration_minutes: Math.max(8, Math.ceil(totalQuestions * 2)),
+        total_questions: totalQuestions,
+        sections: [
+          {
+            section_type: slot.section_type,
+            part_number: slot.part_number,
+            title_vi: slot.title_vi,
+            instruction_en: slot.instruction_en,
+            start_q: 1,
+            end_q: totalQuestions,
+            groups: renderedGroups,
+          },
+        ],
+        answers: {},
+        status: 'in_progress',
+        correct_count: 0,
+        score_10: 0,
+        section_stats: {},
+        time_spent_seconds: 0,
+        started_at: new Date().toISOString(),
+        submitted_at: null,
+      };
+      const { error } = await supabase.from('exam_attempts').insert(attempt);
+      if (error) throw new Error(error.message);
+      return { attempt };
+    }
+
+    return localRequest('/api/exams/practice-group', {
+      method: 'POST',
+      body: JSON.stringify({ userId, groupId }),
+    });
+  },
+
   async generateSectionPractice(
     userId: string,
     sectionType: SectionType
@@ -319,7 +1170,12 @@ export const api = {
           ? Math.min(2, candidates.length)
           : Math.min(Math.max(slot.blueprint_groups * 2, 6), candidates.length);
       const chosen = smartPickGroups(candidates, pickCount, logs);
-      const { renderedGroups, nextQuestionNumber } = renderSectionGroups(sectionType, chosen, 1, true);
+      const { renderedGroups, nextQuestionNumber } = renderSectionGroups(
+        sectionType,
+        chosen,
+        1,
+        true
+      );
       const totalQuestions = nextQuestionNumber - 1;
       const attempt: ExamAttempt = {
         id: makeAttemptId(),
@@ -357,6 +1213,406 @@ export const api = {
       method: 'POST',
       body: JSON.stringify({ userId, sectionType }),
     });
+  },
+
+  async generateTrackPractice(
+    userId: string,
+    trackId: StudyTrackId
+  ): Promise<{ attempt: ExamAttempt }> {
+    if (isSupabaseConfigured && supabase) {
+      const [groups, logs, countRes] = await Promise.all([
+        fetchSupabaseGroups(),
+        fetchSupabaseAnswerLogs(userId),
+        supabase
+          .from('exam_attempts')
+          .select('id', { count: 'exact', head: true })
+          .eq('user_id', userId),
+      ]);
+      const built = buildTrackPracticeSections(groups, logs, trackId);
+      const attempt: ExamAttempt = {
+        id: makeAttemptId(),
+        user_id: userId,
+        mode: trackId === 'mock_exam' ? 'random_full' : 'section_practice',
+        title:
+          trackId === 'mock_exam'
+            ? `Đề ngẫu nhiên #${(countRes.count || 0) + 1}`
+            : built.title,
+        duration_minutes: built.duration_minutes,
+        total_questions: built.totalQuestions,
+        sections: built.sections,
+        answers: {},
+        status: 'in_progress',
+        correct_count: 0,
+        score_10: 0,
+        section_stats: {},
+        time_spent_seconds: 0,
+        started_at: new Date().toISOString(),
+        submitted_at: null,
+      };
+      const { error } = await supabase.from('exam_attempts').insert(attempt);
+      if (error) throw new Error(error.message);
+      return { attempt };
+    }
+
+    return localRequest('/api/exams/practice-track', {
+      method: 'POST',
+      body: JSON.stringify({ userId, trackId }),
+    });
+  },
+
+  // --- STUDENT & TEACHER CLASS MANAGEMENT ---
+  async getMyClasses(userId: string): Promise<{ classes: Classroom[] }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data: memberships, error: mErr } = await supabase
+        .from('class_members')
+        .select('class_id')
+        .eq('student_id', userId);
+      if (mErr) return { classes: [] };
+      const ids = (memberships || []).map((m: any) => m.class_id);
+      if (ids.length === 0) return { classes: [] };
+      const { data: clsRows, error: cErr } = await supabase
+        .from('classes')
+        .select('*')
+        .in('id', ids)
+        .order('created_at', { ascending: false });
+      if (cErr) return { classes: [] };
+      return { classes: (clsRows || []) as Classroom[] };
+    }
+
+    return localRequest(`/api/classes/my?userId=${encodeURIComponent(userId)}`);
+  },
+
+  async joinClassByCode(userId: string, code: string): Promise<{ classroom: Classroom }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data, error } = await supabase.rpc('join_class_by_code', {
+        p_code: code.trim().toUpperCase(),
+      });
+      if (error) throw new Error(error.message);
+      return { classroom: data as Classroom };
+    }
+
+    return localRequest('/api/classes/join', {
+      method: 'POST',
+      body: JSON.stringify({ userId, code }),
+    });
+  },
+
+  async leaveClass(userId: string, classId: string): Promise<{ ok: boolean }> {
+    if (isSupabaseConfigured && supabase) {
+      const { error } = await supabase
+        .from('class_members')
+        .delete()
+        .eq('class_id', classId)
+        .eq('student_id', userId);
+      if (error) throw new Error(error.message);
+      return { ok: true };
+    }
+
+    return localRequest('/api/classes/leave', {
+      method: 'POST',
+      body: JSON.stringify({ userId, classId }),
+    });
+  },
+
+  async getTeacherClasses(): Promise<{ classes: Classroom[] }> {
+    if (isSupabaseConfigured && supabase) {
+      const [clsRes, memRes] = await Promise.all([
+        supabase.from('classes').select('*').order('created_at', { ascending: false }),
+        supabase.from('class_members').select('class_id'),
+      ]);
+      if (clsRes.error) throw new Error(clsRes.error.message);
+      const countMap: Record<string, number> = {};
+      for (const m of memRes.data || []) {
+        countMap[m.class_id] = (countMap[m.class_id] || 0) + 1;
+      }
+      const classes = (clsRes.data || []).map((c: any) => ({
+        ...c,
+        granted_packages: Array.isArray(c.granted_packages) ? c.granted_packages : [],
+        member_count: countMap[c.id] || 0,
+      })) as Classroom[];
+      return { classes };
+    }
+
+    return localRequest('/api/teacher/classes');
+  },
+
+  async createClass(payload: {
+    name: string;
+    level: EducationLevel;
+    description: string;
+    join_code?: string;
+    granted_packages?: PackageCode[];
+    teacher_id: string;
+  }): Promise<{ classroom: Classroom }> {
+    if (isSupabaseConfigured && supabase) {
+      const rawCode = (payload.join_code || '')
+        .trim()
+        .toUpperCase()
+        .replace(/[^A-Z0-9-]/g, '');
+      const join_code =
+        rawCode || `IEC${Math.random().toString(36).slice(2, 6).toUpperCase()}`;
+      const row: Record<string, any> = {
+        id: `cls-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 5)}`,
+        name: payload.name.trim(),
+        level: payload.level || 'thcs',
+        description: payload.description.trim(),
+        join_code,
+        teacher_id: payload.teacher_id,
+      };
+      if (payload.granted_packages && payload.granted_packages.length > 0) {
+        row.granted_packages = payload.granted_packages;
+      }
+      const { data, error } = await supabase.from('classes').insert(row).select('*').single();
+      if (error) {
+        if (error.message.toLowerCase().includes('duplicate')) {
+          throw new Error(`Mã lớp "${join_code}" đã tồn tại, hãy chọn mã khác`);
+        }
+        throw new Error(error.message);
+      }
+      return { classroom: { ...(data as Classroom), member_count: 0 } };
+    }
+
+    return localRequest('/api/teacher/classes', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    });
+  },
+
+  async updateClassGrantedPackages(
+    classId: string,
+    granted_packages: PackageCode[]
+  ): Promise<{ classroom: Classroom }> {
+    if (isSupabaseConfigured && supabase) {
+      const { data, error } = await supabase
+        .from('classes')
+        .update({ granted_packages })
+        .eq('id', classId)
+        .select('*')
+        .single();
+      if (error) throw new Error(error.message);
+      return { classroom: data as Classroom };
+    }
+
+    return localRequest(`/api/teacher/classes/${encodeURIComponent(classId)}`, {
+      method: 'PATCH',
+      body: JSON.stringify({ granted_packages }),
+    });
+  },
+
+  async deleteClass(classId: string): Promise<{ deleted: string }> {
+    if (isSupabaseConfigured && supabase) {
+      const { error } = await supabase.from('classes').delete().eq('id', classId);
+      if (error) throw new Error(error.message);
+      return { deleted: classId };
+    }
+
+    return localRequest(`/api/teacher/classes/${encodeURIComponent(classId)}`, {
+      method: 'DELETE',
+    });
+  },
+
+  async removeStudentFromClass(classId: string, studentId: string): Promise<{ ok: boolean }> {
+    if (isSupabaseConfigured && supabase) {
+      const { error } = await supabase
+        .from('class_members')
+        .delete()
+        .eq('class_id', classId)
+        .eq('student_id', studentId);
+      if (error) throw new Error(error.message);
+      return { ok: true };
+    }
+
+    return localRequest(
+      `/api/teacher/classes/${encodeURIComponent(classId)}/members/${encodeURIComponent(studentId)}`,
+      { method: 'DELETE' }
+    );
+  },
+
+  async getClassAnalytics(classId: string | 'ALL'): Promise<ClassAnalyticsResponse> {
+    if (isSupabaseConfigured && supabase) {
+      const today = getTodayISO();
+      let classInfo: Classroom | null = null;
+      let studentProfiles: any[] = [];
+
+      if (classId === 'ALL') {
+        const { data, error } = await supabase
+          .from('profiles')
+          .select('*')
+          .eq('role', 'student')
+          .order('created_at', { ascending: false });
+        if (error) throw new Error(error.message);
+        studentProfiles = data || [];
+      } else {
+        const [clsRes, memRes] = await Promise.all([
+          supabase.from('classes').select('*').eq('id', classId).single(),
+          supabase.from('class_members').select('student_id').eq('class_id', classId),
+        ]);
+        if (clsRes.error) throw new Error(clsRes.error.message);
+        classInfo = clsRes.data as Classroom;
+        const ids = (memRes.data || []).map((m: any) => m.student_id);
+        if (ids.length > 0) {
+          const { data: profs, error: pErr } = await supabase
+            .from('profiles')
+            .select('*')
+            .in('id', ids);
+          if (pErr) throw new Error(pErr.message);
+          studentProfiles = profs || [];
+        }
+      }
+
+      const studentIds = studentProfiles.map((p) => p.id);
+      let allAttempts: any[] = [];
+      let allLogs: any[] = [];
+      let allVocabProg: any[] = [];
+      let allLessonProg: any[] = [];
+      let allUserPkgs: any[] = [];
+
+      if (studentIds.length > 0) {
+        const [attRes, logRes, vRes, lRes, pkgRes] = await Promise.all([
+          supabase
+            .from('exam_attempts')
+            .select('id, user_id, title, status, score_10, correct_count, total_questions, started_at, submitted_at')
+            .in('user_id', studentIds)
+            .order('started_at', { ascending: false }),
+          supabase
+            .from('attempt_answers')
+            .select('user_id, section_type, is_correct')
+            .in('user_id', studentIds),
+          supabase
+            .from('vocab_progress')
+            .select('user_id, status')
+            .in('user_id', studentIds),
+          supabase
+            .from('lesson_progress')
+            .select('user_id, completed')
+            .in('user_id', studentIds),
+          supabase
+            .from('user_packages')
+            .select('user_id, package_code')
+            .in('user_id', studentIds),
+        ]);
+        if (attRes.error) throw new Error(attRes.error.message);
+        if (logRes.error) throw new Error(logRes.error.message);
+        allAttempts = attRes.data || [];
+        allLogs = logRes.data || [];
+        allVocabProg = vRes.data || [];
+        allLessonProg = lRes.data || [];
+        allUserPkgs = pkgRes.data || [];
+      }
+
+      const classSectionAgg: Record<string, { correct: number; total: number }> = {};
+      const students: StudentProgressRow[] = studentProfiles.map((p) => {
+        const mapped = mapSupabaseProfile(p);
+        const uAttempts = allAttempts.filter((a) => a.user_id === p.id);
+        const uSubmitted = uAttempts.filter((a) => a.status === 'submitted');
+        const uInProg = uAttempts.filter((a) => a.status === 'in_progress');
+        const uLogs = allLogs.filter((l) => l.user_id === p.id);
+        const masteredVocab = allVocabProg.filter(
+          (v) => v.user_id === p.id && v.status === 'mastered'
+        ).length;
+        const completedLessons = allLessonProg.filter(
+          (l) => l.user_id === p.id && l.completed
+        ).length;
+        const pkgs = new Set<PackageCode>(
+          allUserPkgs.filter((x) => x.user_id === p.id).map((x) => x.package_code as PackageCode)
+        );
+        for (const gp of classInfo?.granted_packages || []) pkgs.add(gp);
+
+        const secMap: Record<string, { correct: number; total: number }> = {};
+        for (const l of uLogs) {
+          if (!secMap[l.section_type]) secMap[l.section_type] = { correct: 0, total: 0 };
+          secMap[l.section_type].total += 1;
+          if (l.is_correct) secMap[l.section_type].correct += 1;
+
+          if (!classSectionAgg[l.section_type]) {
+            classSectionAgg[l.section_type] = { correct: 0, total: 0 };
+          }
+          classSectionAgg[l.section_type].total += 1;
+          if (l.is_correct) classSectionAgg[l.section_type].correct += 1;
+        }
+
+        let weakestSec: SectionType | null = null;
+        let weakestPct: number | null = null;
+        for (const [st, val] of Object.entries(secMap)) {
+          const pct = Math.round((val.correct / val.total) * 100);
+          if (weakestPct === null || pct < weakestPct) {
+            weakestPct = pct;
+            weakestSec = st as SectionType;
+          }
+        }
+
+        const avg =
+          uSubmitted.length > 0
+            ? Math.round(
+                (uSubmitted.reduce((s, a) => s + Number(a.score_10), 0) / uSubmitted.length) * 100
+              ) / 100
+            : null;
+        const best =
+          uSubmitted.length > 0
+            ? Math.max(...uSubmitted.map((a) => Number(a.score_10)))
+            : null;
+
+        return {
+          student_id: mapped.id,
+          full_name: mapped.name,
+          email: mapped.email,
+          target_score: mapped.target_score,
+          current_streak: mapped.current_streak,
+          longest_streak: mapped.longest_streak,
+          practiced_today: mapped.practice_dates.includes(today),
+          submitted_count: uSubmitted.length,
+          in_progress_count: uInProg.length,
+          avg_score: avg,
+          best_score: best,
+          last_submitted_at: uSubmitted[0]?.submitted_at || null,
+          weakest_section: weakestSec,
+          weakest_pct: weakestPct,
+          mastered_vocab_count: masteredVocab,
+          completed_lessons_count: completedLessons,
+          unlocked_packages: Array.from(pkgs),
+          recent_attempts: uAttempts.slice(0, 5).map((a) => ({
+            id: a.id,
+            title: a.title,
+            status: a.status,
+            score_10: Number(a.score_10),
+            correct_count: a.correct_count,
+            total_questions: a.total_questions,
+            started_at: a.started_at,
+          })),
+        };
+      });
+
+      const scored = students.filter((s) => s.avg_score !== null);
+      const avgClass =
+        scored.length > 0
+          ? Math.round(
+              (scored.reduce((acc, s) => acc + (s.avg_score || 0), 0) / scored.length) * 100
+            ) / 100
+          : null;
+
+      const weakestSections = Object.entries(classSectionAgg)
+        .map(([st, v]) => ({
+          section_type: st as SectionType,
+          correct: v.correct,
+          total: v.total,
+          pct: Math.round((v.correct / v.total) * 100),
+        }))
+        .sort((a, b) => a.pct - b.pct);
+
+      return {
+        class_info: classInfo,
+        students,
+        summary: {
+          total_students: students.length,
+          practiced_today_count: students.filter((s) => s.practiced_today).length,
+          avg_class_score: avgClass,
+          total_submitted_attempts: students.reduce((s, r) => s + r.submitted_count, 0),
+          weakest_sections: weakestSections,
+        },
+      };
+    }
+
+    return localRequest(`/api/teacher/analytics?classId=${encodeURIComponent(classId)}`);
   },
 
   async generateWrongReview(userId: string): Promise<{ attempt: ExamAttempt }> {
@@ -510,7 +1766,6 @@ export const api = {
         if (logErr) console.error('Insert attempt_answers error:', logErr);
       }
 
-      // Update profile streak
       const { data: prof } = await supabase
         .from('profiles')
         .select('*')
@@ -554,54 +1809,13 @@ export const api = {
     updated: number;
     totalQuestionsAdded: number;
   }> {
-    if (isSupabaseConfigured && supabase) {
-      const groupRows = pkg.groups.map((g) => ({
-        id: g.id,
-        section_type: g.section_type,
-        sub_type: g.sub_type,
-        source_exam: g.source_exam || pkg.exam_title || pkg.exam_code || 'Uploaded Pack',
-        passage_title: g.passage_title,
-        passage_genre: g.passage_genre,
-        passage_html: g.passage_html,
-        media_url: g.media_url,
-        notice_box: g.notice_box,
-        shared_options: g.shared_options,
-        is_published: true,
-      }));
-      const { error: gErr } = await supabase
-        .from('question_groups')
-        .upsert(groupRows, { onConflict: 'id' });
-      if (gErr) throw new Error(gErr.message);
-
-      const questionRows = pkg.groups.flatMap((g) =>
-        g.questions.map((q) => ({
-          id: q.id,
-          group_id: g.id,
-          order_in_group: q.order_in_group,
-          prompt: q.prompt,
-          options: q.options,
-          correct_answer: q.correct_answer,
-          explanation: q.explanation,
-          shuffle_options: q.shuffle_options !== false,
-        }))
-      );
-      const { error: qErr } = await supabase
-        .from('questions')
-        .upsert(questionRows, { onConflict: 'id' });
-      if (qErr) throw new Error(qErr.message);
-
-      return {
-        message: `Đã nạp ${groupRows.length} nhóm lên Supabase`,
-        added: groupRows.length,
-        updated: 0,
-        totalQuestionsAdded: questionRows.length,
-      };
-    }
-
-    return localRequest('/api/admin/import', {
-      method: 'POST',
-      body: JSON.stringify(pkg),
-    });
+    const res = await this.bulkImportContent({ content_type: 'exam', items: [pkg] });
+    return {
+      message: res.message,
+      added: res.importedCount,
+      updated: res.updatedCount,
+      totalQuestionsAdded: res.totalSubItems,
+    };
   },
 
   async deleteGroup(groupId: string): Promise<{ deleted: string }> {
@@ -651,6 +1865,7 @@ export const api = {
     if (isSupabaseConfigured) {
       return {
         schema_version: '1.0',
+        content_type: 'exam',
         exam_code: 'SAMPLE-EXTRA',
         exam_title: 'Gói câu hỏi mở rộng (Mẫu)',
         groups: [

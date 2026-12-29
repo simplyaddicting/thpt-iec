@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { ArrowRight, Award, CheckCircle2, Flame, Moon, Sun, Target } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { ArrowLeft, ArrowRight, Award, CheckCircle2, Flame, Moon, Sun, Target } from 'lucide-react';
 import { api } from '../api/client';
 import type { ThemeMode } from '../lib/theme';
 import { BrandLogo } from './BrandLogo';
@@ -68,7 +69,16 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
       {/* Left Side: Fresh Student Showcase & Live Interactive Specimen */}
       <div className="lg:w-7/12 bg-paper-card border-b lg:border-b-0 lg:border-r border-hairline px-6 py-8 sm:px-12 lg:px-16 lg:py-12 flex flex-col justify-between">
         <div>
-          <BrandLogo size="hero" />
+          <div className="flex items-center justify-between gap-3">
+            <BrandLogo size="hero" />
+            <Link
+              to="/"
+              className="h-9 px-3.5 rounded-full bg-paper hover:bg-paper-raised border border-hairline text-xs font-bold text-ink-secondary hover:text-ink inline-flex items-center gap-1.5 transition-colors"
+            >
+              <ArrowLeft size={14} />
+              <span>Về trang chủ</span>
+            </Link>
+          </div>
 
           <div className="mt-8 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-accent-soft text-accent text-xs font-bold">
             <Target size={14} strokeWidth={2} />
@@ -173,8 +183,12 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
           </div>
         </div>
 
-        <div className="mt-7 text-xs text-ink-muted">
-          Trung tâm Ngoại ngữ IEC · Luyện thi vào lớp 10 Tiếng Anh theo chương trình GDPT 2018
+        <div className="mt-7 pt-5 border-t border-hairline text-xs text-ink-muted space-y-1">
+          <div className="font-bold text-ink-secondary">
+            TRUNG TÂM NGOẠI NGỮ IEC · Công ty TNHH Tư vấn giáo dục D.E.S
+          </div>
+          <div>MST: 0109277673 · Email: tuvandaotaodes@gmail.com</div>
+          <div>Số 10 Ngõ 19 phố Đông Tác, Phường Kim Liên, Thành phố Hà Nội</div>
         </div>
       </div>
 
