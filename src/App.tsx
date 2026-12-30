@@ -568,8 +568,8 @@ export function App() {
           </nav>
         </div>
 
-        {/* Contextual Quick Resume / Wrong Review (only shown when relevant) */}
-        {user && (latestInProgress || wrongGroupCount > 0) && (
+        {/* Contextual Quick Resume / Wrong Review (only shown when relevant & owned) */}
+        {user && (latestInProgress || (entitlements.has_exam_bank && wrongGroupCount > 0)) && (
           <div>
             <div className="px-3 pb-2 text-xs font-medium text-ink-muted">Đang làm &amp; ôn lỗi</div>
             <div className="space-y-1">
@@ -590,7 +590,7 @@ export function App() {
                 </button>
               )}
 
-              {wrongGroupCount > 0 && (
+              {entitlements.has_exam_bank && wrongGroupCount > 0 && (
                 <button
                   type="button"
                   disabled={generating}
@@ -799,7 +799,6 @@ export function App() {
                   <DashboardView
                     user={user}
                     entitlements={entitlements}
-                    pools={pools}
                     attempts={attempts}
                     mastery={mastery}
                     myClasses={myClasses}
@@ -808,7 +807,6 @@ export function App() {
                     sourceCount={sources.length}
                     generating={generating}
                     onStartRandomExam={handleStartRandomExam}
-                    onStartTrackPractice={handleStartTrackPractice}
                     onStartSectionPractice={handleStartSectionPractice}
                     onStartWrongReview={handleStartWrongReview}
                     onJoinClass={handleJoinClass}

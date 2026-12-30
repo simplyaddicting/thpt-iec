@@ -1064,6 +1064,9 @@ export const api = {
         logs,
         shuffleOptions
       );
+      if (totalQuestions === 0) {
+        throw new Error('Kho đề hiện chưa có câu hỏi nào để ghép đề');
+      }
       const attempt: ExamAttempt = {
         id: makeAttemptId(),
         user_id: userId,
@@ -1803,21 +1806,6 @@ export const api = {
     });
   },
 
-  async importStandardizedExam(pkg: StandardizedExamPackage): Promise<{
-    message: string;
-    added: number;
-    updated: number;
-    totalQuestionsAdded: number;
-  }> {
-    const res = await this.bulkImportContent({ content_type: 'exam', items: [pkg] });
-    return {
-      message: res.message,
-      added: res.importedCount,
-      updated: res.updatedCount,
-      totalQuestionsAdded: res.totalSubItems,
-    };
-  },
-
   async deleteGroup(groupId: string): Promise<{ deleted: string }> {
     if (isSupabaseConfigured && supabase) {
       const { error } = await supabase.from('question_groups').delete().eq('id', groupId);
@@ -1859,48 +1847,5 @@ export const api = {
       method: 'POST',
       body: JSON.stringify({ fileName: file.name, dataUrl }),
     });
-  },
-
-  async getSampleUpload(): Promise<StandardizedExamPackage> {
-    if (isSupabaseConfigured) {
-      return {
-        schema_version: '1.0',
-        content_type: 'exam',
-        exam_code: 'SAMPLE-EXTRA',
-        exam_title: 'Gói câu hỏi mở rộng (Mẫu)',
-        groups: [
-          {
-            id: 'extra-pron-1',
-            section_type: 'pronunciation',
-            sub_type: null,
-            source_exam: 'Gói mở rộng mẫu',
-            media_url: null,
-            notice_box: null,
-            passage_html: null,
-            passage_title: null,
-            passage_genre: null,
-            shared_options: null,
-            questions: [
-              {
-                id: 'extra-pron-1-q1',
-                order_in_group: 1,
-                prompt:
-                  'Choose the word whose underlined part differs from the other three in pronunciation.',
-                options: {
-                  A: 'sust<u>ai</u>n',
-                  B: 'maint<u>ai</u>n',
-                  C: 'cert<u>ai</u>n',
-                  D: 'merm<u>ai</u>d',
-                },
-                correct_answer: 'C',
-                explanation: "'ai' trong 'certain' phát âm là /ə/, các từ còn lại là /eɪ/.",
-                shuffle_options: true,
-              },
-            ],
-          },
-        ],
-      };
-    }
-    return localRequest('/api/sample-upload');
   },
 };

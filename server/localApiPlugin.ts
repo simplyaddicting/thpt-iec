@@ -102,9 +102,7 @@ interface LocalDatabase {
   payment_settings?: BankPaymentSettings;
 }
 
-const VALID_SECTIONS = new Set<SectionType>(EXAM_BLUEPRINT_2025.map((b) => b.section_type));
 const VALID_PACKAGES = new Set<PackageCode>(['vocab_grammar', 'reading', 'exam_bank', 'combo']);
-const OPTION_KEYS: OptionKey[] = ['A', 'B', 'C', 'D'];
 const FREE_PREVIEW_GROUP_IDS = new Set([
   'pt1-reading',
   'pt1-short-cloze',
@@ -216,74 +214,6 @@ function computeLocalEntitlements(db: LocalDatabase, userId: string): UserEntitl
     has_exam_bank: hasCombo || unlockedSet.has('exam_bank'),
     has_combo: hasCombo,
     sources,
-  };
-}
-
-function createSampleUploadPack(): StandardizedExamPackage {
-  return {
-    schema_version: '1.0',
-    content_type: 'exam',
-    exam_code: 'SAMPLE-EXTRA',
-    exam_title: 'Gói câu hỏi mở rộng (Mẫu kiểm tra Upload)',
-    level: 'thcs',
-    scope: 'both',
-    source_file: 'sample-upload',
-    groups: [
-      {
-        id: 'extra-pron-1',
-        section_type: 'pronunciation',
-        sub_type: null,
-        source_exam: 'Gói mở rộng mẫu',
-        media_url: null,
-        notice_box: null,
-        passage_html: null,
-        passage_title: null,
-        passage_genre: null,
-        shared_options: null,
-        questions: [
-          {
-            id: 'extra-pron-1-q1',
-            order_in_group: 1,
-            prompt: 'Choose the word whose underlined part differs from the other three in pronunciation.',
-            options: { A: 'sust<u>ai</u>n', B: 'maint<u>ai</u>n', C: 'cert<u>ai</u>n', D: 'merm<u>ai</u>d' },
-            correct_answer: 'C',
-            explanation: "'ai' trong 'certain' phát âm là /ə/, còn trong 'sustain', 'maintain', 'mermaid' phát âm là /eɪ/.",
-            shuffle_options: true,
-          },
-        ],
-      },
-      {
-        id: 'extra-notice-1',
-        section_type: 'sign_notice',
-        sub_type: 'notice',
-        source_exam: 'Gói mở rộng mẫu',
-        media_url: null,
-        notice_box: {
-          title: 'LIBRARY NOTICE',
-          body: 'SILENCE PLEASE\nSWITCH OFF ALL MOBILE PHONES BEFORE ENTERING',
-        },
-        passage_html: null,
-        passage_title: null,
-        passage_genre: null,
-        shared_options: null,
-        questions: [
-          {
-            id: 'extra-notice-1-q1',
-            order_in_group: 1,
-            prompt: 'What does this notice ask visitors to do?',
-            options: {
-              A: 'Leave their mobile phones outside the library.',
-              B: 'Turn off their mobile phones and keep quiet inside.',
-              C: 'Speak softly when making phone calls.',
-              D: 'Only use mobile phones for studying.',
-            },
-            correct_answer: 'B',
-            explanation: 'Thông báo yêu cầu giữ im lặng và tắt điện thoại di động trước khi vào thư viện.',
-            shuffle_options: true,
-          },
-        ],
-      },
-    ],
   };
 }
 
@@ -999,6 +929,9 @@ export function localApiPlugin(projectRoot: string): Plugin {
               userLogs,
               shuffleOptionsFlag
             );
+            if (totalQuestions === 0) {
+              return sendJson(res, 400, { error: 'Kho đề hiện chưa có câu hỏi nào để ghép đề' });
+            }
 
             const userAttemptsCount = db.attempts.filter((a) => a.user_id === userId).length;
             const attempt: ExamAttempt = {
@@ -1674,72 +1607,6 @@ export function localApiPlugin(projectRoot: string): Plugin {
             return sendJson(res, 400, { error: 'content_type không hợp lệ' });
           }
 
-          // --- ADMIN IMPORT STANDARDIZED JSON (Single legacy route) ---
-          if (pathname === '/api/admin/import' && method === 'POST') {
-            const body = await readJsonBody(req);
-            const pkg = body as StandardizedExamPackage;
-
-            if (!pkg || !Array.isArray(pkg.groups) || pkg.groups.length === 0) {
-              return sendJson(res, 400, {
-                error: 'File JSON không hợp lệ: cần có mảng "groups" chứa ít nhất 1 nhóm câu hỏi',
-              });
-            }
-
-            const errors: string[] = [];
-            const validGroups: QuestionGroup[] = [];
-
-            pkg.groups.forEach((g, idx) => {
-              if (!g.id || !g.section_type || !VALID_SECTIONS.has(g.section_type)) {
-                errors.push(`Group #${idx + 1}: thiếu "id" hoặc "section_type" không thuộc 11 dạng chuẩn`);
-                return;
-              }
-              if (!Array.isArray(g.questions) || g.questions.length === 0) {
-                errors.push(`Group "${g.id}": thiếu mảng "questions"`);
-                return;
-              }
-              for (const q of g.questions) {
-                if (!OPTION_KEYS.includes(q.correct_answer)) {
-                  errors.push(`Group "${g.id}" câu "${q.id}": correct_answer phải là A/B/C/D`);
-                  return;
-                }
-                const opts = g.section_type === 'removed_phrases' ? g.shared_options : q.options;
-                if (!opts || !opts.A || !opts.B || !opts.C || !opts.D) {
-                  errors.push(`Group "${g.id}" câu "${q.id}": thiếu đủ 4 lựa chọn A, B, C, D`);
-                  return;
-                }
-              }
-              validGroups.push({
-                ...g,
-                source_exam: g.source_exam || pkg.exam_title || pkg.exam_code || 'Uploaded Pack',
-              });
-            });
-
-            if (errors.length > 0) {
-              return sendJson(res, 400, { error: 'Dữ liệu chưa đạt chuẩn schema', details: errors });
-            }
-
-            let added = 0;
-            let updated = 0;
-            for (const vg of validGroups) {
-              const existingIdx = db.groups.findIndex((x) => x.id === vg.id);
-              if (existingIdx >= 0) {
-                db.groups[existingIdx] = vg;
-                updated++;
-              } else {
-                db.groups.push(vg);
-                added++;
-              }
-            }
-
-            saveDb(db);
-            return sendJson(res, 200, {
-              message: `Đã nạp ${added} nhóm mới và cập nhật ${updated} nhóm vào kho dạng bài`,
-              added,
-              updated,
-              totalQuestionsAdded: validGroups.reduce((s, g) => s + g.questions.length, 0),
-            });
-          }
-
           // --- ADMIN DELETE GROUP / VOCAB / LESSON ---
           const delMatch = pathname.match(/^\/api\/admin\/groups\/([^/]+)$/);
           if (delMatch && method === 'DELETE') {
@@ -1767,11 +1634,6 @@ export function localApiPlugin(projectRoot: string): Plugin {
             db.interactive_lessons = (db.interactive_lessons || []).filter((l) => l.id !== lid);
             saveDb(db);
             return sendJson(res, 200, { deleted: lid });
-          }
-
-          // --- SAMPLE STANDARDIZED JSON ---
-          if (pathname === '/api/sample-upload' && method === 'GET') {
-            return sendJson(res, 200, createSampleUploadPack());
           }
 
           return sendJson(res, 404, { error: 'API route not found' });

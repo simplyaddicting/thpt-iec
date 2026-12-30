@@ -35,17 +35,17 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
 
   return (
     <div className="space-y-6 animate-enter">
-      {/* Page Header */}
-      <header className="bg-paper-card rounded-3xl border border-hairline p-6 shadow-paper flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      {/* Clean Open Page Header */}
+      <header className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pt-1">
         <div>
-          <span className="inline-flex items-center px-3 py-1 rounded-full bg-accent-soft text-accent font-mono text-xs font-bold tabular-nums">
+          <div className="font-mono text-xs text-ink-muted tabular-nums">
             {totalGroups} nhóm · {totalQuestions} câu hỏi · {sources.length} đề gốc
-          </span>
-          <h1 className="mt-2.5 font-display text-2xl sm:text-3xl font-extrabold tracking-[-0.02em] text-ink leading-snug">
+          </div>
+          <h1 className="mt-1 font-display text-2xl sm:text-3xl font-bold tracking-[-0.02em] text-ink">
             Kho 11 dạng bài chuẩn hóa
           </h1>
           <p className="mt-1 text-sm text-ink-secondary">
-            Chọn bất kỳ dạng bài nào bên dưới để xem trước hoặc bấm luyện riêng cho chắc kiến thức.
+            Tra cứu câu hỏi, đáp án và lời giải theo từng dạng hoặc bấm luyện riêng.
           </p>
         </div>
 
@@ -53,9 +53,9 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
           <button
             type="button"
             onClick={onGoUpload}
-            className="h-11 px-5 rounded-2xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-bold inline-flex items-center gap-2 shadow-paper transition-colors duration-150 self-start sm:self-center shrink-0"
+            className="h-10 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-semibold inline-flex items-center gap-2 shadow-paper transition-colors duration-150 self-start sm:self-center shrink-0"
           >
-            <Upload size={16} strokeWidth={2} />
+            <Upload size={15} strokeWidth={1.85} />
             <span>Nhập đề mới</span>
           </button>
         )}
@@ -64,9 +64,9 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
       {/* Two-Column Archive Browser */}
       <div className="grid lg:grid-cols-12 gap-6 items-start">
         {/* Left: 11 Pool Index */}
-        <div className="lg:col-span-4 bg-paper-card rounded-3xl border border-hairline p-3 shadow-paper">
-          <div className="px-3 py-2 text-xs font-bold text-ink-muted border-b border-hairline">
-            Chọn dạng bài muốn ôn
+        <div className="lg:col-span-4 bg-paper-card rounded-2xl border border-hairline p-3">
+          <div className="px-3 py-2 text-xs font-medium text-ink-muted border-b border-hairline">
+            Chọn dạng bài
           </div>
           <div className="pt-2 space-y-1">
             {pools.map((pool) => {
@@ -76,7 +76,7 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
                   key={pool.section_type}
                   type="button"
                   onClick={() => setSelectedSection(pool.section_type)}
-                  className={`w-full text-left px-3.5 py-3 rounded-2xl transition-colors duration-150 ${
+                  className={`w-full text-left px-3 py-2.5 rounded-xl transition-colors duration-150 ${
                     isActive
                       ? 'bg-accent-soft text-accent'
                       : 'text-ink-secondary hover:bg-paper-raised/70 hover:text-ink'
@@ -84,27 +84,15 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
                 >
                   <div className="flex items-center justify-between gap-2">
                     <div className="flex items-center gap-2.5 min-w-0">
-                      <span
-                        className={`w-6 h-6 rounded-lg font-mono text-xs font-bold flex items-center justify-center tabular-nums shrink-0 ${
-                          isActive
-                            ? 'bg-accent text-accent-fg'
-                            : 'bg-paper-raised text-ink-muted'
-                        }`}
-                      >
+                      <span className="font-mono text-xs text-ink-muted tabular-nums w-5 shrink-0">
                         {String(pool.part_number).padStart(2, '0')}
                       </span>
-                      <span className={`text-sm truncate ${isActive ? 'font-bold text-ink' : 'font-medium'}`}>
+                      <span className={`text-sm truncate ${isActive ? 'font-semibold text-ink' : 'font-medium'}`}>
                         {pool.title_vi}
                       </span>
                     </div>
-                    <span className="font-mono text-xs font-bold px-2 py-0.5 rounded-full bg-paper-card text-ink-secondary tabular-nums shrink-0">
+                    <span className="font-mono text-xs text-ink-muted tabular-nums shrink-0">
                       {pool.question_count}
-                    </span>
-                  </div>
-                  <div className="mt-1.5 pl-8 flex items-center justify-between text-xs text-ink-muted">
-                    <span>{pool.unit_label}</span>
-                    <span className="font-mono tabular-nums">
-                      {pool.blueprint_groups}/đề
                     </span>
                   </div>
                 </button>
@@ -115,7 +103,7 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
 
         {/* Right: Active Pool Inspector */}
         {activePool && (
-          <section className="lg:col-span-8 bg-paper-card rounded-3xl border border-hairline p-6 shadow-paper space-y-5">
+          <section className="lg:col-span-8 bg-paper-card rounded-2xl border border-hairline p-6 space-y-5">
             <div className="flex flex-wrap items-start justify-between gap-4 pb-4 border-b border-hairline">
               <div>
                 <div className="font-mono text-xs font-semibold text-accent tabular-nums">
@@ -164,6 +152,20 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
 
             {/* Groups List */}
             <div className="space-y-4">
+              {filteredGroups.length === 0 && (
+                <div className="py-10 text-center rounded-xl border border-dashed border-hairline-strong space-y-2">
+                  <p className="text-sm text-ink-secondary">
+                    Không có câu hỏi nào thuộc nguồn "{sourceFilter}" trong dạng bài này.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setSourceFilter('ALL')}
+                    className="text-xs font-semibold text-accent hover:underline"
+                  >
+                    Hiển thị tất cả nguồn
+                  </button>
+                </div>
+              )}
               {filteredGroups.map((g) => (
                 <article
                   key={g.id}
@@ -202,7 +204,7 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
                     <img
                       src={g.media_url}
                       alt={g.id}
-                      className="h-28 w-auto object-contain rounded-lg border border-hairline-strong bg-[#FDFBF7] p-2"
+                      className="h-28 w-auto object-contain rounded-lg border border-hairline-strong bg-white p-2"
                     />
                   )}
 
