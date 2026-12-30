@@ -5,15 +5,21 @@ import {
   Award,
   BookOpen,
   CheckCircle2,
+  ChevronDown,
   ClipboardCheck,
   Compass,
   Crown,
   Layers,
+  LayoutGrid,
   LogIn,
+  LogOut,
   Menu,
   Moon,
   Sun,
   Target,
+  Upload,
+  UserPlus,
+  Users,
   X,
   Zap,
 } from 'lucide-react';
@@ -38,6 +44,7 @@ interface LandingPageViewProps {
   lessonCount: number;
   theme: 'light' | 'dark';
   onToggleTheme: () => void;
+  onLogout: () => Promise<void> | void;
 }
 
 const PACKAGE_META: Record<
@@ -157,11 +164,54 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
   lessonCount,
   theme,
   onToggleTheme,
+  onLogout,
 }) => {
   const [selectedLevel, setSelectedLevel] = useState<EducationLevel>('thcs');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [userMenuOpen, setUserMenuOpen] = useState(false);
+  const userMenuRef = useRef<HTMLDivElement | null>(null);
   const [scrollProgress, setScrollProgress] = useState(0);
   const [isScrolled, setIsScrolled] = useState(false);
+
+  // Close user menu on outside click or Escape
+  useEffect(() => {
+    if (!userMenuOpen) return;
+    const handlePointerDown = (e: MouseEvent) => {
+      if (userMenuRef.current && !userMenuRef.current.contains(e.target as Node)) {
+        setUserMenuOpen(false);
+      }
+    };
+    const handleKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setUserMenuOpen(false);
+    };
+    document.addEventListener('mousedown', handlePointerDown);
+    window.addEventListener('keydown', handleKey);
+    return () => {
+      document.removeEventListener('mousedown', handlePointerDown);
+      window.removeEventListener('keydown', handleKey);
+    };
+  }, [userMenuOpen]);
+
+  const userInitials = user
+    ? user.name
+        .trim()
+        .split(/\s+/)
+        .filter(Boolean)
+        .slice(-2)
+        .map((w) => w[0]?.toUpperCase() || '')
+        .join('') || 'U'
+    : '';
+
+  const userRoleLabel =
+    user?.role === 'admin'
+      ? 'Quản trị viên IEC'
+      : user?.role === 'teacher'
+        ? 'Giáo viên IEC'
+        : entitlements.has_combo
+          ? 'Thành viên Combo'
+          : entitlements.unlocked.length > 0
+            ? `Đang mở ${entitlements.unlocked.length} gói`
+            : 'Tài khoản học thử';
 
   const animatedQuestions = useCountUp(totalQuestions || 640, 800);
   const animatedPercent = useCountUp(100, 750);
@@ -298,24 +348,128 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
             </button>
 
             {user ? (
-              <Link
-                to={primaryLearningRoute}
-                className="group h-9 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-semibold inline-flex items-center gap-1.5 transition-[background-color,transform] duration-200 active:scale-[0.97]"
-              >
-                <span>Góc học tập</span>
-                <ArrowRight
-                  size={15}
-                  className="transition-transform duration-200 group-hover:translate-x-0.5"
-                />
-              </Link>
+              <div className="flex items-center gap-2">
+                <Link
+                  to={primaryLearningRoute}
+                  className="hidden sm:inline-flex group h-9 px-3.5 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-semibold items-center gap-1.5 transition-[background-color,transform] duration-200 active:scale-[0.97]"
+                >
+                  <span>Góc học tập</span>
+                  <ArrowRight
+                    size={15}
+                    className="transition-transform duration-200 group-hover:translate-x-0.5"
+                  />
+                </Link>
+
+                {/* Logged-in User Avatar & Account Dropdown */}
+                <div className="relative" ref={userMenuRef}>
+                  <button
+                    type="button"
+                    onClick={() => setUserMenuOpen((v) => !v)}
+                    aria-expanded={userMenuOpen}
+                    aria-label="Tài khoản của bạn"
+                    className="h-9 pl-1.5 pr-2.5 rounded-xl bg-paper-card hover:bg-paper-raised border border-hairline-strong inline-flex items-center gap-2 transition-colors duration-200"
+                  >
+                    <span className="relative w-6 h-6 rounded-lg bg-accent-soft text-accent font-display text-[11px] font-bold flex items-center justify-center shrink-0">
+                      {userInitials}
+                      <span
+                        className="absolute -bottom-0.5 -right-0.5 w-2 h-2 rounded-full bg-semantic-correct ring-2 ring-paper-card"
+                        title="Đã đăng nhập"
+                      />
+                    </span>
+                    <span className="hidden sm:inline text-xs font-semibold text-ink max-w-[120px] truncate">
+                      {user.name}
+                    </span>
+                    <ChevronDown
+                      size={14}
+                      className={`text-ink-muted transition-transform duration-200 ${
+                        userMenuOpen ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+
+                  {userMenuOpen && (
+                    <div className="absolute right-0 mt-2 w-64 rounded-2xl bg-paper-card border border-hairline-strong shadow-float p-2 z-50 animate-enter">
+                      <div className="px-3 py-2.5 border-b border-hairline space-y-0.5">
+                        <div className="text-sm font-semibold text-ink truncate">{user.name}</div>
+                        <div className="text-xs text-ink-muted truncate">{user.email}</div>
+                        <div className="pt-1 text-[11px] font-semibold text-accent">
+                          {userRoleLabel}
+                        </div>
+                      </div>
+
+                      <div className="py-1 space-y-0.5">
+                        <Link
+                          to={primaryLearningRoute}
+                          onClick={() => setUserMenuOpen(false)}
+                          className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
+                        >
+                          <LayoutGrid size={15} className="text-ink-muted" />
+                          <span>Vào góc học tập</span>
+                        </Link>
+                        <Link
+                          to="/goi-hoc"
+                          onClick={() => setUserMenuOpen(false)}
+                          className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
+                        >
+                          <Crown size={15} className="text-ink-muted" />
+                          <span>Gói học &amp; kích hoạt</span>
+                        </Link>
+                        {(user.role === 'admin' || user.role === 'teacher') && (
+                          <Link
+                            to="/lop-hoc"
+                            onClick={() => setUserMenuOpen(false)}
+                            className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
+                          >
+                            <Users size={15} className="text-ink-muted" />
+                            <span>Quản lý lớp học</span>
+                          </Link>
+                        )}
+                        {user.role === 'admin' && (
+                          <Link
+                            to="/quan-tri"
+                            onClick={() => setUserMenuOpen(false)}
+                            className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
+                          >
+                            <Upload size={15} className="text-ink-muted" />
+                            <span>Quản trị &amp; Bulk Upload</span>
+                          </Link>
+                        )}
+                      </div>
+
+                      <div className="pt-1 border-t border-hairline">
+                        <button
+                          type="button"
+                          onClick={async () => {
+                            setUserMenuOpen(false);
+                            await onLogout();
+                          }}
+                          className="w-full px-3 py-2 rounded-xl text-xs font-semibold text-semantic-wrong hover:bg-semantic-wrong-soft flex items-center gap-2.5 transition-colors"
+                        >
+                          <LogOut size={15} />
+                          <span>Đăng xuất</span>
+                        </button>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </div>
             ) : (
-              <Link
-                to="/dang-nhap"
-                className="h-9 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-semibold inline-flex items-center gap-1.5 transition-[background-color,transform] duration-200 active:scale-[0.97]"
-              >
-                <LogIn size={15} />
-                <span>Đăng nhập</span>
-              </Link>
+              <div className="flex items-center gap-2">
+                <Link
+                  to="/dang-nhap"
+                  className="h-9 px-3.5 rounded-xl bg-paper-card hover:bg-paper-raised border border-hairline-strong text-ink text-sm font-medium inline-flex items-center gap-1.5 transition-colors duration-200"
+                >
+                  <LogIn size={15} className="text-ink-muted" />
+                  <span>Đăng nhập</span>
+                </Link>
+                <Link
+                  to="/dang-nhap?mode=register"
+                  className="hidden sm:inline-flex h-9 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-semibold items-center gap-1.5 transition-[background-color,transform] duration-200 active:scale-[0.97]"
+                >
+                  <UserPlus size={15} />
+                  <span>Đăng ký</span>
+                </Link>
+              </div>
             )}
 
             <button
@@ -331,22 +485,70 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
 
         {/* Smooth Slide/Fade Mobile Nav Dropdown */}
         <div className="md:hidden lp-collapse" data-open={mobileMenuOpen ? 'true' : 'false'}>
-          <div className="px-5 pb-4 pt-1 border-t border-hairline bg-paper-card/95 space-y-1">
-            {[
-              { to: '/tu-vung-va-ngu-phap', label: 'Từ vựng & Ngữ pháp' },
-              { to: '/doc-hieu', label: 'Đọc hiểu' },
-              { to: '/kho-de', label: 'Kho đề tổng hợp' },
-              { to: '/goi-hoc', label: 'Gói học & Combo' },
-            ].map((item) => (
-              <Link
-                key={item.to}
-                to={item.to}
-                onClick={() => setMobileMenuOpen(false)}
-                className="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised transition-colors"
+          <div className="px-5 pb-4 pt-2 border-t border-hairline bg-paper-card/95 space-y-2">
+            {user && (
+              <div className="px-3.5 py-2.5 rounded-xl bg-paper-raised flex items-center justify-between gap-2">
+                <div className="min-w-0">
+                  <div className="text-xs font-semibold text-ink truncate">{user.name}</div>
+                  <div className="text-[11px] text-ink-muted">{userRoleLabel}</div>
+                </div>
+                <Link
+                  to={primaryLearningRoute}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="h-8 px-3 rounded-lg bg-accent text-accent-fg text-xs font-semibold inline-flex items-center shrink-0"
+                >
+                  Vào học
+                </Link>
+              </div>
+            )}
+
+            <div className="space-y-1">
+              {[
+                { to: '/tu-vung-va-ngu-phap', label: 'Từ vựng & Ngữ pháp' },
+                { to: '/doc-hieu', label: 'Đọc hiểu' },
+                { to: '/kho-de', label: 'Kho đề tổng hợp' },
+                { to: '/goi-hoc', label: 'Gói học & Combo' },
+              ].map((item) => (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised transition-colors"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+
+            {!user ? (
+              <div className="pt-2 border-t border-hairline grid grid-cols-2 gap-2">
+                <Link
+                  to="/dang-nhap"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="h-10 rounded-xl bg-paper-raised text-ink text-xs font-semibold flex items-center justify-center gap-1.5"
+                >
+                  <LogIn size={14} /> Đăng nhập
+                </Link>
+                <Link
+                  to="/dang-nhap?mode=register"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="h-10 rounded-xl bg-accent text-accent-fg text-xs font-semibold flex items-center justify-center gap-1.5"
+                >
+                  <UserPlus size={14} /> Đăng ký
+                </Link>
+              </div>
+            ) : (
+              <button
+                type="button"
+                onClick={async () => {
+                  setMobileMenuOpen(false);
+                  await onLogout();
+                }}
+                className="w-full h-10 rounded-xl bg-semantic-wrong-soft text-semantic-wrong text-xs font-semibold flex items-center justify-center gap-1.5"
               >
-                {item.label}
-              </Link>
-            ))}
+                <LogOut size={14} /> Đăng xuất
+              </button>
+            )}
           </div>
         </div>
 

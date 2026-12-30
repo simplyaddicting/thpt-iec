@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Award, CheckCircle2, Flame, Moon, Sun, Target } from 'lucide-react';
 import { api } from '../api/client';
 import type { ThemeMode } from '../lib/theme';
@@ -13,10 +13,16 @@ interface LoginViewProps {
 }
 
 export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggleTheme }) => {
-  const [mode, setMode] = useState<'login' | 'register'>('login');
+  const [searchParams] = useSearchParams();
+  const initialIsRegister = searchParams.get('mode') === 'register';
+  const [mode, setMode] = useState<'login' | 'register'>(initialIsRegister ? 'register' : 'login');
   const [name, setName] = useState('');
-  const [email, setEmail] = useState('hocsinh@eng10.vn');
-  const [password, setPassword] = useState('123456');
+  const [email, setEmail] = useState(
+    initialIsRegister || api.isCloudMode ? '' : 'hocsinh@eng10.vn'
+  );
+  const [password, setPassword] = useState(
+    initialIsRegister || api.isCloudMode ? '' : '123456'
+  );
   const [targetScore, setTargetScore] = useState(9.0);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);

@@ -416,6 +416,7 @@ export function App() {
           lessonCount={lessonCount}
           theme={theme}
           onToggleTheme={toggleTheme}
+          onLogout={handleLogout}
         />
         {toast && (
           <div className="fixed bottom-6 right-6 z-50 bg-ink text-paper-card px-5 py-3 rounded-2xl shadow-float text-sm font-semibold animate-enter">
