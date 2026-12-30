@@ -27,8 +27,10 @@ export function useTheme() {
     const root = document.documentElement;
     if (theme === 'dark') {
       root.classList.add('dark');
+      root.style.colorScheme = 'dark';
     } else {
       root.classList.remove('dark');
+      root.style.colorScheme = 'only light';
     }
     try {
       localStorage.setItem(THEME_STORAGE_KEY, theme);

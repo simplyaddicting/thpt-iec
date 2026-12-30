@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  color-scheme: light;
+  color-scheme: only light;
   --c-paper: 244 247 252;
   --c-paper-sidebar: 255 255 255;
   --c-paper-card: 255 255 255;
@@ -42,23 +42,24 @@
 
 html.dark {
   color-scheme: dark;
-  --c-paper: 15 20 31;
-  --c-paper-sidebar: 20 27 41;
-  --c-paper-card: 26 34 51;
-  --c-paper-raised: 35 46 68;
-  --c-paper-hover: 44 57 84;
+  /* Rich IEC Midnight Sapphire Navy palette (replaces flat dull dark grey) */
+  --c-paper: 11 18 36;
+  --c-paper-sidebar: 14 23 44;
+  --c-paper-card: 19 30 56;
+  --c-paper-raised: 26 40 72;
+  --c-paper-hover: 34 52 92;
 
-  --c-ink: 241 245 249;
+  --c-ink: 248 250 252;
   --c-ink-secondary: 203 213 225;
   --c-ink-muted: 148 163 184;
 
   --c-accent: 96 165 250;
   --c-accent-hover: 59 130 246;
-  --c-accent-soft: 30 50 82;
-  --c-accent-fg: 11 17 32;
+  --c-accent-soft: 24 44 84;
+  --c-accent-fg: 9 15 30;
 
   --c-pop: 251 146 60;
-  --c-pop-soft: 59 35 20;
+  --c-pop-soft: 56 32 18;
 
   --c-correct: 52 211 153;
   --c-correct-soft: 16 51 42;
@@ -67,10 +68,10 @@ html.dark {
   --c-flag: 251 191 36;
   --c-flag-soft: 58 44 18;
 
-  --hairline: rgba(241, 245, 249, 0.09);
-  --hairline-strong: rgba(241, 245, 249, 0.17);
-  --shadow-paper: 0 2px 8px rgba(0, 0, 0, 0.25);
-  --shadow-float: 0 14px 36px rgba(0, 0, 0, 0.48);
+  --hairline: rgba(148, 179, 255, 0.13);
+  --hairline-strong: rgba(148, 179, 255, 0.24);
+  --shadow-paper: 0 4px 16px rgba(2, 6, 23, 0.35);
+  --shadow-float: 0 18px 44px rgba(2, 6, 23, 0.56);
 }
 
 @layer base {

@@ -26,7 +26,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
       <img
         src="/logo-iec-dark.png"
         alt="Trung tâm Ngoại ngữ IEC"
-        className={`${imgHeight} w-auto object-contain hidden dark:block`}
+        className={`${imgHeight} w-auto object-contain hidden dark:block brightness-110 contrast-105`}
       />
     </span>
   );

@@ -312,22 +312,27 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
     <div className="min-h-screen bg-paper text-ink flex flex-col">
       {/* Vibrant Curved IEC Top Header Bar (Treebii-inspired pill nav tray) */}
       <header className="sticky top-0 z-40">
-        <div className="bg-[#DF6A18] dark:bg-[#C95A10] text-white rounded-b-[26px] shadow-float">
+        <div className="bg-gradient-to-r from-[#EA7820] via-[#DF6A18] to-[#D15B10] dark:from-[#DA6B17] dark:via-[#CC5E10] dark:to-[#BE520B] dark:border-b dark:border-amber-200/15 text-white rounded-b-[26px] shadow-float">
           <div className="max-w-[1200px] mx-auto px-4 sm:px-8 h-[78px] sm:h-[84px] flex items-center justify-between gap-3">
-            {/* Left: Crisp IEC Logo on soft white pill for sharp contrast */}
+            {/* Left: Theme-matched IEC Logo pill (White pill in Light, Deep Midnight Navy pill in Dark) */}
             <Link
               to="/"
-              className="inline-flex items-center bg-white/95 hover:bg-white px-3.5 py-1.5 rounded-2xl shadow-sm transition-transform duration-200 active:scale-95 shrink-0"
+              className="inline-flex items-center bg-white/95 hover:bg-white dark:bg-[#0B1328] dark:hover:bg-[#121E3D] dark:ring-1 dark:ring-white/20 px-3.5 py-1.5 rounded-2xl shadow-sm transition-[background-color,transform] duration-200 active:scale-95 shrink-0"
             >
               <img
                 src="/logo-iec-light.png"
                 alt="Trung tâm Ngoại ngữ IEC"
-                className="h-10 sm:h-12 w-auto object-contain"
+                className="h-10 sm:h-12 w-auto object-contain block dark:hidden"
+              />
+              <img
+                src="/logo-iec-dark.png"
+                alt="Trung tâm Ngoại ngữ IEC"
+                className="h-10 sm:h-12 w-auto object-contain hidden dark:block brightness-125 contrast-105"
               />
             </Link>
 
             {/* Center: Translucent Pill Navigation Bar */}
-            <nav className="hidden lg:flex items-center gap-1 px-2 py-1.5 rounded-full bg-black/15 border border-white/20 backdrop-blur-sm">
+            <nav className="hidden lg:flex items-center gap-1 px-2 py-1.5 rounded-full bg-black/15 dark:bg-[#0B1328]/35 border border-white/20 dark:border-white/15 backdrop-blur-sm">
               <Link
                 to="/tu-vung-va-ngu-phap"
                 className="px-4 py-1.5 rounded-full text-sm font-semibold text-white/95 hover:text-white hover:bg-white/15 transition-colors duration-200"
@@ -373,7 +378,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                 <div className="flex items-center gap-2">
                   <Link
                     to={primaryLearningRoute}
-                    className="hidden sm:inline-flex group h-9 px-4 rounded-xl bg-white hover:bg-white/95 text-[#B94A08] text-sm font-bold items-center gap-1.5 shadow-sm transition-[background-color,transform] duration-200 active:scale-[0.97]"
+                    className="hidden sm:inline-flex group h-9 px-4 rounded-xl bg-white hover:bg-white/95 text-[#B94A08] dark:bg-[#0B1328] dark:hover:bg-[#121E3D] dark:text-white dark:ring-1 dark:ring-white/20 text-sm font-bold items-center gap-1.5 shadow-sm transition-[background-color,transform] duration-200 active:scale-[0.97]"
                   >
                     <span>Vào học</span>
                     <ArrowRight
@@ -388,12 +393,12 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                       onClick={() => setUserMenuOpen((v) => !v)}
                       aria-expanded={userMenuOpen}
                       aria-label="Tài khoản của bạn"
-                      className="h-9 pl-1.5 pr-2.5 rounded-xl bg-black/15 hover:bg-black/25 border border-white/25 text-white inline-flex items-center gap-2 transition-colors duration-200"
+                      className="h-9 pl-1.5 pr-2.5 rounded-xl bg-black/15 hover:bg-black/25 dark:bg-[#0B1328]/45 dark:hover:bg-[#0B1328]/65 border border-white/25 dark:border-white/20 text-white inline-flex items-center gap-2 transition-colors duration-200"
                     >
-                      <span className="relative w-6 h-6 rounded-lg bg-white text-[#C95A10] font-display text-[11px] font-extrabold flex items-center justify-center shrink-0">
+                      <span className="relative w-6 h-6 rounded-lg bg-white text-[#C95A10] dark:bg-[#18274A] dark:text-amber-300 font-display text-[11px] font-extrabold flex items-center justify-center shrink-0">
                         {userInitials}
                         <span
-                          className="absolute -bottom-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-400 ring-2 ring-[#C95A10]"
+                          className="absolute -bottom-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-400 ring-2 ring-[#C95A10] dark:ring-[#0B1328]"
                           title="Đã đăng nhập"
                         />
                       </span>
@@ -477,14 +482,14 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                 <div className="flex items-center gap-2">
                   <Link
                     to="/dang-nhap"
-                    className="h-9 px-4 rounded-xl bg-white/20 hover:bg-white/30 border border-white/25 text-white text-sm font-semibold inline-flex items-center gap-1.5 transition-colors duration-200"
+                    className="h-9 px-4 rounded-xl bg-white/20 hover:bg-white/30 dark:bg-[#0B1328]/35 dark:hover:bg-[#0B1328]/55 border border-white/25 dark:border-white/20 text-white text-sm font-semibold inline-flex items-center gap-1.5 transition-colors duration-200"
                   >
                     <LogIn size={15} />
                     <span>Đăng nhập</span>
                   </Link>
                   <Link
                     to="/dang-nhap?mode=register"
-                    className="hidden sm:inline-flex h-9 px-4 rounded-xl bg-white hover:bg-white/95 text-[#B94A08] text-sm font-bold items-center gap-1.5 shadow-sm transition-[background-color,transform] duration-200 active:scale-[0.97]"
+                    className="hidden sm:inline-flex h-9 px-4 rounded-xl bg-white hover:bg-white/95 text-[#B94A08] dark:bg-[#0B1328] dark:hover:bg-[#121E3D] dark:text-white dark:ring-1 dark:ring-white/20 text-sm font-bold items-center gap-1.5 shadow-sm transition-[background-color,transform] duration-200 active:scale-[0.97]"
                   >
                     <UserPlus size={15} />
                     <span>Đăng ký</span>
@@ -515,7 +520,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                   <Link
                     to={primaryLearningRoute}
                     onClick={() => setMobileMenuOpen(false)}
-                    className="h-8 px-3 rounded-lg bg-white text-[#B94A08] text-xs font-bold inline-flex items-center shrink-0"
+                    className="h-8 px-3 rounded-lg bg-white text-[#B94A08] dark:bg-[#0B1328] dark:text-white dark:ring-1 dark:ring-white/20 text-xs font-bold inline-flex items-center shrink-0"
                   >
                     Vào học
                   </Link>
@@ -552,7 +557,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                   <Link
                     to="/dang-nhap?mode=register"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="h-10 rounded-xl bg-white text-[#B94A08] text-xs font-bold flex items-center justify-center gap-1.5"
+                    className="h-10 rounded-xl bg-white text-[#B94A08] dark:bg-[#0B1328] dark:text-white dark:ring-1 dark:ring-white/20 text-xs font-bold flex items-center justify-center gap-1.5"
                   >
                     <UserPlus size={14} /> Đăng ký
                   </Link>
@@ -584,13 +589,13 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
 
       <main className="flex-1">
         {/* Treebii-inspired Floating Cutout Mascot & Dashed Orbit Hero */}
-        <section className="relative overflow-hidden">
+        <section className="relative overflow-hidden dark:bg-[radial-gradient(ellipse_75%_65%_at_74%_40%,rgba(59,130,246,0.16),transparent_68%),radial-gradient(ellipse_55%_45%_at_16%_28%,rgba(249,115,22,0.09),transparent_65%)]">
           <div className="max-w-[1160px] mx-auto px-5 sm:px-8 pt-10 pb-14 sm:pt-14 sm:pb-20 space-y-14">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
               {/* Left: Bold Brand Identity + Uppercase Slogan + 2 Matched CTAs */}
               <div className="lg:col-span-7 space-y-5">
                 <div
-                  className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-paper-card border border-hairline-strong text-xs font-semibold text-semantic-correct lp-hero-rise"
+                  className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-paper-card dark:bg-[#131E38]/95 border border-hairline-strong dark:border-emerald-400/25 text-xs font-semibold text-semantic-correct dark:text-emerald-300 lp-hero-rise"
                   style={{ animationDelay: '0ms' }}
                 >
                   <Rocket size={14} strokeWidth={2} />
@@ -622,7 +627,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                   {user ? (
                     <Link
                       to={primaryLearningRoute}
-                      className="group h-12 px-7 rounded-xl bg-pop hover:opacity-95 text-white text-sm font-bold inline-flex items-center gap-2 shadow-paper transition-[opacity,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+                      className="group h-12 px-7 rounded-xl bg-[#EA580C] hover:bg-[#DC4E08] dark:bg-[#F57C1F] dark:hover:bg-[#FF8E36] text-white text-sm font-bold inline-flex items-center gap-2 shadow-[0_8px_22px_rgba(234,88,12,0.28)] dark:shadow-[0_8px_24px_rgba(245,124,31,0.34)] transition-[background-color,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
                     >
                       <span>Vào góc học tập</span>
                       <ArrowRight
@@ -633,7 +638,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                   ) : (
                     <Link
                       to="/dang-nhap?mode=register"
-                      className="h-12 px-7 rounded-xl bg-pop hover:opacity-95 text-white text-sm font-bold inline-flex items-center gap-2 shadow-paper transition-[opacity,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+                      className="h-12 px-7 rounded-xl bg-[#EA580C] hover:bg-[#DC4E08] dark:bg-[#F57C1F] dark:hover:bg-[#FF8E36] text-white text-sm font-bold inline-flex items-center gap-2 shadow-[0_8px_22px_rgba(234,88,12,0.28)] dark:shadow-[0_8px_24px_rgba(245,124,31,0.34)] transition-[background-color,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
                     >
                       <span>Đăng ký ngay</span>
                     </Link>
@@ -641,7 +646,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
 
                   <Link
                     to="/tu-vung-va-ngu-phap"
-                    className="h-12 px-7 rounded-xl bg-transparent hover:bg-pop/10 text-pop border-2 border-pop/70 text-sm font-bold inline-flex items-center gap-2 transition-[background-color,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+                    className="h-12 px-7 rounded-xl bg-transparent hover:bg-pop/10 dark:bg-[#131E38]/80 dark:hover:bg-pop/15 text-pop border-2 border-pop/75 dark:border-pop/85 text-sm font-bold inline-flex items-center gap-2 transition-[background-color,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
                   >
                     <span>Học thử miễn phí</span>
                   </Link>
@@ -693,20 +698,20 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                   {/* Soft ambient backdrop glow */}
                   <div
                     aria-hidden="true"
-                    className="absolute inset-10 rounded-full bg-pop/10 dark:bg-accent/10 blur-3xl pointer-events-none"
+                    className="absolute inset-8 rounded-full bg-pop/12 dark:bg-blue-500/20 blur-3xl pointer-events-none"
                   />
 
                   {/* Slowly rotating dashed circular orbit ring */}
                   <div
                     aria-hidden="true"
-                    className="absolute inset-4 rounded-full border-2 border-dashed border-ink/15 lp-orbit-slow pointer-events-none"
+                    className="absolute inset-4 rounded-full border-2 border-dashed border-ink/15 dark:border-blue-300/25 lp-orbit-slow pointer-events-none"
                   />
 
                   {/* Satellite 1: Top */}
                   <div
                     aria-hidden="true"
                     style={{ animationDelay: '0ms' }}
-                    className="lp-satellite-float absolute top-0 left-1/2 -translate-x-1/2 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-paper-card border border-hairline-strong shadow-paper flex items-center justify-center text-pop z-20"
+                    className="lp-satellite-float absolute top-0 left-1/2 -translate-x-1/2 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-paper-card dark:bg-[#152345]/95 border border-hairline-strong dark:border-blue-300/25 shadow-paper flex items-center justify-center text-pop z-20"
                   >
                     <Award size={22} strokeWidth={1.75} />
                   </div>
@@ -715,7 +720,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                   <div
                     aria-hidden="true"
                     style={{ animationDelay: '1.1s' }}
-                    className="lp-satellite-float absolute left-0 sm:left-1 top-[30%] w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-paper-card border border-hairline-strong shadow-paper flex items-center justify-center text-accent z-20"
+                    className="lp-satellite-float absolute left-0 sm:left-1 top-[30%] w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-paper-card dark:bg-[#152345]/95 border border-hairline-strong dark:border-blue-300/25 shadow-paper flex items-center justify-center text-accent z-20"
                   >
                     <Sparkles size={20} strokeWidth={1.75} />
                   </div>
@@ -724,7 +729,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                   <div
                     aria-hidden="true"
                     style={{ animationDelay: '2.2s' }}
-                    className="lp-satellite-float absolute right-0 sm:right-1 bottom-[20%] w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-paper-card border border-hairline-strong shadow-paper flex items-center justify-center text-semantic-correct z-20"
+                    className="lp-satellite-float absolute right-0 sm:right-1 bottom-[20%] w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-paper-card dark:bg-[#152345]/95 border border-hairline-strong dark:border-blue-300/25 shadow-paper flex items-center justify-center text-semantic-correct z-20"
                   >
                     <BookOpen size={20} strokeWidth={1.75} />
                   </div>
@@ -742,10 +747,10 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
 
             {/* Clean 4-Column Stat Strip */}
             <Reveal variant="fade-up" delayMs={80}>
-              <div className="bg-paper-card rounded-2xl border border-hairline grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-hairline shadow-paper">
+              <div className="bg-paper-card dark:bg-[#131E38]/95 rounded-2xl border border-hairline dark:border-blue-200/15 grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-hairline shadow-paper">
                 {heroMetrics.map((stat) => (
                   <div key={stat.title} className="px-6 py-5 space-y-1">
-                    <div className="font-mono text-2xl font-semibold text-ink tabular-nums">
+                    <div className="font-mono text-2xl font-semibold text-ink dark:text-white tabular-nums">
                       {stat.num}
                     </div>
                     <div className="text-xs font-semibold text-ink">{stat.title}</div>
@@ -771,11 +776,10 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                   {/* Text Column */}
                   <Reveal
                     variant={isReversed ? 'slide-right' : 'slide-left'}
-                    className={`lg:col-span-6 space-y-5 ${
-                      isReversed ? 'lg:order-2' : 'lg:order-1'
-                    }`}
+                    className={`lg:col-span-6 space-y-5 ${isReversed ? 'lg:order-2' : 'lg:order-1'
+                      }`}
                   >
-                    <div className="inline-flex items-center px-3.5 py-1 rounded-full bg-paper-card border border-hairline-strong text-xs font-semibold text-ink-secondary">
+                    <div className="inline-flex items-center px-3.5 py-1 rounded-full bg-paper-card dark:bg-[#152345] border border-hairline-strong dark:border-blue-200/20 text-xs font-semibold text-ink-secondary dark:text-blue-200">
                       {item.eyebrow}
                     </div>
 
@@ -806,7 +810,7 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                     <div className="pt-2">
                       <Link
                         to={item.to}
-                        className="group inline-flex items-center gap-2 h-11 px-6 rounded-xl bg-paper-card hover:bg-pop text-ink hover:text-white border border-hairline-strong hover:border-pop text-sm font-bold shadow-paper transition-[background-color,color,border-color,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+                        className="group inline-flex items-center gap-2 h-11 px-6 rounded-xl bg-paper-card dark:bg-[#152345] hover:bg-pop dark:hover:bg-pop text-ink hover:text-white border border-hairline-strong dark:border-blue-200/20 hover:border-pop text-sm font-bold shadow-paper transition-[background-color,color,border-color,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
                       >
                         <span>{item.ctaLabel}</span>
                         <ArrowRight
@@ -821,20 +825,19 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                   <Reveal
                     variant={isReversed ? 'slide-left' : 'slide-right'}
                     delayMs={90}
-                    className={`lg:col-span-6 ${
-                      isReversed ? 'lg:order-1' : 'lg:order-2'
-                    }`}
+                    className={`lg:col-span-6 ${isReversed ? 'lg:order-1' : 'lg:order-2'
+                      }`}
                   >
                     <Link
                       to={item.to}
-                      className="group block rounded-[28px] overflow-hidden border border-hairline-strong bg-paper-card shadow-float transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-pop/50"
+                      className="group block rounded-[28px] overflow-hidden border border-hairline-strong dark:border-blue-200/20 bg-paper-card shadow-float dark:shadow-[0_20px_50px_rgba(2,6,23,0.6)] transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-pop/50"
                     >
                       <div className="aspect-[3/2] w-full overflow-hidden bg-paper-raised">
                         <img
                           src={item.image}
                           alt={item.alt}
                           loading="lazy"
-                          className="w-full h-full object-cover block transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                          className="w-full h-full object-cover block dark:brightness-[0.94] dark:contrast-[1.03] transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                         />
                       </div>
                     </Link>

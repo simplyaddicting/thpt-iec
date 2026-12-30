@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
     <title>Trung tâm Ngoại ngữ IEC — Nền tảng học &amp; luyện thi Tiếng Anh</title>
     <link rel="icon" type="image/png" href="/logo-iec-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -16,8 +17,12 @@
         try {
           var saved = localStorage.getItem('cohoa_theme');
           var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-          if (saved === 'dark' || (!saved && prefersDark)) {
+          var isDark = saved === 'dark' || (!saved && prefersDark);
+          if (isDark) {
             document.documentElement.classList.add('dark');
+            document.documentElement.style.colorScheme = 'dark';
+          } else {
+            document.documentElement.style.colorScheme = 'only light';
           }
         } catch (e) {}
       })();
