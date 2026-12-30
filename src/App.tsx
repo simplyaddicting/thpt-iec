@@ -374,7 +374,7 @@ export function App() {
   if (booting) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-paper text-ink-secondary text-sm font-medium">
-        Đang mở nền tảng Ôn thi vào 10 Cô Hòa...
+        Đang mở nền tảng Trung tâm Ngoại ngữ IEC...
       </div>
     );
   }

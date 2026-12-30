@@ -6,7 +6,6 @@ import {
   BookOpen,
   CheckCircle2,
   ChevronDown,
-  ClipboardCheck,
   Compass,
   Crown,
   Layers,
@@ -15,17 +14,16 @@ import {
   LogOut,
   Menu,
   Moon,
+  Rocket,
+  Sparkles,
   Sun,
-  Target,
   Upload,
   UserPlus,
   Users,
   X,
-  Zap,
 } from 'lucide-react';
 import { EDUCATION_LEVELS } from '../config/blueprint';
 import { PACKAGES_CATALOG, formatVnd, getPackagePrice } from '../config/packages';
-import { BrandLogo } from './BrandLogo';
 import { IecFooter } from './IecFooter';
 import type {
   BankPaymentSettings,
@@ -101,7 +99,6 @@ const Reveal: React.FC<{
           if (entry.isIntersecting) {
             setVisible(true);
           } else if (entry.boundingClientRect.top > window.innerHeight * 0.95) {
-            // Re-arms cleanly when scrolled back up above the section (smooth fade/slide in & out without jitter)
             setVisible(false);
           }
         }
@@ -171,9 +168,10 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
   const [userMenuOpen, setUserMenuOpen] = useState(false);
   const userMenuRef = useRef<HTMLDivElement | null>(null);
   const [scrollProgress, setScrollProgress] = useState(0);
-  const [isScrolled, setIsScrolled] = useState(false);
 
-  // Close user menu on outside click or Escape
+  const animatedQuestions = useCountUp(totalQuestions || 640, 800);
+  const animatedPercent = useCountUp(100, 750);
+
   useEffect(() => {
     if (!userMenuOpen) return;
     const handlePointerDown = (e: MouseEvent) => {
@@ -192,14 +190,28 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
     };
   }, [userMenuOpen]);
 
+  useEffect(() => {
+    const onScroll = () => {
+      const y = window.scrollY || 0;
+      const maxScroll = Math.max(
+        1,
+        document.documentElement.scrollHeight - window.innerHeight
+      );
+      setScrollProgress(Math.min(100, Math.round((y / maxScroll) * 100)));
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
   const userInitials = user
     ? user.name
-        .trim()
-        .split(/\s+/)
-        .filter(Boolean)
-        .slice(-2)
-        .map((w) => w[0]?.toUpperCase() || '')
-        .join('') || 'U'
+      .trim()
+      .split(/\s+/)
+      .filter(Boolean)
+      .slice(-2)
+      .map((w) => w[0]?.toUpperCase() || '')
+      .join('') || 'U'
     : '';
 
   const userRoleLabel =
@@ -212,24 +224,6 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
           : entitlements.unlocked.length > 0
             ? `Đang mở ${entitlements.unlocked.length} gói`
             : 'Tài khoản học thử';
-
-  const animatedQuestions = useCountUp(totalQuestions || 640, 800);
-  const animatedPercent = useCountUp(100, 750);
-
-  useEffect(() => {
-    const onScroll = () => {
-      const y = window.scrollY || 0;
-      setIsScrolled(y > 12);
-      const maxScroll = Math.max(
-        1,
-        document.documentElement.scrollHeight - window.innerHeight
-      );
-      setScrollProgress(Math.min(100, Math.round((y / maxScroll) * 100)));
-    };
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
 
   const isOwned = (code: PackageCode) => {
     if (code === 'combo') return entitlements.has_combo;
@@ -248,464 +242,610 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
 
   const heroMetrics = [
     {
-      icon: Layers,
       num: `${animatedQuestions}+`,
       title: 'Câu hỏi chuẩn 2025',
       sub: 'Chia đủ 11 kho dạng bài thi vào 10',
     },
     {
-      icon: BookOpen,
       num: `${vocabDeckCount || 1}+ chủ đề`,
       title: 'Flashcard phát âm',
-      sub: 'Đọc giọng Anh-Anh, Anh-Mỹ và Quiz',
+      sub: 'Giọng Anh-Anh, Anh-Mỹ & Quiz',
     },
     {
-      icon: ClipboardCheck,
       num: `${lessonCount || 2}+ bài`,
       title: 'Bài học tương tác',
-      sub: 'Ngữ pháp và mẹo đọc hiểu dễ nhớ',
+      sub: 'Ngữ pháp & mẹo đọc hiểu dễ nhớ',
     },
     {
-      icon: Target,
       num: `${animatedPercent}%`,
       title: 'Lưu tiến độ tự động',
-      sub: 'Ghi nhớ từ thuộc, bài học và mốc thời gian',
+      sub: 'Ghi nhớ từ thuộc, bài học & thời gian',
     },
   ];
 
   const coreHighlights = [
     {
-      icon: BookOpen,
+      eyebrow: 'Từ vựng & Ngữ pháp',
+      image: '/images/feature-vocab-grammar.jpg',
+      alt: 'Nhân vật IEC lật thẻ Flashcard từ vựng và sổ tay ngữ pháp',
       title: 'Nắm chắc Từ vựng & Ngữ pháp',
-      desc: 'Học từ mới bằng thẻ Flashcard phát âm chuẩn và đọc bài Ngữ pháp tương tác có câu hỏi kiểm tra ngay trong bài.',
+      desc: 'Học từ mới bằng thẻ Flashcard phát âm chuẩn Anh-Anh / Anh-Mỹ kết hợp bài Ngữ pháp tương tác có câu hỏi kiểm tra ngay trong bài đọc, giúp học sinh nhớ sâu mà không khô khan.',
+      bullets: [
+        'Lật thẻ Flashcard thông minh, đánh dấu "Đã thuộc" và tự động lưu tiến độ',
+        'Luyện Quiz trắc nghiệm nhanh sau mỗi chủ đề từ vựng trọng tâm',
+        'Bài giảng Ngữ pháp trình bày sinh động theo chuyên đề thi vào lớp 10',
+      ],
+      ctaLabel: 'Trải nghiệm Từ vựng & Ngữ pháp',
+      to: '/tu-vung-va-ngu-phap',
     },
     {
-      icon: Compass,
+      eyebrow: 'Đọc hiểu chuyên sâu',
+      image: '/images/feature-reading.jpg',
+      alt: 'Nhân vật IEC dùng kính lúp phân tích bài đọc hiểu tiếng Anh',
       title: 'Chinh phục kỹ năng Đọc hiểu',
-      desc: 'Áp dụng chiến thuật scanning, tránh bẫy NOT TRUE và thực hành trực tiếp từng đoạn đọc hiểu, điền cụm từ, biển báo.',
+      desc: 'Trang bị trọn bộ chiến thuật đọc lướt, định vị từ khóa, tránh bẫy NOT TRUE và thực hành trực tiếp ngay trên kho đoạn văn, biển báo, thông báo và điền cụm từ bám sát đề thi thật.',
+      bullets: [
+        'Hệ thống mẹo làm bài rõ ràng cho từng dạng câu hỏi đọc hiểu dễ mất điểm',
+        'Thực hành trực tiếp kho đoạn văn, biển báo và bài đọc chuẩn cấu trúc 2025',
+        'Chấm điểm tức thì kèm giải thích chi tiết và ghi nhớ bài đã hoàn thành',
+      ],
+      ctaLabel: 'Trải nghiệm Đọc hiểu',
+      to: '/doc-hieu',
     },
     {
-      icon: Award,
+      eyebrow: 'Kho đề tổng hợp',
+      image: '/images/feature-mock-exam.jpg',
+      alt: 'Nhân vật IEC làm đề thi thử 40 câu có đồng hồ và biểu đồ điểm',
       title: 'Thi thử 40 câu & Sửa lỗi sai',
-      desc: 'Ghép đề ngẫu nhiên đúng khung 60 phút, tự động gom câu từng làm sai để ôn lại và theo dõi biểu đồ 11 kỹ năng.',
+      desc: 'Ghép đề thi thử ngẫu nhiên đúng khung 40 câu trong 60 phút từ kho 11 dạng bài chuẩn hóa. Hệ thống tự động thống kê điểm mạnh — điểm yếu và gom các câu từng sai để ôn lại hiệu quả.',
+      bullets: [
+        'Mỗi lần bấm tạo một đề hoàn toàn mới từ ngân hàng 640+ câu hỏi chuẩn',
+        'Tự động lưu nháp & giữ nguyên đồng hồ khi cần tạm dừng giữa chừng',
+        'Theo dõi biểu đồ 11 kỹ năng và luyện tập riêng từng dạng bài còn yếu',
+      ],
+      ctaLabel: 'Khám phá Kho đề ngay',
+      to: '/kho-de',
     },
   ];
 
   return (
     <div className="min-h-screen bg-paper text-ink flex flex-col">
-      {/* Quiet Sticky Top Bar with Smooth Scroll Shadow + Hairline Progress */}
-      <header
-        className={`sticky top-0 z-40 backdrop-blur-md border-b transition-[background-color,box-shadow,border-color] duration-300 ${
-          isScrolled
-            ? 'bg-paper-card/95 border-hairline-strong shadow-paper'
-            : 'bg-paper/85 border-hairline'
-        }`}
-      >
-        <div className="max-w-[1160px] mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
-          <Link to="/" className="flex items-center shrink-0 hover:opacity-90 transition-opacity">
-            <BrandLogo compact />
-          </Link>
-
-          <nav className="hidden md:flex items-center gap-1">
+      {/* Vibrant Curved IEC Top Header Bar (Treebii-inspired pill nav tray) */}
+      <header className="sticky top-0 z-40">
+        <div className="bg-[#DF6A18] dark:bg-[#C95A10] text-white rounded-b-[26px] shadow-float">
+          <div className="max-w-[1200px] mx-auto px-4 sm:px-8 h-[78px] sm:h-[84px] flex items-center justify-between gap-3">
+            {/* Left: Crisp IEC Logo on soft white pill for sharp contrast */}
             <Link
-              to="/tu-vung-va-ngu-phap"
-              className="px-3.5 py-2 rounded-xl text-sm font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised transition-colors duration-200"
+              to="/"
+              className="inline-flex items-center bg-white/95 hover:bg-white px-3.5 py-1.5 rounded-2xl shadow-sm transition-transform duration-200 active:scale-95 shrink-0"
             >
-              Từ vựng &amp; Ngữ pháp
+              <img
+                src="/logo-iec-light.png"
+                alt="Trung tâm Ngoại ngữ IEC"
+                className="h-10 sm:h-12 w-auto object-contain"
+              />
             </Link>
-            <Link
-              to="/doc-hieu"
-              className="px-3.5 py-2 rounded-xl text-sm font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised transition-colors duration-200"
-            >
-              Đọc hiểu
-            </Link>
-            <Link
-              to="/kho-de"
-              className="px-3.5 py-2 rounded-xl text-sm font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised transition-colors duration-200"
-            >
-              Kho đề tổng hợp
-            </Link>
-            <Link
-              to="/goi-hoc"
-              className="px-3.5 py-2 rounded-xl text-sm font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised transition-colors duration-200"
-            >
-              Gói học &amp; Combo
-            </Link>
-          </nav>
 
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={onToggleTheme}
-              title={theme === 'dark' ? 'Chuyển nền sáng' : 'Chuyển nền tối'}
-              className="w-9 h-9 rounded-xl flex items-center justify-center text-ink-secondary hover:bg-paper-raised transition-[background-color,transform] duration-200 active:scale-95"
-            >
-              {theme === 'dark' ? (
-                <Sun size={17} strokeWidth={1.65} />
-              ) : (
-                <Moon size={17} strokeWidth={1.65} />
-              )}
-            </button>
+            {/* Center: Translucent Pill Navigation Bar */}
+            <nav className="hidden lg:flex items-center gap-1 px-2 py-1.5 rounded-full bg-black/15 border border-white/20 backdrop-blur-sm">
+              <Link
+                to="/tu-vung-va-ngu-phap"
+                className="px-4 py-1.5 rounded-full text-sm font-semibold text-white/95 hover:text-white hover:bg-white/15 transition-colors duration-200"
+              >
+                Từ vựng &amp; Ngữ pháp
+              </Link>
+              <Link
+                to="/doc-hieu"
+                className="px-4 py-1.5 rounded-full text-sm font-semibold text-white/95 hover:text-white hover:bg-white/15 transition-colors duration-200"
+              >
+                Đọc hiểu
+              </Link>
+              <Link
+                to="/kho-de"
+                className="px-4 py-1.5 rounded-full text-sm font-semibold text-white/95 hover:text-white hover:bg-white/15 transition-colors duration-200"
+              >
+                Kho đề
+              </Link>
+              <Link
+                to="/goi-hoc"
+                className="px-4 py-1.5 rounded-full text-sm font-semibold text-white/95 hover:text-white hover:bg-white/15 transition-colors duration-200"
+              >
+                Gói học &amp; Combo
+              </Link>
+            </nav>
 
-            {user ? (
-              <div className="flex items-center gap-2">
-                <Link
-                  to={primaryLearningRoute}
-                  className="hidden sm:inline-flex group h-9 px-3.5 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-semibold items-center gap-1.5 transition-[background-color,transform] duration-200 active:scale-[0.97]"
-                >
-                  <span>Góc học tập</span>
-                  <ArrowRight
-                    size={15}
-                    className="transition-transform duration-200 group-hover:translate-x-0.5"
-                  />
-                </Link>
-
-                {/* Logged-in User Avatar & Account Dropdown */}
-                <div className="relative" ref={userMenuRef}>
-                  <button
-                    type="button"
-                    onClick={() => setUserMenuOpen((v) => !v)}
-                    aria-expanded={userMenuOpen}
-                    aria-label="Tài khoản của bạn"
-                    className="h-9 pl-1.5 pr-2.5 rounded-xl bg-paper-card hover:bg-paper-raised border border-hairline-strong inline-flex items-center gap-2 transition-colors duration-200"
-                  >
-                    <span className="relative w-6 h-6 rounded-lg bg-accent-soft text-accent font-display text-[11px] font-bold flex items-center justify-center shrink-0">
-                      {userInitials}
-                      <span
-                        className="absolute -bottom-0.5 -right-0.5 w-2 h-2 rounded-full bg-semantic-correct ring-2 ring-paper-card"
-                        title="Đã đăng nhập"
-                      />
-                    </span>
-                    <span className="hidden sm:inline text-xs font-semibold text-ink max-w-[120px] truncate">
-                      {user.name}
-                    </span>
-                    <ChevronDown
-                      size={14}
-                      className={`text-ink-muted transition-transform duration-200 ${
-                        userMenuOpen ? 'rotate-180' : ''
-                      }`}
-                    />
-                  </button>
-
-                  {userMenuOpen && (
-                    <div className="absolute right-0 mt-2 w-64 rounded-2xl bg-paper-card border border-hairline-strong shadow-float p-2 z-50 animate-enter">
-                      <div className="px-3 py-2.5 border-b border-hairline space-y-0.5">
-                        <div className="text-sm font-semibold text-ink truncate">{user.name}</div>
-                        <div className="text-xs text-ink-muted truncate">{user.email}</div>
-                        <div className="pt-1 text-[11px] font-semibold text-accent">
-                          {userRoleLabel}
-                        </div>
-                      </div>
-
-                      <div className="py-1 space-y-0.5">
-                        <Link
-                          to={primaryLearningRoute}
-                          onClick={() => setUserMenuOpen(false)}
-                          className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
-                        >
-                          <LayoutGrid size={15} className="text-ink-muted" />
-                          <span>Vào góc học tập</span>
-                        </Link>
-                        <Link
-                          to="/goi-hoc"
-                          onClick={() => setUserMenuOpen(false)}
-                          className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
-                        >
-                          <Crown size={15} className="text-ink-muted" />
-                          <span>Gói học &amp; kích hoạt</span>
-                        </Link>
-                        {(user.role === 'admin' || user.role === 'teacher') && (
-                          <Link
-                            to="/lop-hoc"
-                            onClick={() => setUserMenuOpen(false)}
-                            className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
-                          >
-                            <Users size={15} className="text-ink-muted" />
-                            <span>Quản lý lớp học</span>
-                          </Link>
-                        )}
-                        {user.role === 'admin' && (
-                          <Link
-                            to="/quan-tri"
-                            onClick={() => setUserMenuOpen(false)}
-                            className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
-                          >
-                            <Upload size={15} className="text-ink-muted" />
-                            <span>Quản trị &amp; Bulk Upload</span>
-                          </Link>
-                        )}
-                      </div>
-
-                      <div className="pt-1 border-t border-hairline">
-                        <button
-                          type="button"
-                          onClick={async () => {
-                            setUserMenuOpen(false);
-                            await onLogout();
-                          }}
-                          className="w-full px-3 py-2 rounded-xl text-xs font-semibold text-semantic-wrong hover:bg-semantic-wrong-soft flex items-center gap-2.5 transition-colors"
-                        >
-                          <LogOut size={15} />
-                          <span>Đăng xuất</span>
-                        </button>
-                      </div>
-                    </div>
-                  )}
-                </div>
-              </div>
-            ) : (
-              <div className="flex items-center gap-2">
-                <Link
-                  to="/dang-nhap"
-                  className="h-9 px-3.5 rounded-xl bg-paper-card hover:bg-paper-raised border border-hairline-strong text-ink text-sm font-medium inline-flex items-center gap-1.5 transition-colors duration-200"
-                >
-                  <LogIn size={15} className="text-ink-muted" />
-                  <span>Đăng nhập</span>
-                </Link>
-                <Link
-                  to="/dang-nhap?mode=register"
-                  className="hidden sm:inline-flex h-9 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-semibold items-center gap-1.5 transition-[background-color,transform] duration-200 active:scale-[0.97]"
-                >
-                  <UserPlus size={15} />
-                  <span>Đăng ký</span>
-                </Link>
-              </div>
-            )}
-
-            <button
-              type="button"
-              onClick={() => setMobileMenuOpen((v) => !v)}
-              aria-label="Mở menu điều hướng"
-              className="md:hidden w-9 h-9 rounded-xl flex items-center justify-center text-ink-secondary hover:bg-paper-raised transition-colors"
-            >
-              {mobileMenuOpen ? <X size={18} /> : <Menu size={18} />}
-            </button>
-          </div>
-        </div>
-
-        {/* Smooth Slide/Fade Mobile Nav Dropdown */}
-        <div className="md:hidden lp-collapse" data-open={mobileMenuOpen ? 'true' : 'false'}>
-          <div className="px-5 pb-4 pt-2 border-t border-hairline bg-paper-card/95 space-y-2">
-            {user && (
-              <div className="px-3.5 py-2.5 rounded-xl bg-paper-raised flex items-center justify-between gap-2">
-                <div className="min-w-0">
-                  <div className="text-xs font-semibold text-ink truncate">{user.name}</div>
-                  <div className="text-[11px] text-ink-muted">{userRoleLabel}</div>
-                </div>
-                <Link
-                  to={primaryLearningRoute}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="h-8 px-3 rounded-lg bg-accent text-accent-fg text-xs font-semibold inline-flex items-center shrink-0"
-                >
-                  Vào học
-                </Link>
-              </div>
-            )}
-
-            <div className="space-y-1">
-              {[
-                { to: '/tu-vung-va-ngu-phap', label: 'Từ vựng & Ngữ pháp' },
-                { to: '/doc-hieu', label: 'Đọc hiểu' },
-                { to: '/kho-de', label: 'Kho đề tổng hợp' },
-                { to: '/goi-hoc', label: 'Gói học & Combo' },
-              ].map((item) => (
-                <Link
-                  key={item.to}
-                  to={item.to}
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="block px-3.5 py-2.5 rounded-xl text-sm font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised transition-colors"
-                >
-                  {item.label}
-                </Link>
-              ))}
-            </div>
-
-            {!user ? (
-              <div className="pt-2 border-t border-hairline grid grid-cols-2 gap-2">
-                <Link
-                  to="/dang-nhap"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="h-10 rounded-xl bg-paper-raised text-ink text-xs font-semibold flex items-center justify-center gap-1.5"
-                >
-                  <LogIn size={14} /> Đăng nhập
-                </Link>
-                <Link
-                  to="/dang-nhap?mode=register"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="h-10 rounded-xl bg-accent text-accent-fg text-xs font-semibold flex items-center justify-center gap-1.5"
-                >
-                  <UserPlus size={14} /> Đăng ký
-                </Link>
-              </div>
-            ) : (
+            {/* Right: Theme Toggle + Auth / User Account */}
+            <div className="flex items-center gap-2">
               <button
                 type="button"
-                onClick={async () => {
-                  setMobileMenuOpen(false);
-                  await onLogout();
-                }}
-                className="w-full h-10 rounded-xl bg-semantic-wrong-soft text-semantic-wrong text-xs font-semibold flex items-center justify-center gap-1.5"
+                onClick={onToggleTheme}
+                title={theme === 'dark' ? 'Chuyển nền sáng' : 'Chuyển nền tối'}
+                className="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 border border-white/20 text-white flex items-center justify-center transition-[background-color,transform] duration-200 active:scale-95"
               >
-                <LogOut size={14} /> Đăng xuất
+                {theme === 'dark' ? (
+                  <Sun size={17} strokeWidth={1.85} />
+                ) : (
+                  <Moon size={17} strokeWidth={1.85} />
+                )}
               </button>
-            )}
+
+              {user ? (
+                <div className="flex items-center gap-2">
+                  <Link
+                    to={primaryLearningRoute}
+                    className="hidden sm:inline-flex group h-9 px-4 rounded-xl bg-white hover:bg-white/95 text-[#B94A08] text-sm font-bold items-center gap-1.5 shadow-sm transition-[background-color,transform] duration-200 active:scale-[0.97]"
+                  >
+                    <span>Vào học</span>
+                    <ArrowRight
+                      size={15}
+                      className="transition-transform duration-200 group-hover:translate-x-0.5"
+                    />
+                  </Link>
+
+                  <div className="relative" ref={userMenuRef}>
+                    <button
+                      type="button"
+                      onClick={() => setUserMenuOpen((v) => !v)}
+                      aria-expanded={userMenuOpen}
+                      aria-label="Tài khoản của bạn"
+                      className="h-9 pl-1.5 pr-2.5 rounded-xl bg-black/15 hover:bg-black/25 border border-white/25 text-white inline-flex items-center gap-2 transition-colors duration-200"
+                    >
+                      <span className="relative w-6 h-6 rounded-lg bg-white text-[#C95A10] font-display text-[11px] font-extrabold flex items-center justify-center shrink-0">
+                        {userInitials}
+                        <span
+                          className="absolute -bottom-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-400 ring-2 ring-[#C95A10]"
+                          title="Đã đăng nhập"
+                        />
+                      </span>
+                      <span className="hidden sm:inline text-xs font-semibold text-white max-w-[115px] truncate">
+                        {user.name}
+                      </span>
+                      <ChevronDown
+                        size={14}
+                        className={`text-white/80 transition-transform duration-200 ${userMenuOpen ? 'rotate-180' : ''
+                          }`}
+                      />
+                    </button>
+
+                    {userMenuOpen && (
+                      <div className="absolute right-0 mt-2.5 w-64 rounded-2xl bg-paper-card border border-hairline-strong shadow-float p-2 z-50 text-ink animate-enter">
+                        <div className="px-3 py-2.5 border-b border-hairline space-y-0.5">
+                          <div className="text-sm font-semibold text-ink truncate">{user.name}</div>
+                          <div className="text-xs text-ink-muted truncate">{user.email}</div>
+                          <div className="pt-1 text-[11px] font-semibold text-pop">
+                            {userRoleLabel}
+                          </div>
+                        </div>
+
+                        <div className="py-1 space-y-0.5">
+                          <Link
+                            to={primaryLearningRoute}
+                            onClick={() => setUserMenuOpen(false)}
+                            className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
+                          >
+                            <LayoutGrid size={15} className="text-ink-muted" />
+                            <span>Vào góc học tập</span>
+                          </Link>
+                          <Link
+                            to="/goi-hoc"
+                            onClick={() => setUserMenuOpen(false)}
+                            className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
+                          >
+                            <Crown size={15} className="text-ink-muted" />
+                            <span>Gói học &amp; kích hoạt</span>
+                          </Link>
+                          {(user.role === 'admin' || user.role === 'teacher') && (
+                            <Link
+                              to="/lop-hoc"
+                              onClick={() => setUserMenuOpen(false)}
+                              className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
+                            >
+                              <Users size={15} className="text-ink-muted" />
+                              <span>Quản lý lớp học</span>
+                            </Link>
+                          )}
+                          {user.role === 'admin' && (
+                            <Link
+                              to="/quan-tri"
+                              onClick={() => setUserMenuOpen(false)}
+                              className="w-full px-3 py-2 rounded-xl text-xs font-medium text-ink-secondary hover:text-ink hover:bg-paper-raised flex items-center gap-2.5 transition-colors"
+                            >
+                              <Upload size={15} className="text-ink-muted" />
+                              <span>Quản trị &amp; Bulk Upload</span>
+                            </Link>
+                          )}
+                        </div>
+
+                        <div className="pt-1 border-t border-hairline">
+                          <button
+                            type="button"
+                            onClick={async () => {
+                              setUserMenuOpen(false);
+                              await onLogout();
+                            }}
+                            className="w-full px-3 py-2 rounded-xl text-xs font-semibold text-semantic-wrong hover:bg-semantic-wrong-soft flex items-center gap-2.5 transition-colors"
+                          >
+                            <LogOut size={15} />
+                            <span>Đăng xuất</span>
+                          </button>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              ) : (
+                <div className="flex items-center gap-2">
+                  <Link
+                    to="/dang-nhap"
+                    className="h-9 px-4 rounded-xl bg-white/20 hover:bg-white/30 border border-white/25 text-white text-sm font-semibold inline-flex items-center gap-1.5 transition-colors duration-200"
+                  >
+                    <LogIn size={15} />
+                    <span>Đăng nhập</span>
+                  </Link>
+                  <Link
+                    to="/dang-nhap?mode=register"
+                    className="hidden sm:inline-flex h-9 px-4 rounded-xl bg-white hover:bg-white/95 text-[#B94A08] text-sm font-bold items-center gap-1.5 shadow-sm transition-[background-color,transform] duration-200 active:scale-[0.97]"
+                  >
+                    <UserPlus size={15} />
+                    <span>Đăng ký</span>
+                  </Link>
+                </div>
+              )}
+
+              <button
+                type="button"
+                onClick={() => setMobileMenuOpen((v) => !v)}
+                aria-label="Mở menu điều hướng"
+                className="lg:hidden w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition-colors"
+              >
+                {mobileMenuOpen ? <X size={18} /> : <Menu size={18} />}
+              </button>
+            </div>
+          </div>
+
+          {/* Mobile Slide/Fade Dropdown inside Curved Header */}
+          <div className="lg:hidden lp-collapse" data-open={mobileMenuOpen ? 'true' : 'false'}>
+            <div className="px-5 pb-5 pt-2 border-t border-white/15 space-y-2">
+              {user && (
+                <div className="px-3.5 py-2.5 rounded-xl bg-black/15 flex items-center justify-between gap-2">
+                  <div className="min-w-0">
+                    <div className="text-xs font-bold text-white truncate">{user.name}</div>
+                    <div className="text-[11px] text-white/80">{userRoleLabel}</div>
+                  </div>
+                  <Link
+                    to={primaryLearningRoute}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="h-8 px-3 rounded-lg bg-white text-[#B94A08] text-xs font-bold inline-flex items-center shrink-0"
+                  >
+                    Vào học
+                  </Link>
+                </div>
+              )}
+
+              <div className="space-y-1">
+                {[
+                  { to: '/tu-vung-va-ngu-phap', label: 'Từ vựng & Ngữ pháp' },
+                  { to: '/doc-hieu', label: 'Đọc hiểu' },
+                  { to: '/kho-de', label: 'Kho đề tổng hợp' },
+                  { to: '/goi-hoc', label: 'Gói học & Combo' },
+                ].map((item) => (
+                  <Link
+                    key={item.to}
+                    to={item.to}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-white/95 hover:bg-white/15 transition-colors"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+
+              {!user ? (
+                <div className="pt-2 border-t border-white/15 grid grid-cols-2 gap-2">
+                  <Link
+                    to="/dang-nhap"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="h-10 rounded-xl bg-white/20 text-white text-xs font-bold flex items-center justify-center gap-1.5"
+                  >
+                    <LogIn size={14} /> Đăng nhập
+                  </Link>
+                  <Link
+                    to="/dang-nhap?mode=register"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="h-10 rounded-xl bg-white text-[#B94A08] text-xs font-bold flex items-center justify-center gap-1.5"
+                  >
+                    <UserPlus size={14} /> Đăng ký
+                  </Link>
+                </div>
+              ) : (
+                <button
+                  type="button"
+                  onClick={async () => {
+                    setMobileMenuOpen(false);
+                    await onLogout();
+                  }}
+                  className="w-full h-10 rounded-xl bg-black/20 hover:bg-black/30 text-white text-xs font-bold flex items-center justify-center gap-1.5"
+                >
+                  <LogOut size={14} /> Đăng xuất
+                </button>
+              )}
+            </div>
           </div>
         </div>
 
         {/* Subtle Scroll Progress Hairline */}
         <div className="h-[2px] w-full bg-transparent overflow-hidden">
           <div
-            className="h-full bg-accent/70 origin-left transition-transform duration-150 ease-out"
+            className="h-full bg-pop/70 origin-left transition-transform duration-150 ease-out"
             style={{ transform: `scaleX(${scrollProgress / 100})` }}
           />
         </div>
       </header>
 
       <main className="flex-1">
-        {/* Open, Airy Hero with Staggered Slide-Up & Metric Pop-In */}
-        <section className="max-w-[1160px] mx-auto px-5 sm:px-8 pt-14 pb-20 sm:pt-20 sm:pb-24">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-            <div className="lg:col-span-7 space-y-6">
-              <div
-                className="text-sm font-medium text-ink-secondary lp-hero-rise"
-                style={{ animationDelay: '0ms' }}
-              >
-                Trung tâm Ngoại ngữ IEC · Ôn thi vào 10 Cô Hòa
-              </div>
-
-              <h1
-                className="font-display text-3xl sm:text-4xl lg:text-[44px] font-bold text-ink leading-[1.18] tracking-[-0.025em] lp-hero-rise"
-                style={{ animationDelay: '80ms' }}
-              >
-                Học chắc nền tảng, luyện đề trúng cấu trúc{' '}
-                <span className="text-accent">thi vào lớp 10 Tiếng Anh</span>
-              </h1>
-
-              <p
-                className="text-base text-ink-secondary leading-[1.75] max-w-xl lp-hero-rise"
-                style={{ animationDelay: '150ms' }}
-              >
-                Kết hợp Flashcard Từ vựng, Ngữ pháp tương tác, chiến thuật Đọc hiểu và kho đề ghép
-                ngẫu nhiên 40 câu trong 60 phút — theo dõi tiến độ học mỗi ngày cho học sinh và giáo
-                viên.
-              </p>
-
-              {/* Quiet Education Level Selector + Smooth Slide/Fade In-Out THPT Notice */}
-              <div className="space-y-2.5 lp-hero-rise" style={{ animationDelay: '210ms' }}>
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-xs text-ink-muted mr-1">Cấp học:</span>
-                  {EDUCATION_LEVELS.map((lvl) => {
-                    const active = selectedLevel === lvl.id;
-                    return (
-                      <button
-                        key={lvl.id}
-                        type="button"
-                        onClick={() => setSelectedLevel(lvl.id)}
-                        className={`h-8 px-3.5 rounded-xl text-xs font-medium transition-[background-color,color,border-color,transform] duration-200 active:scale-95 border ${
-                          active
-                            ? 'bg-paper-card text-ink border-hairline-strong font-semibold shadow-paper'
-                            : 'bg-transparent text-ink-muted border-hairline hover:text-ink'
-                        }`}
-                      >
-                        {lvl.label}
-                        {!lvl.isLive && <span className="ml-1 opacity-65">(Sắp ra mắt)</span>}
-                      </button>
-                    );
-                  })}
+        {/* Treebii-inspired Floating Cutout Mascot & Dashed Orbit Hero */}
+        <section className="relative overflow-hidden">
+          <div className="max-w-[1160px] mx-auto px-5 sm:px-8 pt-10 pb-14 sm:pt-14 sm:pb-20 space-y-14">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+              {/* Left: Bold Brand Identity + Uppercase Slogan + 2 Matched CTAs */}
+              <div className="lg:col-span-7 space-y-5">
+                <div
+                  className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-paper-card border border-hairline-strong text-xs font-semibold text-semantic-correct lp-hero-rise"
+                  style={{ animationDelay: '0ms' }}
+                >
+                  <Rocket size={14} strokeWidth={2} />
+                  <span>Trung tâm Ngoại ngữ IEC</span>
                 </div>
 
-                {/* Smooth Bidirectional Collapse/Fade Notice */}
-                <div className="lp-collapse" data-open={selectedLevel === 'thpt' ? 'true' : 'false'}>
-                  <div>
-                    <p className="mt-1 text-xs text-ink-secondary bg-paper-card border border-hairline rounded-xl px-4 py-3 max-w-lg leading-relaxed">
-                      Chương trình THPT (Lớp 10–12 &amp; Tốt nghiệp) đang được chuẩn hóa học liệu.
-                      Hiện tại chương trình THCS &amp; Vào 10 đã mở đầy đủ các gói học.
-                    </p>
+                <div className="space-y-2.5 lp-hero-rise" style={{ animationDelay: '80ms' }}>
+                  <h1 className="font-display text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-[-0.03em] leading-[1.08] text-ink">
+                    IEC <span className="text-pop">English</span>
+                  </h1>
+                  <p className="font-display text-lg sm:text-xl lg:text-[22px] font-extrabold tracking-[0.01em] uppercase text-ink">
+                    Học chắc nền tảng, bứt phá Tiếng Anh lớp 10
+                  </p>
+                </div>
+
+                <p
+                  className="text-sm sm:text-base text-ink-secondary leading-[1.75] max-w-xl lp-hero-rise"
+                  style={{ animationDelay: '150ms' }}
+                >
+                  Chinh phục kỳ thi tuyển sinh vào lớp 10 cùng IEC — trải nghiệm Flashcard phát âm,
+                  Ngữ pháp tương tác, Đọc hiểu chuyên sâu và Kho đề 40 câu chuẩn 2025.
+                </p>
+
+                {/* Primary & Secondary Matched IEC Orange Buttons */}
+                <div
+                  className="flex flex-wrap items-center gap-3.5 pt-2 lp-hero-rise"
+                  style={{ animationDelay: '220ms' }}
+                >
+                  {user ? (
+                    <Link
+                      to={primaryLearningRoute}
+                      className="group h-12 px-7 rounded-xl bg-pop hover:opacity-95 text-white text-sm font-bold inline-flex items-center gap-2 shadow-paper transition-[opacity,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+                    >
+                      <span>Vào góc học tập</span>
+                      <ArrowRight
+                        size={16}
+                        className="transition-transform duration-200 group-hover:translate-x-1"
+                      />
+                    </Link>
+                  ) : (
+                    <Link
+                      to="/dang-nhap?mode=register"
+                      className="h-12 px-7 rounded-xl bg-pop hover:opacity-95 text-white text-sm font-bold inline-flex items-center gap-2 shadow-paper transition-[opacity,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+                    >
+                      <span>Đăng ký ngay</span>
+                    </Link>
+                  )}
+
+                  <Link
+                    to="/tu-vung-va-ngu-phap"
+                    className="h-12 px-7 rounded-xl bg-transparent hover:bg-pop/10 text-pop border-2 border-pop/70 text-sm font-bold inline-flex items-center gap-2 transition-[background-color,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+                  >
+                    <span>Học thử miễn phí</span>
+                  </Link>
+                </div>
+
+                {/* Quiet Inline Level Toggle + Smooth Collapse Notice */}
+                <div className="pt-2 space-y-2 lp-hero-rise" style={{ animationDelay: '290ms' }}>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="text-xs text-ink-muted mr-1">Cấp học:</span>
+                    {EDUCATION_LEVELS.map((lvl) => {
+                      const active = selectedLevel === lvl.id;
+                      return (
+                        <button
+                          key={lvl.id}
+                          type="button"
+                          onClick={() => setSelectedLevel(lvl.id)}
+                          className={`h-7 px-3 rounded-lg text-xs font-medium transition-[background-color,color,border-color] duration-200 border ${active
+                            ? 'bg-paper-card text-ink border-hairline-strong font-semibold'
+                            : 'bg-transparent text-ink-muted border-hairline hover:text-ink'
+                            }`}
+                        >
+                          {lvl.label}
+                          {!lvl.isLive && <span className="ml-1 opacity-65">(Sắp mở)</span>}
+                        </button>
+                      );
+                    })}
+                  </div>
+
+                  <div
+                    className="lp-collapse"
+                    data-open={selectedLevel === 'thpt' ? 'true' : 'false'}
+                  >
+                    <div>
+                      <p className="mt-1 text-xs text-ink-secondary bg-paper-card border border-hairline rounded-xl px-4 py-2.5 max-w-lg leading-relaxed">
+                        Chương trình THPT (Lớp 10–12 &amp; Tốt nghiệp) đang được chuẩn hóa học liệu.
+                        Hiện tại chương trình THCS &amp; Vào 10 đã mở đầy đủ các gói học.
+                      </p>
+                    </div>
                   </div>
                 </div>
               </div>
 
-              {/* Primary + Secondary Action + Quiet Link */}
-              <div
-                className="flex flex-wrap items-center gap-3 pt-1 lp-hero-rise"
-                style={{ animationDelay: '280ms' }}
-              >
-                <Link
-                  to="/tu-vung-va-ngu-phap"
-                  className="group h-12 px-6 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-semibold inline-flex items-center gap-2 shadow-paper transition-[background-color,transform,box-shadow] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+              {/* Right: Transparent Cutout Mascot Floating inside Dashed Orbit Ring + 3 Icon Satellites */}
+              <div className="lg:col-span-5 flex items-center justify-center">
+                <div
+                  className="relative w-[300px] h-[300px] sm:w-[370px] sm:h-[370px] lg:w-[410px] lg:h-[410px] flex items-center justify-center lp-hero-pop"
+                  style={{ animationDelay: '140ms' }}
                 >
-                  <Zap
-                    size={16}
-                    strokeWidth={1.85}
-                    className="transition-transform duration-200 group-hover:scale-110"
+                  {/* Soft ambient backdrop glow */}
+                  <div
+                    aria-hidden="true"
+                    className="absolute inset-10 rounded-full bg-pop/10 dark:bg-accent/10 blur-3xl pointer-events-none"
                   />
-                  <span>Học thử miễn phí</span>
-                </Link>
-                <Link
-                  to="/goi-hoc"
-                  className="h-12 px-5 rounded-xl bg-paper-card hover:bg-paper-raised text-ink text-sm font-semibold inline-flex items-center gap-2 border border-hairline-strong transition-[background-color,border-color,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
-                >
-                  <span>Xem bảng giá &amp; Combo</span>
-                </Link>
-                <Link
-                  to="/kho-de"
-                  className="group px-2 py-2 text-sm font-medium text-ink-secondary hover:text-accent inline-flex items-center gap-1 transition-colors duration-200"
-                >
-                  <span>Vào kho đề</span>
-                  <ArrowRight
-                    size={15}
-                    className="transition-transform duration-200 group-hover:translate-x-1"
+
+                  {/* Slowly rotating dashed circular orbit ring */}
+                  <div
+                    aria-hidden="true"
+                    className="absolute inset-4 rounded-full border-2 border-dashed border-ink/15 lp-orbit-slow pointer-events-none"
                   />
-                </Link>
+
+                  {/* Satellite 1: Top */}
+                  <div
+                    aria-hidden="true"
+                    style={{ animationDelay: '0ms' }}
+                    className="lp-satellite-float absolute top-0 left-1/2 -translate-x-1/2 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-paper-card border border-hairline-strong shadow-paper flex items-center justify-center text-pop z-20"
+                  >
+                    <Award size={22} strokeWidth={1.75} />
+                  </div>
+
+                  {/* Satellite 2: Left-Upper */}
+                  <div
+                    aria-hidden="true"
+                    style={{ animationDelay: '1.1s' }}
+                    className="lp-satellite-float absolute left-0 sm:left-1 top-[30%] w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-paper-card border border-hairline-strong shadow-paper flex items-center justify-center text-accent z-20"
+                  >
+                    <Sparkles size={20} strokeWidth={1.75} />
+                  </div>
+
+                  {/* Satellite 3: Right-Lower */}
+                  <div
+                    aria-hidden="true"
+                    style={{ animationDelay: '2.2s' }}
+                    className="lp-satellite-float absolute right-0 sm:right-1 bottom-[20%] w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-paper-card border border-hairline-strong shadow-paper flex items-center justify-center text-semantic-correct z-20"
+                  >
+                    <BookOpen size={20} strokeWidth={1.75} />
+                  </div>
+
+                  {/* Transparent Cutout IEC Mascot */}
+                  <img
+                    src="/images/hero-mascot-cutout.png"
+                    alt="Nhân vật Trung tâm Ngoại ngữ IEC đội mũ tốt nghiệp vẫy tay chào đón học sinh"
+                    className="relative z-10 h-[84%] w-auto object-contain select-none lp-mascot-float drop-shadow-[0_18px_28px_rgba(15,23,42,0.22)]"
+                    loading="eager"
+                  />
+                </div>
               </div>
             </div>
 
-            {/* Right 4 Calm Metric Blocks with Diagonal Pop-In */}
-            <div className="lg:col-span-5 grid grid-cols-2 gap-4">
-              {heroMetrics.map((stat, idx) => (
-                <div
-                  key={stat.title}
-                  style={{ animationDelay: `${140 + idx * 75}ms` }}
-                  className="group lp-hero-pop lp-card p-5 sm:p-6 rounded-2xl bg-paper-card border border-hairline hover:border-hairline-strong space-y-2.5"
-                >
-                  <stat.icon
-                    size={18}
-                    strokeWidth={1.65}
-                    className="text-ink-muted group-hover:text-accent transition-[color,transform] duration-200 group-hover:scale-110"
-                  />
-                  <div className="font-mono text-2xl font-semibold text-ink tabular-nums">
-                    {stat.num}
-                  </div>
-                  <div className="space-y-0.5">
+            {/* Clean 4-Column Stat Strip */}
+            <Reveal variant="fade-up" delayMs={80}>
+              <div className="bg-paper-card rounded-2xl border border-hairline grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-hairline shadow-paper">
+                {heroMetrics.map((stat) => (
+                  <div key={stat.title} className="px-6 py-5 space-y-1">
+                    <div className="font-mono text-2xl font-semibold text-ink tabular-nums">
+                      {stat.num}
+                    </div>
                     <div className="text-xs font-semibold text-ink">{stat.title}</div>
                     <div className="text-xs text-ink-muted leading-relaxed">{stat.sub}</div>
                   </div>
-                </div>
-              ))}
-            </div>
+                ))}
+              </div>
+            </Reveal>
           </div>
         </section>
 
-        {/* 3 Core Highlights (Scroll Pop-In with Stagger) */}
-        <section className="max-w-[1160px] mx-auto px-5 sm:px-8 pb-16 sm:pb-20">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {coreHighlights.map((item, idx) => (
-              <Reveal key={item.title} variant="pop" delayMs={idx * 90}>
-                <div className="group lp-card h-full p-7 rounded-2xl bg-paper-card border border-hairline hover:border-hairline-strong space-y-3">
-                  <item.icon
-                    size={18}
-                    strokeWidth={1.65}
-                    className="text-ink-muted group-hover:text-accent transition-[color,transform] duration-200 group-hover:scale-110"
-                  />
-                  <h3 className="font-display text-base font-semibold text-ink">{item.title}</h3>
-                  <p className="text-sm text-ink-secondary leading-relaxed">{item.desc}</p>
+        {/* 3 Large Alternating Left/Right Feature Sections */}
+        <section className="max-w-[1160px] mx-auto px-5 sm:px-8 pt-6 pb-20 sm:pt-10 sm:pb-28">
+          <div className="space-y-20 sm:space-y-28">
+            {coreHighlights.map((item, idx) => {
+              const isReversed = idx % 2 === 1;
+
+              return (
+                <div
+                  key={item.title}
+                  className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center"
+                >
+                  {/* Text Column */}
+                  <Reveal
+                    variant={isReversed ? 'slide-right' : 'slide-left'}
+                    className={`lg:col-span-6 space-y-5 ${
+                      isReversed ? 'lg:order-2' : 'lg:order-1'
+                    }`}
+                  >
+                    <div className="inline-flex items-center px-3.5 py-1 rounded-full bg-paper-card border border-hairline-strong text-xs font-semibold text-ink-secondary">
+                      {item.eyebrow}
+                    </div>
+
+                    <h2 className="font-display text-3xl sm:text-4xl font-extrabold tracking-[-0.025em] leading-[1.16] text-pop">
+                      {item.title}
+                    </h2>
+
+                    <p className="text-base sm:text-[17px] text-ink-secondary leading-[1.78]">
+                      {item.desc}
+                    </p>
+
+                    <ul className="space-y-2.5 pt-1">
+                      {item.bullets.map((point) => (
+                        <li
+                          key={point}
+                          className="flex items-start gap-2.5 text-sm sm:text-[15px] text-ink leading-relaxed"
+                        >
+                          <CheckCircle2
+                            size={17}
+                            strokeWidth={2}
+                            className="text-semantic-correct shrink-0 mt-0.5"
+                          />
+                          <span>{point}</span>
+                        </li>
+                      ))}
+                    </ul>
+
+                    <div className="pt-2">
+                      <Link
+                        to={item.to}
+                        className="group inline-flex items-center gap-2 h-11 px-6 rounded-xl bg-paper-card hover:bg-pop text-ink hover:text-white border border-hairline-strong hover:border-pop text-sm font-bold shadow-paper transition-[background-color,color,border-color,transform] duration-200 hover:-translate-y-0.5 active:scale-[0.98]"
+                      >
+                        <span>{item.ctaLabel}</span>
+                        <ArrowRight
+                          size={16}
+                          className="transition-transform duration-200 group-hover:translate-x-1"
+                        />
+                      </Link>
+                    </div>
+                  </Reveal>
+
+                  {/* Large Visual Showcase Column */}
+                  <Reveal
+                    variant={isReversed ? 'slide-left' : 'slide-right'}
+                    delayMs={90}
+                    className={`lg:col-span-6 ${
+                      isReversed ? 'lg:order-1' : 'lg:order-2'
+                    }`}
+                  >
+                    <Link
+                      to={item.to}
+                      className="group block rounded-[28px] overflow-hidden border border-hairline-strong bg-paper-card shadow-float transition-[transform,border-color] duration-300 hover:-translate-y-1 hover:border-pop/50"
+                    >
+                      <div className="aspect-[3/2] w-full overflow-hidden bg-paper-raised">
+                        <img
+                          src={item.image}
+                          alt={item.alt}
+                          loading="lazy"
+                          className="w-full h-full object-cover block transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+                        />
+                      </div>
+                    </Link>
+                  </Reveal>
                 </div>
-              </Reveal>
-            ))}
+              );
+            })}
           </div>
         </section>
 
-        {/* 4 Packages Showcase (Scroll Slide-Up Header + Alternating Smooth Reveal Cards) */}
+        {/* 4 Packages Showcase */}
         <section className="max-w-[1160px] mx-auto px-5 sm:px-8 pb-20 sm:pb-24">
           <Reveal variant="fade-up" className="mb-10">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
@@ -739,11 +879,10 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                   delayMs={(idx % 2) * 100}
                 >
                   <div
-                    className={`group lp-card h-full rounded-2xl p-7 flex flex-col justify-between border ${
-                      isCombo
-                        ? 'bg-paper-card border-pop/45 shadow-paper'
-                        : 'bg-paper-card border-hairline hover:border-hairline-strong'
-                    }`}
+                    className={`group lp-card h-full rounded-2xl p-7 flex flex-col justify-between border ${isCombo
+                      ? 'bg-paper-card border-pop/45 shadow-paper'
+                      : 'bg-paper-card border-hairline hover:border-hairline-strong'
+                      }`}
                   >
                     <div>
                       <div className="flex items-start justify-between gap-3">
@@ -752,9 +891,8 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
                             <Icon
                               size={15}
                               strokeWidth={1.65}
-                              className={`transition-transform duration-200 group-hover:scale-110 ${
-                                isCombo ? 'text-pop' : 'text-ink-muted group-hover:text-accent'
-                              }`}
+                              className={`transition-transform duration-200 group-hover:scale-110 ${isCombo ? 'text-pop' : 'text-ink-muted group-hover:text-accent'
+                                }`}
                             />
                             <span className={isCombo ? 'text-pop font-semibold' : ''}>
                               {meta.tag}

@@ -262,10 +262,44 @@ html.dark {
   box-shadow: var(--shadow-float);
 }
 
+/* Gentle floating mascot & slow dashed orbit ring for Hero stage */
+@keyframes lpOrbitSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes lpFloatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+.lp-orbit-slow {
+  animation: lpOrbitSpin 56s linear infinite;
+}
+
+.lp-mascot-float {
+  animation: lpFloatSlow 4.8s ease-in-out infinite;
+}
+
+.lp-satellite-float {
+  animation: lpFloatSlow 4.2s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-enter,
   .lp-hero-rise,
-  .lp-hero-pop {
+  .lp-hero-pop,
+  .lp-orbit-slow,
+  .lp-mascot-float,
+  .lp-satellite-float {
     animation: none !important;
   }
   .lp-reveal,

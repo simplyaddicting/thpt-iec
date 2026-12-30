@@ -92,10 +92,10 @@ export const LoginView: React.FC<LoginViewProps> = ({ onSuccess, theme, onToggle
           </div>
 
           <h1 className="mt-4 font-display text-3xl sm:text-4xl lg:text-[42px] font-extrabold leading-[1.18] tracking-[-0.02em] text-ink max-w-xl">
-            Ôn thi vào 10 Cô Hòa
+            Trung tâm Ngoại ngữ IEC
           </h1>
           <p className="mt-2 text-base sm:text-lg font-bold text-pop">
-            Kho đề luyện thi vào 10 Tiếng Anh mỗi ngày
+            Nền tảng học &amp; luyện thi Tiếng Anh mỗi ngày
           </p>
           <p className="mt-3 text-sm sm:text-base text-ink-secondary leading-7 max-w-lg">
             Chia 16 bộ đề chuẩn hóa thành 11 kho dạng bài riêng. Mỗi lần bấm luyện đề, hệ thống lắp ngay đề mới 40 câu theo khung chuẩn và ưu tiên phần bạn cần cải thiện nhất.

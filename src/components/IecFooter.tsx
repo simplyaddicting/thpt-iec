@@ -1,5 +1,5 @@
 import React from 'react';
-import { Building2, FileText, Mail, MapPin } from 'lucide-react';
+import { Building2, FileText, Mail, MapPin, Phone } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
 
 export const IecFooter: React.FC = () => {
@@ -10,7 +10,7 @@ export const IecFooter: React.FC = () => {
           <div className="space-y-2.5 max-w-md">
             <BrandLogo compact />
             <div className="text-sm font-bold text-ink">
-              TRUNG TÂM NGOẠI NGỮ IEC · Ôn thi vào 10 Cô Hòa
+              TRUNG TÂM NGOẠI NGỮ IEC
             </div>
             <div className="inline-flex items-center gap-1.5 text-xs font-medium text-ink-secondary">
               <Building2 size={14} strokeWidth={1.85} className="text-accent shrink-0" />
@@ -19,6 +19,18 @@ export const IecFooter: React.FC = () => {
           </div>
 
           <div className="space-y-2 text-xs text-ink-secondary">
+            <div className="flex items-start gap-2">
+              <Phone size={14} strokeWidth={1.85} className="text-pop shrink-0 mt-0.5" />
+              <span>
+                Hotline:{' '}
+                <a
+                  href="tel:0968206969"
+                  className="font-mono font-semibold text-ink hover:text-pop transition-colors duration-150"
+                >
+                  096 8206969
+                </a>
+              </span>
+            </div>
             <div className="flex items-start gap-2">
               <FileText size={14} strokeWidth={1.85} className="text-ink-muted shrink-0 mt-0.5" />
               <span>

@@ -20,12 +20,12 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
     <span className="inline-flex items-center select-none shrink-0">
       <img
         src="/logo-iec-light.png"
-        alt="Ôn thi vào 10 Cô Hòa — Trung tâm IEC"
+        alt="Trung tâm Ngoại ngữ IEC"
         className={`${imgHeight} w-auto object-contain block dark:hidden`}
       />
       <img
         src="/logo-iec-dark.png"
-        alt="Ôn thi vào 10 Cô Hòa — Trung tâm IEC"
+        alt="Trung tâm Ngoại ngữ IEC"
         className={`${imgHeight} w-auto object-contain hidden dark:block`}
       />
     </span>
