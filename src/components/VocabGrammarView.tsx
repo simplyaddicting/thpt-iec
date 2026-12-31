@@ -7,7 +7,6 @@ import {
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
-  Clock,
   Crown,
   Dumbbell,
   Layers,
@@ -303,141 +302,188 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
           </div>
         </div>
 
-        {/* FLASHCARD MODE */}
+        {/* FLASHCARD MODE (3D Perspective Flip) */}
         {deckMode === 'flashcard' && currentCard && (
           <div className="space-y-4">
-            <div
-              onClick={() => setFlipped((f) => !f)}
-              role="button"
-              tabIndex={0}
-              onKeyDown={(e) => {
-                if (e.key === ' ' || e.key === 'Enter') {
-                  e.preventDefault();
-                  setFlipped((f) => !f);
-                }
-              }}
-              className="cursor-pointer rounded-3xl bg-paper-card border-2 border-hairline hover:border-accent/40 p-7 sm:p-10 shadow-float min-h-[320px] flex flex-col justify-between transition-all select-none"
-            >
-              <div className="flex items-center justify-between gap-2">
-                <span className="font-mono text-xs font-bold text-ink-muted">
-                  THẺ {cardIndex + 1} / {activeDeck.cards.length}
-                </span>
-                <div className="flex items-center gap-2">
-                  {currentStatus === 'mastered' && (
-                    <span className="px-2.5 py-0.5 rounded-full bg-semantic-correct-soft text-semantic-correct text-[11px] font-bold">
-                      Đã thuộc
+            <div key={currentCard.id} className="fc-scene fc-swap">
+              <div
+                onClick={() => setFlipped((f) => !f)}
+                role="button"
+                tabIndex={0}
+                aria-pressed={flipped}
+                aria-label={flipped ? 'Lật lại mặt trước thẻ từ vựng' : 'Lật xem nghĩa mặt sau thẻ từ vựng'}
+                onKeyDown={(e) => {
+                  if (e.key === ' ' || e.key === 'Enter') {
+                    e.preventDefault();
+                    setFlipped((f) => !f);
+                  }
+                }}
+                data-flipped={flipped ? 'true' : 'false'}
+                className="fc-card cursor-pointer select-none outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-3xl"
+              >
+                {/* FRONT FACE */}
+                <div
+                  className={`fc-face fc-face-front rounded-3xl bg-paper-card border-2 border-hairline hover:border-accent/40 p-7 sm:p-10 shadow-float min-h-[340px] flex flex-col justify-between transition-colors ${
+                    flipped ? 'pointer-events-none' : ''
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-mono text-xs font-bold text-ink-muted">
+                      THẺ {cardIndex + 1} / {activeDeck.cards.length}
                     </span>
-                  )}
-                  {currentStatus === 'learning' && (
-                    <span className="px-2.5 py-0.5 rounded-full bg-semantic-flag-soft text-semantic-flag text-[11px] font-bold">
-                      Đang ôn
-                    </span>
-                  )}
-                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-accent">
-                    <RotateCw size={13} />
-                    {flipped ? 'Mặt sau (Nghĩa & Ví dụ)' : 'Bấm để lật xem nghĩa'}
-                  </span>
-                </div>
-              </div>
-
-              {!flipped ? (
-                <div className="py-8 text-center space-y-4">
-                  <span className="inline-block px-3 py-0.5 rounded-full bg-accent-soft text-accent font-mono text-xs font-bold">
-                    {currentCard.part_of_speech}
-                  </span>
-                  <div className="font-display text-4xl sm:text-5xl font-extrabold text-ink tracking-tight">
-                    {currentCard.word}
-                  </div>
-                  {currentCard.phonetic && (
-                    <div className="font-mono text-base text-ink-secondary">
-                      {currentCard.phonetic}
-                    </div>
-                  )}
-
-                  {/* UK / US Audio Pronunciation Buttons */}
-                  <div
-                    className="flex items-center justify-center gap-2.5 pt-2"
-                    onClick={(e) => e.stopPropagation()}
-                  >
-                    <button
-                      type="button"
-                      onClick={() => speakWord(currentCard.word, 'en-GB')}
-                      className="h-9 px-3.5 rounded-xl bg-paper-raised hover:bg-accent-soft hover:text-accent text-xs font-bold text-ink inline-flex items-center gap-1.5 transition-colors"
-                    >
-                      <Volume2 size={15} />
-                      <span>Nghe UK</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => speakWord(currentCard.word, 'en-US')}
-                      className="h-9 px-3.5 rounded-xl bg-paper-raised hover:bg-pop-soft hover:text-pop text-xs font-bold text-ink inline-flex items-center gap-1.5 transition-colors"
-                    >
-                      <Volume2 size={15} />
-                      <span>Nghe US</span>
-                    </button>
-                  </div>
-                </div>
-              ) : (
-                <div className="py-4 space-y-4">
-                  <div className="flex flex-wrap items-baseline justify-between gap-2 pb-3 border-b border-hairline">
-                    <div>
-                      <span className="font-display text-2xl font-extrabold text-ink">
-                        {currentCard.word}
-                      </span>{' '}
-                      <span className="font-mono text-sm text-ink-muted">
-                        ({currentCard.part_of_speech}) {currentCard.phonetic}
+                    <div className="flex items-center gap-2">
+                      {currentStatus === 'mastered' && (
+                        <span className="px-2.5 py-0.5 rounded-full bg-semantic-correct-soft text-semantic-correct text-[11px] font-bold">
+                          Đã thuộc
+                        </span>
+                      )}
+                      {currentStatus === 'learning' && (
+                        <span className="px-2.5 py-0.5 rounded-full bg-semantic-flag-soft text-semantic-flag text-[11px] font-bold">
+                          Đang ôn
+                        </span>
+                      )}
+                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-accent">
+                        <RotateCw size={13} />
+                        Bấm để lật xem nghĩa
                       </span>
                     </div>
-                    <button
-                      type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        speakWord(currentCard.word, 'en-GB');
-                      }}
-                      className="h-8 px-3 rounded-lg bg-accent-soft text-accent text-xs font-bold inline-flex items-center gap-1"
-                    >
-                      <Volume2 size={14} /> Đọc
-                    </button>
                   </div>
 
-                  <div className="text-xl font-extrabold text-accent">{currentCard.meaning_vi}</div>
-
-                  {currentCard.example_en && (
-                    <div className="p-4 rounded-2xl bg-paper-raised border border-hairline space-y-1">
-                      <div className="text-sm font-semibold text-ink">
-                        “{currentCard.example_en}”
+                  <div className="py-8 text-center space-y-4">
+                    <span className="inline-block px-3 py-0.5 rounded-full bg-accent-soft text-accent font-mono text-xs font-bold">
+                      {currentCard.part_of_speech}
+                    </span>
+                    <div className="font-display text-4xl sm:text-5xl font-extrabold text-ink tracking-tight">
+                      {currentCard.word}
+                    </div>
+                    {currentCard.phonetic && (
+                      <div className="font-mono text-base text-ink-secondary">
+                        {currentCard.phonetic}
                       </div>
-                      {currentCard.example_vi && (
-                        <div className="text-xs text-ink-secondary">→ {currentCard.example_vi}</div>
-                      )}
-                    </div>
-                  )}
+                    )}
 
-                  {currentCard.collocations && currentCard.collocations.length > 0 && (
-                    <div className="flex flex-wrap items-center gap-1.5">
-                      <span className="text-xs font-bold text-ink-muted mr-1">Cụm hay gặp:</span>
-                      {currentCard.collocations.map((col, idx) => (
-                        <span
-                          key={idx}
-                          className="px-2.5 py-1 rounded-full bg-accent-soft text-accent text-xs font-semibold"
-                        >
-                          {col}
-                        </span>
-                      ))}
+                    {/* UK / US Audio Pronunciation Buttons */}
+                    <div
+                      className="flex items-center justify-center gap-2.5 pt-2"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      <button
+                        type="button"
+                        onClick={() => speakWord(currentCard.word, 'en-GB')}
+                        className="h-9 px-3.5 rounded-xl bg-paper-raised hover:bg-accent-soft hover:text-accent text-xs font-bold text-ink inline-flex items-center gap-1.5 transition-colors"
+                      >
+                        <Volume2 size={15} />
+                        <span>Nghe UK</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => speakWord(currentCard.word, 'en-US')}
+                        className="h-9 px-3.5 rounded-xl bg-paper-raised hover:bg-pop-soft hover:text-pop text-xs font-bold text-ink inline-flex items-center gap-1.5 transition-colors"
+                      >
+                        <Volume2 size={15} />
+                        <span>Nghe US</span>
+                      </button>
                     </div>
-                  )}
+                  </div>
 
-                  {currentCard.tip && (
-                    <div className="p-3 rounded-2xl bg-semantic-flag-soft border border-semantic-flag/25 text-xs text-ink-secondary">
-                      <strong className="text-semantic-flag">Mẹo thi vào 10:</strong>{' '}
-                      {currentCard.tip}
-                    </div>
-                  )}
+                  <div className="text-center text-xs text-ink-muted">
+                    Nhấn vào thẻ hoặc phím Space để lật mặt thẻ
+                  </div>
                 </div>
-              )}
 
-              <div className="text-center text-xs text-ink-muted">
-                Nhấn vào thẻ hoặc phím Space để lật mặt thẻ
+                {/* BACK FACE */}
+                <div
+                  className={`fc-face fc-face-back rounded-3xl bg-paper-card border-2 border-accent/35 p-7 sm:p-10 shadow-float min-h-[340px] flex flex-col justify-between transition-colors ${
+                    !flipped ? 'pointer-events-none' : ''
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-mono text-xs font-bold text-ink-muted">
+                      THẺ {cardIndex + 1} / {activeDeck.cards.length}
+                    </span>
+                    <div className="flex items-center gap-2">
+                      {currentStatus === 'mastered' && (
+                        <span className="px-2.5 py-0.5 rounded-full bg-semantic-correct-soft text-semantic-correct text-[11px] font-bold">
+                          Đã thuộc
+                        </span>
+                      )}
+                      {currentStatus === 'learning' && (
+                        <span className="px-2.5 py-0.5 rounded-full bg-semantic-flag-soft text-semantic-flag text-[11px] font-bold">
+                          Đang ôn
+                        </span>
+                      )}
+                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-accent">
+                        <RotateCw size={13} />
+                        Mặt sau (Nghĩa &amp; Ví dụ)
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="py-4 space-y-4">
+                    <div className="flex flex-wrap items-baseline justify-between gap-2 pb-3 border-b border-hairline">
+                      <div>
+                        <span className="font-display text-2xl font-extrabold text-ink">
+                          {currentCard.word}
+                        </span>{' '}
+                        <span className="font-mono text-sm text-ink-muted">
+                          ({currentCard.part_of_speech}) {currentCard.phonetic}
+                        </span>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          speakWord(currentCard.word, 'en-GB');
+                        }}
+                        className="h-8 px-3 rounded-lg bg-accent-soft hover:bg-accent/20 text-accent text-xs font-bold inline-flex items-center gap-1 transition-colors"
+                      >
+                        <Volume2 size={14} /> Đọc
+                      </button>
+                    </div>
+
+                    <div className="text-xl font-extrabold text-accent">
+                      {currentCard.meaning_vi}
+                    </div>
+
+                    {currentCard.example_en && (
+                      <div className="p-4 rounded-2xl bg-paper-raised border border-hairline space-y-1">
+                        <div className="text-sm font-semibold text-ink">
+                          “{currentCard.example_en}”
+                        </div>
+                        {currentCard.example_vi && (
+                          <div className="text-xs text-ink-secondary">
+                            → {currentCard.example_vi}
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {currentCard.collocations && currentCard.collocations.length > 0 && (
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span className="text-xs font-bold text-ink-muted mr-1">Cụm hay gặp:</span>
+                        {currentCard.collocations.map((col, idx) => (
+                          <span
+                            key={idx}
+                            className="px-2.5 py-1 rounded-full bg-accent-soft text-accent text-xs font-semibold"
+                          >
+                            {col}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+
+                    {currentCard.tip && (
+                      <div className="p-3 rounded-2xl bg-semantic-flag-soft border border-semantic-flag/25 text-xs text-ink-secondary">
+                        <strong className="text-semantic-flag">Mẹo thi vào 10:</strong>{' '}
+                        {currentCard.tip}
+                      </div>
+                    )}
+                  </div>
+
+                  <div className="text-center text-xs text-ink-muted">
+                    Nhấn vào thẻ hoặc phím Space để lật lại mặt trước
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -626,6 +672,24 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
     },
   ];
 
+  // Track pointer position relative to every row in the list for proximity spotlight glow
+  const handleProximityMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    const container = e.currentTarget;
+    container.dataset.active = 'true';
+    const rows = container.querySelectorAll<HTMLElement>('.prox-row');
+    const { clientX, clientY } = e;
+    for (let i = 0; i < rows.length; i += 1) {
+      const row = rows[i];
+      const rect = row.getBoundingClientRect();
+      row.style.setProperty('--px', `${clientX - rect.left}px`);
+      row.style.setProperty('--py', `${clientY - rect.top}px`);
+    }
+  };
+
+  const handleProximityLeave = (e: React.MouseEvent<HTMLDivElement>) => {
+    e.currentTarget.dataset.active = 'false';
+  };
+
   return (
     <div className="space-y-6 animate-enter">
       {/* Header & Progress Banner */}
@@ -734,60 +798,44 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
         <>
           {/* TAB 1: VOCAB FLASHCARD DECKS */}
           {subTab === 'vocab' && (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div
+              className="prox-list flex flex-col gap-2.5"
+              onMouseMove={handleProximityMove}
+              onMouseLeave={handleProximityLeave}
+            >
               {decks.length === 0 ? (
-                <div className="col-span-full p-8 rounded-3xl bg-paper-card border border-hairline text-center text-sm text-ink-muted">
+                <div className="p-8 rounded-3xl bg-paper-card border border-hairline text-center text-sm text-ink-muted">
                   Chưa có chủ đề từ vựng nào. Quản trị viên có thể đăng hàng loạt trong mục Quản trị &amp; Bulk Upload.
                 </div>
               ) : (
-                decks.map((deck) => {
+                decks.map((deck, idx) => {
                   const unlocked = hasAccess || deck.is_free_preview;
                   const prog = vocabProgress[deck.id] || {};
                   const mastered = deck.cards.filter((c) => prog[c.id] === 'mastered').length;
-                  const pct = deck.cards.length
-                    ? Math.round((mastered / deck.cards.length) * 100)
-                    : 0;
+                  const isDone = deck.cards.length > 0 && mastered === deck.cards.length;
 
                   return (
                     <div
                       key={deck.id}
-                      className="rounded-3xl bg-paper-card border border-hairline p-6 shadow-paper flex flex-col justify-between gap-4"
+                      className="prox-row group rounded-2xl bg-paper-card border border-hairline px-4 sm:px-5 py-3.5 flex items-center justify-between gap-4"
                     >
-                      <div className="space-y-2.5">
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="px-2.5 py-0.5 rounded-full bg-accent-soft text-accent text-xs font-bold">
-                            {deck.topic} · {deck.cards.length} từ
-                          </span>
-                          {unlocked ? (
-                            deck.is_free_preview && !hasAccess ? (
-                              <span className="px-2.5 py-0.5 rounded-full bg-semantic-correct-soft text-semantic-correct text-[11px] font-bold">
-                                Học thử miễn phí
-                              </span>
-                            ) : (
-                              <span className="font-mono text-xs font-bold text-semantic-correct">
-                                {pct}% đã thuộc
-                              </span>
-                            )
-                          ) : (
-                            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-paper-raised text-ink-muted text-xs font-semibold">
-                              <Lock size={12} /> Cần mở gói
-                            </span>
-                          )}
-                        </div>
-
-                        <h3 className="font-display text-lg font-extrabold text-ink">
+                      <div className="min-w-0 flex items-center gap-3">
+                        <span className="font-mono text-xs font-bold text-ink-muted w-6 shrink-0 tabular-nums">
+                          {String(idx + 1).padStart(2, '0')}
+                        </span>
+                        <h3
+                          className="font-display text-sm sm:text-base font-bold text-ink truncate group-hover:text-accent transition-colors"
+                          title={deck.title}
+                        >
                           {deck.title}
                         </h3>
-                        <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">
-                          {deck.description}
-                        </p>
-
-                        <div className="h-2 rounded-full bg-paper-raised overflow-hidden">
-                          <div
-                            className="h-full bg-accent rounded-full transition-all"
-                            style={{ width: `${pct}%` }}
+                        {isDone && (
+                          <CheckCircle2
+                            size={16}
+                            className="text-semantic-correct shrink-0"
+                            aria-label="Đã thuộc hết chủ đề này"
                           />
-                        </div>
+                        )}
                       </div>
 
                       {unlocked ? (
@@ -799,18 +847,18 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
                             setCardIndex(0);
                             setFlipped(false);
                           }}
-                          className="w-full h-11 rounded-2xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-bold inline-flex items-center justify-center gap-2 transition-colors"
+                          className="h-9 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 transition-colors shrink-0"
                         >
-                          <span>Học Flashcard ngay</span>
-                          <ArrowRight size={15} />
+                          <span>{isDone ? 'Ôn lại' : 'Học ngay'}</span>
+                          <ArrowRight size={14} />
                         </button>
                       ) : (
                         <Link
                           to="/goi-hoc?pkg=vocab_grammar"
-                          className="w-full h-11 rounded-2xl bg-pop-soft hover:bg-pop/15 text-pop text-sm font-bold inline-flex items-center justify-center gap-2 border border-pop/25"
+                          className="h-9 px-3.5 rounded-xl bg-pop-soft hover:bg-pop/15 text-pop text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 border border-pop/25 transition-colors shrink-0"
                         >
-                          <Lock size={15} />
-                          <span>Mở khóa gói Từ vựng + Ngữ pháp</span>
+                          <Lock size={13} />
+                          <span>Mở khóa</span>
                         </Link>
                       )}
                     </div>
@@ -822,66 +870,60 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
 
           {/* TAB 2: INTERACTIVE GRAMMAR POSTS */}
           {subTab === 'grammar' && (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div
+              className="prox-list flex flex-col gap-2.5"
+              onMouseMove={handleProximityMove}
+              onMouseLeave={handleProximityLeave}
+            >
               {lessons.length === 0 ? (
-                <div className="col-span-full p-8 rounded-3xl bg-paper-card border border-hairline text-center text-sm text-ink-muted">
+                <div className="p-8 rounded-3xl bg-paper-card border border-hairline text-center text-sm text-ink-muted">
                   Chưa có bài học ngữ pháp nào. Quản trị viên có thể đăng hàng loạt bằng JSON chuẩn hóa.
                 </div>
               ) : (
-                lessons.map((les) => {
+                lessons.map((les, idx) => {
                   const unlocked = hasAccess || les.is_free_preview;
                   const prog = lessonProgress[les.id];
-                  const qcCount = les.blocks.filter((b) => b.type === 'quick_check').length;
 
                   return (
                     <div
                       key={les.id}
-                      className="rounded-3xl bg-paper-card border border-hairline p-6 shadow-paper flex flex-col justify-between gap-4"
+                      className="prox-row group rounded-2xl bg-paper-card border border-hairline px-4 sm:px-5 py-3.5 flex items-center justify-between gap-4"
                     >
-                      <div className="space-y-2.5">
-                        <div className="flex flex-wrap items-center justify-between gap-2">
-                          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-paper-raised text-ink-secondary text-xs font-semibold">
-                            <Clock size={12} /> {les.estimated_minutes} phút · {qcCount} câu tương tác
-                          </span>
-                          {prog?.completed ? (
-                            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-semantic-correct-soft text-semantic-correct text-xs font-bold">
-                              <CheckCircle2 size={13} /> Đã học xong
-                            </span>
-                          ) : unlocked && les.is_free_preview && !hasAccess ? (
-                            <span className="px-2.5 py-0.5 rounded-full bg-semantic-correct-soft text-semantic-correct text-[11px] font-bold">
-                              Học thử miễn phí
-                            </span>
-                          ) : !unlocked ? (
-                            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-paper-raised text-ink-muted text-xs font-semibold">
-                              <Lock size={12} /> Cần mở gói
-                            </span>
-                          ) : null}
-                        </div>
-
-                        <h3 className="font-display text-lg font-extrabold text-ink">
+                      <div className="min-w-0 flex items-center gap-3">
+                        <span className="font-mono text-xs font-bold text-ink-muted w-6 shrink-0 tabular-nums">
+                          {String(idx + 1).padStart(2, '0')}
+                        </span>
+                        <h3
+                          className="font-display text-sm sm:text-base font-bold text-ink truncate group-hover:text-accent transition-colors"
+                          title={les.title}
+                        >
                           {les.title}
                         </h3>
-                        <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">
-                          {les.subtitle}
-                        </p>
+                        {prog?.completed && (
+                          <CheckCircle2
+                            size={16}
+                            className="text-semantic-correct shrink-0"
+                            aria-label="Đã hoàn thành bài học"
+                          />
+                        )}
                       </div>
 
                       {unlocked ? (
                         <button
                           type="button"
                           onClick={() => setActiveLessonId(les.id)}
-                          className="w-full h-11 rounded-2xl bg-accent hover:bg-accent-hover text-accent-fg text-sm font-bold inline-flex items-center justify-center gap-2 transition-colors"
+                          className="h-9 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 transition-colors shrink-0"
                         >
-                          <span>{prog?.completed ? 'Ôn lại bài giảng' : 'Mở bài học tương tác'}</span>
-                          <ArrowRight size={15} />
+                          <span>{prog?.completed ? 'Ôn lại' : 'Học ngay'}</span>
+                          <ArrowRight size={14} />
                         </button>
                       ) : (
                         <Link
                           to="/goi-hoc?pkg=vocab_grammar"
-                          className="w-full h-11 rounded-2xl bg-pop-soft hover:bg-pop/15 text-pop text-sm font-bold inline-flex items-center justify-center gap-2 border border-pop/25"
+                          className="h-9 px-3.5 rounded-xl bg-pop-soft hover:bg-pop/15 text-pop text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 border border-pop/25 transition-colors shrink-0"
                         >
-                          <Lock size={15} />
-                          <span>Mở khóa gói để xem bài này</span>
+                          <Lock size={13} />
+                          <span>Mở khóa</span>
                         </Link>
                       )}
                     </div>

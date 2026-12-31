@@ -294,21 +294,163 @@ html.dark {
   animation: lpFloatSlow 4.2s ease-in-out infinite;
 }
 
+/* ============================================================================
+   3D Tactile Flashcard Flip Animation (GPU-only transform)
+   ============================================================================ */
+.fc-scene {
+  perspective: 1400px;
+}
+
+.fc-card {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  transform-style: preserve-3d;
+  transition: transform 560ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.fc-card[data-flipped='true'] {
+  transform: rotateY(180deg);
+}
+
+.fc-face {
+  grid-column: 1 / 1;
+  grid-row: 1 / 1;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.fc-face-back {
+  transform: rotateY(180deg);
+}
+
+@keyframes fcCardSwap {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.fc-swap {
+  animation: fcCardSwap 240ms var(--ease-out) both;
+}
+
+/* ============================================================================
+   Proximity Spotlight Glow Rows (Vocab Flashcard & Interactive Grammar lists)
+   ============================================================================ */
+.prox-row {
+  position: relative;
+  overflow: hidden;
+  transition:
+    background-color 220ms var(--ease-out),
+    border-color 220ms var(--ease-out),
+    transform 220ms var(--ease-out),
+    box-shadow 240ms var(--ease-out);
+}
+
+.prox-row::before,
+.prox-row::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 280ms var(--ease-out);
+}
+
+/* Soft ambient surface illumination when cursor approaches near the row */
+.prox-row::before {
+  background: radial-gradient(
+    360px circle at var(--px, -500px) var(--py, -500px),
+    rgb(var(--c-accent) / 0.13),
+    rgb(var(--c-pop) / 0.05) 45%,
+    transparent 70%
+  );
+  z-index: 0;
+}
+
+html.dark .prox-row::before {
+  background: radial-gradient(
+    380px circle at var(--px, -500px) var(--py, -500px),
+    rgb(var(--c-accent) / 0.2),
+    rgb(var(--c-pop) / 0.08) 45%,
+    transparent 72%
+  );
+}
+
+/* Crisp glowing border ring reacting to pointer proximity */
+.prox-row::after {
+  padding: 1.5px;
+  background: radial-gradient(
+    260px circle at var(--px, -500px) var(--py, -500px),
+    rgb(var(--c-accent) / 0.85),
+    rgb(var(--c-pop) / 0.45) 48%,
+    transparent 74%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  z-index: 1;
+}
+
+.prox-list[data-active='true'] .prox-row::before,
+.prox-list[data-active='true'] .prox-row::after {
+  opacity: 1;
+}
+
+.prox-row:hover {
+  box-shadow: var(--shadow-paper);
+}
+
+.prox-row > * {
+  position: relative;
+  z-index: 2;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-enter,
   .lp-hero-rise,
   .lp-hero-pop,
   .lp-orbit-slow,
   .lp-mascot-float,
-  .lp-satellite-float {
+  .lp-satellite-float,
+  .fc-swap {
     animation: none !important;
   }
   .lp-reveal,
   .lp-collapse,
-  .lp-card {
+  .lp-card,
+  .fc-card,
+  .prox-row,
+  .prox-row::before,
+  .prox-row::after {
     transition: none !important;
     transform: none !important;
     opacity: 1 !important;
+  }
+  .prox-row::before,
+  .prox-row::after {
+    display: none;
+  }
+  .fc-card[data-flipped='true'] .fc-face-front {
+    display: none;
+  }
+  .fc-card[data-flipped='false'] .fc-face-back {
+    display: none;
+  }
+  .fc-face-back {
+    transform: none !important;
   }
   .lp-collapse[data-open='false'] {
     display: none;
