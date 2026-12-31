@@ -27,11 +27,14 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
 }) => {
   const [selectedSection, setSelectedSection] = useState<SectionType>('pronunciation');
   const [sourceFilter, setSourceFilter] = useState<string>('ALL');
+  const [visibleCount, setVisibleCount] = useState<number>(40);
 
   const activePool = pools.find((p) => p.section_type === selectedSection) || pools[0];
   const filteredGroups = activePool
     ? activePool.groups.filter((g) => sourceFilter === 'ALL' || g.source_exam === sourceFilter)
     : [];
+  const visibleGroups = filteredGroups.slice(0, visibleCount);
+  const remainingCount = Math.max(0, filteredGroups.length - visibleGroups.length);
 
   return (
     <div className="space-y-6 animate-enter">
@@ -75,7 +78,10 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
                 <button
                   key={pool.section_type}
                   type="button"
-                  onClick={() => setSelectedSection(pool.section_type)}
+                  onClick={() => {
+                    setSelectedSection(pool.section_type);
+                    setVisibleCount(40);
+                  }}
                   className={`w-full text-left px-3 py-2.5 rounded-xl transition-colors duration-150 ${
                     isActive
                       ? 'bg-accent-soft text-accent'
@@ -128,7 +134,10 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
               <div className="flex items-center gap-2">
                 <select
                   value={sourceFilter}
-                  onChange={(e) => setSourceFilter(e.target.value)}
+                  onChange={(e) => {
+                    setSourceFilter(e.target.value);
+                    setVisibleCount(40);
+                  }}
                   className="h-10 px-3.5 rounded-xl border border-hairline-strong text-xs font-semibold text-ink bg-paper"
                 >
                   <option value="ALL">Tất cả nguồn ({activePool.group_count})</option>
@@ -166,7 +175,7 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
                   </button>
                 </div>
               )}
-              {filteredGroups.map((g) => (
+              {visibleGroups.map((g) => (
                 <article
                   key={g.id}
                   className="rounded-xl border border-hairline bg-paper p-4 space-y-3"
@@ -278,6 +287,25 @@ export const QuestionBankView: React.FC<QuestionBankViewProps> = ({
                   </div>
                 </article>
               ))}
+
+              {remainingCount > 0 && (
+                <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
+                  <button
+                    type="button"
+                    onClick={() => setVisibleCount((prev) => prev + 60)}
+                    className="h-10 px-5 rounded-xl bg-paper-raised hover:bg-paper-hover border border-hairline-strong text-xs font-semibold text-ink transition-colors"
+                  >
+                    Xem thêm {Math.min(60, remainingCount)} nhóm (đang hiện {visibleGroups.length}/{filteredGroups.length})
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setVisibleCount(filteredGroups.length)}
+                    className="h-10 px-4 rounded-xl text-xs font-semibold text-accent hover:underline"
+                  >
+                    Hiện tất cả ({filteredGroups.length})
+                  </button>
+                </div>
+              )}
             </div>
           </section>
         )}

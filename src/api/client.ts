@@ -92,40 +92,87 @@ function mapSupabaseProfile(row: any): UserProfile {
   };
 }
 
-async function fetchSupabaseGroups(): Promise<QuestionGroup[]> {
+const SUPABASE_PAGE_SIZE = 1000;
+let cachedSupabaseGroups: QuestionGroup[] | null = null;
+let inflightSupabaseGroups: Promise<QuestionGroup[]> | null = null;
+
+function invalidateSupabaseGroupsCache() {
+  cachedSupabaseGroups = null;
+  inflightSupabaseGroups = null;
+}
+
+async function fetchSupabaseGroups(forceRefresh = false): Promise<QuestionGroup[]> {
   if (!supabase) return [];
-  const { data, error } = await supabase
-    .from('question_groups')
-    .select('*, questions(*)')
-    .eq('is_published', true)
-    .order('created_at', { ascending: true });
-  if (error) throw new Error(error.message);
-  return (data || []).map((g: any) => ({
-    id: g.id,
-    section_type: g.section_type,
-    sub_type: g.sub_type,
-    level: g.level || 'thcs',
-    scope: g.scope || 'both',
-    is_free_preview: Boolean(g.is_free_preview),
-    source_exam: g.source_exam,
-    media_url: g.media_url,
-    notice_box: g.notice_box,
-    passage_html: g.passage_html,
-    passage_title: g.passage_title,
-    passage_genre: g.passage_genre,
-    shared_options: g.shared_options,
-    questions: (g.questions || []).sort((a: any, b: any) => a.order_in_group - b.order_in_group),
-  }));
+  if (!forceRefresh && cachedSupabaseGroups) return cachedSupabaseGroups;
+  if (!forceRefresh && inflightSupabaseGroups) return inflightSupabaseGroups;
+
+  const loader = (async () => {
+    const allRows: any[] = [];
+    let offset = 0;
+
+    while (true) {
+      const { data, error } = await supabase!
+        .from('question_groups')
+        .select('*, questions(*)')
+        .eq('is_published', true)
+        .order('created_at', { ascending: true })
+        .order('id', { ascending: true })
+        .range(offset, offset + SUPABASE_PAGE_SIZE - 1);
+      if (error) throw new Error(error.message);
+      const batch = data || [];
+      allRows.push(...batch);
+      if (batch.length < SUPABASE_PAGE_SIZE) break;
+      offset += SUPABASE_PAGE_SIZE;
+    }
+
+    const mapped: QuestionGroup[] = allRows.map((g: any) => ({
+      id: g.id,
+      section_type: g.section_type,
+      sub_type: g.sub_type,
+      level: g.level || 'thcs',
+      scope: g.scope || 'both',
+      is_free_preview: Boolean(g.is_free_preview),
+      source_exam: g.source_exam,
+      media_url: g.media_url,
+      notice_box: g.notice_box,
+      passage_html: g.passage_html,
+      passage_title: g.passage_title,
+      passage_genre: g.passage_genre,
+      shared_options: g.shared_options,
+      questions: (g.questions || []).sort((a: any, b: any) => a.order_in_group - b.order_in_group),
+    }));
+    cachedSupabaseGroups = mapped;
+    return mapped;
+  })();
+
+  inflightSupabaseGroups = loader;
+  try {
+    return await loader;
+  } finally {
+    inflightSupabaseGroups = null;
+  }
 }
 
 async function fetchSupabaseAnswerLogs(userId: string): Promise<SimpleAnswerLog[]> {
   if (!supabase) return [];
-  const { data, error } = await supabase
-    .from('attempt_answers')
-    .select('group_id, question_id, section_type, is_correct, answered_at')
-    .eq('user_id', userId);
-  if (error) throw new Error(error.message);
-  return (data || []) as SimpleAnswerLog[];
+  const allRows: SimpleAnswerLog[] = [];
+  let offset = 0;
+
+  while (true) {
+    const { data, error } = await supabase
+      .from('attempt_answers')
+      .select('group_id, question_id, section_type, is_correct, answered_at')
+      .eq('user_id', userId)
+      .order('id', { ascending: true })
+      .range(offset, offset + SUPABASE_PAGE_SIZE - 1);
+    if (error) throw new Error(error.message);
+    const batch = (data || []) as SimpleAnswerLog[];
+    allRows.push(...batch);
+    if (batch.length < SUPABASE_PAGE_SIZE) break;
+    offset += SUPABASE_PAGE_SIZE;
+  }
+
+  return allRows;
 }
 
 function makeAttemptId(): string {
@@ -284,13 +331,22 @@ export const api = {
       }
       const progress: Record<string, Record<string, VocabMasteryStatus>> = {};
       if (userId) {
-        const { data: progRows } = await supabase
-          .from('vocab_progress')
-          .select('deck_id, card_id, status')
-          .eq('user_id', userId);
-        for (const row of progRows || []) {
-          if (!progress[row.deck_id]) progress[row.deck_id] = {};
-          progress[row.deck_id][row.card_id] = row.status as VocabMasteryStatus;
+        let offset = 0;
+        while (true) {
+          const { data: progRows, error: pErr } = await supabase
+            .from('vocab_progress')
+            .select('deck_id, card_id, status')
+            .eq('user_id', userId)
+            .order('id', { ascending: true })
+            .range(offset, offset + SUPABASE_PAGE_SIZE - 1);
+          if (pErr) break;
+          const batch = progRows || [];
+          for (const row of batch) {
+            if (!progress[row.deck_id]) progress[row.deck_id] = {};
+            progress[row.deck_id][row.card_id] = row.status as VocabMasteryStatus;
+          }
+          if (batch.length < SUPABASE_PAGE_SIZE) break;
+          offset += SUPABASE_PAGE_SIZE;
         }
       }
       const decks: VocabDeck[] = (deckRows || []).map((d: any) => ({
@@ -928,6 +984,7 @@ export const api = {
             .upsert(slice, { onConflict: 'id' });
           if (qErr) throw new Error(qErr.message);
         }
+        invalidateSupabaseGroupsCache();
         return {
           importedCount: groupRows.length,
           updatedCount: 0,
@@ -1479,35 +1536,43 @@ export const api = {
       let allUserPkgs: any[] = [];
 
       if (studentIds.length > 0) {
-        const [attRes, logRes, vRes, lRes, pkgRes] = await Promise.all([
+        const fetchAllInStudents = async (table: string, selectCols: string) => {
+          const rows: any[] = [];
+          let offset = 0;
+          while (true) {
+            const { data, error } = await supabase!
+              .from(table)
+              .select(selectCols)
+              .in('user_id', studentIds)
+              .range(offset, offset + SUPABASE_PAGE_SIZE - 1);
+            if (error) throw new Error(error.message);
+            const batch = data || [];
+            rows.push(...batch);
+            if (batch.length < SUPABASE_PAGE_SIZE) break;
+            offset += SUPABASE_PAGE_SIZE;
+          }
+          return rows;
+        };
+
+        const [attRes, logs, vocabProg, lessonProg, pkgRes] = await Promise.all([
           supabase
             .from('exam_attempts')
             .select('id, user_id, title, status, score_10, correct_count, total_questions, started_at, submitted_at')
             .in('user_id', studentIds)
             .order('started_at', { ascending: false }),
-          supabase
-            .from('attempt_answers')
-            .select('user_id, section_type, is_correct')
-            .in('user_id', studentIds),
-          supabase
-            .from('vocab_progress')
-            .select('user_id, status')
-            .in('user_id', studentIds),
-          supabase
-            .from('lesson_progress')
-            .select('user_id, completed')
-            .in('user_id', studentIds),
+          fetchAllInStudents('attempt_answers', 'user_id, section_type, is_correct'),
+          fetchAllInStudents('vocab_progress', 'user_id, status').catch(() => []),
+          fetchAllInStudents('lesson_progress', 'user_id, completed').catch(() => []),
           supabase
             .from('user_packages')
             .select('user_id, package_code')
             .in('user_id', studentIds),
         ]);
         if (attRes.error) throw new Error(attRes.error.message);
-        if (logRes.error) throw new Error(logRes.error.message);
         allAttempts = attRes.data || [];
-        allLogs = logRes.data || [];
-        allVocabProg = vRes.data || [];
-        allLessonProg = lRes.data || [];
+        allLogs = logs;
+        allVocabProg = vocabProg;
+        allLessonProg = lessonProg;
         allUserPkgs = pkgRes.data || [];
       }
 
@@ -1818,6 +1883,7 @@ export const api = {
     if (isSupabaseConfigured && supabase) {
       const { error } = await supabase.from('question_groups').delete().eq('id', groupId);
       if (error) throw new Error(error.message);
+      invalidateSupabaseGroupsCache();
       return { deleted: groupId };
     }
 
