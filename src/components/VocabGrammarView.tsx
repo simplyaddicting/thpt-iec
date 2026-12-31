@@ -672,22 +672,30 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
     },
   ];
 
-  // Track pointer position relative to every row in the list for proximity spotlight glow
+  // Illuminate each whole row proportionally as the pointer approaches it
   const handleProximityMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    const container = e.currentTarget;
-    container.dataset.active = 'true';
-    const rows = container.querySelectorAll<HTMLElement>('.prox-row');
+    const rows = e.currentTarget.querySelectorAll<HTMLElement>('.prox-row');
     const { clientX, clientY } = e;
+    const radius = 150;
     for (let i = 0; i < rows.length; i += 1) {
       const row = rows[i];
       const rect = row.getBoundingClientRect();
-      row.style.setProperty('--px', `${clientX - rect.left}px`);
-      row.style.setProperty('--py', `${clientY - rect.top}px`);
+      const dx =
+        clientX < rect.left ? rect.left - clientX : clientX > rect.right ? clientX - rect.right : 0;
+      const dy =
+        clientY < rect.top ? rect.top - clientY : clientY > rect.bottom ? clientY - rect.bottom : 0;
+      const dist = Math.hypot(dx, dy);
+      const t = Math.max(0, 1 - dist / radius);
+      const intensity = t * t;
+      row.style.setProperty('--prox', intensity.toFixed(3));
     }
   };
 
   const handleProximityLeave = (e: React.MouseEvent<HTMLDivElement>) => {
-    e.currentTarget.dataset.active = 'false';
+    const rows = e.currentTarget.querySelectorAll<HTMLElement>('.prox-row');
+    for (let i = 0; i < rows.length; i += 1) {
+      rows[i].style.removeProperty('--prox');
+    }
   };
 
   return (
