@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01e-qua-khu-don",
+      "category": "grammar",
+      "title": "Thì Quá khứ đơn (Simple Past Tense)",
+      "subtitle": "Nắm vững động từ thường V2/ed & was/were, quy tắc phát âm -ed ăn điểm 100%, động từ bất quy tắc hay thi và cấu trúc used to.",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 5,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Các cách dùng cốt lõi của thì Quá khứ đơn",
+          "body": "Thì Quá khứ đơn diễn tả những sự việc đã xảy ra và CHẤM DỨT HOÀN TOÀN trong quá khứ, không còn dính dáng đến hiện tại. Đây là thì trụ cột trong bài đọc hiểu, chia động từ và câu phát âm đuôi -ed.",
+          "bullets": [
+            "a) Hành động xảy ra và kết thúc tại một thời điểm xác định trong quá khứ: Our class visited the Vietnam Museum of Ethnology last Sunday. (Chủ nhật tuần trước lớp mình đã đi thăm Bảo tàng Dân tộc học Việt Nam.)",
+            "b) Một chuỗi các hành động xảy ra nối tiếp nhau trong quá khứ (kể chuyện): He came home, put down his bag, and turned on the computer. (Cậu ấy về nhà, đặt cặp xuống và bật máy tính lên.)",
+            "c) Thói quen hoặc trạng thái kéo dài trong quá khứ nhưng nay không còn nữa (hay đi với used to + V): When I was in primary school, I walked to school every day. (Hồi học tiểu học, ngày nào mình cũng đi bộ đến trường.)",
+            "d) Hành động ngắn xen vào khi một hành động khác đang diễn ra trong quá khứ (kết hợp với Quá khứ tiếp diễn): While we were having dinner, the power went out. (Trong lúc nhà mình đang ăn tối thì mất điện.)"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức với Động từ thường (Ordinary Verbs)",
+          "formula": "(+) S + V2 (bất quy tắc) / V-ed (có quy tắc)\n(-) S + did not (didn't) + V(nguyên mẫu)\n(?) Did + S + V(nguyên mẫu)?\n    → Yes, S + did. | No, S + didn't.",
+          "note": "Quá khứ đơn dùng chung 'did / didn't' cho TẤT CẢ các ngôi (I, You, We, They, He, She, It). Khi đã có 'did / didn't', động từ chính BẮT BUỘC trả về nguyên mẫu!",
+          "examples": [
+            {
+              "en": "She bought a great English grammar book yesterday afternoon.",
+              "vi": "Chiều hôm qua bạn ấy đã mua một cuốn sách ngữ pháp tiếng Anh rất hay."
+            },
+            {
+              "en": "We didn't go on the picnic because it rained heavily.",
+              "vi": "Chúng mình đã không đi dã ngoại vì trời mưa to."
+            },
+            {
+              "en": "Did you finish the practice test before 9 p.m. last night?",
+              "vi": "Tối qua bạn có làm xong bài thi thử trước 9 giờ tối không?"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức với Động từ TO BE (was / were) & Cấu trúc USED TO",
+          "formula": "(+) S + was / were + Danh từ / Tính từ / Cụm giới từ\n    [I, He, She, It, N số ít → was | You, We, They, N số nhiều → were]\n(-) S + was not (wasn't) / were not (weren't) + ...\n(?) Was / Were + S + ...?\n\nThói quen quá khứ:  (+) S + used to + V(nguyên mẫu)\n                    (-) S + didn't use to + V(nguyên mẫu)\n                    (?) Did + S + use to + V(nguyên mẫu)?",
+          "note": "KHÔNG dùng 'did/didn't' với 'was/were' (Sai: Didn't you were at home? → Đúng: Weren't you at home?). Trong 'didn't use to / Did ... use to', bỏ chữ '-d' ở 'use'!",
+          "examples": [
+            {
+              "en": "The streets in my hometown were much quieter ten years ago.",
+              "vi": "Đường phố ở quê mình yên tĩnh hơn nhiều cách đây mười năm."
+            },
+            {
+              "en": "I wasn't confident in English speaking last year, but now I am.",
+              "vi": "Năm ngoái mình không tự tin khi nói tiếng Anh, nhưng giờ thì có rồi."
+            },
+            {
+              "en": "My grandfather used to ride a bicycle to work every day.",
+              "vi": "Ông nội mình trước đây từng đạp xe đi làm mỗi ngày."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01e-1",
+          "question": "Kiểm tra nhanh: Last weekend, my friends and I ______ voluntary work at a local charity center.",
+          "options": {
+            "A": "do",
+            "B": "did",
+            "C": "have done",
+            "D": "were doing"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm 'Last weekend' (cuối tuần trước) là mốc thời gian quá khứ xác định đã chấm dứt → chia Quá khứ đơn. Quá khứ của 'do' là 'did'."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Quy tắc thêm -ED, Cách phát âm -ED & Động từ bất quy tắc V2 dễ nhầm",
+          "columns": [
+            "Quy tắc chính tả / Phát âm / V2",
+            "Ví dụ minh họa & Mẹo nhớ"
+          ],
+          "rows": [
+            [
+              "Động từ thường: thêm -ed | Tận cùng -e: chỉ thêm -d",
+              "walk → walked, clean → cleaned | live → lived, decide → decided"
+            ],
+            [
+              "Phụ âm + y → đổi y thành i + ed | Nguyên âm + y → giữ y + ed",
+              "study → studied, try → tried | play → played, enjoy → enjoyed"
+            ],
+            [
+              "1 âm tiết CVC (trừ w, x, y): gấp đôi phụ âm cuối + ed",
+              "stop → stopped, plan → planned, drop → dropped (nhưng fix → fixed)"
+            ],
+            [
+              "Phát âm /ɪd/ sau âm cuối /t/, /d/",
+              "wanted, needed, decided, visited, invited (Mẹo nhớ: Tiền Đô)"
+            ],
+            [
+              "Phát âm /t/ sau âm vô thanh /p, k, f, s, ʃ, tʃ/",
+              "stopped, worked, laughed, missed, washed, watched (Mẹo: Sáng Sớm Chạy Khắp Phố Phường)"
+            ],
+            [
+              "Phát âm /d/ sau các âm hữu thanh còn lại & nguyên âm",
+              "played, cleaned, lived, studied, opened, arrived"
+            ],
+            [
+              "V2 dễ nhầm hay thi: buy/bring/think/teach/catch",
+              "buy → bought, bring → brought, think → thought, teach → taught, catch → caught"
+            ],
+            [
+              "V2 dễ nhầm cặp đôi: feel/fall, find/found, leave/live",
+              "feel → felt ≠ fall → fell | find → found (tìm thấy) ≠ found → founded (thành lập) | leave → left"
+            ]
+          ]
+        },
+        {
+          "type": "theory",
+          "heading": "3. Các cấu trúc nâng cao dùng Quá khứ đơn trong đề thi vào 10",
+          "body": "Ngoài ngữ cảnh kể chuyện quá khứ, dạng thức Quá khứ đơn (V2/ed và were) còn được dùng để diễn tả 'quá khứ giả định' (trái với thực tế ở hiện tại) trong 3 chuyên đề trọng tâm lớp 9:",
+          "bullets": [
+            "a) Câu ước ở hiện tại với WISH / IF ONLY: I wish I spoke English fluently like a native speaker. (Ước gì mình nói tiếng Anh trôi chảy như người bản xứ. — Động từ to be luôn ưu tiên 'were'.)",
+            "b) Mệnh đề If của Câu điều kiện loại 2: If I were you, I would make a clear revision schedule. (Nếu mình là bạn, mình sẽ lập một lịch ôn tập rõ ràng.)",
+            "c) Cấu trúc 'It's (high/about) time + S + V2/ed' (Đã đến lúc ai đó phải làm gì): It's high time we started preparing for the entrance exam. (Đã đến lúc chúng ta bắt đầu chuẩn bị cho kỳ thi vào 10 rồi.)",
+            "d) Cấu trúc 'S + would rather + S2 + V2/ed' (Muốn ai đó làm gì ở hiện tại): I'd rather you didn't make so much noise while I'm studying. (Mình muốn bạn đừng gây ồn ào thế khi mình đang học.)"
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01e-2",
+          "question": "Did your parents ______ you go to the music concert with your friends last Saturday?",
+          "options": {
+            "A": "let",
+            "B": "lets",
+            "C": "letting",
+            "D": "were letting"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong câu nghi vấn Quá khứ đơn 'Did + S + V(nguyên mẫu)?', động từ chính giữ nguyên mẫu 'let'. (Lưu ý: cả 3 dạng của let đều là let – let – let.)"
+        },
+        {
+          "type": "comparison",
+          "title": "4. Bảng Dấu hiệu nhận biết thì Quá khứ đơn",
+          "columns": [
+            "Từ / Cụm từ nhận biết",
+            "Ý nghĩa & Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "yesterday / yesterday morning / the day before yesterday",
+              "Hôm qua / hôm kia — We took a mock exam yesterday morning."
+            ],
+            [
+              "last night / last week / last month / last year / last summer",
+              "Tối qua / tuần trước / năm ngoái — She won a scholarship last year."
+            ],
+            [
+              "[khoảng thời gian] + ago (two days ago, five years ago)",
+              "Cách đây... — Our school opened this library five years ago."
+            ],
+            [
+              "in + [năm quá khứ] (in 2020, in the 19th century)",
+              "Vào năm... — Uncle Ho read the Declaration of Independence in 1945."
+            ],
+            [
+              "when + S + V2/ed (mệnh đề mốc thời gian quá khứ)",
+              "Khi... — When I was ten, my family moved to Ho Chi Minh City."
+            ],
+            [
+              "in the past / formerly / once upon a time",
+              "Trong quá khứ / ngày xửa ngày xưa — In the past, people wrote letters by hand."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01e-3",
+          "question": "Chọn từ có phần đuôi '-ed' phát âm KHÁC với các từ còn lại:",
+          "options": {
+            "A": "watched",
+            "B": "washed",
+            "C": "stopped",
+            "D": "played"
+          },
+          "correct_answer": "D",
+          "explanation": "'watched' (/tʃt/), 'washed' (/ʃt/), và 'stopped' (/pt/) đều kết thúc bằng âm vô thanh nên đuôi '-ed' phát âm là /t/. Riêng 'played' kết thúc bằng nguyên âm đôi /eɪ/ (hữu thanh) nên '-ed' phát âm là /d/."
+        },
+        {
+          "type": "comparison",
+          "title": "5. So sánh nhanh: Quá khứ đơn vs. Hiện tại hoàn thành",
+          "columns": [
+            "Quá khứ đơn (Simple Past)",
+            "Hiện tại hoàn thành (Present Perfect)"
+          ],
+          "rows": [
+            [
+              "Hành động đã chấm dứt hoàn toàn, có mốc thời gian rõ",
+              "Hành động không rõ mốc hoặc kéo dài đến hiện tại"
+            ],
+            [
+              "Dùng với: yesterday, ago, last..., in 2021, When...?",
+              "Dùng với: since, for, already, yet, just, ever, so far"
+            ],
+            [
+              "VD: He lived in Hue for 3 years. (Giờ KHÔNG còn ở Huế nữa)",
+              "VD: He has lived in Hue for 3 years. (Giờ VẪN đang ở Huế)"
+            ],
+            [
+              "VD: When did you buy this bike?",
+              "VD: How long have you had this bike?"
+            ],
+            [
+              "Dùng 'last + V2 + ... ago' để nói lần cuối làm gì",
+              "Chuyển sang phủ định 'haven't/hasn't + V3 + for...'"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #1: Đừng chia V2 sau 'didn't' và 'Did'!",
+          "content": "Rất nhiều học sinh theo phản xạ viết 'didn't went', 'didn't bought', 'Did you saw...?' hoặc 'didn't used to'. Hãy khắc cốt ghi tâm: Trợ động từ 'did / didn't' đã gánh hết thì quá khứ rồi, nên động từ đi sau PHẢI ở dạng nguyên mẫu ('didn't go', 'didn't buy', 'Did you see...?', 'didn't use to')!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01e-4",
+          "question": "My grandmother ______ tell us folk tales every evening when we were kids.",
+          "options": {
+            "A": "uses to",
+            "B": "used to",
+            "C": "was used to",
+            "D": "didn't used to"
+          },
+          "correct_answer": "B",
+          "explanation": "Diễn tả thói quen trong quá khứ nay không còn nữa dùng 'used to + V(nguyên mẫu)'. Lưu ý phân biệt với 'be used to + V-ing' (quen với việc gì). Đáp án D sai ngữ pháp ('didn't used to')."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #2: Nhớ phân biệt 'found' (V2 của find) và 'founded' (V2 của found)",
+          "content": "Đề thi vào 10 cực kỳ hay ra bẫy cặp động từ: (1) find – found – found (tìm thấy) ≠ found – founded – founded (thành lập, sáng lập). VD: 'Our school was founded in 1995.' (Trường tôi được thành lập năm 1995 — KHÔNG dùng 'was found'!). (2) Tương tự: fall – fell – fallen (ngã/rơi) ≠ feel – felt – felt (cảm thấy)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01e-5",
+          "question": "This famous historical high school ______ more than a hundred years ago.",
+          "options": {
+            "A": "found",
+            "B": "was found",
+            "C": "was founded",
+            "D": "has been founded"
+          },
+          "correct_answer": "C",
+          "explanation": "Có 'more than a hundred years ago' → chia Quá khứ đơn. Nghĩa của câu là 'được thành lập' (bị động của động từ 'found' → 'founded'), nên chọn 'was founded' (không phải 'was found' = được tìm thấy)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01e-6",
+          "question": "Tìm lỗi sai cần sửa: Why (A) didn't you (B) told me that the exam schedule (C) changed (D) yesterday morning?",
+          "options": {
+            "A": "didn't you",
+            "B": "told",
+            "C": "changed",
+            "D": "yesterday morning"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau trợ động từ 'didn't' trong câu hỏi phủ định Quá khứ đơn, động từ chính phải ở dạng nguyên mẫu. Sửa 'told' → 'tell'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01e-7",
+          "question": "As soon as the school bell ______, the students packed their bags and ______ out of the classroom.",
+          "options": {
+            "A": "rings / rushed",
+            "B": "rang / rushed",
+            "C": "was ringing / rush",
+            "D": "has rung / rushed"
+          },
+          "correct_answer": "B",
+          "explanation": "Diễn tả một chuỗi 3 hành động xảy ra nối tiếp nhau trong quá khứ (chuông reo → học sinh thu dọn cặp → ùa ra khỏi lớp). Vì vế giữa có 'packed' (QKĐ), cả hai chỗ trống đều chia Quá khứ đơn: 'rang' (V2 của ring) và 'rushed'."
+        }
+      ]
+    }
+  ]
+}

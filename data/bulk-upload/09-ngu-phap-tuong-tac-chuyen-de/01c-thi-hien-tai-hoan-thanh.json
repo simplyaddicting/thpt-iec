@@ -1,0 +1,291 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01c-hien-tai-hoan-thanh",
+      "category": "grammar",
+      "title": "Thì Hiện tại hoàn thành (Present Perfect Tense)",
+      "subtitle": "Chuyên đề 'xương sống' đề thi vào 10: công thức have/has + V3, phân biệt for/since, so sánh với Quá khứ đơn và 4 dạng viết lại câu đồng nghĩa.",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 3,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Khi nào dùng thì Hiện tại hoàn thành?",
+          "body": "Thì Hiện tại hoàn thành là cầu nối giữa QUÁ KHỨ và HIỆN TẠI. Đây là một trong 3 thì xuất hiện dày đặc nhất trong cả phần trắc nghiệm lẫn viết lại câu của đề thi tuyển sinh vào lớp 10.",
+          "bullets": [
+            "a) Hành động bắt đầu trong quá khứ, kéo dài đến hiện tại và có thể tiếp tục ở tương lai (thường đi với for / since): We have lived in this neighborhood for ten years. (Gia đình mình đã sống ở khu phố này được 10 năm rồi.)",
+            "b) Hành động đã xảy ra trong quá khứ NHƯNG KHÔNG nêu rõ thời điểm cụ thể (nhấn mạnh trải nghiệm hoặc sự việc đã xảy ra): Have you ever visited Hoi An Ancient Town? (Bạn đã từng đến thăm Phố cổ Hội An bao giờ chưa?)",
+            "c) Hành động vừa mới xảy ra hoặc để lại kết quả rõ rệt ở hiện tại: Oh no! I have lost my student ID card, so I can't enter the library. (Ôi không! Mình làm mất thẻ học sinh rồi nên không vào thư viện được.)",
+            "d) Hành động lặp đi lặp lại nhiều lần từ quá khứ đến hiện tại (đi với several times, many times, twice...): She has read that English novel three times. (Bạn ấy đã đọc cuốn tiểu thuyết tiếng Anh đó ba lần rồi.)"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức chuẩn của thì Hiện tại hoàn thành",
+          "formula": "(+) S + have / has + V3 / V-ed\n    [I, You, We, They, N số nhiều → have ('ve) | He, She, It, N số ít → has ('s)]\n(-) S + have not (haven't) / has not (hasn't) + V3 / V-ed\n(?) Have / Has + S + V3 / V-ed?\n    → Yes, S + have/has. | No, S + haven't/hasn't.",
+          "note": "V3 là quá khứ phân từ (cột 3 trong bảng động từ bất quy tắc, VD: go → gone, write → written). Tránh nhầm V2 (quá khứ đơn) với V3 (VD: Sai 'have wrote' → Đúng 'have written').",
+          "examples": [
+            {
+              "en": "Minh has already finished all his grammar exercises.",
+              "vi": "Minh đã làm xong toàn bộ bài tập ngữ pháp rồi."
+            },
+            {
+              "en": "They haven't received the exam results yet.",
+              "vi": "Họ vẫn chưa nhận được kết quả kỳ thi."
+            },
+            {
+              "en": "How long have you known your best friend?",
+              "vi": "Bạn đã quen người bạn thân nhất của mình bao lâu rồi?"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "4 Công thức Viết lại câu đồng nghĩa kinh điển thi vào 10",
+          "formula": "1) S + started / began + V-ing / to V + [thời gian] ago / in [năm]\n   ↔ S + have/has + V3/ed + for [khoảng thời gian] / since [mốc thời gian]\n\n2) S + last + V2/ed + [thời gian] ago / when + S + V2/ed\n   ↔ S + haven't/hasn't + V3/ed + for [khoảng] / since [mốc]\n   ↔ The last time + S + V2/ed + was + [thời gian] ago\n   ↔ It is / has been + [khoảng thời gian] + since + S + (last) + V2/ed\n\n3) This/It is the first time + S + have/has + (ever) + V3/ed\n   ↔ S + have/has + never + V3/ed + ... + before\n\n4) S + have/has + never + V3/ed + a more [adj] N / such a [adj] N\n   ↔ This is + the + [so sánh nhất] + N + (that) + S + have/has + ever + V3/ed",
+          "note": "Mẹo cốt tử: Khi đổi từ 'started/began ... ago' sang Hiện tại hoàn thành, BỎ 'started/began' và BỎ 'ago', chia động từ chính sang V3/ed và đổi 'ago' thành 'for' (hoặc 'in/when' thành 'since').",
+          "examples": [
+            {
+              "en": "She started learning English five years ago. ↔ She has learned English for five years.",
+              "vi": "Bạn ấy bắt đầu học tiếng Anh cách đây 5 năm. ↔ Bạn ấy đã học tiếng Anh được 5 năm."
+            },
+            {
+              "en": "I last met my primary teacher two years ago. ↔ I haven't met my primary teacher for two years.",
+              "vi": "Lần cuối mình gặp cô giáo tiểu học là 2 năm trước. ↔ Mình đã không gặp cô giáo tiểu học 2 năm rồi."
+            },
+            {
+              "en": "This is the first time I have eaten Hue beef noodles. ↔ I have never eaten Hue beef noodles before.",
+              "vi": "Đây là lần đầu tiên mình ăn bún bò Huế. ↔ Mình chưa bao giờ ăn bún bò Huế trước đây."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01c-1",
+          "question": "Kiểm tra nhanh: My English teacher ______ at this secondary school since 2016.",
+          "options": {
+            "A": "teaches",
+            "B": "taught",
+            "C": "has taught",
+            "D": "have taught"
+          },
+          "correct_answer": "C",
+          "explanation": "Có dấu hiệu 'since 2016' (từ năm 2016 đến nay) → chia Hiện tại hoàn thành. Chủ ngữ 'My English teacher' số ít → 'has taught' (V3 của teach là taught)."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Nhóm động từ bất quy tắc V1 → V2 → V3 dễ nhầm nhất & 'been to' vs 'gone to'",
+          "columns": [
+            "Dạng hay nhầm / Cấu trúc",
+            "Phân biệt chuẩn & Ví dụ"
+          ],
+          "rows": [
+            [
+              "write → wrote → written | speak → spoke → spoken",
+              "She has written three essays this week. (KHÔNG dùng 'has wrote')"
+            ],
+            [
+              "begin → began → begun | drink → drank → drunk",
+              "The school ceremony has just begun. (KHÔNG dùng 'has began')"
+            ],
+            [
+              "see → saw → seen | go → went → gone / been",
+              "Have you seen my calculator anywhere?"
+            ],
+            [
+              "choose → chose → chosen | break → broke → broken",
+              "He has broken his glasses, so he can't read the board."
+            ],
+            [
+              "become → became → become | come → came → come",
+              "Lưu ý V3 giống V1: Hanoi has become much more modern."
+            ],
+            [
+              "have/has BEEN to (đã đi và đã trở về)",
+              "Lan has been to Da Lat twice. (Lan từng đi Đà Lạt 2 lần, giờ đang ở nhà.)"
+            ],
+            [
+              "have/has GONE to (đã đi và hiện vẫn ở đó / chưa về)",
+              "Dad has gone to the supermarket. (Bố đi siêu thị rồi, hiện chưa về nhà.)"
+            ]
+          ]
+        },
+        {
+          "type": "theory",
+          "heading": "3. Phân biệt chi tiết các trạng từ vàng: FOR / SINCE, JUST / ALREADY / YET, EVER / NEVER",
+          "body": "Đề thi vào 10 thường kiểm tra vị trí đứng và sắc thái nghĩa của các trạng từ đi kèm Hiện tại hoàn thành. Hãy nắm chắc 4 cặp sau:",
+          "bullets": [
+            "a) FOR + khoảng thời gian (for 3 years, for a long time, for two weeks, for ages) ≠ SINCE + mốc thời gian bắt đầu hoặc mệnh đề Quá khứ đơn (since 2020, since last Monday, since I was a child).",
+            "b) ALREADY (đã... rồi): dùng trong câu khẳng định, đứng giữa have/has và V3 (hoặc cuối câu). YET (chưa): dùng trong câu phủ định và nghi vấn, luôn đứng CUỐI câu. VD: I have already done it, but Nam hasn't finished yet.",
+            "c) JUST (vừa mới): đứng giữa have/has và V3 trong câu khẳng định. VD: The bell has just rung. (Chuông vừa mới reo.)",
+            "d) EVER (đã từng — câu hỏi & so sánh nhất) ≠ NEVER (chưa bao giờ — câu khẳng định mang nghĩa phủ định, đứng giữa have/has và V3). VD: That is the most interesting book I have ever read."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01c-2",
+          "question": "My grandparents have lived in that peaceful village ______ they got married in 1980.",
+          "options": {
+            "A": "for",
+            "B": "since",
+            "C": "ago",
+            "D": "while"
+          },
+          "correct_answer": "B",
+          "explanation": "Phía sau chỗ trống là một mệnh đề chia Quá khứ đơn chỉ mốc thời gian bắt đầu ('they got married in 1980') → bắt buộc dùng 'since' (Cấu trúc: HTHT + since + QKĐ)."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Bảng Dấu hiệu nhận biết thì Hiện tại hoàn thành",
+          "columns": [
+            "Từ / Cụm từ nhận biết",
+            "Ý nghĩa & Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "for + khoảng thời gian | since + mốc thời gian",
+              "Trong khoảng / kể từ khi — I have studied French for 2 years / since 2024."
+            ],
+            [
+              "just / already / yet",
+              "Vừa mới / đã rồi / chưa — Have you submitted your form yet?"
+            ],
+            [
+              "ever / never (... before)",
+              "Đã từng / chưa bao giờ — She has never travelled abroad before."
+            ],
+            [
+              "recently / lately / so far / up to now / until now",
+              "Gần đây / cho đến nay — So far, our team has won four matches."
+            ],
+            [
+              "in/over/during the past/last + [khoảng thời gian]",
+              "Trong suốt... vừa qua — Technology has changed rapidly over the past decade."
+            ],
+            [
+              "It/This is the first/second time + S + have/has + V3",
+              "Đây là lần đầu/thứ hai — This is the second time he has won the prize."
+            ],
+            [
+              "So sánh nhất + (that) + S + have/has + ever + V3",
+              "Nhất từng... — It's the best film I have ever watched."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01c-3",
+          "question": "Where is Mai? — She isn't here right now. She ______ to the bookstore to buy a new compass.",
+          "options": {
+            "A": "has been",
+            "B": "has gone",
+            "C": "went to",
+            "D": "is been"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu trước nói 'She isn't here right now' (Lúc này cô ấy không có ở đây) → cô ấy đã đi đến hiệu sách và chưa quay về → dùng 'has gone' (khác với 'has been' là đã đi và đã về)."
+        },
+        {
+          "type": "comparison",
+          "title": "5. So sánh quyết định điểm số: Hiện tại hoàn thành vs. Quá khứ đơn",
+          "columns": [
+            "Hiện tại hoàn thành (Present Perfect)",
+            "Quá khứ đơn (Simple Past)"
+          ],
+          "rows": [
+            [
+              "Hành động bắt đầu quá khứ, CÒN KÉO DÀI đến hiện tại",
+              "Hành động đã XẢY RA VÀ CHẤM DỨT HOÀN TOÀN trong quá khứ"
+            ],
+            [
+              "KHÔNG nêu rõ thời điểm cụ thể trong quá khứ",
+              "CÓ mốc thời gian cụ thể đã qua (yesterday, ago, last..., in 2019)"
+            ],
+            [
+              "Nhấn mạnh kết quả còn ảnh hưởng ở hiện tại",
+              "Chỉ tường thuật sự kiện thuộc về quá khứ"
+            ],
+            [
+              "Dùng với câu hỏi 'How long...?' (từ trước tới nay)",
+              "Dùng với câu hỏi 'When...?' / 'What time...?'"
+            ],
+            [
+              "Dấu hiệu: since, for, already, yet, just, ever, so far, recently",
+              "Dấu hiệu: yesterday, last week, 3 days ago, in 2022, when I was young"
+            ],
+            [
+              "VD: I have lost my key. (Bây giờ vẫn chưa tìm thấy)",
+              "VD: I lost my key yesterday. (Kể lại sự việc hôm qua)"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #1: Tuyệt đối KHÔNG dùng Hiện tại hoàn thành với 'yesterday / ago / last / When...?'",
+          "content": "Trong đề thi vào 10, nếu câu xuất hiện bất kỳ mốc thời gian quá khứ xác định nào như 'yesterday, last night, two days ago, in 2018' hoặc câu hỏi 'When did...?', KHÔNG BAO GIỜ chọn 'have/has + V3'. Đặc biệt chú ý phân biệt: 'last year' (năm ngoái → Quá khứ đơn) khác hoàn toàn với 'in/over the last year' (trong suốt một năm qua → Hiện tại hoàn thành)!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01c-4",
+          "question": "Air quality in many big cities ______ significantly over the past few years.",
+          "options": {
+            "A": "declines",
+            "B": "declined",
+            "C": "has declined",
+            "D": "was declining"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm 'over the past few years' (trong suốt vài năm qua — kéo dài tới hiện tại) là dấu hiệu chuẩn của thì Hiện tại hoàn thành → 'has declined'. (Chủ ngữ 'Air quality' không đếm được, chia số ít.)"
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #2: Công thức 'S + have/has + V3 + since + S + V2/ed'",
+          "content": "Khi 'since' đóng vai trò là liên từ nối 2 mệnh đề, hãy nhớ quy tắc cứng: TRƯỚC 'since' là Hiện tại hoàn thành, SAU 'since' là Quá khứ đơn! Ví dụ: 'Minh has made great progress in English since he moved to this school.' Đừng chia cả hai vế đều ở Hiện tại hoàn thành!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01c-5",
+          "question": "This is the first time my classmates ______ in a community clean-up campaign.",
+          "options": {
+            "A": "participate",
+            "B": "participated",
+            "C": "have participated",
+            "D": "are participating"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc cố định 'This/It is the first time + S + have/has + V3/ed'. Chủ ngữ 'my classmates' số nhiều → 'have participated'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01c-6",
+          "question": "Chọn câu viết lại đồng nghĩa: Nam last went to the cinema with his cousins three months ago.",
+          "options": {
+            "A": "Nam hasn't gone to the cinema with his cousins since three months.",
+            "B": "Nam hasn't gone to the cinema with his cousins for three months.",
+            "C": "Nam didn't go to the cinema with his cousins for three months.",
+            "D": "Nam has gone to the cinema with his cousins for three months."
+          },
+          "correct_answer": "B",
+          "explanation": "Áp dụng công thức: S + last + V2 + [time] ago ↔ S + haven't/hasn't + V3 + for + [time]. Vì 'three months' là khoảng thời gian nên phải dùng 'for' (loại A dùng 'since', loại C chia QKĐ, loại D sai nghĩa khẳng định)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01c-7",
+          "question": "How long ______ your best friend? — Since we were in grade 6.",
+          "options": {
+            "A": "did you know",
+            "B": "do you know",
+            "C": "have you known",
+            "D": "are you knowing"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu trả lời có 'Since we were in grade 6' (từ hồi lớp 6 đến tận bây giờ) cùng từ hỏi 'How long...?' → bắt buộc dùng Hiện tại hoàn thành 'have you known' (và 'know' là động từ trạng thái nên loại D)."
+        }
+      ]
+    }
+  ]
+}

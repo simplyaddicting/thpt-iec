@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd22-cum-dong-tu",
+      "category": "grammar",
+      "title": "Chuyên đề 22: Cụm động từ trọng tâm thi vào 10 (Phrasal Verbs)",
+      "subtitle": "Hệ thống đầy đủ cụm động từ cốt lõi SGK Tiếng Anh 9 Global Success & đề thi vào 10 Hà Nội, phân nhóm theo động từ gốc, quy tắc tách tân ngữ và các cặp dễ nhầm.",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 32,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Cụm động từ là gì & Quy tắc Tách được (Separable) vs Không tách được",
+          "body": "Cụm động từ (Phrasal Verb) là sự kết hợp giữa một Động từ (Verb) với 1 hoặc 2 tiểu từ (giới từ/trạng từ như up, down, on, off, out, after, with...), tạo ra một nghĩa hoàn toàn mới so với động từ gốc. Trong đề thi vào 10, học sinh cần nắm chắc cả NGHĨA lẫn VỊ TRÍ TÂN NGỮ:",
+          "bullets": [
+            "Cụm động từ TÁCH ĐƯỢC (Separable): turn on/off/up/down, put on/off/out/away, take off, pick up, give up, look up, find out, fill in, hand in/out, set up, carry out.",
+            "Cụm động từ KHÔNG TÁCH ĐƯỢC (Inseparable): look after, look for, get over, get on/off (xe), take after, come across, run into, deal with, live on, và tất cả cụm 3 từ (look forward to, put up with, run out of, cut down on, get on well with, come down with, face up to).",
+            "QUY TẮC SỐNG CÒN với cụm tách được: Nếu tân ngữ là DANH TỪ, có thể đặt giữa hoặc sau tiểu từ; NHƯNG nếu tân ngữ là ĐẠI TỪ (me, him, her, it, us, them), BẮT BUỘC đặt ở GIỮA!"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Vị trí tân ngữ với Phrasal Verb tách được vs không tách được",
+          "formula": "[Tách được - Danh từ]:   turn off THE LIGHT   =   turn THE LIGHT off  (Đều đúng)\n[Tách được - Đại từ]:    turn IT off  (ĐÚNG)  |  turn off IT  (SAI TUYỆT ĐỐI!)\n[Không tách được]:       look after HER / MY DOG (ĐÚNG) | look her after (SAI!)",
+          "note": "Mẹo nhớ nhanh: Đại từ ngắn (it, them, him, her) luôn thích 'chui vào giữa' động từ và tiểu từ đối với các cụm tách được như turn it off, pick her up, put it on, look it up.",
+          "examples": [
+            {
+              "en": "The TV is too loud. Could you please turn it down?",
+              "vi": "Ti vi ồn quá. Bạn vặn nhỏ nó xuống giúp mình được không? (KHÔNG viết 'turn down it')"
+            },
+            {
+              "en": "Don't worry about the cat; I will look after it while you're away.",
+              "vi": "Đừng lo về con mèo; mình sẽ chăm sóc nó khi bạn đi vắng. ('look after' không tách được)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd22-1",
+          "question": "If you don't know the meaning of this word, you should ______ in the dictionary.",
+          "options": {
+            "A": "look up it",
+            "B": "look it up",
+            "C": "look after it",
+            "D": "look it after"
+          },
+          "correct_answer": "B",
+          "explanation": "'look up' (tra cứu từ điển) là cụm động từ tách được. Khi tân ngữ là đại từ 'it', bắt buộc đặt giữa động từ và tiểu từ → 'look it up'."
+        },
+        {
+          "type": "theory",
+          "heading": "2. Nhóm động từ gốc LOOK và TURN (Siêu tần suất đề thi vào 10)",
+          "body": "Hai động từ LOOK và TURN tạo ra hàng loạt cụm động từ xuất hiện dày đặc trong cả câu trắc nghiệm chọn đáp án và câu tìm từ đồng nghĩa (CLOSEST in meaning):",
+          "bullets": [
+            "LOOK AFTER (= take care of): chăm sóc ai/cái gì.",
+            "LOOK FOR (= search for): tìm kiếm.",
+            "LOOK UP: tra cứu (từ điển, thông tin) | LOOK AROUND: đi xem xung quanh, tham quan.",
+            "LOOK FORWARD TO + V-ing/N: mong đợi háo hức.",
+            "LOOK UP TO sb (= respect/admire): kính trọng, ngưỡng mộ ai ↔ LOOK DOWN ON sb: coi thường ai.",
+            "LOOK OUT (= watch out / be careful): cẩn thận, coi chừng!",
+            "TURN ON (bật lên) ↔ TURN OFF (tắt đi) | TURN UP (vặn to lên; HOẶC bất ngờ xuất hiện = arrive).",
+            "TURN DOWN (vặn nhỏ xuống; HOẶC từ chối lời mời/đề nghị = refuse/reject) | TURN INTO (biến thành)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "3. Phân biệt các cặp LOOK và TURN hay bị gài bẫy nhất",
+          "columns": [
+            "Cụm thứ nhất",
+            "Cụm thứ hai / dễ nhầm"
+          ],
+          "rows": [
+            [
+              "LOOK AFTER = take care of (chăm sóc)\nVD: Nurses look after patients in hospitals.",
+              "LOOK FOR = search for (tìm kiếm)\nVD: I'm looking for my keys; I can't find them anywhere."
+            ],
+            [
+              "LOOK UP TO sb (kính trọng, tôn trọng ai)\nVD: Children often look up to their older siblings.",
+              "LOOK DOWN ON sb (coi thường, khinh thường ai)\nVD: Never look down on people because of their jobs."
+            ],
+            [
+              "TURN DOWN = refuse / reject (từ chối) hoặc vặn nhỏ\nVD: He turned down the job offer because the salary was low.",
+              "TURN UP = arrive / appear (xuất hiện) hoặc vặn to\nVD: We waited for an hour, but Minh didn't turn up."
+            ],
+            [
+              "LOOK UP sth (tra cứu thông tin/từ vựng)\nVD: Look up the train timetable online.",
+              "LOOK THROUGH sth (đọc lướt qua, xem sơ qua)\nVD: She looked through her notes before the exam."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd22-2",
+          "question": "Everyone in the village ______ Mr. Binh because he has spent thirty years teaching poor children for free.",
+          "options": {
+            "A": "looks down on",
+            "B": "looks up to",
+            "C": "looks forward to",
+            "D": "looks out for"
+          },
+          "correct_answer": "B",
+          "explanation": "Ngữ cảnh ca ngợi thầy Bình dạy trẻ nghèo suốt 30 năm → mọi người kính trọng, ngưỡng mộ ông ấy: 'look up to sb'."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Nhóm động từ gốc PUT, GET và TAKE",
+          "body": "Đây là 3 động từ gốc 'vàng' luôn có mặt trong phần Ngữ pháp & Từ vựng của đề thi tuyển sinh vào lớp 10:",
+          "bullets": [
+            "Nhóm PUT: put on (mặc vào, đội vào; tăng cân), put off (= postpone/delay: trì hoãn), put out (= extinguish: dập tắt lửa), put up with (= tolerate: chịu đựng), put away (cất gọn đồ đạc).",
+            "Nhóm GET: get up (thức dậy), get on/off (lên/xuống xe buýt, tàu), get on/along (well) with (= have a good relationship with: hòa thuận với ai), get over (= recover from: vượt qua nỗi buồn/khỏi bệnh), get around (đi lại quanh thành phố), get back (= return: quay về).",
+            "Nhóm TAKE: take off (cởi đồ ra; máy bay cất cánh), take after (= resemble: giống ai về ngoại hình/tính cách trong gia đình), take up (bắt đầu một sở thích/thói quen mới), take over (tiếp quản công việc/doanh nghiệp), take care of (= look after: chăm sóc)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "5. So sánh bộ ba PUT và bộ đôi GET / TAKE dễ mất điểm",
+          "columns": [
+            "Cụm động từ",
+            "Nghĩa chính xác & Từ đồng nghĩa hay thi"
+          ],
+          "rows": [
+            [
+              "PUT OFF vs PUT OUT vs PUT UP WITH",
+              "• put off = postpone / delay (trì hoãn)\n• put out = extinguish (dập lửa, dập thuốc lá)\n• put up with = tolerate / bear (chịu đựng)"
+            ],
+            [
+              "GET OVER vs GET ON (WELL) WITH",
+              "• get over = recover from (khỏi bệnh, vượt qua cú sốc)\n• get on/along with = have a friendly relationship with (hòa hợp với ai)"
+            ],
+            [
+              "TAKE OFF vs TAKE AFTER vs TAKE UP",
+              "• take off = cởi bỏ quần áo/giày dép HOẶC máy bay cất cánh (↔ land)\n• take after = resemble (giống bố/mẹ/người thân)\n• take up = start a hobby/sport (bắt đầu theo đuổi sở thích)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd22-3",
+          "question": "The outdoor music festival had to be ______ until next Sunday because of the sudden storm.",
+          "options": {
+            "A": "put out",
+            "B": "put on",
+            "C": "put off",
+            "D": "put up with"
+          },
+          "correct_answer": "C",
+          "explanation": "Lễ hội âm nhạc ngoài trời phải bị TRÌ HOÃN sang Chủ nhật sau vì cơn bão → 'put off' (= postpone). 'put out' là dập lửa, 'put up with' là chịu đựng."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd22-4",
+          "question": "Lan really ______ her mother; they both have the same curly hair and bright smile.",
+          "options": {
+            "A": "takes off",
+            "B": "takes up",
+            "C": "takes over",
+            "D": "takes after"
+          },
+          "correct_answer": "D",
+          "explanation": "'take after sb' (= resemble) nghĩa là giống ai đó trong gia đình (về ngoại hình hoặc tính cách)."
+        },
+        {
+          "type": "theory",
+          "heading": "6. Nhóm cụm động từ đặc sản SGK Global Success 9 (GIVE, RUN, PASS, HAND, CUT, SET, COME, BREAK, CARRY)",
+          "body": "Các Unit của Tiếng Anh 9 Global Success (Local Community, City Life, Healthy Living, Remembering the Past...) tập trung khai thác rất mạnh nhóm cụm động từ sau:",
+          "bullets": [
+            "GIVE: give up (= stop/quit: từ bỏ thói quen/nỗ lực), give away (tặng miễn phí; làm lộ bí mật), give back (trả lại).",
+            "RUN: run out of (= have none left: cạn kiệt, hết sạch), run into (= meet by chance: tình cờ gặp).",
+            "PASS & HAND: pass down = hand down (truyền lại nghề/truyền thống cho thế hệ sau), pass away (= die: qua đời), hand in (= submit: nộp bài), hand out (= distribute: phát tờ rơi/bài tập).",
+            "CUT & SET: cut down on (= reduce: cắt giảm tiêu thụ), set up (= establish: thành lập, xây dựng), set off (= start a journey: khởi hành).",
+            "COME: come back (= return: trở về), come across (= find by chance: tình cờ thấy), come down with (bị mắc bệnh nhẹ như cảm cúm).",
+            "BREAK & CARRY & KHÁC: break down (xe/máy bị hỏng), break out (chiến tranh/dịch bệnh bùng phát), carry out (= conduct: tiến hành khảo sát/thí nghiệm), find out (= discover: tìm ra thông tin), deal with (giải quyết, đối phó), live on (sống dựa vào nghề/tiền gì), close down (đóng cửa ngừng kinh doanh)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "7. Phân biệt 6 cặp Cụm động từ đặc trưng Global Success 9",
+          "columns": [
+            "Cụm động từ A",
+            "Cụm động từ B"
+          ],
+          "rows": [
+            [
+              "PASS DOWN / HAND DOWN (truyền lại truyền thống, nghề thủ công cho đời sau)\nVD: The artisans pass down their weaving skills to their children.",
+              "PASS AWAY (qua đời — cách nói trang trọng thay cho 'die')\nVD: His grandfather passed away peacefully at the age of 92."
+            ],
+            [
+              "HAND IN (nộp bài cho giáo viên)\nVD: Please hand in your essays before Friday.",
+              "HAND OUT (phát tài liệu/tờ rơi cho mọi người)\nVD: Volunteers are handing out leaflets about recycling."
+            ],
+            [
+              "SET UP = establish (thành lập công ty, tổ chức, làng nghề)\nVD: My uncle set up a small workshop in 2015.",
+              "SET OFF = depart (khởi hành cho một chuyến đi)\nVD: We set off at 5:00 AM to avoid traffic jams."
+            ],
+            [
+              "COME ACROSS (tình cờ bắt gặp đồ vật/người)\nVD: I came across some old photos in the attic.",
+              "COME DOWN WITH (bị ốm, nhiễm bệnh nhẹ)\nVD: Mai couldn't go to class because she came down with the flu."
+            ],
+            [
+              "CUT DOWN ON (cắt giảm bớt lượng dùng)\nVD: You should cut down on sugary drinks to stay healthy.",
+              "RUN OUT OF (dùng hết sạch, cạn kiệt)\nVD: We've run out of milk; let's buy some more."
+            ],
+            [
+              "CARRY OUT (tiến hành khảo sát, nghiên cứu, kế hoạch)\nVD: Scientists are carrying out a survey on air quality.",
+              "FIND OUT (tìm hiểu, phát hiện ra sự thật/thông tin)\nVD: Let's find out what time the museum opens."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chiến thuật 3 bước giải nhanh câu Phrasal Verb trong đề thi vào 10",
+          "content": "Bước 1 — Đọc kỹ danh từ theo sau chỗ trống để bắt từ khóa ngữ cảnh:\n• Thấy nghề thủ công / kỹ năng / thế hệ (craft, skills, generation) → nghĩ ngay đến PASS DOWN / HAND DOWN.\n• Thấy khảo sát / nghiên cứu / thí nghiệm (survey, research, experiment) → CARRY OUT.\n• Thấy cảm cúm / sốt (the flu, a cold) → COME DOWN WITH.\n• Thấy đồ ngọt / nhựa / chi tiêu (sugar, plastic, fast food) → CUT DOWN ON.\n• Thấy công ty / câu lạc bộ / xưởng (workshop, club, business) → SET UP.\nBước 2 — Kiểm tra xem đề là CLOSEST (đồng nghĩa) hay OPPOSITE (trái nghĩa) để tránh chọn ngược.\nBước 3 — Kiểm tra thì của động từ (quá khứ: set off → set off, put off → put off, brought up, gave up) và vị trí đại từ tân ngữ."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd22-5",
+          "question": "In Bat Trang pottery village, traditional techniques have been ______ from generation to generation for centuries.",
+          "options": {
+            "A": "passed away",
+            "B": "passed down",
+            "C": "closed down",
+            "D": "turned down"
+          },
+          "correct_answer": "B",
+          "explanation": "Từ khóa 'traditional techniques' và 'from generation to generation' → truyền lại từ đời này sang đời khác: 'pass down' (dạng bị động: have been passed down). 'pass away' là qua đời."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd22-6",
+          "question": "Doctors advise teenagers to ______ fast food and soft drinks if they want to avoid obesity.",
+          "options": {
+            "A": "run out of",
+            "B": "come down with",
+            "C": "cut down on",
+            "D": "put up with"
+          },
+          "correct_answer": "C",
+          "explanation": "Bác sĩ khuyên thanh thiếu niên CẮT GIẢM đồ ăn nhanh và nước ngọt → 'cut down on' (= reduce)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd22-7",
+          "question": "Chọn cụm từ ĐỒNG NGHĨA (CLOSEST in meaning) với phần trong ngoặc kép: I can no longer 'tolerate' the loud construction noise next door.",
+          "options": {
+            "A": "get on well with",
+            "B": "put up with",
+            "C": "catch up with",
+            "D": "keep up with"
+          },
+          "correct_answer": "B",
+          "explanation": "'tolerate' = chịu đựng = 'put up with'. ('get on well with' = hòa thuận, 'catch up with / keep up with' = bắt kịp/theo kịp)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd18-phat-am-va-trong-am",
+      "category": "grammar",
+      "title": "Chuyên đề 18: Quy tắc Phát âm & Trọng âm thi vào 10",
+      "subtitle": "Hệ thống đầy đủ quy tắc đuôi -s/-es, -ed (kèm tính từ ngoại lệ), các bẫy nguyên âm – phụ âm kinh điển, trọng âm từ 2 âm tiết và bảng hậu tố trọng âm chuẩn đề thi vào 10",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 28,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Vì sao phần Phát âm & Trọng âm là 'mỏ vàng' 1,0 điểm?",
+          "body": "Trong đề thi tuyển sinh vào lớp 10 (Hà Nội, TP.HCM và hầu hết các tỉnh), 4 câu Phát âm & Trọng âm là những câu tốn ít thời gian nhất nhưng rất dễ mất điểm oan nếu chỉ đoán theo 'cảm giác'. Nắm chắc 5 nhóm quy tắc hệ thống dưới đây sẽ giúp bạn khoanh chắc chắn trong vòng 60 giây.",
+          "bullets": [
+            "Phát âm đuôi -s/-es và -ed luôn dựa vào ÂM CUỐI CÙNG (phiên âm), KHÔNG chỉ nhìn mặt chữ cái! (VD: 'laugh' viết tận cùng là -gh nhưng đọc là /f/ nên laughs đọc /s/, laughed đọc /t/).",
+            "Âm vô thanh (voiceless): đặt tay lên cổ họng khi phát âm sẽ KHÔNG thấy rung (/p, t, k, f, θ, s, ʃ, tʃ/). Âm hữu thanh (voiced) và nguyên âm làm cổ họng RUNG.",
+            "Trọng âm từ 3 âm tiết trở lên hầu hết giải được bằng HẬU TỐ mà không cần biết nghĩa của từ."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Quy tắc phát âm đuôi -S / -ES (3 nhóm chuẩn)",
+          "columns": [
+            "Cách đọc & Âm tận cùng",
+            "Mẹo nhớ & Ví dụ kinh điển"
+          ],
+          "rows": [
+            [
+              "/s/\nSau các âm vô thanh:\n/p/, /k/, /t/, /f/, /θ/",
+              "Mẹo: 'Thời Phong Kiến Phương Tây' (th, p, k, f/ph/gh, t)\nVD: stops, books, cats, laughs (/f/), photographs (/f/), months (/θ/)."
+            ],
+            [
+              "/ɪz/\nSau các âm gió (sibilants):\n/s/, /z/, /ʃ/, /tʃ/, /ʒ/, /dʒ/",
+              "Mẹo: Tận cùng chữ viết s, ss, x, sh, ch, ce, ge, z\nVD: buses, kisses, boxes, washes, watches, dances, changes, buzzes."
+            ],
+            [
+              "/z/\nSau tất cả các âm hữu thanh & nguyên âm còn lại",
+              "Tận cùng /b, d, g, v, ð, m, n, ŋ, l, r/ và mọi nguyên âm\nVD: plays, pens, bags, loves, clothes (/ð/), swims, cars."
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "3. Quy tắc phát âm đuôi -ED & Ngoại lệ tính từ hay bẫy",
+          "columns": [
+            "Cách đọc & Âm tận cùng",
+            "Mẹo nhớ & Ví dụ / Ngoại lệ"
+          ],
+          "rows": [
+            [
+              "/ɪd/\nSau âm /t/ và /d/",
+              "Mẹo: 'Tiền Đô' (t, d)\nVD: wanted, needed, decided, visited, invited."
+            ],
+            [
+              "/t/\nSau âm vô thanh:\n/p, k, f, s, ʃ, tʃ, θ/",
+              "Mẹo: 'Sáng Sớm Chạy Khắp Phố Phường' (s/ce/x, sh, ch, k, p, f/gh/ph)\nVD: stopped, looked, laughed, missed, washed, watched, fixed."
+            ],
+            [
+              "/d/\nSau các âm hữu thanh & nguyên âm còn lại",
+              "VD: played, loved, lived, cleaned, opened, studied, moved, called."
+            ],
+            [
+              "NGOẠI LỆ TÍNH TỪ đọc /ɪd/\n(Bất kể âm cuối là gì!)",
+              "Bắt buộc thuộc lòng:\nnaked (/ˈneɪkɪd/), wicked (/ˈwɪkɪd/), sacred (/ˈseɪkrɪd/), aged (adj: cao tuổi /ˈeɪdʒɪd/), learned (adj: uyên bác /ˈlɜːnɪd/), beloved, blessed, ragged, crooked, wretched."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd18-1",
+          "question": "Chọn từ có phần đuôi -ed trong ngoặc phát âm KHÁC các từ còn lại:",
+          "options": {
+            "A": "laugh[ed]",
+            "B": "nak[ed]",
+            "C": "wash[ed]",
+            "D": "watch[ed]"
+          },
+          "correct_answer": "B",
+          "explanation": "laughed (/f/→/t/), washed (/ʃ/→/t/), watched (/tʃ/→/t/). Riêng 'naked' là tính từ ngoại lệ phát âm đuôi -ed là /ɪd/ (/ˈneɪkɪd/)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd18-2",
+          "question": "Chọn từ có phần đuôi -s/-es trong ngoặc phát âm KHÁC các từ còn lại:",
+          "options": {
+            "A": "cloth[es]",
+            "B": "cough[s]",
+            "C": "month[s]",
+            "D": "belief[s]"
+          },
+          "correct_answer": "A",
+          "explanation": "months (/θ/→/s/), coughs (/f/→/s/), beliefs (/f/→/s/). Riêng 'clothes' kết thúc bằng âm hữu thanh /ð/ nên đuôi -s đọc là /z/ (/kləʊðz/)."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Bẫy Nguyên âm & Phụ âm kinh điển trong đề thi vào 10",
+          "columns": [
+            "Cụm chữ cái hay ra thi",
+            "Các cách đọc đối lập cần phân biệt"
+          ],
+          "rows": [
+            [
+              "Cụm EA",
+              "• /iː/: seat, meat, beach, clean, please, heat\n• /e/: bread, head, heavy, weather, health, dead, sweater, measure\n• /eɪ/: great, break, steak"
+            ],
+            [
+              "Cụm OO",
+              "• /uː/: food, moon, school, pool, afternoon, spoon\n• /ʊ/: book, look, cook, foot, good, wood, stood\n• /ʌ/ (cực hay bẫy!): blood, flood"
+            ],
+            [
+              "Cụm CH",
+              "• /tʃ/: chair, teacher, watch, chicken, church\n• /k/: school, chemistry, stomach, architect, mechanic, headache, chorus\n• /ʃ/: machine, chef, champagne, brochure, parachute"
+            ],
+            [
+              "Cụm TH",
+              "• /θ/ (vô thanh): think, thank, three, mouth, earth, healthy, birthday\n• /ð/ (hữu thanh): this, that, they, mother, father, weather, breathe, smooth"
+            ],
+            [
+              "Âm câm (Silent Letters)\nh, k, w, b, l, p",
+              "• h câm: hour, honest, honor, heir, exhaust, vehicle\n• k câm: know, knife, knee, knock   |   w câm: write, wrong, answer, sword\n• b câm: climb, bomb, thumb, doubt, plumber, debt\n• l câm: walk, talk, half, calm, salmon   |   p câm: psychology, receipt"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd18-3",
+          "question": "Chọn từ có phần chữ trong ngoặc phát âm KHÁC các từ còn lại:",
+          "options": {
+            "A": "[ch]emistry",
+            "B": "stoma[ch]",
+            "C": "ar[ch]itect",
+            "D": "ma[ch]ine"
+          },
+          "correct_answer": "D",
+          "explanation": "chemistry, stomach và architect đều đọc 'ch' là /k/. Riêng 'machine' (từ gốc Pháp) đọc 'ch' là /ʃ/ (/məˈʃiːn/)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd18-4",
+          "question": "Chọn từ có phần chữ trong ngoặc phát âm KHÁC các từ còn lại:",
+          "options": {
+            "A": "[h]onest",
+            "B": "[h]obby",
+            "C": "[h]onor",
+            "D": "[h]our"
+          },
+          "correct_answer": "B",
+          "explanation": "honest, hour và honor đều có âm 'h' câm (không phát âm). Riêng 'hobby' phát âm rõ /h/ (/ˈhɒbi/)."
+        },
+        {
+          "type": "comparison",
+          "title": "5. Quy tắc Trọng âm từ 2 âm tiết & Ngoại lệ bắt buộc nhớ",
+          "columns": [
+            "Quy tắc chuẩn",
+            "Ngoại lệ siêu hay xuất hiện trong đề thi"
+          ],
+          "rows": [
+            [
+              "Danh từ & Tính từ 2 âm tiết:\nThường nhấn ÂM 1\nVD: 'table, 'student, 'happy, 'clever, 'mountain, 'famous",
+              "Nhấn ÂM 2:\nma'chine, ho'tel, po'lice, ad'vice, mi'stake, a'lone, a'sleep, a'fraid, ba'lloon, bam'boo, gui'tar, ca'nal, re'sult, e'vent, de'sign, car'toon"
+            ],
+            [
+              "Động từ & Giới từ 2 âm tiết:\nThường nhấn ÂM 2\nVD: be'gin, de'cide, a'gree, re'lax, pro'tect, be'tween",
+              "Nhấn ÂM 1 (thường tận cùng -er, -en, -ow, -ish, -y, -age):\n'answer, 'enter, 'offer, 'happen, 'open, 'listen, 'follow, 'borrow, 'finish, 'visit, 'promise, 'study, 'damage, 'travel, 'cancel"
+            ],
+            [
+              "Từ vừa là Danh từ vừa là Động từ:\nDanh từ nhấn ÂM 1 | Động từ nhấn ÂM 2",
+              "'record (n) / re'cord (v)   |   'present (n) / pre'sent (v)\n'export (n) / ex'port (v)   |   'import (n) / im'port (v)\n'increase (n) / in'crease (v) | 'desert (n) / de'sert (v)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd18-5",
+          "question": "Chọn từ có TRỌNG ÂM chính khác với 3 từ còn lại:",
+          "options": {
+            "A": "happen",
+            "B": "listen",
+            "C": "answer",
+            "D": "decide"
+          },
+          "correct_answer": "D",
+          "explanation": "happen, listen, answer là nhóm động từ 2 âm tiết ngoại lệ (tận cùng -en, -er) nhấn âm 1. Riêng 'decide' tuân theo quy tắc động từ nhấn âm 2 (/dɪˈsaɪd/)."
+        },
+        {
+          "type": "formula",
+          "title": "6. Quy tắc Trọng âm theo Hậu tố (Từ 3 âm tiết trở lên)",
+          "formula": "Nhóm 1 — Nhấn NGAY TRƯỚC hậu tố:\n  -tion, -sion, -ic, -ical, -ian, -ial, -ity, -ety, -logy, -graphy, -ious, -eous\n  VD: edu'cation, eco'nomic, mu'sician, natio'nality, bi'ology, pho'tography\n\nNhóm 2 — Nhấn CHÍNH VÀO hậu tố:\n  -ee, -eer, -ese, -ique, -esque, -oo, -oon, -ette, -self\n  VD: engi'neer, Vietna'mese, u'nique, bam'boo, after'noon, my'self\n\nNhóm 3 — Hậu tố TRUNG TÍNH (KHÔNG làm đổi trọng âm của từ gốc):\n  -al, -ous, -ful, -less, -ment, -ness, -ly, -er/-or, -ing, -ed, -able, -ship, -hood\n  Tiền tố cũng không đổi trọng âm: un-, im-, in-, dis-, re-, pre-, mis-\n  VD: 'beauty → 'beautiful; de'velop → de'velopment; 'happy → un'happy",
+          "note": "Một vài ngoại lệ hay gài bẫy: 'television (âm 1), 'politics (âm 1), 'catholic (âm 1), 'coffee (âm 1), com'mittee (âm 2). Ngoài ra các từ >=3 âm tiết tận cùng -ate, -ize, -fy thường nhấn âm thứ 3 từ cuối lên ('celebrate, 'organize, 'beautify).",
+          "examples": [
+            {
+              "en": "tra'ditional (-al trung tính giữ gốc tra'dition) | tech'nology (trước -logy) | volun'teer (trên -eer)",
+              "vi": "Tách hậu tố giúp xác định đúng trọng âm kể cả khi gặp từ dài chưa từng học!"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd18-6",
+          "question": "Chọn từ có TRỌNG ÂM chính khác với 3 từ còn lại:",
+          "options": {
+            "A": "beautiful",
+            "B": "Vietnamese",
+            "C": "volunteer",
+            "D": "engineer"
+          },
+          "correct_answer": "A",
+          "explanation": "engi'neer (-eer), Vietna'mese (-ese), volun'teer (-eer) đều nhấn âm 3 (chính vào hậu tố). Riêng 'beautiful (-ful trung tính, giữ gốc 'beauty) nhấn âm 1."
+        },
+        {
+          "type": "tip",
+          "title": "7. Chiến thuật 15 giây xử lý câu Trọng âm trong phòng thi",
+          "content": "Bước 1: Đếm số âm tiết. Nếu cả 4 từ đều 2 âm tiết → phân loại ngay Danh/Tính (âm 1) hay Động từ (âm 2), rà nhanh danh sách ngoại lệ (hotel, machine, police, listen, open, answer...).\nBước 2: Nếu là từ 3+ âm tiết → nhìn ĐUÔI (hậu tố) trước! Khoanh nhóm hậu tố nhận trọng âm (-ee/-eer/-ese/-ique/-oon), nhóm trước hậu tố (-tion/-ic/-ity/-logy), hoặc bóc bỏ hậu tố trung tính (-ment/-ness/-ful/-less/-al/-ly) để tìm từ gốc.\nBước 3: Lưu ý âm /ə/ (âm ơ ngắn, schwa) KHÔNG BAO GIỜ nhận trọng âm (VD: a'bout, ba'nana, po'lice, ma'chine)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd18-7",
+          "question": "Chọn từ có TRỌNG ÂM chính khác với 3 từ còn lại:",
+          "options": {
+            "A": "economic",
+            "B": "scientific",
+            "C": "historic",
+            "D": "energetic"
+          },
+          "correct_answer": "C",
+          "explanation": "Cả 4 từ đều tận cùng -ic (nhấn ngay trước -ic): eco'nomic (âm 3), scien'tific (âm 3), ener'getic (âm 3), nhưng his'toric chỉ có 3 âm tiết nên trước -ic là âm 2! Đây là bẫy đếm vị trí cực tinh vi."
+        }
+      ]
+    }
+  ]
+}

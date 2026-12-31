@@ -1,0 +1,226 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01h-tuong-lai-don",
+      "category": "grammar",
+      "title": "Thì Tương lai đơn (Simple Future Tense)",
+      "subtitle": "Thành thạo công thức will / shall, 4 cách dùng trọng tâm, bảng phân biệt với be going to và bẫy mệnh đề thời gian trong đề thi vào 10",
+      "level": "thcs",
+      "estimated_minutes": 12,
+      "is_free_preview": false,
+      "order_index": 8,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Khi nào dùng thì Tương lai đơn (Simple Future)?",
+          "body": "Thì Tương lai đơn (với trợ động từ 'will' / 'shall') diễn tả những hành động xảy ra trong tương lai nhưng KHÔNG có kế hoạch sắp đặt từ trước, hoặc mang tính dự đoán chủ quan, lời hứa, đề nghị ngay tại thời điểm nói.",
+          "bullets": [
+            "Quyết định tức thời ngay tại lúc nói (spontaneous decision): VD 'It's hot in here. I'll open the window.' (Trong này nóng quá. Để mình mở cửa sổ.)",
+            "Dự đoán KHÔNG có căn cứ cụ thể ở hiện tại — thường dựa trên ý kiến, niềm tin cá nhân (đi với think, believe, hope, expect, suppose, probably, perhaps, maybe).",
+            "Lời hứa (promise), lời đề nghị giúp đỡ (offer), lời yêu cầu lịch sự (request), lời cảnh báo hoặc từ chối (won't = không chịu).",
+            "Mệnh đề chính của Câu điều kiện Loại 1 diễn tả điều có thể xảy ra ở hiện tại hoặc tương lai (If + HTĐ, S + will + V)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức thì Tương lai đơn với WILL / SHALL",
+          "formula": "(+) Khẳng định:  S + will / shall + V-inf (nguyên mẫu không 'to')\n(-) Phủ định:    S + will not (won't) / shall not (shan't) + V-inf\n(?) Nghi vấn:    Will / Shall + S + V-inf ?\n                 → Yes, S + will.  /  No, S + won't.\n(?) Từ để hỏi:   Wh-word + will + S + V-inf ?",
+          "note": "• 'will' dùng cho TẤT CẢ các ngôi (viết tắt là 'll). Động từ sau 'will/won't' LUÔN ở dạng nguyên mẫu không 'to' (không thêm -s/-es, không thêm -ing, không chia V2/ed).\n• 'shall' chỉ dùng với ngôi 'I' và 'We', ngày nay chủ yếu dùng trong câu hỏi gợi ý / đề nghị lịch sự: 'Shall I...?' (Tôi làm giúp nhé?) và 'Shall we...?' (Chúng ta cùng... nhé?).",
+          "examples": [
+            {
+              "en": "Don't worry! I will help you revise for the chemistry test.",
+              "vi": "Đừng lo! Mình sẽ giúp cậu ôn tập cho bài kiểm tra Hóa."
+            },
+            {
+              "en": "They won't travel abroad this summer because of the high cost.",
+              "vi": "Họ sẽ không đi du lịch nước ngoài hè này vì chi phí cao."
+            },
+            {
+              "en": "Shall we go to the book fair together this Saturday?",
+              "vi": "Thứ Bảy này chúng ta cùng đi hội sách nhé?"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01h-1",
+          "question": "Kiểm tra nhanh 1: 'The phone is ringing!' — 'OK, I ______ it right now.'",
+          "options": {
+            "A": "am answering",
+            "B": "will answer",
+            "C": "answer",
+            "D": "have answered"
+          },
+          "correct_answer": "B",
+          "explanation": "Quyết định tức thời được đưa ra ngay tại thời điểm nghe điện thoại reo → dùng Tương lai đơn 'will answer'."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng Dấu hiệu nhận biết thì Tương lai đơn",
+          "columns": [
+            "Dấu hiệu nhận biết (Signal Words)",
+            "Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "tomorrow (ngày mai)\ntonight / this evening (tối nay)",
+              "We will visit our grandparents tomorrow morning.\n(Sáng mai chúng tôi sẽ đi thăm ông bà.)"
+            ],
+            [
+              "next + week / month / year / Monday / summer...",
+              "My sister will start her new job next Monday.\n(Thứ Hai tới chị tôi sẽ bắt đầu công việc mới.)"
+            ],
+            [
+              "in + khoảng thời gian tương lai\n(in two days, in a few minutes, in 2035)",
+              "The package will arrive in three days.\n(Gói hàng sẽ tới nơi trong 3 ngày nữa.)"
+            ],
+            [
+              "soon (chẳng bao lâu nữa)\nsomeday / one day (một ngày nào đó)",
+              "Someday, people will live on Mars.\n(Một ngày nào đó con người sẽ sống trên sao Hỏa.)"
+            ],
+            [
+              "Động từ chỉ quan điểm:\nthink, believe, suppose, hope, expect, promise, be sure",
+              "I think our school team will win the championship.\n(Tôi nghĩ đội trường mình sẽ vô địch.)"
+            ],
+            [
+              "Trạng từ chỉ khả năng:\nprobably, perhaps, maybe, surely",
+              "She will probably come late because of the traffic.\n(Có lẽ cô ấy sẽ đến muộn vì kẹt xe.)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01h-2",
+          "question": "Kiểm tra nhanh 2: I believe that electric cars ______ much more affordable in the next decade.",
+          "options": {
+            "A": "became",
+            "B": "have become",
+            "C": "will become",
+            "D": "are becoming"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm 'I believe that...' (dự đoán theo quan điểm cá nhân) + 'in the next decade' (mốc tương lai) → dùng Tương lai đơn 'will become'."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Phân biệt Tương lai đơn (will) vs Tương lai gần (be going to)",
+          "columns": [
+            "Tương lai đơn (will + V)",
+            "Tương lai gần (be going to + V)"
+          ],
+          "rows": [
+            [
+              "Quyết định TỨC THỜI ngay lúc nói (chưa nghĩ tới trước đó).\nVD: Forgot your pen? I'll lend you mine.",
+              "Kế hoạch / dự định ĐÃ QUYẾT ĐỊNH TỪ TRƯỚC lúc nói.\nVD: I'm going to visit Da Lat next week. I already booked the tickets."
+            ],
+            [
+              "Dự đoán CẢM TÍNH, dựa vào suy nghĩ / kinh nghiệm (không có bằng chứng hiện tại).\nVD: I think it will snow in Sa Pa next winter.",
+              "Dự đoán CÓ CĂN CỨ / BẰNG CHỨNG RÕ RÀNG ngay lúc nói.\nVD: Look at those black clouds! It's going to rain."
+            ],
+            [
+              "Dùng cho lời hứa, lời đề nghị, yêu cầu:\nI promise I won't tell anyone.\nWill you close the door, please?",
+              "KHÔNG dùng 'be going to' để đưa ra lời hứa hay yêu cầu lịch sự."
+            ],
+            [
+              "Dùng trong mệnh đề chính Câu điều kiện loại 1:\nIf it rains, we will stay at home.",
+              "Hiếm dùng trong mệnh đề chính Điều kiện loại 1 trừ khi nhấn mạnh dự định sẵn."
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Mệnh đề trạng ngữ chỉ thời gian & Câu điều kiện Loại 1",
+          "formula": "1. Mệnh đề thời gian tương lai:\n   S + will + V  +  when / as soon as / until / before / after  +  S + V(s/es) [HTĐ]\n\n2. Câu điều kiện Loại 1:\n   If + S + V(s/es) [HTĐ],  S + will / can / may + V-inf",
+          "note": "Trong tiếng Việt ta hay dịch là 'Khi anh ấy SẼ đến...' nhưng trong tiếng Anh tuyệt đối KHÔNG đặt 'will' ngay sau when, as soon as, until, before, after, if!",
+          "examples": [
+            {
+              "en": "I will call you as soon as I arrive at the airport.",
+              "vi": "Tôi sẽ gọi cho bạn ngay khi tôi tới sân bay. (KHÔNG viết: as soon as I will arrive)"
+            },
+            {
+              "en": "If we protect the environment, our planet will be cleaner.",
+              "vi": "Nếu chúng ta bảo vệ môi trường, hành tinh của chúng ta sẽ sạch đẹp hơn."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Bẫy kinh điển số 1: TUYỆT ĐỐI KHÔNG dùng WILL trong mệnh đề thời gian!",
+          "content": "Đây là câu hỏi xuất hiện với tần suất cực cao trong đề thi vào 10. Khi thấy các liên từ chỉ thời gian: when, while, as soon as, until / till, before, after, by the time nói về tương lai:\n• Mệnh đề chính: dùng Tương lai đơn (will + V).\n• Mệnh đề chứa liên từ thời gian: BẮT BUỘC chia Hiện tại đơn (V / V-s/es) — thấy đáp án nào có 'will' đứng ngay sau liên từ là LOẠI NGAY!\nVí dụ sai: We will wait here until she will come back. (SAI)\nVí dụ đúng: We will wait here until she comes back. (ĐÚNG)"
+        },
+        {
+          "type": "tip",
+          "title": "Bẫy kinh điển số 2: Cách dùng 'Shall' & Câu hỏi đuôi với 'Let's'",
+          "content": "• Dùng 'Shall I + V...?' khi chủ động đề nghị giúp ai đó (Shall I carry your suitcase? — Để tôi xách vali giúp bạn nhé?).\n• Dùng 'Shall we + V...?' khi rủ rê, gợi ý làm gì cùng nhau — đồng nghĩa với 'Let's + V'. Do đó, câu hỏi đuôi của 'Let's...' luôn là 'shall we?' (VD: Let's go for a walk, shall we?).\n• Lưu ý vị trí trạng từ 'probably / definitely': đứng SAU 'will' (He will probably pass) nhưng đứng TRƯỚC 'won't' (He probably won't come)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01h-3",
+          "question": "Kiểm tra nhanh 3: Please wait here until the manager ______ back from the meeting.",
+          "options": {
+            "A": "will come",
+            "B": "comes",
+            "C": "came",
+            "D": "would come"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau liên từ thời gian 'until' nói về tương lai KHÔNG dùng 'will' mà phải chia Hiện tại đơn. Chủ ngữ 'the manager' số ít → chọn 'comes'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01h-4",
+          "question": "Kiểm tra nhanh 4: I promise I ______ late for the morning class again.",
+          "options": {
+            "A": "am not",
+            "B": "won't be",
+            "C": "don't be",
+            "D": "didn't be"
+          },
+          "correct_answer": "B",
+          "explanation": "'I promise...' diễn tả lời hứa cho tương lai → dùng Tương lai đơn phủ định 'won't be' (sau won't là động từ nguyên mẫu 'be')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01h-5",
+          "question": "Kiểm tra nhanh 5: If Minh doesn't hurry up, he ______ the school bus.",
+          "options": {
+            "A": "misses",
+            "B": "missed",
+            "C": "will miss",
+            "D": "would miss"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề If chia Hiện tại đơn ('doesn't hurry up') → Câu điều kiện loại 1 → mệnh đề chính dùng Tương lai đơn 'will miss'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01h-6",
+          "question": "Kiểm tra nhanh 6: ______ I help you carry those heavy boxes upstairs?",
+          "options": {
+            "A": "Will",
+            "B": "Shall",
+            "C": "Do",
+            "D": "Am"
+          },
+          "correct_answer": "B",
+          "explanation": "Khi chủ động đề nghị giúp đỡ ai đó với chủ ngữ 'I', dùng 'Shall I + V-inf...?' (không dùng 'Will I...?')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01h-7",
+          "question": "Kiểm tra nhanh 7: We will send you the confirmation email as soon as we ______ your registration form.",
+          "options": {
+            "A": "will receive",
+            "B": "received",
+            "C": "receive",
+            "D": "are receiving"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau 'as soon as' trong câu tương lai chia Hiện tại đơn (tuyệt đối không dùng 'will receive'). Chủ ngữ 'we' → chọn 'receive'."
+        }
+      ]
+    }
+  ]
+}

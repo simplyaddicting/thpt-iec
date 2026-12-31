@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd16-menh-de-quan-he",
+      "category": "grammar",
+      "title": "Chuyên đề 16: Mệnh đề quan hệ (Relative Clauses)",
+      "subtitle": "Hệ thống đầy đủ đại từ & trạng từ quan hệ, phân biệt MĐQH Xác định – Không xác định, giới từ + whom/which, which thay cả mệnh đề và 3 quy tắc Rút gọn MĐQH ăn trọn điểm vào 10",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 26,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Mệnh đề quan hệ (Relative Clauses) là gì?",
+          "body": "Mệnh đề quan hệ (còn gọi là mệnh đề tính ngữ) đứng ngay sau một danh từ để bổ sung thông tin, xác định rõ người hoặc vật được nhắc tới. Mệnh đề này bắt đầu bằng Đại từ quan hệ (who, whom, which, that, whose) hoặc Trạng từ quan hệ (where, when, why).",
+          "bullets": [
+            "Xác định đúng tiền ngữ (danh từ đứng trước): chỉ người, chỉ vật, sở hữu, nơi chốn, thời gian hay lý do.",
+            "Xác định vai trò trong mệnh đề quan hệ: làm Chủ ngữ (theo sau là V) hay làm Tân ngữ (theo sau là S + V).",
+            "Kiểm tra xem có dấu phẩy (,) hay giới từ (in, on, at, to, with...) đứng ngay trước chỗ trống hay không — đây là yếu tố loại trừ 'that' ngay lập tức!"
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng tổng hợp 8 Đại từ & Trạng từ quan hệ",
+          "columns": [
+            "Từ quan hệ & Vai trò",
+            "Cách dùng & Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "WHO\n(Người — Chủ ngữ / Tân ngữ)",
+              "Đứng trước V hoặc S+V.\nVD: The girl who won the scholarship is my classmate."
+            ],
+            [
+              "WHOM\n(Người — chỉ làm Tân ngữ)",
+              "Bắt buộc theo sau là S + V (hoặc đứng sau giới từ: to whom, with whom).\nVD: The teacher whom we admire most teaches English."
+            ],
+            [
+              "WHICH\n(Vật / Sự việc — Chủ ngữ / Tân ngữ)",
+              "Thay cho danh từ chỉ vật hoặc thay cho cả mệnh đề đứng trước.\nVD: The laptop which I bought yesterday works smoothly."
+            ],
+            [
+              "THAT\n(Người & Vật — chỉ trong MĐ Xác định)",
+              "Thay thế cho who, whom, which trong mệnh đề KHÔNG có dấu phẩy và KHÔNG đứng sau giới từ.\nVD: This is the best film that I have ever seen."
+            ],
+            [
+              "WHOSE + N\n(Sở hữu — cho cả Người & Vật)",
+              "Thay cho his, her, its, their, my, our. Luôn có DANH TỪ đi ngay sau!\nVD: I know a boy whose father is a famous architect."
+            ],
+            [
+              "WHERE (= in/on/at + which)\n(Trạng từ chỉ Nơi chốn)",
+              "Theo sau BẮT BUỘC phải là một mệnh đề hoàn chỉnh (S + V) và không lặp lại giới từ.\nVD: This is the village where (= in which) I was born."
+            ],
+            [
+              "WHEN (= on/in/at + which)\n(Trạng từ chỉ Thời gian)",
+              "Thay cho trạng ngữ thời gian (the day, the year, the moment...).\nVD: I'll never forget the day when (= on which) we first met."
+            ],
+            [
+              "WHY (= for which)\n(Trạng từ chỉ Lý do)",
+              "Thường đứng sau 'the reason'.\nVD: Tell me the reason why (= for which) you were absent."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd16-1",
+          "question": "The student ______ essay won the national prize comes from our school.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "whose",
+            "D": "which"
+          },
+          "correct_answer": "C",
+          "explanation": "Ngay sau chỗ trống là danh từ 'essay' (bài luận CỦA học sinh đó) → cần đại từ sở hữu 'whose' (whose essay = his/her essay)."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Mệnh đề Xác định (Defining) vs Không xác định (Non-defining)",
+          "columns": [
+            "Mệnh đề Xác định (Defining)",
+            "Mệnh đề Không xác định (Non-defining)"
+          ],
+          "rows": [
+            [
+              "Cần thiết để hiểu danh từ là ai/cái gì; bỏ đi câu sẽ tối nghĩa.",
+              "Chỉ bổ sung thông tin phụ; bỏ đi câu chính vẫn đủ nghĩa hoàn chỉnh."
+            ],
+            [
+              "KHÔNG dùng dấu phẩy ngăn cách.",
+              "BẮT BUỘC có dấu phẩy (,) ngăn cách (1 hoặc 2 dấu phẩy)."
+            ],
+            [
+              "Tiền ngữ là danh từ chung: the man, a book, students...",
+              "Tiền ngữ đã xác định sẵn: Tên riêng (Hanoi, Mr. Nam), có sở hữu (my mother), hoặc có this/that/these/those."
+            ],
+            [
+              "ĐƯỢC phép dùng 'that' và ĐƯỢC lược bỏ đại từ quan hệ khi nó làm Tân ngữ.",
+              "TUYỆT ĐỐI KHÔNG dùng 'that' và KHÔNG BAO GIỜ được lược bỏ đại từ quan hệ!"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "4. Giới từ + Đại từ quan hệ & 'WHICH' thay thế cả mệnh đề",
+          "formula": "1) Giới từ + WHOM (chỉ người) / Giới từ + WHICH (chỉ vật)\n   ❌ KHÔNG dùng: giới từ + who / giới từ + that\n2) Mệnh đề 1, WHICH + V(chia số ít) ...",
+          "note": "Khi đưa giới từ lên trước đại từ quan hệ (trang trọng), ta CHỈ được dùng 'whom' hoặc 'which'. Còn khi dùng ', which' thay cho toàn bộ sự việc của mệnh đề đứng trước, phải có dấu phẩy và động từ phía sau luôn chia SỐ ÍT.",
+          "examples": [
+            {
+              "en": "The woman to whom I spoke yesterday is our new principal. (= The woman whom/who/that I spoke to...)",
+              "vi": "Người phụ nữ mà tôi đã nói chuyện hôm qua là hiệu trưởng mới của chúng tôi."
+            },
+            {
+              "en": "Nam passed the exam with flying colors, which made his parents very proud.",
+              "vi": "Nam đã đỗ kỳ thi với điểm số xuất sắc, điều này khiến bố mẹ cậu ấy rất tự hào."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd16-2",
+          "question": "My grandfather, ______ is nearly 80 years old, still goes jogging every morning.",
+          "options": {
+            "A": "who",
+            "B": "that",
+            "C": "whom",
+            "D": "which"
+          },
+          "correct_answer": "A",
+          "explanation": "Có dấu phẩy (MĐQH không xác định) nên LOẠI NGAY 'that'. Tiền ngữ chỉ người ('My grandfather') và sau chỗ trống là động từ 'is' (cần Chủ ngữ) → chọn 'who'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd16-3",
+          "question": "She forgot to bring her admission ticket, ______ caused a lot of trouble.",
+          "options": {
+            "A": "that",
+            "B": "what",
+            "C": "which",
+            "D": "who"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng ', which' để thay thế cho cả mệnh đề phía trước ('việc cô ấy quên mang phiếu dự thi'). Không dùng 'that' hay 'what' sau dấu phẩy."
+        },
+        {
+          "type": "theory",
+          "heading": "5. Các trường hợp BẮT BUỘC dùng 'THAT' & Phân biệt WHERE vs WHICH",
+          "body": "Ngoài quy tắc cấm dùng 'that' sau dấu phẩy và giới từ, đề thi còn hay kiểm tra các trường hợp ưu tiên/bắt buộc dùng 'that' và cặp bẫy 'where' vs 'which':",
+          "bullets": [
+            "Bắt buộc/Ưu tiên dùng THAT khi tiền ngữ gồm cả NGƯỜI VÀ VẬT (the farmer and his buffalo that...), sau SO SÁNH NHẤT (the most interesting book that...), sau số thứ tự (the first, the last, the only) và các đại từ bất định (all, everything, nothing, something, little, much).",
+            "Phân biệt WHERE và WHICH (bẫy cực hay gặp!): Cùng đứng sau danh từ chỉ nơi chốn (the city, the school, the house...), nhưng nếu mệnh đề sau THIẾU CHỦ NGỮ hoặc THIẾU TÂN NGỮ (như visit ___, build ___, is located...) thì phải dùng WHICH / THAT!",
+            "So sánh: 'This is the school WHERE I studied' (I studied IN the school → đủ S+V, chỉ thiếu trạng ngữ nơi chốn) vs 'This is the school WHICH I visited yesterday' (visited cần tân ngữ trực tiếp → dùng WHICH)."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd16-4",
+          "question": "Da Nang is the coastal city ______ we visited during our summer vacation last year.",
+          "options": {
+            "A": "where",
+            "B": "which",
+            "C": "in which",
+            "D": "when"
+          },
+          "correct_answer": "B",
+          "explanation": "Động từ 'visited' là ngoại động từ cần tân ngữ trực tiếp ('visit the city', không nói 'visit in the city') → dùng 'which' (không dùng 'where' hay 'in which')."
+        },
+        {
+          "type": "formula",
+          "title": "6. Rút gọn Mệnh đề quan hệ (Reduced Relative Clauses)",
+          "formula": "1) Nghĩa CHỦ ĐỘNG → Bỏ đại từ QH (+ to be), đổi động từ thành V-ing\n2) Nghĩa BỊ ĐỘNG  → Bỏ đại từ QH + to be, giữ lại V3/ed\n3) Sau THE FIRST / SECOND / LAST / ONLY / SO SÁNH NHẤT → dùng TO V (chủ động) hoặc TO BE + V3/ed (bị động)",
+          "note": "Rút gọn MĐQH xuất hiện cực dày trong đề thi vào 10! Luôn kiểm tra kỹ xem câu đã có ĐỘNG TỪ CHÍNH hay chưa: nếu đã có động từ chính ở ngoài, chỗ trống trong MĐQH rút gọn chỉ có thể là V-ing, V3/ed hoặc to V (không chia thì!).",
+          "examples": [
+            {
+              "en": "The boy who is standing over there is my cousin. → The boy standing over there is my cousin.",
+              "vi": "Cậu bé đang đứng đằng kia là em họ của tôi. (Chủ động → V-ing)"
+            },
+            {
+              "en": "The books which were written by Nguyen Nhat Anh are very popular. → The books written by Nguyen Nhat Anh are very popular.",
+              "vi": "Những cuốn sách được viết bởi Nguyễn Nhật Ánh rất nổi tiếng. (Bị động → V3/ed)"
+            },
+            {
+              "en": "Neil Armstrong was the first person who walked on the Moon. → Neil Armstrong was the first person to walk on the Moon.",
+              "vi": "Neil Armstrong là người đầu tiên bước đi trên Mặt Trăng. (Sau 'the first' → to V)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd16-5",
+          "question": "The traditional handicrafts ______ in Bat Trang village are exported to many countries.",
+          "options": {
+            "A": "making",
+            "B": "made",
+            "C": "which made",
+            "D": "to make"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu đã có động từ chính 'are exported'. Các sản phẩm thủ công 'được làm ra' (nghĩa bị động: which are made) → rút gọn thành quá khứ phân từ 'made'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd16-6",
+          "question": "Mai was the only student in our class ______ full marks in the mock exam.",
+          "options": {
+            "A": "getting",
+            "B": "got",
+            "C": "who getting",
+            "D": "to get"
+          },
+          "correct_answer": "D",
+          "explanation": "Tiền ngữ có 'the only' ('the only student') → rút gọn mệnh đề quan hệ dạng chủ động bằng 'to V' → 'to get'."
+        },
+        {
+          "type": "tip",
+          "title": "7. Checklist 3 giây tránh bẫy Mệnh đề quan hệ",
+          "content": "• Thấy dấu phẩy (,) hoặc giới từ (in, on, at, to, for, with, about...) ngay trước chỗ trống → GẠCH NGAY 'that'.\n• Thấy Danh từ không có mạo từ (house, father, name, roof...) đứng liền sau chỗ trống → nghĩ ngay tới 'whose'.\n• Thấy câu đã có sẵn một động từ chia thì ở vế sau (VD: The man ___ near the window IS my uncle) → chỗ trống là MĐQH rút gọn (V-ing / V3-ed / to V), tránh chọn động từ chia thì thừa!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd16-7",
+          "question": "The project about ______ we talked at the meeting will start next month.",
+          "options": {
+            "A": "that",
+            "B": "whom",
+            "C": "where",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Ngay trước chỗ trống có giới từ 'about' và tiền ngữ chỉ vật ('The project') → chỉ được dùng 'which' (tuyệt đối không dùng 'that' sau giới từ)."
+        }
+      ]
+    }
+  ]
+}

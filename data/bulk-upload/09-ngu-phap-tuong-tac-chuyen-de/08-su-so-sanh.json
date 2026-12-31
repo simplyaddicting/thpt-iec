@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd08-su-so-sanh",
+      "category": "grammar",
+      "title": "Chuyên đề 8: Các dạng So sánh (Comparisons)",
+      "subtitle": "Hệ thống toàn diện So sánh bằng, So sánh hơn – nhất, So sánh bội số, So sánh lũy tiến và So sánh kép (The + comparative..., the + comparative...)",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 18,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Phân loại Tính từ / Trạng từ ngắn – dài & Bảng Bất quy tắc",
+          "body": "Trước khi áp dụng mọi công thức so sánh, cần phân biệt chuẩn xác đâu là tính từ/trạng từ ngắn (thêm -er/-est), đâu là dạng dài (dùng more/most) và thuộc lòng 6 từ bất quy tắc:",
+          "bullets": [
+            "Tính từ / Trạng từ NGẮN: Có 1 âm tiết (tall, big, fast, hard, late) HOẶC tính từ 2 âm tiết kết thúc bằng '-y, -le, -ow, -er, -et' (happy → happier, simple → simpler, narrow → narrower, clever → cleverer, quiet → quieter).",
+            "Tính từ / Trạng từ DÀI: Từ 2 âm tiết trở lên (không thuộc nhóm đuôi trên) và hầu hết trạng từ đuôi '-ly' (modern, expensive, crowded, carefully → more carefully, quickly → more quickly). Riêng 'early' là ngoại lệ: earlier – earliest!",
+            "6 trường hợp BẤT QUY TẮC bắt buộc thuộc: good/well → better → the best | bad/badly → worse → the worst | far → farther/further → the farthest/furthest | much/many → more → the most | little → less → the least | old → older/elder → the oldest/eldest.",
+            "Phân biệt nhanh: 'farther' chỉ khoảng cách vật lý (xa hơn); 'further' chỉ khoảng cách HOẶC nghĩa bóng 'thêm nữa, sâu hơn' (VD: further information, further education)."
+          ]
+        },
+        {
+          "type": "theory",
+          "heading": "2. So sánh ngang bằng (Equality) & So sánh bội số (Multiple-Times)",
+          "body": "So sánh ngang bằng dùng để so sánh hai đối tượng có mức độ giống nhau hoặc không bằng nhau. Từ dạng này mở rộng ra hai cấu trúc rất hay kiểm tra trong bài viết lại câu: 'the same...as' và 'so sánh gấp nhiều lần':",
+          "bullets": [
+            "Khẳng định: S1 + V + as + adj/adv + as + S2 (+ trợ V). Phủ định: S1 + V(phủ định) + as/so + adj/adv + as + S2.",
+            "Cấu trúc với danh từ đồng nghĩa: S1 + V + the same + (N) + as + S2 (VD: as old as = the same age as; as tall as = the same height as; as heavy as = the same weight as; as expensive as = the same price as).",
+            "So sánh gấp nhiều lần (Bội số): S1 + V + half / twice / three times / four times... + as + adj/adv/many/much (+ N) + as + S2. TUYỆT ĐỐI không dùng 'twice + more...than'!"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức So sánh ngang bằng, The same...as & So sánh bội số",
+          "formula": "So sánh bằng:   S1 + V + (not) + as / so + adj/adv + as + S2\nCùng đặc điểm:  S1 + V + the same + (Noun) + as + S2\nGấp nhiều lần:  S1 + V + twice / three times / half + as + adj/adv/much/many + as + S2",
+          "note": "Trong câu khẳng định chỉ dùng 'as...as'; trong câu phủ định có thể dùng cả 'not as...as' và 'not so...as'. Sau 'as/than' nếu là đại từ đứng một mình ở văn phong trang trọng dùng đại từ chủ ngữ + trợ động từ ('as tall as I am'), giao tiếp dùng tân ngữ ('as tall as me').",
+          "examples": [
+            {
+              "en": "My brother is as tall as my father. = My brother is the same height as my father.",
+              "vi": "Anh trai tôi cao bằng bố tôi."
+            },
+            {
+              "en": "This apartment is twice as expensive as the one we rented last year.",
+              "vi": "Căn hộ này đắt gấp đôi căn chúng tôi thuê năm ngoái. (Không viết 'twice more expensive than'!)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd08-1",
+          "question": "Kiểm tra nhanh: According to the latest report, petrol prices this year are nearly ______ they were five years ago.",
+          "options": {
+            "A": "twice more expensive than",
+            "B": "as twice expensive as",
+            "C": "twice as expensive as",
+            "D": "two times more expensive than"
+          },
+          "correct_answer": "C",
+          "explanation": "Công thức so sánh bội số (gấp nhiều lần): 'twice / three times + as + adj/adv + as'. Số lần ('twice') đứng TRƯỚC 'as...as' và không đi với 'more...than'."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Đối chiếu So sánh hơn (Comparative) vs So sánh nhất (Superlative)",
+          "columns": [
+            "SO SÁNH HƠN (So 2 đối tượng)",
+            "SO SÁNH NHẤT (So từ 3 đối tượng trở lên)"
+          ],
+          "rows": [
+            [
+              "Ngắn: S1 + V + adj/adv-er + than + S2\nDài:  S1 + V + more / less + adj/adv + than + S2\nVD: Hanoi is more crowded than Da Nang.",
+              "Ngắn: S + V + the + adj/adv-est + (N) + in / of...\nDài:  S + V + the most / least + adj/adv + (N) + in / of...\nVD: Tokyo is one of the most livable cities in the world."
+            ],
+            [
+              "Từ NHẤN MẠNH đứng trước So sánh hơn:\nmuch / far / a lot (hơn nhiều); a bit / a little / slightly (hơn một chút); even (thậm chí hơn).\nVD: This test is MUCH easier than the last one.\n(CẤM dùng 'very' trước so sánh hơn!)",
+              "Giới từ đi kèm So sánh nhất:\n• IN + địa điểm / tổ chức số ít (in the class, in the world, in Vietnam).\n• OF + danh từ số nhiều / khoảng thời gian (of the three boys, of all students, of the year)."
+            ],
+            [
+              "DẠNG ĐẶC BIỆT 'OF THE TWO':\nKhi so sánh ĐÚNG 2 đối tượng có cụm 'of the two (+ N)', dùng: THE + so sánh hơn (KHÔNG dùng so sánh nhất!).\nVD: Of the two sisters, Lan is THE TALLER.",
+              "CẤU TRÚC 'ONE OF THE + SO SÁNH NHẤT':\nS + V + one of the + adj-est / most adj + N(SỐ NHIỀU)!\nVD: Ha Long Bay is one of the most famous WONDERS in Vietnam."
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Cặp chuyển đổi đồng nghĩa kinh điển thi vào 10",
+          "formula": "1) So sánh hơn ↔ So sánh không bằng:\n   S1 + V + so sánh hơn + than + S2  ↔  S2 + V(phủ định) + as/so + adj/adv + as + S1\n\n2) So sánh nhất ↔ No one / Nothing / Never before:\n   S + is + the + so sánh nhất + (N) + in...\n   ↔ No one / Nothing in... + is + as + adj + as + S\n   ↔ S + has never + V3 + a + so sánh hơn + N + than this.",
+          "note": "Trong cấu trúc 'This is the most + adj + N + I have ever + V3', có thể viết lại bằng: 'I have never + V3 + such a/an + adj + N' hoặc 'I have never + V3 + a more + adj + N than this'.",
+          "examples": [
+            {
+              "en": "No other mountain in Vietnam is as high as Fansipan. = Fansipan is the highest mountain in Vietnam.",
+              "vi": "Không ngọn núi nào ở Việt Nam cao bằng Fansipan. = Fansipan là ngọn núi cao nhất Việt Nam."
+            },
+            {
+              "en": "This is the most inspiring book I have ever read. = I have never read a more inspiring book than this.",
+              "vi": "Đây là cuốn sách truyền cảm hứng nhất tôi từng đọc."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd08-2",
+          "question": "Kiểm tra nhanh: Thanks to the new metro line, commuting to the city center has become ______ more convenient than before.",
+          "options": {
+            "A": "very",
+            "B": "much",
+            "C": "many",
+            "D": "too"
+          },
+          "correct_answer": "B",
+          "explanation": "Để nhấn mạnh mức độ trước dạng so sánh hơn ('more convenient'), ta dùng 'much / far / a lot / even'. Tuyệt đối không dùng 'very / many / too' trước so sánh hơn."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd08-3",
+          "question": "Kiểm tra nhanh: Of the two candidates interviewed this morning, Minh is definitely ______ one.",
+          "options": {
+            "A": "the most qualified",
+            "B": "more qualified",
+            "C": "the more qualified",
+            "D": "most qualified"
+          },
+          "correct_answer": "C",
+          "explanation": "Khi so sánh giữa ĐÚNG 2 đối tượng (có dấu hiệu 'Of the two...'), bắt buộc dùng cấu trúc 'THE + so sánh hơn' → 'the more qualified'."
+        },
+        {
+          "type": "theory",
+          "heading": "4. So sánh lũy tiến — 'Càng ngày càng...' (Progressive Comparison)",
+          "body": "So sánh lũy tiến dùng để diễn tả một tính chất hoặc số lượng đang tăng dần hoặc giảm dần liên tục theo thời gian (thường đi kèm các động từ get, become, grow):",
+          "bullets": [
+            "Với Tính từ / Trạng từ ngắn: adj/adv-er and adj/adv-er (VD: colder and colder, faster and faster, better and better).",
+            "Với Tính từ / Trạng từ dài: more and more + adj/adv (tăng dần) hoặc less and less + adj/adv (giảm dần). CHÚ Ý: KHÔNG lặp lại tính từ dài (không viết 'more crowded and more crowded')!",
+            "Với Danh từ: more and more + N (VD: More and more young people are choosing eco-friendly lifestyles)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức So sánh lũy tiến ('Càng ngày càng...')",
+          "formula": "Ngắn:     S + get / become / grow + adj-er and adj-er\nDài:      S + get / become / grow + more and more / less and less + adj/adv\nDanh từ:  more and more / fewer and fewer / less and less + N",
+          "note": "Dùng 'fewer and fewer' với danh từ đếm được số nhiều ('fewer and fewer letters') và 'less and less' với danh từ không đếm được ('less and less free time').",
+          "examples": [
+            {
+              "en": "As winter approaches, the nights are getting longer and colder.",
+              "vi": "Khi mùa đông đến gần, màn đêm càng ngày càng dài và lạnh hơn."
+            },
+            {
+              "en": "Life in big cities is becoming more and more expensive.",
+              "vi": "Cuộc sống ở các thành phố lớn đang trở nên càng ngày càng đắt đỏ."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd08-4",
+          "question": "Kiểm tra nhanh: Because of rapid urbanization, traffic congestion in rush hours is getting ______.",
+          "options": {
+            "A": "more serious and more serious",
+            "B": "the more and more serious",
+            "C": "more and more seriously",
+            "D": "more and more serious"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau linking verb 'get' dùng tính từ dài 'serious' nên so sánh lũy tiến dùng cấu trúc 'more and more + adj' ('more and more serious'; không dùng trạng từ 'seriously' và không lặp lại tính từ)."
+        },
+        {
+          "type": "theory",
+          "heading": "5. So sánh kép — 'Càng ... thì càng ...' (Double Comparative)",
+          "body": "Đây là cấu trúc NGÔI SAO xuất hiện với tần suất cực cao trong đề thi vào 10 (đặc biệt là đề Sở GD&ĐT Hà Nội) ở cả câu trắc nghiệm lẫn bài viết lại câu! So sánh kép diễn tả hai sự việc biến đổi tỷ lệ thuận hoặc tỷ lệ nghịch với nhau:",
+          "bullets": [
+            "Bắt buộc có 'The + dạng so sánh hơn' đứng ở ĐẦU CẢ HAI VẾ, hai vế ngăn cách bởi dấu phẩy.",
+            "Nếu tính từ/trạng từ/danh từ đi cùng 'more/less' thì PHẢI kéo cả tính từ/trạng từ/danh từ đó lên đầu vế ngay sau 'The more/less', KHÔNG để rớt lại phía sau động từ!",
+            "Chú ý phân biệt khi nào kéo TÍNH TỪ (khi động từ trong vế là linking verb: be, become, get, feel, look, seem) và khi nào kéo TRẠNG TỪ (khi động từ trong vế là động từ thường: study, work, drive, speak).",
+            "Có thể dùng dạng rút gọn thành ngữ: The sooner, the better (Càng sớm càng tốt); The more, the merrier (Càng đông càng vui)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "4 Biến thể công thức So sánh kép (The..., the...)",
+          "formula": "1) Với Tính / Trạng từ:\n   The + adj/adv-er + S1 + V1, the + adj/adv-er + S2 + V2.\n   The + more/less + adj/adv + S1 + V1, the + more/less + adj/adv + S2 + V2.\n\n2) Với Động từ (nhấn mạnh mức độ hành động):\n   The more / The less + S1 + V1, the more / the less + S2 + V2.\n\n3) Với Danh từ:\n   The more / fewer / less + N + S1 + V1, the more / fewer / less + N + S2 + V2.\n\n4) Rút gọn: The sooner, the better. / The bigger, the more expensive.",
+          "note": "Hai vế hoàn toàn có thể kết hợp chéo nhau (vế 1 dùng tính từ ngắn, vế 2 dùng tính từ dài hoặc danh từ)! VD: 'The harder you practice, the more confident you become.'",
+          "examples": [
+            {
+              "en": "The more crowded the city becomes, the more polluted the air gets.",
+              "vi": "Thành phố càng trở nên đông đúc, không khí càng bị ô nhiễm hơn."
+            },
+            {
+              "en": "The more books you read, the wider your vocabulary will be.",
+              "vi": "Bạn càng đọc nhiều sách, vốn từ vựng của bạn sẽ càng rộng."
+            },
+            {
+              "en": "The less carefully he drives, the more dangerous the journey is.",
+              "vi": "Anh ấy lái xe càng thiếu cẩn thận, chuyến đi càng nguy hiểm."
+            }
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "Bảng bắt lỗi sai kinh điển khi làm bài So sánh kép & So sánh nâng cao",
+          "columns": [
+            "CÁCH VIẾT SAI (Bẫy hay gặp)",
+            "CÁCH VIẾT ĐÚNG CHUẨN ĐIỂM 10"
+          ],
+          "rows": [
+            [
+              "The more the city becomes crowded, the more the air gets polluted.\n(Sai vì bỏ rơi tính từ 'crowded / polluted' ở cuối vế!)",
+              "The more CROWDED the city becomes, the more POLLUTED the air gets.\n(Kéo tính từ lên ngay sau 'The more'!)"
+            ],
+            [
+              "More hard you study, better results you get.\n(Sai vì thiếu 'The', dùng sai 'more hard' thay vì 'harder')",
+              "THE HARDER you study, THE BETTER results you get.\n(Đủ 'The' ở cả 2 vế, chia đúng 'harder' & 'better')"
+            ],
+            [
+              "This laptop costs twice more than mine.\n(Sai vì dùng 'twice + more than')",
+              "This laptop costs TWICE AS MUCH AS mine.\n(Dùng bội số + 'as ... as')"
+            ],
+            [
+              "Please contact us for farther information.\n(Sai nghĩa: 'farther' chỉ khoảng cách địa lý)",
+              "Please contact us for FURTHER information.\n('further' = thêm nữa, chi tiết hơn)"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "4 Mẹo vàng 'quét đáp án' bài So sánh trong đề thi vào 10",
+          "content": "1. Nhìn thấy 'The + so sánh hơn...' ở đầu câu → vế sau CHẮC CHẮN phải bắt đầu bằng 'the + so sánh hơn' (loại ngay đáp án thiếu 'the' hoặc dùng so sánh nhất '-est / most').\n2. Nhìn thấy 'The more' ở đầu vế → kiểm tra xem tính từ/trạng từ/danh từ đã được kéo lên ngay sau 'The more' chưa!\n3. Nhìn thấy 'twice / three times / half' → tìm ngay cấu trúc 'as ... as' (loại sạch đáp án có 'more...than').\n4. Nhìn thấy 'one of the + so sánh nhất' → kiểm tra danh từ phía sau PHẢI ở dạng SỐ NHIỀU; nhìn thấy 'of the two' → chọn 'the + so sánh hơn'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd08-5",
+          "question": "Kiểm tra nhanh: ______ the streets in the Old Quarter get on weekends, ______ it is to find a parking space.",
+          "options": {
+            "A": "The more crowded / the more difficult",
+            "B": "More crowded / more difficult",
+            "C": "The most crowded / the most difficult",
+            "D": "The crowdeder / the difficulter"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc So sánh kép 'The + comparative..., the + comparative...'. Cả 'crowded' và 'difficult' đều là tính từ dài → 'The more crowded / the more difficult'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd08-6",
+          "question": "Chọn câu đồng nghĩa (Form thi vào 10 Hà Nội): If you spend more time practicing listening, your comprehension skills will improve faster.",
+          "options": {
+            "A": "The more time you spend practicing listening, the faster your comprehension skills will improve.",
+            "B": "The more you spend time practicing listening, the fastest your comprehension skills will improve.",
+            "C": "The most time you spend practicing listening, the faster your comprehension skills will improve.",
+            "D": "The more time you spend practicing listening, faster your comprehension skills will improve."
+          },
+          "correct_answer": "A",
+          "explanation": "Kéo danh từ 'time' đi kèm 'The more' ở vế 1 ('The more time you spend...') và dùng 'the faster' ở vế 2. Các đáp án B, C, D sai do tách danh từ, dùng so sánh nhất hoặc thiếu 'the'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd08-7",
+          "question": "Kiểm tra nhanh: For ______ details about the Grade 10 scholarship program, please visit the school website.",
+          "options": {
+            "A": "farther",
+            "B": "furthest",
+            "C": "more far",
+            "D": "further"
+          },
+          "correct_answer": "D",
+          "explanation": "Khi mang nghĩa 'thêm nữa, bổ sung, chi tiết hơn' (đi với information, details, education), bắt buộc dùng 'further', không dùng 'farther' (chỉ khoảng cách vật lý)."
+        }
+      ]
+    }
+  ]
+}

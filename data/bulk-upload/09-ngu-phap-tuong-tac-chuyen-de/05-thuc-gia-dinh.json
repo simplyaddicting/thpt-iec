@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd05-thuc-gia-dinh",
+      "category": "grammar",
+      "title": "Chuyên đề 5: Thức giả định (The Subjunctive Mood)",
+      "subtitle": "Chinh phục trọn vẹn câu giả định với suggest/recommend/insist, It is essential that, It's high time, would rather và as if / as though",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 15,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Thức giả định hiện tại sau các Động từ đề xuất, yêu cầu, khuyên nhủ",
+          "body": "Thức giả định (Subjunctive Mood) dùng để diễn tả một lời khuyên, đề xuất, yêu cầu hoặc mong muốn mà người nói cho rằng cần phải thực hiện. Trong cấu trúc giả định với 'that', động từ ở mệnh đề phụ LUÔN giữ ở dạng NGUYÊN MẪU KHÔNG 'TO' — V(bare) (hoặc 'should + V(bare)'), bất kể chủ ngữ S2 là ngôi nào và bất kể động từ chính ở hiện tại hay quá khứ!",
+          "bullets": [
+            "Nhóm động từ thường gặp nhất trong đề thi: suggest (đề xuất), advise (khuyên), recommend (khuyên/gợi ý), insist (khăng khăng đòi), demand (đòi hỏi), require (yêu cầu), request (đề nghị), propose (đề xuất), urge (thúc giục), ask (yêu cầu), order / command (ra lệnh).",
+            "Động từ 'be' trong thức giả định LUÔN giữ nguyên là 'be' (KHÔNG chia am/is/are/was/were).",
+            "Dạng phủ định: đặt 'not' ngay trước V(bare) → 'not + V(bare)' (KHÔNG mượn trợ động từ don't/doesn't/didn't!).",
+            "Dạng bị động: '(should) be + V3/ed'."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Giả định sau Động từ đề xuất / yêu cầu",
+          "formula": "Chủ động: S1 + suggest / advise / recommend / insist / demand / require + that + S2 + (should) + V(bare)\nPhủ định: S1 + V(đề xuất) + that + S2 + (should) + NOT + V(bare)\nBị động:  S1 + V(đề xuất) + that + S2 + (should) + be + V3/ed",
+          "note": "Trong đề thi vào 10, từ 'should' thường bị lược bỏ để kiểm tra xem học sinh có nhận ra V(bare) hay bị lừa chia thêm '-s/-es' hoặc 'V2/ed' không!",
+          "examples": [
+            {
+              "en": "The doctor recommended that my grandfather eat less salt and do gentle exercise.",
+              "vi": "Bác sĩ khuyên rằng ông tôi nên ăn ít muối hơn và tập thể dục nhẹ nhàng. (Không chia 'eats' hay 'ate'!)"
+            },
+            {
+              "en": "The principal insisted that every student be present at the opening ceremony.",
+              "vi": "Thầy hiệu trưởng yêu cầu mọi học sinh phải có mặt tại lễ khai giảng. (Dùng 'be', không dùng 'is/was'!)"
+            },
+            {
+              "en": "They demanded that the old bridge be repaired immediately.",
+              "vi": "Họ yêu cầu cây cầu cũ phải được sửa chữa ngay lập tức. (Bị động giả định: be + V3)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd05-1",
+          "question": "Kiểm tra nhanh: The homeroom teacher suggested that Minh ______ more attention to his pronunciation before the oral test.",
+          "options": {
+            "A": "pay",
+            "B": "pays",
+            "C": "paid",
+            "D": "paying"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc thức giả định: 'suggest + that + S + (should) + V(bare)'. Dù chủ ngữ là 'Minh' và động từ chính là 'suggested', động từ sau vẫn phải để nguyên mẫu không 'to' là 'pay'."
+        },
+        {
+          "type": "theory",
+          "heading": "2. Thức giả định sau Tính từ & Danh từ thể hiện sự cần thiết, khẩn cấp",
+          "body": "Tương tự nhóm động từ đề xuất, khi câu mở đầu bằng 'It is/was + Tính từ quan trọng/cần thiết + that...' hoặc đi kèm danh từ tương ứng, mệnh đề sau 'that' cũng bắt buộc chia ở dạng '(should) + V(bare)':",
+          "bullets": [
+            "Nhóm Tính từ kinh điển: necessary (cần thiết), essential (thiết yếu), important (quan trọng), vital / crucial (sống còn), urgent (khẩn cấp), imperative (bắt buộc), advisable (nên làm), mandatory (bắt buộc), recommended (được khuyến nghị).",
+            "Nhóm Danh từ tương ứng: suggestion, recommendation, proposal, advice, demand, requirement, request, insistence (VD: It is my recommendation that he apply for that scholarship)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Giả định sau Tính từ & Danh từ",
+          "formula": "It + be + necessary / essential / important / vital / urgent / advisable + that + S + (should) + V(bare)\nIt + be + a/the + suggestion / requirement / demand + that + S + (should) + V(bare)",
+          "note": "Phân biệt với cấu trúc đồng nghĩa không có 'that': 'It is necessary FOR sb TO V' (dùng to V), còn đã có 'THAT + S' thì dùng '(should) + V(bare)'!",
+          "examples": [
+            {
+              "en": "It is vital that every citizen take responsibility for protecting the environment.",
+              "vi": "Điều sống còn là mỗi công dân phải chịu trách nhiệm bảo vệ môi trường."
+            },
+            {
+              "en": "It was urgent that the injured passenger be taken to the nearest hospital.",
+              "vi": "Điều khẩn cấp lúc đó là hành khách bị thương phải được đưa tới bệnh viện gần nhất."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd05-2",
+          "question": "Kiểm tra nhanh: It is essential that all electronic devices ______ switched off during the examination.",
+          "options": {
+            "A": "are",
+            "B": "be",
+            "C": "were",
+            "D": "being"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'It is essential that + S + (should) + be + V3/ed' (bị động thức giả định). Do đó phải chọn 'be', không chọn 'are'."
+        },
+        {
+          "type": "tip",
+          "title": "Bẫy 'chết người' của Thức giả định sau THAT",
+          "content": "Học sinh lớp 9 hay mắc 2 lỗi sau khi làm bài thức giả định:\n1. Tự động chia 'V-s/es' hoặc lùi về quá khứ 'V2/ed' cho khớp với 'suggested / was important'. Hãy nhớ: thức giả định MIỄN NHIỄM với thì của mệnh đề chính và ngôi của chủ ngữ!\n2. Phủ định viết nhầm 'doesn't / didn't'. Trong thức giả định, phủ định CHỈ thêm 'not' trước động từ nguyên thể: 'The coach insisted that he NOT play with an injured ankle' (KHÔNG viết 'didn't play')."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Cấu trúc It's time / It's high time / It's about time",
+          "body": "Cấu trúc 'It's (high/about) time' dùng để nói 'Đã đến lúc ai đó phải làm gì rồi' (thường ngụ ý việc đó đáng lẽ nên làm sớm hơn một chút). Điểm đặc biệt là khi có CHỦ NGỮ (S) theo sau, động từ PHẢI chia ở Quá khứ đơn (V2/ed) dù nghĩa là ở hiện tại!",
+          "bullets": [
+            "Có chủ ngữ S: It's (high/about) time + S + V2/ed (to be → were). Thêm 'high' hoặc 'about' để nhấn mạnh tính cấp bách hơn.",
+            "Không có chủ ngữ (hoặc dùng 'for sb'): It's time + (for sb) + to V(bare). Lưu ý: 'high' và 'about' hiếm khi đi với 'to V', chủ yếu đi với 'S + V2/ed'."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức It's (high/about) time",
+          "formula": "Có mệnh đề S:   It's (high / about) time + S + V2/ed\nDùng nguyên mẫu: It's time + (for sb) + to V",
+          "note": "Tuyệt đối KHÔNG dùng Hiện tại đơn hay 'will + V' sau 'It's high time + S'.",
+          "examples": [
+            {
+              "en": "It's high time we did something to cut down on plastic waste.",
+              "vi": "Đã đến lúc chúng ta phải làm điều gì đó để giảm rác thải nhựa rồi."
+            },
+            {
+              "en": "It's time for the children to go to bed. = It's time the children went to bed.",
+              "vi": "Đã đến giờ bọn trẻ đi ngủ rồi."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd05-3",
+          "question": "Kiểm tra nhanh: Look at the clock! It's almost midnight. It's high time you ______ home.",
+          "options": {
+            "A": "go",
+            "B": "will go",
+            "C": "have gone",
+            "D": "went"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'It's high time + S + V2/ed' diễn tả đã đến lúc phải làm gì (ngụ ý hơi muộn rồi) → dùng quá khứ đơn 'went'."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Phân biệt WOULD RATHER: 1 Chủ ngữ vs 2 Chủ ngữ",
+          "columns": [
+            "1 CHỦ NGỮ (Mình muốn tự làm gì)",
+            "2 CHỦ NGỮ (Mình muốn NGƯỜI KHÁC làm gì)"
+          ],
+          "rows": [
+            [
+              "Hiện tại / Tương lai:\nS + would rather ('d rather) + (not) + V(bare)\nVD: I'd rather stay at home tonight than go out.",
+              "Hiện tại / Tương lai (LÙI VỀ QUÁ KHỨ ĐƠN):\nS1 + would rather + S2 + V2/ed (phủ định: didn't V; to be: were)\nVD: I'd rather you stayed at home tonight."
+            ],
+            [
+              "Quá khứ (tiếc rằng lẽ ra mình đã làm khác):\nS + would rather + (not) + have + V3/ed\nVD: I'd rather have taken the train yesterday.",
+              "Quá khứ (LÙI VỀ QUÁ KHỨ HOÀN THÀNH):\nS1 + would rather + S2 + had + (not) + V3/ed\nVD: I'd rather you hadn't told him my secret yesterday."
+            ],
+            [
+              "So sánh thích A hơn B (cùng 1 chủ ngữ):\nS + would rather + V1(bare) + THAN + V2(bare)\n(Đồng nghĩa: S + prefer + V1-ing + TO + V2-ing)",
+              "Lưu ý viết lại câu:\n'I want you to keep quiet' → 'I'd rather you KEPT quiet.'\n'Please don't smoke here' → 'I'd rather you DIDN'T smoke here.'"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Tóm tắt nhanh công thức WOULD RATHER",
+          "formula": "1 chủ ngữ: S + would rather + (not) + V(bare) [than + V(bare)]   (Hiện tại/TL)\n           S + would rather + (not) + have + V3/ed               (Quá khứ)\n\n2 chủ ngữ: S1 + would rather + S2 + V2/ed / didn't V             (Hiện tại/TL)\n           S1 + would rather + S2 + had (not) + V3/ed            (Quá khứ)",
+          "note": "Rất hay bị bẫy giữa 'would rather' (1 chủ ngữ → V bare) và 'would rather + S2' (2 chủ ngữ → lùi thì V2/ed hoặc had V3). Hãy đếm số chủ ngữ ngay khi thấy 'would rather'!",
+          "examples": [
+            {
+              "en": "I would rather read a printed book than stare at a phone screen.",
+              "vi": "Tôi thích đọc sách giấy hơn là nhìn chằm chằm vào màn hình điện thoại. (1 chủ ngữ → V bare)"
+            },
+            {
+              "en": "My mother would rather I didn't play video games on school nights.",
+              "vi": "Mẹ tôi muốn tôi không chơi trò chơi điện tử vào những tối đi học. (2 chủ ngữ → didn't + V)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd05-4",
+          "question": "Kiểm tra nhanh: It's a confidential matter, so I would rather you ______ anyone about it right now.",
+          "options": {
+            "A": "don't tell",
+            "B": "not tell",
+            "C": "didn't tell",
+            "D": "hadn't told"
+          },
+          "correct_answer": "C",
+          "explanation": "Có 2 chủ ngữ ('I' và 'you') và ngữ cảnh hiện tại ('right now') → dùng 'S1 + would rather + S2 + V2/ed (phủ định: didn't + V)' → 'didn't tell'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd05-5",
+          "question": "Kiểm tra nhanh: I would rather you ______ me the truth about the broken vase yesterday instead of hiding it.",
+          "options": {
+            "A": "told",
+            "B": "had told",
+            "C": "have told",
+            "D": "tell"
+          },
+          "correct_answer": "B",
+          "explanation": "Có 2 chủ ngữ ('I' và 'you') cùng dấu hiệu quá khứ ('yesterday') → mong muốn trái với việc đã xảy ra ở quá khứ, lùi về Quá khứ hoàn thành 'had told'."
+        },
+        {
+          "type": "theory",
+          "heading": "5. Cấu trúc giả định với AS IF / AS THOUGH (như thể là...)",
+          "body": "Liên từ 'as if' và 'as though' (mang nghĩa 'như thể là') có 2 cách chia thì tùy vào tình huống đó CÓ THẬT hay KHÔNG CÓ THẬT (giả định):",
+          "bullets": [
+            "Tình huống CÓ THẬT / có khả năng xảy ra: Chia thì bình thường (VD: Look at those grey clouds! It looks as if it IS going to rain).",
+            "Giả định TRÁI VỚI HIỆN TẠI: Lùi về Quá khứ đơn (V2/ed; động từ 'to be' ưu tiên dùng WERE cho mọi ngôi). VD: He orders everyone around as if he WERE the boss (thực tế anh ta không phải sếp).",
+            "Giả định TRÁI VỚI QUÁ KHỨ: Lùi về Quá khứ hoàn thành (had + V3/ed). VD: She looked exhausted as if she HADN'T SLEPT for days."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "Tổng kết 2 nhánh lớn của Thức giả định để không bao giờ nhầm",
+          "columns": [
+            "NHÁNH 1: Giữ NGUYÊN MẪU (should) + V(bare)",
+            "NHÁNH 2: LÙI THÌ (V2/ed / were hoặc had V3)"
+          ],
+          "rows": [
+            [
+              "Động từ đề xuất/yêu cầu + that + S + V(bare):\nsuggest, recommend, advise, insist, demand, require, propose, urge",
+              "It's (high / about) time + S + V2/ed (were)\n(Đã đến lúc ai đó phải làm gì ở hiện tại)"
+            ],
+            [
+              "It is + adj (cần thiết) + that + S + V(bare):\nnecessary, essential, important, vital, urgent, imperative, advisable",
+              "S1 + would rather + S2 + V2/ed (hiện tại/TL)\nS1 + would rather + S2 + had V3 (quá khứ)"
+            ],
+            [
+              "Lưu ý: Bị động dùng 'be + V3/ed', phủ định dùng 'not + V(bare)'.",
+              "S1 + V + as if / as though + S2 + V2/ed (were) [trái hiện tại]\nS1 + V + as if / as though + S2 + had V3 [trái quá khứ]"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd05-6",
+          "question": "Kiểm tra nhanh: Nam is only an intern, yet he talks to his colleagues as though he ______ the director of the company.",
+          "options": {
+            "A": "is",
+            "B": "will be",
+            "C": "has been",
+            "D": "were"
+          },
+          "correct_answer": "D",
+          "explanation": "Thực tế hiện tại Nam chỉ là thực tập sinh (không phải giám đốc) → tình huống giả định trái hiện tại sau 'as though', dùng 'were' cho mọi ngôi."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd05-7",
+          "question": "Chọn câu viết lại đồng nghĩa: Most teenagers prefer surfing the Internet to reading newspapers.",
+          "options": {
+            "A": "Most teenagers would rather to surf the Internet than read newspapers.",
+            "B": "Most teenagers would rather surfing the Internet than reading newspapers.",
+            "C": "Most teenagers would rather surf the Internet than read newspapers.",
+            "D": "Most teenagers would rather surf the Internet to read newspapers."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc tương đương 1 chủ ngữ: 'prefer + V1-ing + to + V2-ing' = 'would rather + V1(bare) + than + V2(bare)'."
+        }
+      ]
+    }
+  ]
+}

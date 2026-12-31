@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd21-gioi-tu",
+      "category": "grammar",
+      "title": "Chuyên đề 21: Giới từ (Prepositions — Thời gian, Nơi chốn & Cụm cố định)",
+      "subtitle": "Hệ thống toàn diện Kim tự tháp IN/ON/AT cho Thời gian & Nơi chốn, các cặp giới từ dễ nhầm và bảng Tính từ/Động từ + Giới từ xuất hiện dày đặc trong đề thi vào 10.",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 31,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Kim tự tháp Giới từ chỉ Thời gian: IN → ON → AT",
+          "body": "Để không bao giờ nhầm lẫn giữa IN, ON và AT khi nói về thời gian, hãy tưởng tượng một hình kim tự tháp úp ngược đi từ khoảng thời gian RỘNG NHẤT (đáy rộng) đến thời điểm HẸP/CỤ THỂ NHẤT (đỉnh nhọn):",
+          "bullets": [
+            "IN (Khoảng thời gian rộng): Thế kỷ (in the 21st century), thập kỷ (in the 1990s), năm (in 2025), mùa (in summer/winter), tháng (in May), các buổi trong ngày (in the morning / afternoon / evening), và khoảng thời gian trong tương lai (in two weeks = 2 tuần nữa).",
+            "ON (Cấp độ 1 ngày cụ thể): Thứ trong tuần (on Monday), ngày tháng (on May 1st / on June 10th, 2025), ngày lễ có chữ Day/Eve (on Christmas Day, on Christmas Eve, on New Year's Day), và buổi của một ngày cụ thể (on Monday morning, on a cold winter evening).",
+            "AT (Thời điểm chính xác / dịp ngắn): Giờ giấc (at 7:00 AM, at half past six), mốc thời gian ngắn (at noon, at midday, at midnight, at night, at dawn, at sunset), dịp lễ không có chữ Day (at Christmas, at Tet, at Easter), và cụm cố định (at the weekend / at weekends, at present, at the moment, at the age of 15)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Quy tắc Kim tự tháp Thời gian & Ngoại lệ KHÔNG dùng giới từ",
+          "formula": "IN  + năm / tháng / mùa / buổi (in 2025, in May, in the morning)\nON  + thứ / ngày / ngày lễ + Day-Eve / thứ + buổi (on Monday, on May 1st, on Christmas Eve, on Friday night)\nAT  + giờ / mốc ngắn / dịp lễ (at 7 AM, at noon, at night, at Christmas)\nØ   + this / that / next / last / every / yesterday / today / tomorrow (KHÔNG dùng giới từ)",
+          "note": "Rất nhiều thí sinh bị bẫy ở cụm 'in the morning' → khi có thêm thứ hoặc ngày đứng trước (hoặc tính từ miêu tả một ngày cụ thể), lập tức đổi thành ON: 'on Monday morning', 'on the morning of May 1st', 'on a rainy afternoon'.",
+          "examples": [
+            {
+              "en": "The entrance exam will take place on the morning of June 7th.",
+              "vi": "Kỳ thi tuyển sinh sẽ diễn ra vào sáng ngày 7 tháng 6. (Có ngày cụ thể → dùng ON, không dùng IN)"
+            },
+            {
+              "en": "My family always gathers together at Tet, especially on New Year's Eve.",
+              "vi": "Gia đình tôi luôn quây quần vào dịp Tết, đặc biệt là vào đêm Giao thừa."
+            },
+            {
+              "en": "We are going to visit Ha Long Bay next weekend. (KHÔNG viết 'on next weekend')",
+              "vi": "Chúng tôi sẽ đi thăm Vịnh Hạ Long vào cuối tuần tới."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd21-1",
+          "question": "Our school is holding a charity fair ______ Sunday morning, starting ______ 8:00 AM.",
+          "options": {
+            "A": "in / at",
+            "B": "on / at",
+            "C": "at / on",
+            "D": "on / in"
+          },
+          "correct_answer": "B",
+          "explanation": "'Sunday morning' là buổi của một thứ/ngày cụ thể nên dùng ON (không dùng IN); '8:00 AM' là giờ chính xác nên dùng AT."
+        },
+        {
+          "type": "theory",
+          "heading": "2. Kim tự tháp Giới từ chỉ Nơi chốn & Phương tiện đi lại",
+          "body": "Tương tự thời gian, giới từ chỉ nơi chốn cũng tuân theo quy luật từ không gian bao kín/rộng lớn (IN) → bề mặt/đường thẳng (ON) → một điểm cụ thể (AT):",
+          "bullets": [
+            "IN (Không gian khép kín / vùng địa lý rộng): in Hanoi, in Vietnam, in a room, in the box, in a garden, in the sky, in the newspaper, in a car / in a taxi (phương tiện nhỏ không thể đứng đi lại bên trong).",
+            "ON (Trên bề mặt / đường phố / tầng nhà / phương tiện công cộng): on the table, on the wall, on the second floor, on Le Loi Street (không có số nhà), on the left/right, on the Internet/TV/radio, on a bus / train / plane / ship / bike / motorbike, và cụm cố định 'on foot' (đi bộ).",
+            "AT (Một địa điểm/tọa độ cụ thể): at home, at school, at work, at the airport, at the bus stop, at the corner of the street, at the entrance, at 25 Nguyen Trai Street (có số nhà cụ thể).",
+            "Lưu ý phương tiện chung: BY + tên phương tiện (KHÔNG có mạo từ a/an/the hay tính từ sở hữu ở giữa): by bus, by car, by plane, by bike. Nếu có 'a/the/my' thì đổi sang IN (car/taxi) hoặc ON (bus/train/bike)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "3. Phân biệt 6 cặp Giới từ dễ gây nhầm lẫn nhất đề thi vào 10",
+          "columns": [
+            "Cấu trúc A (Ý nghĩa & Ví dụ)",
+            "Cấu trúc B (Ý nghĩa & Ví dụ)"
+          ],
+          "rows": [
+            [
+              "IN TIME (kịp lúc, sớm hơn một chút để làm gì)\nVD: We arrived just in time to catch the last bus.",
+              "ON TIME (đúng giờ chính xác theo lịch trình)\nVD: The train always departs on time at 6:30 AM."
+            ],
+            [
+              "ARRIVE IN + thành phố / quốc gia (nơi lớn)\nVD: She arrived in Hanoi late last night.",
+              "ARRIVE AT + địa điểm nhỏ (sân bay, nhà ga, trường học)\nVD: They arrived at Noi Bai Airport two hours early."
+            ],
+            [
+              "BE MADE OF + chất liệu KHÔNG biến đổi bản chất (vẫn thấy vật liệu gốc)\nVD: This traditional table is made of wood.",
+              "BE MADE FROM + chất liệu ĐÃ biến đổi hoàn toàn về bản chất\nVD: Paper is made from wood. / Wine is made from grapes."
+            ],
+            [
+              "BETWEEN + 2 người/vật (hoặc nhiều đối tượng được liệt kê rõ từng cái)\nVD: Sit between Mai and Lan. / Between Hanoi, Hue, and Da Nang.",
+              "AMONG + từ 3 người/vật trở lên (một tập hợp chung)\nVD: She is the tallest student among the 40 classmates."
+            ],
+            [
+              "AT THE END OF + danh từ (vào cuối một khoảng thời gian/không gian)\nVD: At the end of the film, everyone cried.",
+              "IN THE END = finally (cuối cùng thì — đứng độc lập, không có 'of')\nVD: In the end, he decided to study abroad."
+            ],
+            [
+              "ON THE WAY (trên đường đi tới đâu)\nVD: I met my old teacher on the way to school.",
+              "IN THE WAY (ngáng đường, cản trở)\nVD: Please move your bike; it's in the way."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd21-2",
+          "question": "Despite the heavy traffic, the ambulance managed to arrive ______ the hospital just ______ time to save the patient.",
+          "options": {
+            "A": "in / on",
+            "B": "at / in",
+            "C": "to / in",
+            "D": "at / on"
+          },
+          "correct_answer": "B",
+          "explanation": "'the hospital' là một địa điểm nhỏ/công trình cụ thể nên dùng 'arrive at' (KHÔNG dùng 'arrive to'). 'just in time to V' nghĩa là vừa kịp lúc để làm gì."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd21-3",
+          "question": "Traditional Vietnamese conical hats (non la) are made ______ palm leaves, while cheese is made ______ milk.",
+          "options": {
+            "A": "from / of",
+            "B": "of / from",
+            "C": "by / from",
+            "D": "of / of"
+          },
+          "correct_answer": "B",
+          "explanation": "Nón lá vẫn nhìn thấy rõ chất liệu lá cọ không biến đổi bản chất → 'made of'. Phô mai đã qua chế biến biến đổi hoàn toàn từ sữa → 'made from'."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Bảng Tính từ + Giới từ (Adjective + Preposition) tần suất cao nhất",
+          "body": "Trong đề thi tuyển sinh vào 10, nhóm Tính từ đi kèm giới từ cố định xuất hiện gần như mọi năm. Hãy học theo từng cụm giới từ để nhớ cực nhanh:",
+          "bullets": [
+            "Đi với IN: interested in (hứng thú), rich in (giàu chất gì), successful in (thành công trong), involved in (liên quan/tham gia vào).",
+            "Đi với OF: fond of (thích), proud of (tự hào về), tired of (chán ngấy), aware of (nhận thức về), afraid / scared / frightened of (sợ), full of (đầy), capable of (có khả năng), ashamed of (xấu hổ về), independent of (độc lập với).",
+            "Đi với ON: keen on (say mê, thích thú), dependent on (phụ thuộc vào).",
+            "Đi với FOR: famous / well-known for (nổi tiếng về), responsible for (chịu trách nhiệm về), suitable for (phù hợp cho), good/bad for (tốt/xấu cho sức khỏe), sorry for (lấy làm tiếc về).",
+            "Đi với AT: good/bad at (giỏi/dở môn gì), surprised / amazed / shocked at (hoặc by) (ngạc nhiên về).",
+            "Đi với TO: similar to (tương tự với), friendly/kind/polite/rude to (thân thiện/tử tế/lịch sự/thô lỗ với ai), addicted to (nghiện), harmful to (có hại cho), married/engaged to (kết hôn/đính hôn với).",
+            "Đi với FROM & WITH & ABOUT: different from (khác với), absent from (vắng mặt); bored/fed up with (chán với), crowded with (đông đúc), pleased/satisfied with (hài lòng với), popular with (phổ biến với); worried/anxious/excited about (lo lắng/hào hứng về)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "5. Cảnh giác: Cùng một Tính từ nhưng ĐỔI NGHĨA theo Giới từ",
+          "columns": [
+            "Giới từ thứ nhất",
+            "Giới từ thứ hai"
+          ],
+          "rows": [
+            [
+              "GOOD AT + kỹ năng / môn học (giỏi về cái gì)\nVD: Nam is very good at solving math problems.",
+              "GOOD FOR + sức khỏe / lợi ích (tốt cho cái gì)\nVD: Eating green vegetables is good for your health."
+            ],
+            [
+              "TIRED OF + V-ing/N (chán ngấy điều gì)\nVD: I'm tired of eating instant noodles every day.",
+              "TIRED FROM + N/V-ing (mệt mỏi về thể chất vì làm gì)\nVD: She felt tired from working all day in the sun."
+            ],
+            [
+              "ANGRY WITH + somebody (tức giận với ai)\nVD: My mom was angry with me for coming home late.",
+              "ANGRY ABOUT + something (tức giận về sự việc gì)\nVD: Citizens are angry about the noise pollution."
+            ],
+            [
+              "FAMILIAR WITH + something (quen thuộc, am hiểu thứ gì)\nVD: Are you familiar with this computer software?",
+              "FAMILIAR TO + somebody (trông quen mắt với ai)\nVD: That melody sounds very familiar to me."
+            ],
+            [
+              "GRATEFUL TO + somebody (biết ơn ai)\nVD: We are deeply grateful to our teachers.",
+              "GRATEFUL FOR + something (biết ơn vì điều gì)\nVD: I am grateful for your kind support."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd21-4",
+          "question": "Many teenagers today are keen ______ playing online games, but they should be aware ______ the risks of screen addiction.",
+          "options": {
+            "A": "in / of",
+            "B": "on / of",
+            "C": "on / about",
+            "D": "at / with"
+          },
+          "correct_answer": "B",
+          "explanation": "Hai cụm tính từ cố định: 'keen on + V-ing/N' (say mê, thích thú) và 'aware of + N' (nhận thức về điều gì)."
+        },
+        {
+          "type": "formula",
+          "title": "Nhóm Động từ + Giới từ (Verb + Preposition) bắt buộc thuộc lòng",
+          "formula": "• depend on / rely on (phụ thuộc, dựa vào)\n• succeed in + N/V-ing (thành công trong việc gì)\n• apologize TO sb FOR sth/V-ing (xin lỗi ai về việc gì)\n• prevent / stop sb FROM + V-ing (ngăn cản ai làm gì)\n• look forward TO + N/V-ing (mong đợi điều gì)\n• congratulate sb ON + N/V-ing (chúc mừng ai về việc gì)\n• insist ON + N/V-ing (khăng khăng đòi làm gì)\n• suffer FROM + bệnh/khó khăn (chịu đựng)\n• participate IN = take part IN (tham gia vào)\n• belong TO (thuộc về) | consist OF (bao gồm) | concentrate/focus ON (tập trung vào)",
+          "note": "Mọi giới từ (in, on, of, from, for, about, with, và 'to' trong 'look forward to', 'be used to', 'object to') khi theo sau bởi động từ đều PHẢI chia ở dạng V-ing!",
+          "examples": [
+            {
+              "en": "He apologized to the teacher for arriving late.",
+              "vi": "Cậu ấy đã xin lỗi cô giáo vì đến muộn."
+            },
+            {
+              "en": "The heavy rain prevented us from going on a picnic.",
+              "vi": "Trận mưa lớn đã ngăn chúng tôi đi dã ngoại."
+            },
+            {
+              "en": "I'm really looking forward to hearing from you soon.",
+              "vi": "Mình rất mong sớm nhận được tin từ bạn. (to + V-ing)"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "4 Bẫy Giới từ 'chí mạng' học sinh lớp 9 hay mất điểm nhất",
+          "content": "1. Động từ KHÔNG đi kèm giới từ (ngoại động từ trực tiếp): enter (bước vào, KHÔNG enter into room), discuss (thảo luận về, KHÔNG discuss about), marry (kết hôn với, KHÔNG marry with), reach (đến nơi, KHÔNG reach to), approach (tiếp cận), attend (tham dự).\n2. Phân biệt cách đi tới một địa điểm: 'arrive in/at + nơi chốn' = 'get to + nơi chốn' = 'reach + nơi chốn' (không giới từ). Đặc biệt với 'home': go home / get home / arrive home (KHÔNG dùng to/at).\n3. 'look forward to + V-ing' và 'be/get used to + V-ing': chữ 'to' ở đây là giới từ nên sau nó bắt buộc là V-ing hoặc Danh từ, tuyệt đối không chọn V nguyên mẫu.\n4. Phương tiện đi lại: 'by car / by bus' (không mạo từ) NHƯNG khi có 'a/the/my' phải dùng 'IN a car / taxi' và 'ON a bus / train / plane / bike', còn đi bộ luôn là 'ON foot'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd21-5",
+          "question": "Strict laws should be enforced to prevent factories ______ dumping untreated waste into the river.",
+          "options": {
+            "A": "about",
+            "B": "with",
+            "C": "from",
+            "D": "against"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc cố định: 'prevent/stop somebody/something FROM + V-ing' (ngăn cản ai/cái gì làm điều gì)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd21-6",
+          "question": "After weeks of hard revision, all ninth-graders are looking forward ______ a relaxing summer holiday.",
+          "options": {
+            "A": "to have",
+            "B": "to having",
+            "C": "for having",
+            "D": "at having"
+          },
+          "correct_answer": "B",
+          "explanation": "'look forward to + N / V-ing' (mong đợi điều gì). Chữ 'to' là giới từ nên động từ theo sau phải chia dạng V-ing → 'to having'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd21-7",
+          "question": "Minh usually goes to school ______ foot, but when it rains heavily, his father takes him there ______ his car.",
+          "options": {
+            "A": "by / in",
+            "B": "on / by",
+            "C": "on / in",
+            "D": "by / on"
+          },
+          "correct_answer": "C",
+          "explanation": "Đi bộ luôn dùng cụm cố định 'on foot'. Với 'car' khi có tính từ sở hữu 'his' ở trước, không dùng 'by' mà phải dùng 'in' ('in his car')."
+        }
+      ]
+    }
+  ]
+}

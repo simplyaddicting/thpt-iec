@@ -1,0 +1,257 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd24-cum-tu-co-dinh",
+      "category": "grammar",
+      "title": "Chuyên đề 24: Cụm từ cố định (Collocations)",
+      "subtitle": "Hệ thống các cụm kết hợp từ tự nhiên chuẩn bản ngữ hay xuất hiện trong đề thi vào 10: phân biệt MAKE vs DO, nhóm TAKE / PAY / KEEP / CATCH / BREAK và cụm Tính từ + Danh từ.",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 34,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Collocation là gì & Vì sao dịch từng chữ từ tiếng Việt luôn sập bẫy?",
+          "body": "Collocation (cụm từ cố định / kết hợp từ tự nhiên) là những cặp từ luôn đi cùng nhau theo thói quen của người bản ngữ. Dù hai từ có nghĩa gần giống nhau trong từ điển, chỉ MỘT từ mới ghép đúng chuẩn ngữ pháp và phong cách tiếng Anh.",
+          "bullets": [
+            "Tiếng Việt nói 'mưa to' nhưng tiếng Anh nói 'heavy rain' (KHÔNG nói 'big rain' hay 'strong rain').",
+            "Tiếng Việt nói 'uống thuốc' nhưng tiếng Anh nói 'take medicine' (KHÔNG nói 'drink medicine').",
+            "Tiếng Việt nói 'phạm lỗi' hoặc 'nỗ lực' nhưng tiếng Anh luôn ghép với MAKE: 'make a mistake', 'make an effort' (KHÔNG dùng 'do').",
+            "Trong đề thi vào 10, Collocations là phần phân loại điểm 8+ cực rõ ở câu trắc nghiệm từ vựng và bài đọc đục lỗ (Cloze Test)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng vàng phân biệt MAKE vs DO (Xuất hiện thường xuyên nhất)",
+          "columns": [
+            "MAKE (Tạo ra, sản xuất, quyết định, âm thanh)",
+            "DO (Thực hiện công việc, nhiệm vụ, hoạt động chung)"
+          ],
+          "rows": [
+            [
+              "make a decision / a choice (đưa ra quyết định / lựa chọn)\nmake a plan / arrangements (lập kế hoạch / sắp xếp)",
+              "do homework / housework / the chores (làm bài tập / việc nhà)\ndo the dishes / the laundry / the shopping (rửa bát / giặt đồ / đi chợ)"
+            ],
+            [
+              "make a mistake (mắc lỗi)\nmake an effort / an attempt (nỗ lực, cố gắng)",
+              "do one's best (cố gắng hết sức)\ndo a favor (giúp đỡ ai một việc)"
+            ],
+            [
+              "make progress (tiến bộ)\nmake a difference (tạo ra sự khác biệt)",
+              "do harm (to) / do good (to) (gây hại / mang lại lợi ích)\ndo damage (to) (gây thiệt hại)"
+            ],
+            [
+              "make friends (with) (kết bạn)\nmake sense (có lý, dễ hiểu)",
+              "do research / an experiment (làm nghiên cứu / thí nghiệm)\ndo a course / a degree (theo học một khóa học)"
+            ],
+            [
+              "make an impression (on) (tạo ấn tượng)\nmake a promise / an excuse / a complaint (hứa / viện cớ / phàn nàn)",
+              "do exercise / yoga / martial arts (tập thể dục / yoga / võ)\ndo business (with) (làm ăn kinh doanh)"
+            ],
+            [
+              "make money / a profit / a living (kiếm tiền / sinh nhai)\nmake noise / a mess / a speech / a phone call",
+              "do one's hair / makeup (làm tóc / trang điểm)\ndo a job / one's duty (làm công việc / nhiệm vụ)"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Quy luật nhớ nhanh MAKE vs DO",
+          "formula": "MAKE → tạo ra kết quả/sản phẩm mới, lựa chọn, kế hoạch, lỗi sai, giao tiếp, tiền bạc\nDO   → thực hiện nhiệm vụ lặp lại, việc nhà, bài tập, thể dục, nghiên cứu, lợi/hại",
+          "note": "Cặp cực hay gây nhầm: 'make an effort' (nỗ lực) dùng MAKE, nhưng 'do one's best' (cố hết sức) lại dùng DO! Tương tự: 'make a mistake' (MAKE) nhưng 'do harm/good' (DO).",
+          "examples": [
+            {
+              "en": "She has made remarkable progress in English since she started reading every day.",
+              "vi": "Bạn ấy đã đạt được tiến bộ đáng kể môn Tiếng Anh kể từ khi bắt đầu đọc sách mỗi ngày."
+            },
+            {
+              "en": "Could you do me a favor and pass me that textbook?",
+              "vi": "Bạn có thể giúp mình một việc là chuyền cuốn sách giáo khoa kia được không?"
+            },
+            {
+              "en": "Spending too much time on social media can do more harm than good.",
+              "vi": "Dành quá nhiều thời gian cho mạng xã hội có thể gây hại nhiều hơn lợi."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd24-1",
+          "question": "Before you ______ a final decision about which high school to attend, you should talk to your parents and teachers.",
+          "options": {
+            "A": "do",
+            "B": "make",
+            "C": "give",
+            "D": "pay"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'make a decision' (đưa ra quyết định). Không dùng 'do/give/pay a decision'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd24-2",
+          "question": "Scientists warn that plastic pollution can ______ serious harm to marine ecosystems.",
+          "options": {
+            "A": "make",
+            "B": "take",
+            "C": "do",
+            "D": "put"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm cố định: 'do harm to sb/sth' (gây hại cho ai/cái gì), tương tự 'do good to' và 'do damage to'."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Nhóm Collocations trọng tâm với động từ TAKE",
+          "body": "Động từ TAKE kết hợp với rất nhiều danh từ tạo thành cụm mang nghĩa trang trọng, xuất hiện cực nhiều trong bài đọc và viết lại câu:",
+          "bullets": [
+            "take part in (= participate in / join): tham gia vào hoạt động/sự kiện.",
+            "take care of (= look after): chăm sóc ai/cái gì.",
+            "take advantage of: tận dụng cơ hội/lợi thế (hoặc lợi dụng ai).",
+            "take place (= happen / occur): diễn ra (cho sự kiện đã lên lịch; KHÔNG chia bị động).",
+            "take responsibility (for): chịu trách nhiệm về việc gì.",
+            "take notice of (= pay attention to): chú ý, để ý tới.",
+            "take action / take measures: hành động / áp dụng các biện pháp (rất hay gặp trong chủ đề Môi trường).",
+            "take turns (to V / V-ing): lần lượt, thay phiên nhau | take a break (nghỉ giải lao) | take photos (chụp ảnh) | take medicine (uống thuốc) | take pride in (= be proud of: tự hào về)."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd24-3",
+          "question": "Students should ______ full advantage of free online resources to improve their listening skills.",
+          "options": {
+            "A": "make",
+            "B": "do",
+            "C": "take",
+            "D": "catch"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'take (full) advantage of sth' (tận dụng triệt để điều gì)."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Nhóm Collocations với PAY, KEEP, CATCH, BREAK, HAVE & GET",
+          "body": "Nắm vững 6 động từ cốt lõi này giúp bạn xử lý gọn hầu hết câu Collocation trong đề thi vào 10:",
+          "bullets": [
+            "PAY: pay attention to (chú ý tới), pay a visit to (= visit: ghé thăm), pay a compliment (khen ngợi), pay the bill (thanh toán hóa đơn).",
+            "KEEP: keep fit / keep in shape (giữ dáng, khỏe mạnh), keep in touch (with) (giữ liên lạc), keep a promise (giữ lời hứa), keep calm (giữ bình tĩnh), keep a secret (giữ bí mật), keep a diary (viết nhật ký).",
+            "CATCH: catch a cold / the flu (bị cảm lạnh/cúm), catch sight of (bắt gặp, thoáng thấy), catch someone's eye (thu hút ánh nhìn), catch a bus/train (bắt xe buýt/tàu), catch fire (bắt lửa).",
+            "BREAK: break a record (phá kỷ lục), break a habit (bỏ một thói quen xấu), break the law / the rules (phạm luật / phá vỡ nội quy), break a promise (thất hứa), break someone's heart (làm ai đau lòng).",
+            "HAVE: have an effect / impact / influence ON (có ảnh hưởng tới), have difficulty / trouble (in) V-ing (gặp khó khăn khi làm gì), have a conversation / discussion (trò chuyện/thảo luận).",
+            "GET: get rid of (loại bỏ), get married to (kết hôn với), get lost (bị lạc đường), get ready for (chuẩn bị sẵn sàng cho)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Cụm Tính từ + Danh từ & Trạng từ + Tính từ hay ra thi",
+          "formula": "• heavy rain / heavy traffic / heavy smoker  (mưa to / giao thông đông / người nghiện thuốc nặng)\n• strong wind / strong coffee / strong accent (gió mạnh / cà phê đặc / giọng địa phương nặng)\n• fast food / fast train                     (đồ ăn nhanh / tàu cao tốc — KHÔNG dùng quick food)\n• high/low temperature | high/low standard of living\n• deeply disappointed / deeply moved         (vô cùng thất vọng / xúc động sâu sắc)\n• highly recommended / highly effective      (được đánh giá cao / cực kỳ hiệu quả)",
+          "note": "Phân biệt ngay: Mưa và Giao thông dùng HEAVY (heavy rain, heavy traffic), còn Gió và Cà phê dùng STRONG (strong wind, strong coffee).",
+          "examples": [
+            {
+              "en": "The flight was delayed due to heavy rain and strong winds.",
+              "vi": "Chuyến bay bị hoãn do mưa lớn và gió mạnh."
+            },
+            {
+              "en": "Eating too much fast food can lead to health problems.",
+              "vi": "Ăn quá nhiều đồ ăn nhanh có thể dẫn đến các vấn đề sức khỏe."
+            }
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "5. Cảnh báo 6 lỗi dịch thô tiếng Việt → tiếng Anh hay sai nhất",
+          "columns": [
+            "Cách viết SAI (do dịch từ tiếng Việt)",
+            "Collocation ĐÚNG chuẩn bản ngữ"
+          ],
+          "rows": [
+            [
+              "big rain / strong rain (mưa to)\nhigh wind / big wind (gió to)",
+              "heavy rain (mưa to)\nstrong wind (gió mạnh)"
+            ],
+            [
+              "drink medicine (uống thuốc)\nsee a movie / look TV (xem phim/tivi)",
+              "take medicine (uống thuốc)\nwatch a movie / watch TV"
+            ],
+            [
+              "do a mistake / do an effort (phạm lỗi / nỗ lực)",
+              "make a mistake / make an effort"
+            ],
+            [
+              "give attention to (chú ý tới)\nsay a lie / say the truth (nói dối / nói thật)",
+              "pay attention to (chú ý tới)\ntell a lie / tell the truth"
+            ],
+            [
+              "open the light / close the TV (mở đèn / tắt tivi)",
+              "turn on the light / turn off the TV"
+            ],
+            [
+              "quick food (đồ ăn nhanh)\nweak tea / small traffic",
+              "fast food (đồ ăn nhanh)\nweak tea (ĐÚNG!) / light traffic (giao thông thưa)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd24-4",
+          "question": "Even though we moved to different cities, we still ______ in touch with each other through video calls.",
+          "options": {
+            "A": "hold",
+            "B": "keep",
+            "C": "make",
+            "D": "take"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm cố định: 'keep in touch (with sb)' (giữ liên lạc với ai), trái nghĩa là 'lose touch with sb' (mất liên lạc)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd24-5",
+          "question": "Walking through the crowded night market, I suddenly ______ sight of my old primary school teacher.",
+          "options": {
+            "A": "took",
+            "B": "made",
+            "C": "caught",
+            "D": "paid"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm cố định: 'catch sight of sb/sth' (bắt gặp, thoáng nhìn thấy ai/cái gì). Thì Quá khứ đơn của 'catch' là 'caught'."
+        },
+        {
+          "type": "tip",
+          "title": "4 Bẫy Collocation kinh điển trong bài Đục lỗ & Trắc nghiệm",
+          "content": "1. Nhớ trọn cả giới từ đi kèm: 'pay attention TO', 'take advantage OF', 'have an impact/effect ON', 'make a contribution TO', 'take pride IN'. Đôi khi đề cho sẵn động từ nhưng lại hỏi giới từ phía sau!\n2. Cụm 'have difficulty / trouble (in) + V-ing': sau nó luôn là V-ing (KHÔNG dùng to V).\n3. 'take place' (diễn ra) là nội động từ nên KHÔNG BAO GIỜ chia dạng bị động ('was taken place' là SAI → phải là 'took place').\n4. Phân biệt 'break a habit' (bỏ thói quen xấu) với 'keep a promise' (giữ lời hứa) và 'break a promise' (thất hứa)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd24-6",
+          "question": "We were stuck in ______ traffic for nearly an hour because of the ______ rain.",
+          "options": {
+            "A": "strong / big",
+            "B": "heavy / heavy",
+            "C": "big / strong",
+            "D": "heavy / strong"
+          },
+          "correct_answer": "B",
+          "explanation": "Cả hai danh từ 'traffic' và 'rain' đều đi với tính từ 'heavy': 'heavy traffic' (giao thông đông đúc/tắc nghẽn) và 'heavy rain' (mưa lớn)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd24-7",
+          "question": "It takes real determination to ______ a bad habit like staying up late scrolling on your phone.",
+          "options": {
+            "A": "break",
+            "B": "do",
+            "C": "catch",
+            "D": "pay"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm cố định: 'break a (bad) habit' nghĩa là từ bỏ một thói quen xấu."
+        }
+      ]
+    }
+  ]
+}

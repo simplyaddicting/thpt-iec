@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd03-hoa-hop-chu-ngu-dong-tu",
+      "category": "grammar",
+      "title": "Chuyên đề 3: Sự hòa hợp giữa Chủ ngữ và Động từ (Subject–Verb Agreement)",
+      "subtitle": "Làm chủ toàn bộ quy tắc chia động từ số ít – số nhiều, quy tắc cận kề, quy tắc chủ ngữ thứ nhất và các bẫy kinh điển thi vào 10",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 13,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Nguyên tắc cốt lõi & Nhóm Chủ ngữ LUÔN chia động từ SỐ ÍT",
+          "body": "Trong tiếng Anh, động từ chính phải hòa hợp với chủ ngữ về số (số ít đi với V-s/es, is, was, has, does; số nhiều đi với V nguyên thể, are, were, have, do). Rất nhiều chủ ngữ trông có vẻ 'nhiều' nhưng về mặt ngữ pháp lại LUÔN chia ở SỐ ÍT:",
+          "bullets": [
+            "Each / Every + N (số ít) → chia số ít. Kể cả cấu trúc 'Each + N1 and each + N2' hay 'Every + N1 and every + N2' vẫn chia SỐ ÍT.",
+            "Each of / Every one of / One of / Either of / Neither of + the/tính từ sở hữu + N (số nhiều) → chia SỐ ÍT (vì chủ ngữ thật là each/one/either/neither).",
+            "Đại từ bất định: everyone, everybody, everything, someone, somebody, something, anyone, anybody, anything, no one, nobody, nothing → LUÔN chia SỐ ÍT.",
+            "Chủ ngữ là Danh động từ (V-ing), Động từ nguyên mẫu (To-V) hoặc Mệnh đề danh từ (That/What/Whether...) → LUÔN chia SỐ ÍT.",
+            "Cụm chỉ tiền bạc, thời gian, khoảng cách, trọng lượng, kích thước khi xét như MỘT tổng thể → chia SỐ ÍT (VD: Five years, Two million VND, Ten kilometers)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Nhóm Chủ ngữ luôn chia động từ số ít",
+          "formula": "Each / Every + N(số ít) + V(số ít)\nOne of / Each of / Neither of + N(số nhiều) + V(số ít)\nV-ing / To-V / Mệnh đề danh từ + V(số ít)\nTiền bạc / Thời gian / Khoảng cách / Trọng lượng + V(số ít)",
+          "note": "Đừng bị đánh lừa bởi danh từ số nhiều đứng ngay trước động từ trong cụm 'One of / Each of + N(số nhiều)'! Hãy xác định đúng danh từ trung tâm đứng trước giới từ 'of'.",
+          "examples": [
+            {
+              "en": "Each of the students in my class has an English dictionary.",
+              "vi": "Mỗi học sinh trong lớp tôi đều có một cuốn từ điển tiếng Anh."
+            },
+            {
+              "en": "Learning foreign languages helps broaden our horizons.",
+              "vi": "Việc học ngoại ngữ giúp mở rộng tầm hiểu biết của chúng ta."
+            },
+            {
+              "en": "Ten kilometers is too far for us to walk without a rest.",
+              "vi": "Mười ki-lô-mét là quá xa để chúng tôi đi bộ mà không nghỉ."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd03-1",
+          "question": "Kiểm tra nhanh: One of the most effective ways to reduce air pollution ______ using public transport.",
+          "options": {
+            "A": "is",
+            "B": "are",
+            "C": "were",
+            "D": "have been"
+          },
+          "correct_answer": "A",
+          "explanation": "Chủ ngữ chính là 'One' trong cấu trúc 'One of + N(số nhiều)' nên động từ chia ở SỐ ÍT ('is'). 'ways' chỉ là danh từ phụ sau giới từ 'of'."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Phân biệt kinh điển: Chủ ngữ dễ nhầm SỐ ÍT vs SỐ NHIỀU",
+          "columns": [
+            "CHIA SỐ ÍT (Singular Verb)",
+            "CHIA SỐ NHIỀU (Plural Verb)"
+          ],
+          "rows": [
+            [
+              "The number of + N(số nhiều) + V(số ít)\n(Nghĩa: Số lượng của... → nhấn vào 'con số')\nVD: The number of tourists IS increasing rapidly.",
+              "A number of + N(số nhiều) + V(số nhiều)\n(Nghĩa: Một số / Nhiều... = Many)\nVD: A number of tourists ARE visiting Ha Long Bay."
+            ],
+            [
+              "Môn học, bệnh tật, tin tức tận cùng '-s':\nphysics, mathematics, economics, politics, news, measles, mumps, billiards\nVD: Physics IS my favorite subject at school.",
+              "Danh từ luôn ở dạng số nhiều không có '-s':\npeople, police, cattle, poultry, clergy\nVD: The police ARE investigating the robbery."
+            ],
+            [
+              "A pair of + quần áo/dụng cụ có 2 bộ phận:\na pair of shoes / trousers / jeans / scissors / glasses + V(số ít)\nVD: This pair of scissors IS very sharp.",
+              "Quần áo/dụng cụ có 2 bộ phận đứng độc lập:\nshoes, trousers, jeans, scissors, glasses + V(số nhiều)\nVD: My new glasses ARE on the desk."
+            ],
+            [
+              "Hai danh từ nối bằng 'and' nhưng chỉ CÙNG 1 người hoặc 1 món ăn quen thuộc:\nThe singer and actor (1 mạo từ 'the'), Bread and butter\nVD: Bread and butter IS his daily breakfast.",
+              "The + Tính từ (chỉ MỘT NHÓM NGƯỜI chung đặc điểm):\nthe rich, the poor, the blind, the disabled, the elderly, the Vietnamese\nVD: The disabled NEED more support from society."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd03-2",
+          "question": "Chọn đáp án đúng: A large number of students ______ signed up for the volunteer campaign, while the number of teachers ______ still limited.",
+          "options": {
+            "A": "has / are",
+            "B": "have / are",
+            "C": "have / is",
+            "D": "has / is"
+          },
+          "correct_answer": "C",
+          "explanation": "'A large number of + N(số nhiều)' mang nghĩa 'nhiều' nên chia số nhiều ('have'); 'The number of + N(số nhiều)' nhấn vào con số nên chia số ít ('is')."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Quy tắc 'Cận kề' (chia theo S2) vs Quy tắc 'Chủ ngữ thứ nhất' (chia theo S1)",
+          "body": "Khi hai chủ ngữ S1 và S2 được nối với nhau bởi các liên từ tương quan hoặc cụm giới từ, học sinh thi vào 10 rất dễ nhầm lẫn giữa hai nhóm quy tắc ngược chiều sau đây:",
+          "bullets": [
+            "Nhóm 1 – Chia theo CHỦ NGỮ GẦN ĐỘNG TỪ NHẤT (S2): Either S1 or S2; Neither S1 nor S2; Not only S1 but also S2; S1 or S2.",
+            "Nhóm 2 – Chia theo CHỦ NGỮ THỨ NHẤT (S1): S1 + as well as / along with / together with / with / accompanied by / in addition to / besides / like / except + S2.",
+            "Lưu ý: Trong Nhóm 2, phần cụm 'as well as S2', 'along with S2'... thường nằm giữa hai dấu phẩy và chỉ đóng vai trò thông tin bổ sung, KHÔNG làm thay đổi số của chủ ngữ S1."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức chia động từ với 2 chủ ngữ S1 và S2",
+          "formula": "NHÓM CHIA THEO S2 (Gần động từ nhất):\n  Either S1 or S2\n  Neither S1 nor S2              + V (chia theo S2)\n  Not only S1 but also S2\n\nNHÓM CHIA THEO S1 (Chủ ngữ đứng đầu):\n  S1 + as well as / along with / together with / with / accompanied by + S2 + V (chia theo S1)",
+          "note": "Trong câu hỏi đảo trợ động từ với 'Neither/Either...or/nor', động từ cũng chia theo chủ ngữ đứng gần nó nhất.",
+          "examples": [
+            {
+              "en": "Neither the teacher nor the students were informed about the schedule change.",
+              "vi": "Cả giáo viên lẫn các học sinh đều không được thông báo về việc đổi lịch. (S2 = the students → were)"
+            },
+            {
+              "en": "The teacher, along with his thirty students, is visiting the Temple of Literature.",
+              "vi": "Thầy giáo cùng với ba mươi học sinh đang tham quan Văn Miếu. (S1 = The teacher → is)"
+            }
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "So sánh trực diện: Chia theo S2 vs Chia theo S1",
+          "columns": [
+            "Chia theo S2 (Cận kề)",
+            "Chia theo S1 (Chủ ngữ đầu)"
+          ],
+          "rows": [
+            [
+              "Not only my friends but also my brother LIKES rock music.\n(S2 = my brother → số ít)",
+              "My brother, as well as my friends, LIKES rock music.\n(S1 = my brother → số ít)"
+            ],
+            [
+              "Either Nam or his sisters ARE going to pick you up.\n(S2 = his sisters → số nhiều)",
+              "Nam, together with his sisters, IS going to pick you up.\n(S1 = Nam → số ít)"
+            ],
+            [
+              "Neither my parents nor I AM interested in that show.\n(S2 = I → am)",
+              "My parents, accompanied by me, ARE going to Da Nang.\n(S1 = My parents → số nhiều)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd03-3",
+          "question": "Kiểm tra nhanh: Neither the manager nor his assistants ______ aware of the sudden power cut last night.",
+          "options": {
+            "A": "was",
+            "B": "were",
+            "C": "is",
+            "D": "has been"
+          },
+          "correct_answer": "B",
+          "explanation": "Với 'Neither S1 nor S2', động từ chia theo S2 gần nhất ('his assistants' – số nhiều). Có 'last night' nên dùng Quá khứ đơn số nhiều 'were'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd03-4",
+          "question": "Kiểm tra nhanh: Ms. Lan, together with her two daughters, ______ preparing traditional dishes for Tet right now.",
+          "options": {
+            "A": "are",
+            "B": "were",
+            "C": "is",
+            "D": "have been"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm 'together with her two daughters' chỉ bổ sung ý, động từ chia theo chủ ngữ thứ nhất S1 ('Ms. Lan' – số ít). Dấu hiệu 'right now' → 'is'."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Các trường hợp đặc biệt: There is/are, Phân số/Phần trăm & Danh từ tập hợp",
+          "body": "Ngoài các quy tắc trên, đề thi vào 10 thường kiểm tra thêm 3 nhóm chủ ngữ linh hoạt (khi thì số ít, khi thì số nhiều tùy ngữ cảnh và danh từ đi sau):",
+          "bullets": [
+            "Cấu trúc 'There + be + N': Động từ 'be' chia theo danh từ đứng NGAY SAU nó. Nếu có chuỗi liệt kê 'There ___ a book and two pens', chia theo danh từ đầu tiên ('a book' → There IS).",
+            "Phân số, phần trăm & từ chỉ lượng (Some, All, Most, Half, Plenty, A lot, The rest, None) + of + N: Động từ chia theo danh từ N sau 'of' (N không đếm được/số ít → V số ít; N số nhiều → V số nhiều).",
+            "Danh từ tập hợp (family, team, class, staff, audience, committee, government): Chia SỐ ÍT khi nhấn mạnh cả tập thể hoạt động như 1 khối thống nhất; chia SỐ NHIỀU khi nhấn mạnh từng thành viên riêng lẻ trong tập thể (thường có manh mối 'their' phía sau).",
+            "Chủ ngữ trong Mệnh đề quan hệ (who/which/that): Động từ chia theo danh từ tiền ngữ ngay trước đại từ quan hệ đó."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức There + be & Cụm phân số / phần trăm + of + N",
+          "formula": "There + is/was + N(số ít / không đếm được)\nThere + are/were + N(số nhiều)\n\nPhân số / % / All / Most / Some / Half / Plenty + of + N(số ít/KĐĐ) + V(số ít)\nPhân số / % / All / Most / Some / Half / Plenty + of + N(số nhiều) + V(số nhiều)",
+          "note": "Phân biệt 'The team IS playing very well' (cả đội như 1 đơn vị) với 'The team ARE arguing among themselves' (từng thành viên trong đội đang tranh cãi với nhau).",
+          "examples": [
+            {
+              "en": "Seventy percent of the Earth's surface is covered with water.",
+              "vi": "70% bề mặt Trái Đất được bao phủ bởi nước. ('surface' không đếm được → is)"
+            },
+            {
+              "en": "Two-thirds of the students in Grade 9 have registered for the mock test.",
+              "vi": "Hai phần ba học sinh lớp 9 đã đăng ký thi thử. ('students' số nhiều → have)"
+            },
+            {
+              "en": "There is a notebook and three pencils on the teacher's desk.",
+              "vi": "Có một quyển vở và ba chiếc bút chì trên bàn giáo viên. (chia theo 'a notebook' → is)"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "4 Mẹo 'gạch bỏ phần nhiễu' để không bao giờ chia sai động từ",
+          "content": "1. Bẫy cụm giới từ chen giữa: Gặp cấu trúc 'N1 + giới từ (of/in/on/with/about) + N2 + V', hãy khoanh tròn N1 (đứng trước giới từ đầu tiên) để chia động từ! VD: 'The quality of these smartphones IS impressive' (chia theo 'quality', không chia theo 'smartphones').\n2. Bẫy 'news / physics / mathematics': Thấy đuôi '-s' đừng vội chọn 'are' — đây là danh từ số ít!\n3. Bẫy tiền bạc/thời gian/khoảng cách: 'Three hours IS enough', 'Five million dong IS a big sum' (chia số ít khi là 1 tổng lượng).\n4. Bẫy 'No one / Everyone / Each': Luôn đi với động từ số ít ('is/was/has/V-s'), dù câu phía sau có thể dùng đại từ thay thế 'they/their'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd03-5",
+          "question": "Kiểm tra nhanh: The news about the new entrance exam format ______ spread quickly across the school since this morning.",
+          "options": {
+            "A": "have",
+            "B": "has",
+            "C": "are",
+            "D": "were"
+          },
+          "correct_answer": "B",
+          "explanation": "Danh từ trung tâm là 'The news' (tin tức – danh từ không đếm được, LUÔN chia số ít). Có 'since this morning' → Hiện tại hoàn thành số ít 'has'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd03-6",
+          "question": "Kiểm tra nhanh: About sixty percent of the water in this region ______ polluted by industrial waste.",
+          "options": {
+            "A": "are",
+            "B": "were",
+            "C": "is",
+            "D": "have been"
+          },
+          "correct_answer": "C",
+          "explanation": "Với cấu trúc '% + of + N', động từ chia theo danh từ sau 'of'. 'the water' là danh từ không đếm được → chia số ít ('is')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd03-7",
+          "question": "Câu tổng hợp bẫy nâng cao: The poor in remote mountainous areas ______ better access to healthcare and education.",
+          "options": {
+            "A": "needs",
+            "B": "is needing",
+            "C": "has needed",
+            "D": "need"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'The + Tính từ' ('The poor' = người nghèo nói chung) chỉ MỘT NHÓM NGƯỜI nên luôn chia động từ ở SỐ NHIỀU ('need')."
+        }
+      ]
+    }
+  ]
+}

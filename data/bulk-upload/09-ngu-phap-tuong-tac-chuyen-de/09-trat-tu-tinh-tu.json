@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd09-trat-tu-tinh-tu",
+      "category": "grammar",
+      "title": "Chuyên đề 9: Trật tự của Tính từ (Order of Adjectives — OSASCOMP)",
+      "subtitle": "Quy tắc vàng OSASCOMP sắp xếp chuỗi nhiều tính từ đứng trước danh từ, phân biệt cặp tính từ dễ nhầm & bẫy danh từ ghép trong đề thi vào 10",
+      "level": "thcs",
+      "estimated_minutes": 12,
+      "is_free_preview": false,
+      "order_index": 19,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Nguyên tắc chung & Quy tắc thần chú OSASCOMP",
+          "body": "Khi có từ hai tính từ trở lên cùng bổ nghĩa cho một danh từ và đứng trước danh từ đó, tiếng Anh KHÔNG sắp xếp tùy ý mà tuân theo trật tự cố định từ khách quan ít nhất (quan điểm cá nhân) đến gắn chặt với bản chất danh từ nhất (mục đích sử dụng). Thứ tự 8 nhóm viết tắt là OSASCOMP — câu thần chú dễ nhớ: 'Ông Sáu Ăn Súp Cua Ông Mập Phì'.",
+          "bullets": [
+            "1. O — Opinion (Quan điểm, đánh giá chủ quan): beautiful, lovely, nice, expensive, cheap, delicious, comfortable, interesting, awful, wonderful.",
+            "2. S — Size (Kích cỡ, độ lớn): big, small, large, tiny, huge, tall, short, long, wide, narrow.",
+            "3. A — Age (Tuổi tác, độ cũ/mới): new, old, young, ancient, modern, antique, brand-new, ten-year-old.",
+            "4. S — Shape (Hình dáng, hình thù): round, square, oval, triangular, flat, rectangular, curly, straight, slim.",
+            "5. C — Color (Màu sắc): red, blue, black, white, yellow, dark green, reddish, pale pink, golden.",
+            "6. O — Origin (Nguồn gốc, xuất xứ, quốc tịch): Vietnamese, Japanese, Italian, French, American, Asian, local, imported.",
+            "7. M — Material (Chất liệu làm nên vật): wooden, silk, cotton, leather, plastic, metal, gold, silver, glass, ceramic, woollen.",
+            "8. P — Purpose (Mục đích sử dụng — thường là V-ing hoặc danh từ đóng vai trò định ngữ): sleeping (bag), dining (table), running (shoes), wedding (dress), coffee (cup), school (bag)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức chuỗi cụm danh từ đầy đủ với OSASCOMP",
+          "formula": "Từ hạn định (a/an/the/my/this/two...) + O - S - A - S - C - O - M - P + Danh từ chính (N)",
+          "note": "Trong đề thi thực tế thường chỉ ghép 3 đến 4 tính từ trong 8 nhóm trên (không ai nhồi cả 8 tính từ vào một câu). Chỉ cần xác định đúng ký tự đại diện của từng từ rồi xếp theo chiều từ trái sang phải của O-S-A-S-C-O-M-P.",
+          "examples": [
+            {
+              "en": "She bought a lovely small new red Italian leather handbag.",
+              "vi": "Cô ấy mua một chiếc túi xách da Ý màu đỏ, mới, nhỏ, xinh xắn. (O: lovely → S: small → A: new → C: red → O: Italian → M: leather)"
+            },
+            {
+              "en": "We sat around a huge ancient round wooden dining table.",
+              "vi": "Chúng tôi ngồi quanh một chiếc bàn ăn bằng gỗ hình tròn cổ kính cỡ lớn. (S: huge → A: ancient → S: round → M: wooden → P: dining)"
+            },
+            {
+              "en": "He gave me an expensive Japanese silver watch on my birthday.",
+              "vi": "Anh ấy tặng tôi một chiếc đồng hồ bạc Nhật Bản đắt tiền nhân ngày sinh nhật. (O: expensive → O: Japanese → M: silver)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd09-1",
+          "question": "My aunt wears a(n) ______ dress to the party tonight.",
+          "options": {
+            "A": "silk beautiful long red",
+            "B": "beautiful long red silk",
+            "C": "long beautiful red silk",
+            "D": "beautiful red long silk"
+          },
+          "correct_answer": "B",
+          "explanation": "Áp dụng OSASCOMP: beautiful (Opinion) → long (Size) → red (Color) → silk (Material). Trật tự chuẩn: beautiful long red silk."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng ví dụ mẫu theo từng nhóm OSASCOMP (2 cột đối chiếu)",
+          "columns": [
+            "Nhóm tính từ (Thần chú)",
+            "Ví dụ điển hình & Cụm danh từ mẫu"
+          ],
+          "rows": [
+            [
+              "O — Opinion (Ông: Quan điểm)",
+              "lovely, gorgeous, luxurious, comfortable, valuable → a valuable antique vase"
+            ],
+            [
+              "S — Size (Sáu: Kích cỡ)",
+              "big, tiny, long, tall, spacious, medium-sized → a spacious modern apartment"
+            ],
+            [
+              "A — Age (Ăn: Tuổi tác)",
+              "brand-new, old, elderly, antique, modern → an old brown leather jacket"
+            ],
+            [
+              "S — Shape (Súp: Hình dáng)",
+              "round, oval, square, straight, wavy, rectangular → long wavy black hair"
+            ],
+            [
+              "C — Color (Cua: Màu sắc)",
+              "black, white, dark blue, golden, silvery → a cute little white puppy"
+            ],
+            [
+              "O — Origin (Ông: Xuất xứ)",
+              "Vietnamese, Korean, German, Swiss, Western → an expensive Swiss gold watch"
+            ],
+            [
+              "M — Material (Mập: Chất liệu)",
+              "wooden, cotton, woollen, plastic, ceramic, brick → a small square wooden box"
+            ],
+            [
+              "P — Purpose (Phì: Mục đích)",
+              "running, sleeping, wedding, swimming, cooking → comfortable white running shoes"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd09-2",
+          "question": "They live in a ______ house near the river.",
+          "options": {
+            "A": "big old wooden",
+            "B": "wooden big old",
+            "C": "old big wooden",
+            "D": "big wooden old"
+          },
+          "correct_answer": "A",
+          "explanation": "Thứ tự OSASCOMP: big (Size) → old (Age) → wooden (Material). Đáp án đúng là A."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Phân biệt các cặp tính từ RẤT DỄ NHẦM trong đề thi",
+          "columns": [
+            "Cặp dễ nhầm & Bản chất",
+            "Cách phân biệt chuẩn & Ví dụ"
+          ],
+          "rows": [
+            [
+              "Opinion (Quan điểm) vs. Fact (Sự thật: Size/Age/Color...)",
+              "Opinion luôn đứng ĐẦU TIÊN vì phụ thuộc cảm nhận mỗi người (nice, ugly, comfortable, delicious). VD: a delicious hot soup (KHÔNG viết a hot delicious soup)."
+            ],
+            [
+              "Size (Kích cỡ) vs. Age (Tuổi tác) vs. Shape (Hình dáng)",
+              "Nhớ cụm 'S-A-S': Kích cỡ (Size) đi trước Tuổi (Age), rồi mới đến Hình dáng (Shape). VD: a large old square room (Size → Age → Shape). Đặc biệt với mái tóc: long (Size) + curly/straight (Shape) + black (Color) hair."
+            ],
+            [
+              "Origin (Xuất xứ) vs. Material (Chất liệu)",
+              "Quốc tịch/xuất xứ luôn đứng TRƯỚC chất liệu. VD: a Chinese porcelain bowl (Origin → Material), Italian leather shoes (Origin → Material)."
+            ],
+            [
+              "Material (Chất liệu) vs. Purpose (Mục đích)",
+              "Chất liệu đứng trước, mục đích (thường là V-ing hoặc danh từ phụ) đứng sát danh từ chính nhất. VD: a wooden dining table (M → P), a plastic shopping bag (M → P)."
+            ],
+            [
+              "Color (Màu sắc) vs. Material (Chất liệu: gold/silver)",
+              "Nếu 'gold/silver' chỉ CHẤT LIỆU (bằng vàng/bạc) → nhóm Material (sau Origin: a Swiss gold watch). Nếu 'golden/silvery' chỉ MÀU SẮC (màu vàng óng/ánh bạc) → nhóm Color."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd09-3",
+          "question": "My sister has ______ hair, which makes her look like a doll.",
+          "options": {
+            "A": "black long curly",
+            "B": "curly long black",
+            "C": "long curly black",
+            "D": "long black curly"
+          },
+          "correct_answer": "C",
+          "explanation": "Mô tả mái tóc kinh điển: long (Size - độ dài) → curly (Shape - hình dáng xoăn) → black (Color - màu sắc). Chọn C."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Dấu phẩy giữa các tính từ & Trường hợp tính từ đứng sau động từ nối",
+          "body": "Nhiều học sinh thắc mắc khi nào có dấu phẩy (,) giữa các tính từ và cách xử lý khi tính từ nằm sau động từ to be / linking verbs.",
+          "bullets": [
+            "KHÔNG dùng dấu phẩy giữa các tính từ thuộc các nhóm KHÁC NHAU trong OSASCOMP: a nice big old wooden table (không phẩy).",
+            "CÓ dùng dấu phẩy (hoặc 'and') khi hai tính từ thuộc CÙNG MỘT NHÓM (thường là cùng Opinion hoặc cùng Color): an intelligent, hardworking student; a black and white photo.",
+            "Khi tính từ đứng SAU động từ nối (be, look, seem, become, feel...), ta dùng 'and' trước tính từ cuối cùng: The room is large, bright, and comfortable.",
+            "Cụm từ 'first / second / last' (số thứ tự) đứng TRƯỚC số đếm (two, three...): the first two chapters (KHÔNG viết the two first chapters)."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd09-4",
+          "question": "He wants to buy a ______ bag for his upcoming camping trip.",
+          "options": {
+            "A": "sleeping lightweight green",
+            "B": "lightweight green sleeping",
+            "C": "green sleeping lightweight",
+            "D": "lightweight sleeping green"
+          },
+          "correct_answer": "B",
+          "explanation": "lightweight (Opinion/đặc tính nhẹ, xếp trước Color) → green (Color) → sleeping (Purpose: túi dùng để ngủ). Trật tự: lightweight green sleeping bag."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy Danh từ ghép (Compound Nouns) & Phương pháp loại trừ 5 giây",
+          "content": "1) Cẩn thận với DANH TỪ GHÉP cố định như: wedding dress, running shoes, coffee table, school bag, alarm clock, leather jacket, sports car. Phần danh từ phụ/V-ing chỉ mục đích (wedding, running, coffee, sports) LUÔN dính chặt ngay sát danh từ chính ở vị trí cuối cùng (nhóm P).\n2) Khi làm trắc nghiệm OSASCOMP trong 5 giây: Đừng đọc xuôi cả 4 đáp án dễ bị loạn! Hãy tìm từ thuộc nhóm ĐẦU (Opinion: beautiful/expensive/nice) để chốt đầu chuỗi, và từ thuộc nhóm CUỐI (Material: wooden/leather/silk hoặc Purpose: running/dining/wedding) để chốt đuôi chuỗi — thường loại ngay được 2–3 phương án sai!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd09-5",
+          "question": "In the museum, we admired a(n) ______ vase from the 17th century.",
+          "options": {
+            "A": "valuable Chinese antique ceramic",
+            "B": "antique valuable Chinese ceramic",
+            "C": "valuable antique Chinese ceramic",
+            "D": "Chinese valuable antique ceramic"
+          },
+          "correct_answer": "C",
+          "explanation": "Chốt đầu: valuable (Opinion). Chốt đuôi: ceramic (Material). Ở giữa: antique (Age) đứng trước Chinese (Origin). Kết quả: valuable antique Chinese ceramic."
+        },
+        {
+          "type": "formula",
+          "title": "Ghi nhớ nhanh thứ tự Số thứ tự + Số đếm + OSASCOMP",
+          "formula": "the + first / next / last + two / three / few + O-S-A-S-C-O-M-P + Noun",
+          "note": "Trong nhiều đề thi nâng cao, câu trắc nghiệm kết hợp 'first/last' với số lượng và 2 tính từ. Luôn đặt số thứ tự (first/last/next) trước số đếm (two/three).",
+          "examples": [
+            {
+              "en": "The first three expensive German sports cars were sold within an hour.",
+              "vi": "Ba chiếc xe thể thao Đức đắt tiền đầu tiên đã được bán hết trong vòng một giờ."
+            },
+            {
+              "en": "I still remember those lovely old black and white Vietnamese films.",
+              "vi": "Tôi vẫn nhớ những bộ phim Việt Nam đen trắng cũ đầy đáng yêu ấy."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd09-6",
+          "question": "Jack has just bought a ______ car to drive to work.",
+          "options": {
+            "A": "Japanese modern black sports",
+            "B": "modern black Japanese sports",
+            "C": "black modern sports Japanese",
+            "D": "modern Japanese black sports"
+          },
+          "correct_answer": "B",
+          "explanation": "Xếp theo OSASCOMP: modern (Age) → black (Color) → Japanese (Origin) → sports (Purpose — danh từ phụ chỉ mục đích đi sát 'car'). Đáp án chuẩn là B."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd02-phoi-hop-thi",
+      "category": "grammar",
+      "title": "Chuyên đề 2: Sự phối hợp thì (Sequence of Tenses)",
+      "subtitle": "Bản đồ tổng hợp toàn diện cách phối hợp thì với WHEN, WHILE, BEFORE, AFTER, BY THE TIME, SINCE, AS SOON AS, UNTIL — chinh phục trọn điểm câu chia thì vào 10",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 12,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Nguyên tắc vàng của Sự phối hợp thì (Sequence of Tenses)",
+          "body": "Trong câu phức có mệnh đề chính và mệnh đề trạng ngữ chỉ thời gian, hai vế KHÔNG được chia thì tùy tiện mà phải tuân theo quy luật 'cùng hệ thời gian'. Nắm vững 3 nguyên tắc vàng dưới đây giúp bạn loại trừ ngay 50–75% đáp án sai trong tích tắc:",
+          "bullets": [
+            "Nguyên tắc 1 — HỆ TƯƠNG LAI chỉ phối hợp với HỆ HIỆN TẠI: Khi câu nói về tương lai, mệnh đề chính chia Tương lai (TLĐ / TLTD / TLHT), còn mệnh đề thời gian (when, while, as soon as, before, after, until, by the time) BẮT BUỘC chia Hiện tại (HTĐ / HTTD / HTHT). TUYỆT ĐỐI KHÔNG dùng 'will / would' trong mệnh đề thời gian!",
+            "Nguyên tắc 2 — HỆ QUÁ KHỨ chỉ phối hợp với HỆ QUÁ KHỨ: Khi một vế đã chia Quá khứ (QKĐ / QKTD / QKHT), vế còn lại cũng phải thuộc hệ Quá khứ (không trộn Hiện tại hay Tương lai vào).",
+            "Nguyên tắc 3 — NGOẠI LỆ DUY NHẤT nối Quá khứ với Hiện tại: Liên từ SINCE (kể từ khi) luôn theo công thức bất biến: Hiện tại hoàn thành + since + Quá khứ đơn!"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Bản đồ phối hợp với WHEN (Đầy đủ 4 trường hợp kinh điển)",
+          "formula": "1. Hai hành động nối tiếp nhau trong quá khứ:\n   When + S + V2/ed (QKĐ),  S + V2/ed (QKĐ)\n\n2. Hành động đang diễn ra thì hành động khác xen vào (quá khứ):\n   When + S + V2/ed (QKĐ),  S + was/were + V-ing (QKTD)\n   [Hoặc: When + S + was/were + V-ing (QKTD), S + V2/ed (QKĐ)]\n\n3. Hành động xảy ra XONG TRƯỚC một hành động khác trong quá khứ:\n   When + S + V2/ed (QKĐ),  S + had + V3/ed (QKHT)\n\n4. Hai hành động trong tương lai:\n   When + S + V(s/es) (HTĐ),  S + will + V (TLĐ) / will be + V-ing (TLTD)",
+          "note": "Trong đề thi, hãy đọc kỹ ngữ cảnh của 'When': nếu thấy 'already / just' → trường hợp 3 (QKHT); nếu một hành động kéo dài (ngủ, ăn tối, đi bộ) bị hành động ngắn (chuông reo, trời đổ mưa, mất điện) cắt ngang → trường hợp 2 (QKTD + QKĐ).",
+          "examples": [
+            {
+              "en": "When I opened the door, the cat ran out. (Nối tiếp: QKĐ – QKĐ)",
+              "vi": "Khi tôi mở cửa, con mèo chạy vụt ra ngoài."
+            },
+            {
+              "en": "When the power went out, we were having dinner. (Cắt ngang: QKĐ – QKTD)",
+              "vi": "Khi mất điện, chúng tôi đang ăn tối."
+            },
+            {
+              "en": "When I arrived at the party, everyone had already gone home. (Xong trước: QKĐ – QKHT)",
+              "vi": "Khi tôi đến bữa tiệc, mọi người đã về nhà hết rồi."
+            },
+            {
+              "en": "When she finishes college, she will apply for a scholarship. (Tương lai: HTĐ – TLĐ)",
+              "vi": "Khi tốt nghiệp đại học, cô ấy sẽ nộp đơn xin học bổng."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd02-1",
+          "question": "Kiểm tra nhanh 1: When the postman knocked on the door, Mrs. Hoa ______ lunch in the kitchen.",
+          "options": {
+            "A": "cooked",
+            "B": "was cooking",
+            "C": "has cooked",
+            "D": "will be cooking"
+          },
+          "correct_answer": "B",
+          "explanation": "Hành động 'đang nấu bữa trưa' kéo dài bị hành động ngắn 'người đưa thư gõ cửa (knocked)' xen vào trong quá khứ → phối hợp When + QKĐ, QKTD ('was cooking')."
+        },
+        {
+          "type": "formula",
+          "title": "Bản đồ phối hợp với WHILE (Trong khi)",
+          "formula": "1. Hai hành động diễn ra SONG SONG cùng lúc trong quá khứ:\n   While + S + was/were + V-ing (QKTD),  S + was/were + V-ing (QKTD)\n\n2. Hành động đang diễn ra thì bị hành động ngắn cắt ngang:\n   While + S + was/were + V-ing (QKTD),  S + V2/ed (QKĐ)\n\n3. Hai hành động song song ở hiện tại / tương lai:\n   While + S + am/is/are + V-ing (HTTD),  S + am/is/are + V-ing / will be + V-ing",
+          "note": "Ngay sau 'While' gần như LUÔN là thì TIẾP DIỄN (nhấn mạnh hành động kéo dài). Không dùng 'While + QKĐ' cho hành động ngắn tức thời như 'knock', 'break', 'drop'.",
+          "examples": [
+            {
+              "en": "While I was doing my homework, my brother was playing the guitar.",
+              "vi": "Trong khi tôi đang làm bài tập về nhà thì anh trai tôi đang chơi đàn ghi-ta."
+            },
+            {
+              "en": "While they were walking to school, it suddenly started to rain.",
+              "vi": "Trong khi họ đang đi bộ đến trường thì trời đột nhiên đổ mưa."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd02-2",
+          "question": "Kiểm tra nhanh 2: While Lan ______ the floor, her younger brother ______ the windows.",
+          "options": {
+            "A": "swept / was cleaning",
+            "B": "was sweeping / was cleaning",
+            "C": "is sweeping / cleaned",
+            "D": "sweeps / will clean"
+          },
+          "correct_answer": "B",
+          "explanation": "Hai hành động 'quét nhà' và 'lau cửa sổ' đều kéo dài và diễn ra song song cùng lúc trong quá khứ → chia cả hai vế ở Quá khứ tiếp diễn ('was sweeping / was cleaning')."
+        },
+        {
+          "type": "formula",
+          "title": "Bản đồ phối hợp với BEFORE, AFTER & BY THE TIME",
+          "formula": "1. BEFORE (Trước khi):\n   • Quá khứ:    Before + S + V2/ed (QKĐ),   S + had + V3/ed (QKHT)\n   • Tương lai:  Before + S + V(s/es) (HTĐ), S + will + V (TLĐ) / will have + V3/ed (TLHT)\n\n2. AFTER (Sau khi):\n   • Quá khứ:    After + S + had + V3/ed (QKHT),          S + V2/ed (QKĐ)\n   • Tương lai:  After + S + V(s/es) (HTĐ) / have+V3,     S + will + V (TLĐ)\n\n3. BY THE TIME (Vào lúc / Trước lúc):\n   • Quá khứ:    By the time + S + V2/ed (QKĐ),   S + had + V3/ed (QKHT)\n   • Tương lai:  By the time + S + V(s/es) (HTĐ), S + will have + V3/ed (TLHT)",
+          "note": "Chú ý quy luật đối xứng cực đẹp: Hệ Quá khứ dùng (QKĐ ↔ QKHT); Hệ Tương lai dùng (HTĐ ↔ TLĐ / TLHT).",
+          "examples": [
+            {
+              "en": "After she had checked all the windows, she went upstairs to sleep.",
+              "vi": "Sau khi đã kiểm tra hết các cửa sổ, cô ấy lên lầu đi ngủ."
+            },
+            {
+              "en": "By the time you finish reading this book, I will have written the summary.",
+              "vi": "Vào lúc bạn đọc xong cuốn sách này, tôi sẽ đã viết xong bản tóm tắt rồi."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd02-3",
+          "question": "Kiểm tra nhanh 3: By the time the ambulance arrived at the scene, the injured man ______ to the hospital by a passer-by.",
+          "options": {
+            "A": "has been taken",
+            "B": "will have been taken",
+            "C": "had been taken",
+            "D": "was taking"
+          },
+          "correct_answer": "C",
+          "explanation": "'By the time + QKĐ (arrived)' → vế chính chia Quá khứ hoàn thành. Chủ ngữ 'the injured man' chịu tác động (được đưa đi viện) → bị động QKHT 'had been taken'."
+        },
+        {
+          "type": "formula",
+          "title": "Bản đồ phối hợp với SINCE, AS SOON AS & UNTIL / TILL",
+          "formula": "1. SINCE (Kể từ khi — ngoại lệ nối Hiện tại & Quá khứ):\n   S + have / has + V3/ed (HTHT)  +  since  +  S + V2/ed (QKĐ)\n   Mở rộng: It is / has been + [khoảng thời gian] + since + S + (last) + V2/ed\n\n2. AS SOON AS (Ngay khi):\n   • Tương lai:  S + will + V (TLĐ)  +  as soon as  +  S + V(s/es) (HTĐ) / have+V3 (HTHT)\n   • Quá khứ:    As soon as + S + V2/ed (hoặc had+V3),  S + V2/ed (QKĐ)\n\n3. UNTIL / TILL (Cho đến khi):\n   • Tương lai:  S + will / won't + V (hoặc Câu mệnh lệnh)  +  until  +  S + V(s/es) (HTĐ) / have+V3\n   • Quá khứ:    S + V2/ed (QKĐ)  +  until  +  S + V2/ed (QKĐ) / had+V3 (QKHT)",
+          "note": "Trong câu với 'As soon as' và 'Until' ở tương lai, có thể dùng Hiện tại hoàn thành (have/has + V3/ed) sau liên từ để nhấn mạnh hành động phải HOÀN TẤT HẲN rồi mới làm việc kia (VD: I'll lend you the book as soon as I have finished it).",
+          "examples": [
+            {
+              "en": "We have been close friends since we met in grade 6.",
+              "vi": "Chúng tôi đã là bạn thân kể từ khi gặp nhau hồi lớp 6."
+            },
+            {
+              "en": "I won't leave the office until I finish / have finished this report.",
+              "vi": "Tôi sẽ không rời văn phòng cho đến khi tôi làm xong bản báo cáo này."
+            },
+            {
+              "en": "As soon as the rain stopped, the children ran outside to play.",
+              "vi": "Ngay khi trời tạnh mưa, lũ trẻ chạy ùa ra ngoài chơi."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd02-4",
+          "question": "Kiểm tra nhanh 4: My uncle ______ in Ho Chi Minh City since he graduated from university in 2015.",
+          "options": {
+            "A": "lived",
+            "B": "has lived",
+            "C": "had lived",
+            "D": "will live"
+          },
+          "correct_answer": "B",
+          "explanation": "Công thức bất biến với 'since': Hiện tại hoàn thành + since + Quá khứ đơn ('graduated') → chọn 'has lived'."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng đối chiếu tổng lực: Hệ Quá khứ vs Hệ Tương lai",
+          "columns": [
+            "Hệ Quá khứ (Quá khứ đi với Quá khứ)",
+            "Hệ Tương lai (Tương lai đi với Hiện tại)"
+          ],
+          "rows": [
+            [
+              "WHEN:\nWhen + QKĐ → QKĐ / QKTD / QKHT",
+              "WHEN:\nWhen + HTĐ → TLĐ / TLTD"
+            ],
+            [
+              "WHILE:\nWhile + QKTD → QKTD / QKĐ",
+              "WHILE:\nWhile + HTTD → HTTD / TLTD"
+            ],
+            [
+              "BEFORE:\nBefore + QKĐ → QKHT",
+              "BEFORE:\nBefore + HTĐ → TLĐ / TLHT"
+            ],
+            [
+              "AFTER:\nAfter + QKHT → QKĐ",
+              "AFTER:\nAfter + HTĐ / HTHT → TLĐ"
+            ],
+            [
+              "BY THE TIME:\nBy the time + QKĐ → QKHT",
+              "BY THE TIME:\nBy the time + HTĐ → TLHT"
+            ],
+            [
+              "AS SOON AS / UNTIL:\nAs soon as / Until + QKĐ (QKHT) → QKĐ",
+              "AS SOON AS / UNTIL:\nAs soon as / Until + HTĐ (HTHT) → TLĐ / Mệnh lệnh"
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "3. Phân biệt nhanh các cặp liên từ dễ nhầm nhất",
+          "columns": [
+            "Cặp liên từ hay nhầm",
+            "Cách phân biệt dứt điểm"
+          ],
+          "rows": [
+            [
+              "WHEN vs WHILE",
+              "• WHILE luôn đi với hành động KÉO DÀI (thì tiếp diễn).\n• WHEN linh hoạt hơn, thường đi với hành động NGẮN cắt ngang (QKĐ) hoặc nối tiếp."
+            ],
+            [
+              "BEFORE vs AFTER",
+              "• BEFORE + việc xảy ra SAU (QKĐ) | vế kia là việc xảy ra TRƯỚC (QKHT).\n• AFTER + việc xảy ra TRƯỚC (QKHT) | vế kia là việc xảy ra SAU (QKĐ)."
+            ],
+            [
+              "SINCE vs BEFORE / AFTER",
+              "• SINCE nối Quá khứ kéo dài đến Hiện tại (HTHT + since + QKĐ).\n• BEFORE / AFTER trong quá khứ nối 2 mốc đều đã chấm dứt trong quá khứ (QKHT ↔ QKĐ)."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chiến thuật 3 bước giải câu Phối hợp thì trong 10 giây",
+          "content": "Bước 1: Khoanh tròn liên từ thời gian (when, while, before, after, by the time, since, as soon as, until).\nBước 2: Nhìn động từ ở vế ĐÃ CHIA SẴN để xác định 'hệ thời gian':\n  • Vế kia ở Quá khứ → chỉ chọn đáp án thuộc hệ Quá khứ (loại sạch HTĐ, HTHT, TLĐ).\n  • Vế kia ở Tương lai / Câu mệnh lệnh → chỉ chọn đáp án thuộc hệ Hiện tại cho mệnh đề thời gian (loại sạch Quá khứ và các đáp án có 'will').\n  • Gặp 'since' → chốt ngay HTHT + since + QKĐ.\nBước 3: So sánh sắc thái (đang diễn ra → tiếp diễn; xảy ra xong trước → hoàn thành; nối tiếp → đơn)."
+        },
+        {
+          "type": "tip",
+          "title": "2 bẫy nhỏ nhưng rất dễ mất điểm với UNTIL và SINCE",
+          "content": "• Bẫy 1 (UNTIL): Trong câu 'Don't leave until he comes' hoặc 'I won't go out until the rain stops', mệnh đề sau 'until' luôn ở thể khẳng định (không dùng phủ định thừa) và chia Hiện tại đơn (không dùng 'will').\n• Bẫy 2 (SINCE): Sau 'since' có thể là mốc thời gian (since 2020) hoặc mệnh đề Quá khứ đơn (since I was a child). Tuyệt đối KHÔNG dùng 'ago' cùng với 'since' trong một cụm (KHÔNG viết 'since 5 years ago' — sửa thành 'for 5 years' hoặc 'since 2021')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd02-5",
+          "question": "Kiểm tra nhanh 5: Please give me a call as soon as you ______ at Noi Bai Airport tomorrow.",
+          "options": {
+            "A": "will land",
+            "B": "landed",
+            "C": "land",
+            "D": "had landed"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề chính là câu mệnh lệnh mang nghĩa tương lai ('Please give me a call') → mệnh đề sau 'as soon as' chia Hiện tại đơn (tuyệt đối không dùng 'will land') → chọn 'land'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd02-6",
+          "question": "Kiểm tra nhanh 6: ______ she had turned off all the lights, she locked the front door and left for work.",
+          "options": {
+            "A": "Before",
+            "B": "After",
+            "C": "While",
+            "D": "Until"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề đầu chia Quá khứ hoàn thành ('had turned off' — hành động xảy ra trước), mệnh đề sau chia Quá khứ đơn ('locked ... and left' — hành động xảy ra sau) → liên từ đúng là 'After'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd02-7",
+          "question": "Kiểm tra nhanh 7: We will not start the meeting until all the committee members ______.",
+          "options": {
+            "A": "will arrive",
+            "B": "arrived",
+            "C": "had arrived",
+            "D": "have arrived"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề chính chia Tương lai đơn ('will not start') → loại ngay A (không dùng will sau until), loại B và C (hệ quá khứ). Đáp án D ('have arrived' — Hiện tại hoàn thành) thuộc hệ Hiện tại, nhấn mạnh tất cả thành viên phải có mặt đầy đủ rồi cuộc họp mới bắt đầu!"
+        }
+      ]
+    }
+  ]
+}

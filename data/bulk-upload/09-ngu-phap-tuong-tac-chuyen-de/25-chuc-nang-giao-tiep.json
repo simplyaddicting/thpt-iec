@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd25-chuc-nang-giao-tiep",
+      "category": "grammar",
+      "title": "Chuyên đề 25: Chức năng giao tiếp (Communication Functions)",
+      "subtitle": "Tổng hợp 7 tình huống giao tiếp cốt lõi trong đề thi vào 10: Cảm ơn, Xin lỗi, Khen ngợi, Lời mời/Đề nghị, Yêu cầu với Do/Would you mind, Đồng tình/Phản đối và Chúc mừng.",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 35,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Tổng quan dạng bài Chức năng giao tiếp & 3 Nguyên tắc vàng",
+          "body": "Các câu hỏi Giao tiếp (Language Functions / Everyday English) xuất hiện đều đặn trong đề thi vào 10 nhằm kiểm tra khả năng phản hồi tự nhiên, lịch sự theo đúng văn hóa tiếng Anh. Đây là phần 'dễ ăn điểm tuyệt đối' nếu bạn nhớ 3 nguyên tắc vàng sau:",
+          "bullets": [
+            "Nguyên tắc 1 — Lịch sự và tích cực: Luôn loại ngay các phương án thô lỗ, cộc lốc hoặc thiếu tôn trọng (như 'No, I don't', 'Shut up', 'It's none of your business').",
+            "Nguyên tắc 2 — Đúng văn hóa Anh-Mỹ, KHÔNG dịch từ văn hóa Việt: Ví dụ khi được khen, người phương Tây luôn CẢM ƠN và đón nhận lời khen thay vì chối kiểu khiêm tốn 'Không có gì đâu / Xấu lắm'.",
+            "Nguyên tắc 3 — Cảnh giác với câu phủ định mang nghĩa đồng ý: Đặc biệt là 'Do/Would you mind...?' (trả lời 'No/Not at all' = Đồng ý) và 'I couldn't agree more' (= Hoàn toàn đồng ý!)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Tình huống 1 & 2: Đáp lại Lời cảm ơn (Thanks) vs Lời xin lỗi (Apologies)",
+          "columns": [
+            "Cảm ơn (Thank you / Thanks a lot / That's very kind of you)",
+            "Xin lỗi (I'm sorry / I apologize for... / Excuse me)"
+          ],
+          "rows": [
+            [
+              "Cách đáp CHUẨN & TỰ NHIÊN:\n• You're welcome. (Không có gì.)\n• My pleasure. / It's my pleasure. (Rất hân hạnh.)\n• Don't mention it. (Đừng khách sáo / Không có gì đâu.)\n• Not at all. / Anytime. / No problem. / Glad to help.",
+              "Cách đáp CHUẨN & TỰ NHIÊN:\n• Never mind. (Không sao đâu.)\n• That's all right. / That's OK. (Ổn mà, không sao.)\n• Don't worry about it. (Đừng lo về chuyện đó.)\n• Forget it. / No worries. / It doesn't matter."
+            ],
+            [
+              "BẪY CẦN TRÁNH:\n• KHÔNG đáp 'Never mind' cho lời cảm ơn (Never mind dùng để đáp lời xin lỗi hoặc an ủi khi thất bại).\n• KHÔNG đáp 'Nothing' hay 'No thanks'.",
+              "BẪY CẦN TRÁNH:\n• KHÔNG đáp 'You're welcome' hay 'My pleasure' cho lời xin lỗi (hai câu này chỉ dùng để đáp lời CẢM ƠN)."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd25-1",
+          "question": "Hoa: 'Thank you so much for helping me carry these heavy boxes!' — Nam: '______'",
+          "options": {
+            "A": "Never mind.",
+            "B": "Don't mention it.",
+            "C": "I'm sorry to hear that.",
+            "D": "That's a good idea."
+          },
+          "correct_answer": "B",
+          "explanation": "'Don't mention it.' (= You're welcome / My pleasure) là cách đáp lại lời cảm ơn chuẩn và rất hay gặp trong đề thi vào 10. 'Never mind' dùng để đáp lời xin lỗi."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Tình huống 3: Đáp lại Lời khen (Compliments)",
+          "body": "Khi ai đó khen trang phục, mái tóc, bài thuyết trình hay ngôi nhà của bạn (VD: 'What a lovely dress you're wearing!', 'You did a great job!', 'Your English is really impressive!'):",
+          "bullets": [
+            "Cách đáp CHUẨN: 'Thank you. I'm glad you like it.' (Cảm ơn bạn. Mình vui vì bạn thích nó.)",
+            "'That's very kind / nice of you to say so.' (Bạn thật tốt bụng khi nói vậy.)",
+            "'Thanks! It's nice of you to say so.' / 'Thank you for your compliment.'",
+            "TUYỆT ĐỐI TRÁNH các đáp án bẫy kiểu khiêm tốn quá đà hoặc kiêu ngạo: 'No, it's terrible', 'I don't think so', 'Not at all', 'You're kidding me', 'Of course, I'm the best'."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd25-2",
+          "question": "Lan: 'What a lovely ao dai you're wearing today, Mai!' — Mai: '______'",
+          "options": {
+            "A": "No, I don't think so. It's very cheap.",
+            "B": "Yes, of course. It's the prettiest one.",
+            "C": "Thank you. I'm glad you like it.",
+            "D": "You're welcome. Don't mention it."
+          },
+          "correct_answer": "C",
+          "explanation": "Đáp lại lời khen theo văn hóa tiếng Anh luôn là cảm ơn và bày tỏ sự vui mừng: 'Thank you. I'm glad you like it.'."
+        },
+        {
+          "type": "formula",
+          "title": "Tình huống 4: Lời mời (Invitations) & Đề nghị (Suggestions)",
+          "formula": "[Câu mời/gợi ý]: Would you like to + V / some + N? | Why don't we + V?\n                 How / What about + V-ing? | Let's + V | Shall we + V?\n\n[Đồng ý]:        I'd love to. / Yes, please. (cho đồ ăn/uống) / That's a great idea!\n                 Sounds great! / Good idea! / Sure, why not?\n[Từ chối lịch sự]: I'd love to, but I'm busy. / I'm afraid I can't...\n                   No, thanks. (cho đồ ăn/uống — lịch sự, ngắn gọn)",
+          "note": "Phân biệt lời mời ĐỒ ĂN/ĐỒ UỐNG ('Would you like some tea?') với lời mời ĐI CHƠI ('Would you like to go to the cinema?'): Mời đồ ăn uống đáp 'Yes, please' / 'No, thanks'; mời đi chơi đáp 'I'd love to' / 'I'd love to, but...'.",
+          "examples": [
+            {
+              "en": "A: 'Why don't we go cycling around West Lake this Sunday?' — B: 'That's a great idea!'",
+              "vi": "A: 'Sao Chủ nhật này chúng ta không đi đạp xe quanh Hồ Tây nhỉ?' — B: 'Ý hay đấy!'"
+            },
+            {
+              "en": "A: 'Would you like a cup of green tea?' — B: 'Yes, please.' / 'No, thanks. I just had one.'",
+              "vi": "A: 'Bạn dùng một tách trà xanh nhé?' — B: 'Vâng, làm ơn cho mình một tách.' / 'Không, cảm ơn. Mình vừa uống rồi.'"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd25-3",
+          "question": "Minh: 'Would you like to join our English club meeting this Saturday afternoon?' — Linh: '______'",
+          "options": {
+            "A": "Yes, I like.",
+            "B": "I'd love to, but I have to visit my grandparents.",
+            "C": "No, I wouldn't.",
+            "D": "You're welcome."
+          },
+          "correct_answer": "B",
+          "explanation": "Lời mời với 'Would you like to...?' không bao giờ đáp 'Yes, I like' hay 'No, I wouldn't'. Cách từ chối lịch sự chuẩn nhất là 'I'd love to, but...' kèm lý do."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Tình huống 5: Yêu cầu & Xin phép — BẪY KHỔNG LỒ với 'Do/Would you mind...?'",
+          "body": "Đây là câu hỏi giao tiếp gây mất điểm nhiều nhất trong lịch sử đề thi vào 10! Chìa khóa nằm ở nghĩa của động từ MIND = 'phiền / bận tâm':",
+          "bullets": [
+            "Khi ai đó hỏi 'Do you mind opening the window?' (Bạn có PHIỀN mở cửa sổ không?) hoặc 'Would you mind if I sat here?' (Bạn có PHIỀN nếu tôi ngồi đây không?):",
+            "Nếu bạn ĐỒNG Ý (không thấy phiền), bạn PHẢI trả lời PHỦ ĐỊNH: 'No, not at all.' / 'Not at all.' / 'Of course not.' / 'No, I don't mind.' / 'Please go ahead.' / 'Never mind.'",
+            "Nếu bạn trả lời 'Yes, I do.' / 'Yes, of course.' nghĩa là 'Có, tôi RẤT PHIỀN đấy!' (= KHÔNG ĐỒNG Ý!).",
+            "Ngược lại, với câu hỏi 'Can/Could you...?' hoặc 'May/Could I...?', ĐỒNG Ý thì trả lời khẳng định: 'Sure.' / 'Certainly.' / 'Of course.' / 'Here you are.' (khi đưa đồ vật)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "5. So sánh nhanh cách ĐỒNG Ý giữa 'Can/Could...?' và 'Do/Would you mind...?'",
+          "columns": [
+            "Can/Could you...? / May I...? (ĐỒNG Ý = Khẳng định)",
+            "Do/Would you mind...? (ĐỒNG Ý = Phủ định 'Không phiền')"
+          ],
+          "rows": [
+            [
+              "Could you pass me the salt, please?\n→ Sure. / Certainly. / Of course. Here you are.",
+              "Do you mind passing me the salt?\n→ Not at all. / No, of course not. Here you are."
+            ],
+            [
+              "May I borrow your dictionary for a minute?\n→ Yes, of course. / Sure, go ahead.",
+              "Would you mind if I borrowed your dictionary?\n→ No, not at all. / Please go ahead. / Be my guest."
+            ],
+            [
+              "Cảnh báo: Không dùng 'Not at all' cho câu hỏi 'Can you help me?'",
+              "Cảnh báo: 'Yes, of course' sau 'Would you mind...?' có nghĩa là BẠN TỪ CHỐI (bạn thấy phiền)!"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd25-4",
+          "question": "Passenger: 'Would you mind if I opened the window? It's a bit stuffy in here.' — Driver: '______'",
+          "options": {
+            "A": "Yes, of course.",
+            "B": "Not at all. Please go ahead.",
+            "C": "Yes, please do.",
+            "D": "You're welcome."
+          },
+          "correct_answer": "B",
+          "explanation": "Với 'Would you mind if...?', đồng ý cho phép phải phủ định chữ 'mind' (không phiền chút nào) → 'Not at all. Please go ahead.'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd25-5",
+          "question": "Neighbor: 'Do you mind turning down the music? My baby is sleeping.' — Teenager: '______'",
+          "options": {
+            "A": "No, I don't. I'll do it right away.",
+            "B": "Yes, I'd love to.",
+            "C": "Yes, of course I do.",
+            "D": "No, thanks."
+          },
+          "correct_answer": "A",
+          "explanation": "'No, I don't (mind). I'll do it right away.' = Không, cháu không phiền đâu, cháu vặn nhỏ ngay đây. Các đáp án B, C, D đều sai ngữ nghĩa hoặc thiếu lịch sự."
+        },
+        {
+          "type": "theory",
+          "heading": "6. Tình huống 6 & 7: Quan điểm – Đồng tình/Phản đối & Chúc mừng – Chúc tốt lành",
+          "body": "Hai tình huống này thường xuất hiện với các thành ngữ giao tiếp rất đặc trưng của người bản ngữ:",
+          "bullets": [
+            "Đồng tình mạnh mẽ (Strong Agreement): 'I couldn't agree more.' (Tôi hoàn toàn đồng ý — không thể đồng ý hơn được nữa!), 'You can say that again.' (Chuẩn không cần chỉnh / Tôi hoàn toàn đồng ý!), 'I totally agree with you.', 'That's true / Exactly / Absolutely!'",
+            "Phản đối lịch sự (Polite Disagreement): 'I see your point, but...' (Tôi hiểu ý bạn, nhưng...), 'I'm afraid I don't agree.', 'I don't quite agree with you.'",
+            "Chúc mừng thành tích / Sinh nhật / Thi cử: 'Congratulations!' / 'Happy Birthday!' / 'Good luck with your exam!' → Đáp lại bằng LỜI CẢM ƠN: 'Thank you so much!' / 'Thanks a lot!' (KHÔNG đáp 'Same to you!').",
+            "Chúc chung cho cả hai người (Lễ Tết, cuối tuần, kỳ nghỉ): 'Happy New Year!' / 'Have a nice weekend!' / 'Merry Christmas!' → Đáp lại: 'Same to you!' / 'You too!' / 'Thanks, you too!'"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "5 Câu cửa miệng 'bẫy ngược' nhất định phải nhớ nghĩa thật",
+          "formula": "• I couldn't agree more.     = Tôi HOÀN TOÀN ĐỒNG Ý (KHÔNG phải phản đối!)\n• You can say that again.    = Tôi hoàn toàn đồng ý với bạn! (KHÔNG phải bảo nhắc lại!)\n• Help yourself!             = Cứ tự nhiên (ăn/uống) nhé!\n• Be my guest!               = Cứ tự nhiên đi (đồng ý cho ai làm gì)!\n• Same to you! / You too!    = Bạn cũng vậy nhé! (chỉ dùng cho lời chúc chung)",
+          "note": "Trong đề thi vào 10, 'I couldn't agree more' và 'You can say that again' là 2 câu đồng tình được ra đề cực nhiều vì học sinh dịch theo mặt chữ rất dễ hiểu nhầm.",
+          "examples": [
+            {
+              "en": "A: 'Reading books every day is a great way to expand vocabulary.' — B: 'I couldn't agree more.'",
+              "vi": "A: 'Đọc sách mỗi ngày là cách tuyệt vời để mở rộng vốn từ.' — B: 'Mình hoàn toàn đồng ý.'"
+            },
+            {
+              "en": "A: 'Have a wonderful weekend, Trang!' — B: 'Thanks, same to you!'",
+              "vi": "A: 'Cuối tuần vui vẻ nhé Trang!' — B: 'Cảm ơn, bạn cũng vậy nhé!'"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Checklist 5 bẫy giao tiếp cần kiểm tra trước khi khoanh đáp án",
+          "content": "1. Thấy 'I couldn't agree more' → nhớ ngay đây là ĐỒNG Ý 100% (dù có chữ 'couldn't').\n2. Thấy 'You can say that again' → nhớ ngay đây là ĐỒNG Ý 100% (không liên quan đến việc nghe không rõ hay lặp lại).\n3. Thấy 'Do/Would you mind...?' → muốn đồng ý thì chọn câu có NO / NOT AT ALL / OF COURSE NOT.\n4. Thấy lời khen (What a nice... / You look great...) → chọn câu CẢM ƠN, loại ngay các câu phủ nhận chê bai kiểu 'No, it's ugly'.\n5. Phân biệt 'Thank you' vs 'Same to you': Nếu chỉ 1 người đạt giải/thi cử/sinh nhật → CHỈ dùng 'Thank you!'; nếu cả 2 người cùng đón cuối tuần/Tết/Giáng sinh → dùng 'Same to you!' / 'Thanks, you too!'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd25-6",
+          "question": "Nam: 'I think public transport should be improved to reduce air pollution in big cities.' — Mai: '______ It will also help ease traffic jams.'",
+          "options": {
+            "A": "I couldn't agree more.",
+            "B": "I'm afraid I can't.",
+            "C": "You're welcome.",
+            "D": "Never mind."
+          },
+          "correct_answer": "A",
+          "explanation": "Vế sau Mai bổ sung thêm lợi ích ('Nó cũng giúp giảm tắc đường') → chứng tỏ Mai hoàn toàn đồng ý với Nam: 'I couldn't agree more.'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd25-7",
+          "question": "Teacher: 'Congratulations on winning first prize in the English Speaking Contest!' — Student: '______'",
+          "options": {
+            "A": "Same to you, teacher!",
+            "B": "Thank you very much, teacher!",
+            "C": "You're welcome, teacher!",
+            "D": "Not at all, teacher!"
+          },
+          "correct_answer": "B",
+          "explanation": "Chỉ có học sinh vừa giành giải nhất (không phải cả hai người cùng giành giải), nên đáp lại lời chúc mừng phải là 'Thank you very much, teacher!', TUYỆT ĐỐI KHÔNG dùng 'Same to you!'."
+        }
+      ]
+    }
+  ]
+}

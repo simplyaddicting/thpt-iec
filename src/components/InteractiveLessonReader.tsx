@@ -162,7 +162,7 @@ export const InteractiveLessonReader: React.FC<InteractiveLessonReaderProps> = (
                 <h2 className="font-display text-lg sm:text-xl font-extrabold text-ink">
                   {block.heading}
                 </h2>
-                <p className="text-sm sm:text-[15px] text-ink-secondary leading-relaxed">
+                <p className="text-sm sm:text-[15px] text-ink-secondary leading-relaxed whitespace-pre-line">
                   {block.body}
                 </p>
                 {block.bullets && block.bullets.length > 0 && (
@@ -191,7 +191,7 @@ export const InteractiveLessonReader: React.FC<InteractiveLessonReaderProps> = (
                 <div className="text-xs font-bold uppercase tracking-wider text-accent">
                   Công thức trọng tâm · {block.title}
                 </div>
-                <div className="p-4 rounded-2xl bg-paper-card border border-accent/20 font-mono text-sm sm:text-base font-bold text-ink overflow-x-auto">
+                <div className="p-4 rounded-2xl bg-paper-card border border-accent/20 font-mono text-sm sm:text-base font-bold text-ink overflow-x-auto whitespace-pre-line leading-relaxed">
                   {block.formula}
                 </div>
                 {block.note && (
@@ -236,10 +236,12 @@ export const InteractiveLessonReader: React.FC<InteractiveLessonReaderProps> = (
                     <tbody className="divide-y divide-hairline">
                       {block.rows.map((row, rIdx) => (
                         <tr key={rIdx} className="align-top">
-                          <td className="p-3.5 text-ink-secondary border-r border-hairline leading-relaxed">
+                          <td className="p-3.5 text-ink-secondary border-r border-hairline leading-relaxed whitespace-pre-line">
                             {row[0]}
                           </td>
-                          <td className="p-3.5 text-ink-secondary leading-relaxed">{row[1]}</td>
+                          <td className="p-3.5 text-ink-secondary leading-relaxed whitespace-pre-line">
+                            {row[1]}
+                          </td>
                         </tr>
                       ))}
                     </tbody>
@@ -260,7 +262,9 @@ export const InteractiveLessonReader: React.FC<InteractiveLessonReaderProps> = (
                 </div>
                 <div className="space-y-1">
                   <h3 className="font-display text-base font-extrabold text-ink">{block.title}</h3>
-                  <p className="text-sm text-ink-secondary leading-relaxed">{block.content}</p>
+                  <p className="text-sm text-ink-secondary leading-relaxed whitespace-pre-line">
+                    {block.content}
+                  </p>
                 </div>
               </section>
             );

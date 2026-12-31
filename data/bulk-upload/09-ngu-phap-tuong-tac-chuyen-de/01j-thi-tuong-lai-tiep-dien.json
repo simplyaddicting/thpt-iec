@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01j-tuong-lai-tiep-dien",
+      "category": "grammar",
+      "title": "Thì Tương lai tiếp diễn (Future Continuous Tense)",
+      "subtitle": "Làm chủ công thức will be + V-ing, dấu hiệu giờ cụ thể trong tương lai, câu hỏi lịch sự và bẫy động từ trạng thái",
+      "level": "thcs",
+      "estimated_minutes": 12,
+      "is_free_preview": false,
+      "order_index": 10,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Khi nào dùng thì Tương lai tiếp diễn (Future Continuous)?",
+          "body": "Thì Tương lai tiếp diễn dùng để diễn tả một hành động SẼ ĐANG DIỄN RA tại một thời điểm xác định trong tương lai. Hãy tưởng tượng bạn 'tua nhanh' máy quay tới đúng 8 giờ tối mai — hành động đang diễn ra trên màn hình lúc đó chính là Tương lai tiếp diễn.",
+          "bullets": [
+            "Hành động đang diễn ra tại một thời điểm cụ thể trong tương lai (VD: Lúc 8 giờ tối mai, tôi sẽ đang ôn bài tiếng Anh).",
+            "Hành động đang diễn ra trong tương lai thì có một hành động khác xen vào (hành động đang diễn ra chia Tương lai tiếp diễn, hành động xen vào sau 'when' chia Hiện tại đơn).",
+            "Hỏi thăm lịch sự về kế hoạch của ai đó mà không có ý thúc ép (VD: Tối nay bạn có dùng xe không? → Will you be using the car tonight?).",
+            "Sự việc diễn ra như một lịch trình tự nhiên, hiển nhiên trong tương lai (VD: The plane will be landing in 10 minutes.)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức đầy đủ thì Tương lai tiếp diễn",
+          "formula": "(+) Khẳng định:  S + will + be + V-ing\n(-) Phủ định:    S + will not (won't) + be + V-ing\n(?) Nghi vấn:    Will + S + be + V-ing ?\n                 → Yes, S + will.  /  No, S + won't.\n(?) Từ để hỏi:   Wh-word + will + S + be + V-ing ?",
+          "note": "'will be + V-ing' dùng giống nhau cho MỌI ngôi (I, you, we, they, he, she, it). Nhớ quy tắc thêm -ing: bỏ -e câm (write → writing), đổi -ie thành -ying (lie → lying), gấp đôi phụ âm cuối với từ 1 âm tiết CVC (sit → sitting, plan → planning).",
+          "examples": [
+            {
+              "en": "At 8 p.m. tomorrow, we will be watching the football final together.",
+              "vi": "Vào lúc 8 giờ tối mai, chúng tôi sẽ đang cùng nhau xem trận chung kết bóng đá."
+            },
+            {
+              "en": "Don't phone me between 2 and 4 p.m. I won't be answering calls; I'll be taking an exam.",
+              "vi": "Đừng gọi cho tôi từ 2 đến 4 giờ chiều nhé. Tôi sẽ không nghe máy đâu; lúc đó tôi đang làm bài thi."
+            },
+            {
+              "en": "Will you be passing the post office on your way home?",
+              "vi": "Trên đường về nhà bạn có đi ngang qua bưu điện không?"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01j-1",
+          "question": "Kiểm tra nhanh 1: At this time next week, our class ______ on the beach in Da Nang.",
+          "options": {
+            "A": "relaxes",
+            "B": "will relax",
+            "C": "will be relaxing",
+            "D": "relaxed"
+          },
+          "correct_answer": "C",
+          "explanation": "'At this time next week' (vào giờ này tuần sau) là mốc thời điểm cụ thể trong tương lai → chia Tương lai tiếp diễn 'will be relaxing'."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng Dấu hiệu nhận biết thì Tương lai tiếp diễn",
+          "columns": [
+            "Dấu hiệu nhận biết (Signal Words)",
+            "Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "at + giờ cụ thể + mốc tương lai\n(at 9 a.m. tomorrow, at 7 o'clock tonight)",
+              "At 9 a.m. tomorrow, she will be giving a presentation.\n(Lúc 9 giờ sáng mai, cô ấy sẽ đang thuyết trình.)"
+            ],
+            [
+              "at this / that time + mốc tương lai\n(at this time next Monday / next year)",
+              "At this time next year, I will be studying at a high school.\n(Vào giờ này năm sau, tôi sẽ đang học ở trường THPT.)"
+            ],
+            [
+              "at this moment tomorrow / next week",
+              "At this moment tomorrow, we will be flying to Ho Chi Minh City.\n(Đúng khoảnh khắc này ngày mai, chúng tôi sẽ đang bay vào TP.HCM.)"
+            ],
+            [
+              "from ... to ... / between ... and ... + tương lai\nall day / all morning tomorrow",
+              "From 3 to 5 p.m. tomorrow, they will be practicing for the concert.\n(Từ 3 đến 5 giờ chiều mai, họ sẽ đang tập luyện cho buổi hòa nhạc.)"
+            ],
+            [
+              "when + S + V(Hiện tại đơn)\n(hành động xen vào hành động đang diễn ra)",
+              "When you arrive at the station tomorrow, I will be waiting for you.\n(Khi bạn tới ga ngày mai, tôi sẽ đang đứng chờ bạn sẵn.)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01j-2",
+          "question": "Kiểm tra nhanh 2: Don't disturb your sister at 9 p.m. tonight. She ______ for her final interview.",
+          "options": {
+            "A": "prepares",
+            "B": "will be preparing",
+            "C": "prepared",
+            "D": "has prepared"
+          },
+          "correct_answer": "B",
+          "explanation": "'at 9 p.m. tonight' xác định chính xác giờ diễn ra hành động trong tương lai → dùng Tương lai tiếp diễn 'will be preparing'."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Phân biệt Tương lai tiếp diễn vs Tương lai đơn",
+          "columns": [
+            "Tương lai tiếp diễn (will be + V-ing)",
+            "Tương lai đơn (will + V)"
+          ],
+          "rows": [
+            [
+              "Hành động ĐANG DIỄN RA tại đúng một thời điểm cụ thể trong tương lai (nhấn mạnh quá trình).",
+              "Hành động SẼ XẢY RA trọn vẹn / bắt đầu trong tương lai, hoặc quyết định tức thời, lời hứa."
+            ],
+            [
+              "VD: At 8 p.m. tomorrow, I will be having dinner.\n(8 giờ tôi đang ăn dở bữa tối — bắt đầu ăn trước 8 giờ).",
+              "VD: Tomorrow, I will have dinner with my uncle.\n(Ngày mai tôi sẽ ăn tối với chú — chỉ nêu sự việc chung)."
+            ],
+            [
+              "Câu hỏi lịch sự thăm dò kế hoạch (không gây áp lực):\nWill you be staying here long?\n(Bạn có định ở lại đây lâu không?)",
+              "Câu yêu cầu / lời mời trực tiếp:\nWill you stay here and help me?\n(Bạn ở lại đây giúp tôi được không?)"
+            ],
+            [
+              "KHÔNG dùng với động từ trạng thái (know, want, believe, own...).",
+              "DÙNG ĐƯỢC với mọi động từ, kể cả động từ trạng thái."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01j-3",
+          "question": "Kiểm tra nhanh 3: When your train pulls into the station tomorrow morning, we ______ for you on Platform 2.",
+          "options": {
+            "A": "wait",
+            "B": "waited",
+            "C": "will be waiting",
+            "D": "were waiting"
+          },
+          "correct_answer": "C",
+          "explanation": "Khi tàu vào ga (hành động ngắn ở tương lai, chia HTĐ 'pulls'), hành động 'đứng chờ' sẽ đang diễn ra sẵn tại sân ga → dùng Tương lai tiếp diễn 'will be waiting'."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Nhóm Động từ trạng thái (Stative Verbs) KHÔNG chia tiếp diễn",
+          "body": "Giống như Hiện tại tiếp diễn và Quá khứ tiếp diễn, thì Tương lai tiếp diễn KHÔNG dùng với các động từ chỉ trạng thái (nhận thức, cảm xúc, sở hữu, giác quan). Khi gặp các động từ này ở mốc thời điểm tương lai, ta phải lùi về Tương lai đơn (will + V).",
+          "bullets": [
+            "Nhận thức / suy nghĩ: know (biết), believe (tin), understand (hiểu), remember (nhớ), forget (quên), realize (nhận ra), recognize (nhận diện).",
+            "Cảm xúc / mong muốn: love, like, hate, want, need, prefer, wish.",
+            "Sở hữu & trạng thái: have (sở hữu), own, belong to, contain, consist of, seem, appear, be (trạng thái)."
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo phòng thi 1: Tránh bẫy động từ trạng thái & mệnh đề thời gian",
+          "content": "• Bẫy 1 (Động từ trạng thái): Dù câu có 'at this time tomorrow', nếu động từ là 'know / want / believe / belong' thì KHÔNG chọn 'will be knowing', mà phải chọn Tương lai đơn 'will know' (VD: By tomorrow / At this time tomorrow, everyone will know the exam results).\n• Bẫy 2 (Mệnh đề thời gian): KHÔNG dùng 'will be + V-ing' ngay sau 'when / while / as soon as / before / after'. Hãy chia Hiện tại tiếp diễn (while + HTTD) hoặc Hiện tại đơn (when + HTĐ) ở mệnh đề thời gian!\nVD: While I am cooking dinner tomorrow, he will be cleaning the yard. (KHÔNG viết: While I will be cooking...)"
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo phòng thi 2: Phân biệt nhanh 'AT 8 p.m. tomorrow' vs 'BY 8 p.m. tomorrow'",
+          "content": "Chỉ khác nhau 1 giới từ ngắn nhưng đổi hoàn toàn thì:\n• AT 8 p.m. tomorrow (tại đúng 8 giờ tối mai → đang diễn ra) → Tương lai tiếp diễn (will be + V-ing).\n• BY 8 p.m. tomorrow (trước / tính đến 8 giờ tối mai → đã xong rồi) → Tương lai hoàn thành (will have + V3/ed).\nGặp câu trắc nghiệm có mốc giờ tương lai, hãy khoanh tròn ngay giới từ 'AT' hay 'BY' trước khi chọn đáp án!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01j-4",
+          "question": "Kiểm tra nhanh 4: ______ your laptop tonight? Mine is broken and I need to type my essay.",
+          "options": {
+            "A": "Will you be using",
+            "B": "Do you using",
+            "C": "Did you use",
+            "D": "Have you used"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng 'Will you be + V-ing...?' để hỏi thăm lịch sự về kế hoạch của người khác xem có tiện mượn laptop hay không."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01j-5",
+          "question": "Kiểm tra nhanh 5: At this time next week, all the candidates ______ whether they have passed the exam.",
+          "options": {
+            "A": "will be knowing",
+            "B": "will know",
+            "C": "are knowing",
+            "D": "knew"
+          },
+          "correct_answer": "B",
+          "explanation": "'know' là động từ trạng thái (stative verb) nên KHÔNG chia ở thì tiếp diễn ('will be knowing' sai ngữ pháp) → phải dùng Tương lai đơn 'will know'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01j-6",
+          "question": "Kiểm tra nhanh 6: Tomorrow afternoon from 2 to 4 o'clock, the students ______ in the school science competition.",
+          "options": {
+            "A": "participated",
+            "B": "have participated",
+            "C": "will be participating",
+            "D": "participate"
+          },
+          "correct_answer": "C",
+          "explanation": "'Tomorrow afternoon from 2 to 4 o'clock' là khoảng thời gian cụ thể đang diễn ra trong tương lai → chọn Tương lai tiếp diễn 'will be participating'."
+        }
+      ]
+    }
+  ]
+}

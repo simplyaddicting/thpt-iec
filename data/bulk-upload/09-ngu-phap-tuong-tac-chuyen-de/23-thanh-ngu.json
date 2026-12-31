@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd23-thanh-ngu",
+      "category": "grammar",
+      "title": "Chuyên đề 23: Thành ngữ thông dụng (Idioms)",
+      "subtitle": "Tổng hợp các thành ngữ tiếng Anh cốt lõi hay xuất hiện trong đề thi vào 10 (phần trắc nghiệm từ vựng, CLOSEST/OPPOSITE in meaning và bài đọc), phân nhóm theo chủ đề dễ nhớ.",
+      "level": "thcs",
+      "estimated_minutes": 13,
+      "is_free_preview": false,
+      "order_index": 33,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Hiểu đúng về Thành ngữ (Idioms) trong đề thi vào 10",
+          "body": "Thành ngữ (Idiom) là cụm từ cố định có nghĩa BÓNG khác hẳn nghĩa đen từng từ riêng lẻ (ví dụ: 'break a leg' không phải là 'làm gãy chân' mà là lời chúc 'Chúc may mắn!'). Trong đề thi vào 10 (đặc biệt các đề chọn lọc và đề phân hóa điểm 9–10), thành ngữ thường xuất hiện ở dạng điền từ còn thiếu trong thành ngữ hoặc tìm từ đồng nghĩa/trái nghĩa.",
+          "bullets": [
+            "KHÔNG BAO GIỜ dịch nghĩa đen từng từ để đoán thành ngữ một cách máy móc.",
+            "Thành ngữ mang tính CỐ ĐỊNH cao về danh từ, mạo từ (a/an/the) và giới từ — không tự ý thay đổi từ (VD: 'once in a blue moon', không đổi thành 'once in a red moon').",
+            "Cách học hiệu quả nhất: học theo 3 chủ đề lớn gần gũi với học sinh lớp 9 (Học tập – Đời sống/Cảm xúc – Giao tiếp/Quyết định) kèm hình ảnh liên tưởng."
+          ]
+        },
+        {
+          "type": "theory",
+          "heading": "2. Chủ đề 1: Học tập, Thi cử & Nỗ lực",
+          "body": "Đây là nhóm thành ngữ quen thuộc nhất với học sinh ôn thi vào lớp 10:",
+          "bullets": [
+            "burn the midnight oil: thức khuya học bài hoặc làm việc chăm chỉ (hình ảnh đốt đèn dầu lúc nửa đêm).",
+            "pass (an exam) with flying colors: thi đỗ với điểm số cực kỳ xuất sắc, rực rỡ.",
+            "learn (something) by heart: học thuộc lòng.",
+            "hit the books: bắt đầu ôn bài, học hành chăm chỉ nghiêm túc (đặc biệt trước kỳ thi).",
+            "a piece of cake: việc cực kỳ dễ dàng, dễ như ăn bánh.",
+            "easier said than done: nói thì dễ, làm mới khó.",
+            "practice makes perfect: có công mài sắt có ngày nên kim / luyện tập tạo nên sự hoàn hảo."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Cách dùng chuẩn xác các thành ngữ Học tập & Thi cử",
+          "formula": "• burn the midnight oil       → thức khuya học/làm việc\n• pass ... with flying colors → đỗ đạt xuất sắc\n• learn sth by heart          → học thuộc lòng\n• hit the books               → lao vào học hành chăm chỉ\n• be a piece of cake          → cực kỳ dễ dàng (= very easy)",
+          "note": "Chú ý mạo từ và số nhiều: 'with flying COLORs' (luôn có 's'), 'a piece of cake' (có 'a'), 'by heart' (KHÔNG có 'the/my').",
+          "examples": [
+            {
+              "en": "She burned the midnight oil for months and finally passed the entrance exam with flying colors.",
+              "vi": "Bạn ấy đã thức khuya ôn bài suốt nhiều tháng và cuối cùng thi đỗ kỳ thi tuyển sinh với điểm số xuất sắc."
+            },
+            {
+              "en": "The final test is next week, so I really need to hit the books tonight.",
+              "vi": "Tuần sau thi cuối kỳ rồi, nên tối nay mình thực sự phải lao vào ôn bài."
+            },
+            {
+              "en": "After practicing so many mock tests, the grammar section was a piece of cake for him.",
+              "vi": "Sau khi luyện rất nhiều đề thi thử, phần ngữ pháp trở nên dễ như ăn bánh với cậu ấy."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd23-1",
+          "question": "Because the entrance exam is only two weeks away, Minh has been burning the midnight ______ every night to review all grammar topics.",
+          "options": {
+            "A": "lamp",
+            "B": "candle",
+            "C": "oil",
+            "D": "light"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ cố định: 'burn the midnight oil' = thức khuya học bài/làm việc rất chăm chỉ."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Chủ đề 2: Đời sống hằng ngày, Cảm xúc, Sức khỏe & Thời tiết",
+          "body": "Nhóm thành ngữ mô tả tâm trạng, sức khỏe, tần suất và giá cả xuất hiện rất nhiều trong hội thoại và bài đọc:",
+          "bullets": [
+            "under the weather: cảm thấy không khỏe, hơi ốm mệt (= slightly ill / sick).",
+            "on cloud nine (= over the moon): cực kỳ hạnh phúc, sung sướng như trên chín tầng mây.",
+            "once in a blue moon: rất hiếm khi, năm thì mười họa (= very rarely).",
+            "cost an arm and a leg: cực kỳ đắt đỏ (= very expensive).",
+            "break a leg: Chúc may mắn nhé! (thường dùng trước khi ai đó lên sân khấu biểu diễn hoặc bước vào kỳ thi).",
+            "rain cats and dogs: mưa như trút nước (= rain very heavily).",
+            "out of the blue: bất thình lình, hoàn toàn bất ngờ (= unexpectedly).",
+            "a blessing in disguise: trong cái rủi có cái may (điều tưởng chừng xui xẻo lúc đầu nhưng sau lại mang đến kết quả tốt đẹp)."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd23-2",
+          "question": "Chọn từ/cụm từ ĐỒNG NGHĨA (CLOSEST in meaning): Mai didn't come to the football match today because she was feeling a bit 'under the weather'.",
+          "options": {
+            "A": "extremely excited",
+            "B": "slightly ill",
+            "C": "completely wet",
+            "D": "deeply angry"
+          },
+          "correct_answer": "B",
+          "explanation": "'feel under the weather' nghĩa là cảm thấy trong người không khỏe, hơi mệt/ốm (= slightly ill). Không dịch theo nghĩa đen 'dưới thời tiết' hay 'bị ướt'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd23-3",
+          "question": "Although that designer handbag looks gorgeous, I can't buy it because it costs ______.",
+          "options": {
+            "A": "a piece of cake",
+            "B": "an arm and a leg",
+            "C": "cats and dogs",
+            "D": "a blue moon"
+          },
+          "correct_answer": "B",
+          "explanation": "Ngữ cảnh 'không thể mua nổi' chiếc túi hàng hiệu → giá cực kỳ đắt đỏ: 'cost an arm and a leg'."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Chủ đề 3: Giao tiếp, Quan điểm & Ra quyết định",
+          "body": "Nhóm thành ngữ giúp diễn đạt quan điểm, sự đồng thuận, trông coi và đưa ra quyết định trong giao tiếp tự nhiên:",
+          "bullets": [
+            "hit the nail on the head: nói trúng phóc vấn đề, đoán chính xác hoàn toàn.",
+            "see eye to eye (with sb on sth): hoàn toàn đồng tình, cùng chung quan điểm với ai.",
+            "keep an eye on (sb/sth): để mắt tới, trông chừng ai/cái gì.",
+            "make up one's mind (= decide): đưa ra quyết định (nhớ đổi 'one's' thành my/your/his/her/their theo chủ ngữ!).",
+            "in the same boat: cùng chung hoàn cảnh khó khăn, cùng hội cùng thuyền.",
+            "lend (sb) a hand (= help sb): giúp đỡ ai một tay.",
+            "at the eleventh hour: vào phút chót, ngay sát giờ G."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "5. Phân biệt 6 cặp Thành ngữ cực dễ nhầm vì có từ giống nhau",
+          "columns": [
+            "Thành ngữ A",
+            "Thành ngữ B"
+          ],
+          "rows": [
+            [
+              "SEE EYE TO EYE (with sb)\n= đồng quan điểm, nhất trí với ai\nVD: My brother and I rarely see eye to eye on music.",
+              "KEEP AN EYE ON (sb/sth)\n= trông chừng, để mắt tới ai/cái gì\nVD: Could you keep an eye on my suitcase for a minute?"
+            ],
+            [
+              "ONCE IN A BLUE MOON\n= rất hiếm khi (= very rarely)\nVD: He lives abroad, so he only visits us once in a blue moon.",
+              "OUT OF THE BLUE\n= bất thình lình, hoàn toàn bất ngờ (= unexpectedly)\nVD: One day, out of the blue, my old friend called me."
+            ],
+            [
+              "BREAK A LEG\n= Chúc may mắn! (= Good luck!)\nVD: You've practiced hard for the contest. Break a leg!",
+              "COST AN ARM AND A LEG\n= cực kỳ đắt đỏ (= very expensive)\nVD: Repairing that luxury car cost him an arm and a leg."
+            ],
+            [
+              "ON CLOUD NINE\n= cực kỳ sung sướng, hạnh phúc\nVD: She was on cloud nine when she got the scholarship.",
+              "UNDER THE WEATHER\n= hơi ốm, không khỏe trong người\nVD: Stay in bed if you're feeling under the weather."
+            ],
+            [
+              "HIT THE BOOKS\n= bắt đầu lao vào học hành chăm chỉ\nVD: Turn off the TV and hit the books!",
+              "HIT THE NAIL ON THE HEAD\n= nói trúng phóc, nhận định chính xác\nVD: You really hit the nail on the head with that explanation."
+            ],
+            [
+              "IN THE SAME BOAT\n= cùng chung cảnh ngộ khó khăn\nVD: Don't panic about the test; we're all in the same boat.",
+              "A BLESSING IN DISGUISE\n= trong cái rủi có cái may\nVD: Missing that train was a blessing in disguise."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd23-4",
+          "question": "My parents and I don't always ______ on my future career, but we still respect each other's opinions.",
+          "options": {
+            "A": "keep an eye",
+            "B": "see eye to eye",
+            "C": "catch an eye",
+            "D": "turn a blind eye"
+          },
+          "correct_answer": "B",
+          "explanation": "'see eye to eye (on sth)' nghĩa là đồng quan điểm về điều gì. ('keep an eye on' = trông chừng, 'turn a blind eye' = làm ngơ)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd23-5",
+          "question": "After thinking carefully for three days, Tuan finally ______ to apply for the gifted high school.",
+          "options": {
+            "A": "made up his mind",
+            "B": "hit the nail on the head",
+            "C": "lent a hand",
+            "D": "burned the midnight oil"
+          },
+          "correct_answer": "A",
+          "explanation": "'make up one's mind to V' = decide to V (quyết định làm gì). Chủ ngữ là 'Tuan' và thì Quá khứ đơn → 'made up his mind'."
+        },
+        {
+          "type": "tip",
+          "title": "3 Mẹo ghi điểm tuyệt đối câu Thành ngữ (kể cả khi gặp thành ngữ lạ)",
+          "content": "1. Dựa vào ngữ cảnh tương phản hoặc giải thích ngay trong câu: Các từ nối như 'although, but, however, because, so' luôn tiết lộ sắc thái tích cực hay tiêu cực của thành ngữ (VD: 'Although it rained cats and dogs, we still went camping' → chắc chắn nghĩa là mưa rất to).\n2. Đọc kỹ yêu cầu CLOSEST (đồng nghĩa) hay OPPOSITE (trái nghĩa): Ví dụ câu hỏi tìm OPPOSITE của 'a piece of cake' (rất dễ) thì đáp án phải là 'very difficult / challenging' chứ KHÔNG chọn 'very easy'!\n3. Không bỏ quên chi tiết nhỏ: 'make up ONE'S mind' phải chia tính từ sở hữu khớp chủ ngữ (my/his/her/their); 'a piece of cake', 'a blessing in disguise', 'once in a blue moon' luôn giữ nguyên mạo từ 'a'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd23-6",
+          "question": "Losing his part-time job turned out to be ______, because it gave him enough time to study and win a full scholarship.",
+          "options": {
+            "A": "a piece of cake",
+            "B": "once in a blue moon",
+            "C": "a blessing in disguise",
+            "D": "out of the blue"
+          },
+          "correct_answer": "C",
+          "explanation": "Mất việc làm thêm tưởng là xui xẻo nhưng lại giúp cậu ấy có thời gian ôn thi và giành học bổng toàn phần → 'a blessing in disguise' (trong cái rủi có cái may)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd23-7",
+          "question": "Chọn cụm từ TRÁI NGHĨA (OPPOSITE in meaning) với phần trong ngoặc kép: For someone who practices English every day, this speaking task is 'a piece of cake'.",
+          "options": {
+            "A": "extremely easy",
+            "B": "very delicious",
+            "C": "quite challenging",
+            "D": "totally boring"
+          },
+          "correct_answer": "C",
+          "explanation": "'a piece of cake' = rất dễ dàng. Đề yêu cầu tìm từ TRÁI NGHĨA (OPPOSITE) → 'quite challenging' (khá khó khăn, thử thách)."
+        }
+      ]
+    }
+  ]
+}

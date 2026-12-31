@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd20-lien-tu",
+      "category": "grammar",
+      "title": "Chuyên đề 20: Liên từ (Conjunctions)",
+      "subtitle": "Hệ thống hóa 4 nhóm Liên từ (FANBOYS, Liên từ tương quan & quy tắc hòa hợp chủ-vị, Liên từ phụ thuộc, và Trạng từ liên kết với bẫy dấu câu ; however,) chuẩn đề thi vào 10",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 30,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Tổng quan 4 nhóm Liên từ cần làm chủ trong đề thi vào 10",
+          "body": "Liên từ (Conjunctions) là những 'cây cầu' nối các từ, cụm từ hoặc mệnh đề lại với nhau. Để không bao giờ mất điểm câu Liên từ trong phần Trắc nghiệm và Điền từ vào đoạn văn (Cloze Test), bạn cần nắm rõ 4 nhóm riêng biệt về cả NGHĨA lẫn DẤU CÂU:",
+          "bullets": [
+            "Nhóm 1 — Liên từ kết hợp (Coordinating Conjunctions): bộ 7 từ FANBOYS nối hai thành phần bình đẳng.",
+            "Nhóm 2 — Liên từ tương quan (Correlative Conjunctions): luôn đi theo CẶP cố định (both...and, either...or, neither...nor, not only...but also).",
+            "Nhóm 3 — Liên từ phụ thuộc (Subordinating Conjunctions): nối mệnh đề chính và mệnh đề phụ (although, because, unless, while, whereas, as soon as, provided that...).",
+            "Nhóm 4 — Trạng từ liên kết (Conjunctive Adverbs): However, Therefore, Moreover, Nevertheless, Otherwise... — đứng đầu câu mới hoặc sau dấu chấm phẩy (;), theo sau là dấu phẩy (,)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Nhóm 1: Liên từ kết hợp — Công thức vàng FANBOYS",
+          "columns": [
+            "Liên từ (FANBOYS) & Nghĩa",
+            "Cách dùng & Lưu ý quan trọng"
+          ],
+          "rows": [
+            [
+              "F — For (bởi vì)",
+              "Giải thích nguyên nhân (trang trọng hơn 'because'). Chỉ đứng giữa câu sau dấu phẩy, KHÔNG đứng đầu câu.\nVD: He stayed home, for he was feeling unwell."
+            ],
+            [
+              "A — And (và)",
+              "Bổ sung thông tin cùng chiều.\nVD: She studied hard and passed the exam with high marks."
+            ],
+            [
+              "N — Nor (cũng không)",
+              "Nối 2 ý phủ định. Khi nối 2 mệnh đề độc lập, vế sau 'nor' PHẢI ĐẢO NGỮ!\nVD: He didn't call me, nor did he send a message."
+            ],
+            [
+              "B — But (nhưng)\nY — Yet (tuy nhiên, thế mà)",
+              "Chỉ sự tương phản. 'Yet' mang sắc thái bất ngờ mạnh hơn 'but'.\nVD: The task was challenging, yet they completed it ahead of time."
+            ],
+            [
+              "O — Or (hoặc / nếu không thì)",
+              "Đưa ra lựa chọn hoặc cảnh báo hậu quả.\nVD: Hurry up, or you will miss the last bus."
+            ],
+            [
+              "S — So (vì vậy, cho nên)",
+              "Chỉ kết quả (luôn đứng giữa câu, sau dấu phẩy).\nVD: It was raining heavily, so we cancelled the football match."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd20-1",
+          "question": "Study harder for the upcoming entrance exam, ______ you won't get into your dream high school.",
+          "options": {
+            "A": "and",
+            "B": "but",
+            "C": "or",
+            "D": "so"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc mệnh lệnh + 'or' (= nếu không thì): 'Hãy học chăm hơn, nếu không bạn sẽ không đỗ vào trường cấp 3 mơ ước.' (Nếu vế sau là kết quả tốt thì dùng 'and')."
+        },
+        {
+          "type": "formula",
+          "title": "3. Nhóm 2: Liên từ tương quan & Quy tắc hòa hợp Chủ ngữ – Động từ",
+          "formula": "1) Both A and B + V(LUÔN CHIA SỐ NHIỀU)\n2) Either A or B         ┐\n   Neither A nor B       ├─ + V (CHIA THEO CHỦ NGỮ GẦN NHẤT B!)\n   Not only A but also B ┘",
+          "note": "Nguyên tắc Song song (Parallelism): A và B phải cùng từ loại/cấu trúc (cùng N, cùng Adj, cùng V-ing hoặc cùng to V). Lưu ý 'Neither...nor' bản thân đã mang nghĩa PHỦ ĐỊNH nên động từ phía sau chia ở thể KHẲNG ĐỊNH!",
+          "examples": [
+            {
+              "en": "Both my father and my mother enjoy gardening on weekends.",
+              "vi": "Cả bố và mẹ tôi đều thích làm vườn vào cuối tuần. (Both...and → V số nhiều)"
+            },
+            {
+              "en": "Neither the students nor the teacher was aware of the schedule change.",
+              "vi": "Cả học sinh lẫn giáo viên đều không biết về sự thay đổi lịch. (Chia theo chủ ngữ gần nhất 'the teacher' → was)"
+            },
+            {
+              "en": "Either you or your sister has to clean the kitchen tonight.",
+              "vi": "Hoặc bạn hoặc em gái bạn phải dọn bếp tối nay. (Chia theo 'your sister' → has)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd20-2",
+          "question": "Neither Minh nor his friends ______ to the new science museum yet.",
+          "options": {
+            "A": "has been",
+            "B": "have been",
+            "C": "haven't been",
+            "D": "was"
+          },
+          "correct_answer": "B",
+          "explanation": "Với 'Neither A nor B', động từ chia theo chủ ngữ gần nhất B ('his friends' — số nhiều) và để ở thể KHẲNG ĐỊNH (vì 'neither...nor' đã mang nghĩa phủ định) → 'have been'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd20-3",
+          "question": "Not only the museum ______ the nearby botanical garden attracts thousands of visitors every month.",
+          "options": {
+            "A": "and",
+            "B": "or",
+            "C": "but also",
+            "D": "nor"
+          },
+          "correct_answer": "C",
+          "explanation": "Cặp liên từ tương quan cố định: 'Not only ... but also ...'. Động từ 'attracts' chia số ít khớp với chủ ngữ gần nhất 'the nearby botanical garden'."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Nhóm 3: Liên từ phụ thuộc (Subordinating Conjunctions) hay thi nhất",
+          "columns": [
+            "Nhóm nghĩa & Liên từ",
+            "Cách dùng & Bẫy cần lưu ý"
+          ],
+          "rows": [
+            [
+              "Thời gian:\nwhen, while, as soon as, until, before, after, since, by the time",
+              "KHÔNG dùng 'will' trong mệnh đề thời gian! (Dùng HTĐ/HTHT để nói về tương lai).\nVD: I will call you as soon as I arrive (❌ will arrive) at the airport."
+            ],
+            [
+              "Điều kiện:\nif, unless, provided (that), as long as, in case",
+              "• unless = if...not (sau unless KHÔNG dùng phủ định)\n• provided (that) / as long as = miễn là\n• in case = phòng khi (VD: Take an umbrella in case it rains.)"
+            ],
+            [
+              "Tương phản / Nhượng bộ:\nalthough, though, even though, while, whereas",
+              "• while / whereas = trong khi đó (so sánh đối lập 2 đối tượng).\nVD: Mai prefers studying alone, whereas her brother likes group study."
+            ],
+            [
+              "Nguyên nhân & Mục đích:\nbecause, since, as, so that, in order that",
+              "Luôn theo sau bởi MỆNH ĐỀ (S + V). Không nhầm với giới từ because of, due to, during (+ N/V-ing)."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd20-4",
+          "question": "You can borrow my dictionary ______ you promise to return it before Friday.",
+          "options": {
+            "A": "unless",
+            "B": "provided that",
+            "C": "whereas",
+            "D": "in spite of"
+          },
+          "correct_answer": "B",
+          "explanation": "Nghĩa câu: 'Bạn có thể mượn từ điển của mình MIỄN LÀ bạn hứa trả trước thứ Sáu' → dùng 'provided that' (= as long as). 'unless' (trừ khi) sai nghĩa."
+        },
+        {
+          "type": "comparison",
+          "title": "5. Nhóm 4: Trạng từ liên kết (Conjunctive Adverbs) & Bẫy dấu câu",
+          "columns": [
+            "Nhóm nghĩa & Trạng từ liên kết",
+            "Cấu trúc DẤU CÂU bắt buộc & Ví dụ"
+          ],
+          "rows": [
+            [
+              "Tương phản:\nHowever, Nevertheless, Nonetheless\n(Tuy nhiên, dù vậy)",
+              "MĐ 1; however, MĐ 2  |  MĐ 1. However, MĐ 2\nVD: He worked very hard; however, he didn't win the prize."
+            ],
+            [
+              "Kết quả:\nTherefore, Thus, Consequently, As a result\n(Vì vậy, do đó)",
+              "MĐ 1; therefore, MĐ 2  |  MĐ 1. Therefore, MĐ 2\nVD: The road was flooded; therefore, we had to take a detour."
+            ],
+            [
+              "Bổ sung:\nMoreover, Furthermore, In addition, Besides\n(Hơn nữa, ngoài ra)",
+              "VD: Cycling keeps you fit. Moreover, it helps reduce air pollution."
+            ],
+            [
+              "Cảnh báo / Thay thế:\nOtherwise (nếu không thì)\nInstead (thay vào đó)",
+              "VD: We must leave right now; otherwise, we will miss the opening ceremony."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd20-5",
+          "question": "The weather forecast predicted heavy rain; ______, the sun shone brightly all afternoon.",
+          "options": {
+            "A": "although",
+            "B": "but",
+            "C": "therefore",
+            "D": "however"
+          },
+          "correct_answer": "D",
+          "explanation": "Nhìn DẤU CÂU: trước chỗ trống có dấu chấm phẩy (;), sau chỗ trống có dấu phẩy (,) → BẮT BUỘC chọn Trạng từ liên kết! Hai vế mang nghĩa tương phản → chọn 'however'."
+        },
+        {
+          "type": "tip",
+          "title": "6. 4 mẹo 'nhìn là chọn đúng' khi gặp câu hỏi Liên từ",
+          "content": "1) Mẹo DẤU CÂU (ăn điểm trong 2 giây): Thấy '; ______,' hoặc '. ______,' → chọn ngay Trạng từ liên kết (However, Therefore, Moreover, Nevertheless, Otherwise), LOẠI NGAY although, because, but, so!\n2) Mẹo CẤU TRÚC PHÍA SAU: Sau chỗ trống là S + V → dùng liên từ (although, because, while). Sau chỗ trống là Danh từ / V-ing → dùng giới từ (despite, because of, during).\n3) Mẹo NGHĨA ĐỐI LẬP: Cùng chiều tăng tiến chọn Moreover/And; Nguyên nhân → Kết quả chọn Therefore/So; Trái chiều bất ngờ chọn However/Although/But; Đối chiếu 2 chủ thể khác nhau chọn While/Whereas.\n4) Mẹo HÒA HỢP CHỦ - VỊ: Gặp 'Either...or / Neither...nor / Not only...but also' ở vị trí chủ ngữ → luôn nhìn danh từ ĐỨNG SÁT ĐỘNG TỪ nhất để chia số ít/số nhiều!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd20-6",
+          "question": "______ modern technology brings us many conveniences, overusing smartphones can harm our eyesight.",
+          "options": {
+            "A": "However",
+            "B": "Despite",
+            "C": "Therefore",
+            "D": "Although"
+          },
+          "correct_answer": "D",
+          "explanation": "Ngay sau chỗ trống là một mệnh đề hoàn chỉnh ('modern technology brings...') và KHÔNG có dấu phẩy ngăn cách sau từ nối → loại 'However' và 'Despite', chọn 'Although'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd20-7",
+          "question": "You should write down the instructions carefully; ______, you might forget the important steps.",
+          "options": {
+            "A": "otherwise",
+            "B": "moreover",
+            "C": "nevertheless",
+            "D": "so"
+          },
+          "correct_answer": "A",
+          "explanation": "Có dấu '; ______,' → cần trạng từ liên kết. Nghĩa cảnh báo hậu quả ('nếu không thì bạn có thể quên các bước quan trọng') → chọn 'otherwise'."
+        }
+      ]
+    }
+  ]
+}

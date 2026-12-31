@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd10-mao-tu",
+      "category": "grammar",
+      "title": "Chuyên đề 10: Mạo từ (Articles — A / An / The / Ø)",
+      "subtitle": "Hệ thống toàn diện quy tắc chọn a/an theo âm tiết, mọi trường hợp dùng THE, quy tắc Mạo từ rỗng (Ø) & bẫy go to school/hospital trong đề thi vào 10",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 20,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Mạo từ bất định A / AN — Quy tắc dựa vào ÂM ĐỌC (không nhìn mặt chữ!)",
+          "body": "A và AN đều đứng trước danh từ đếm được số ít khi nhắc đến lần đầu hoặc mang nghĩa 'một' nói chung (chưa xác định). Sai lầm phổ biến nhất của học sinh là nhìn vào chữ cái (u, e, o, a, i) thay vì xét ÂM PHÁT ÂM đầu tiên của từ đứng ngay sau mạo từ.",
+          "bullets": [
+            "Dùng AN trước từ bắt đầu bằng ÂM NGUYÊN ÂM (/æ, e, ɪ, ɒ, ʌ, ə, aɪ, eɪ, ɔɪ, aʊ, əʊ.../): an apple, an umbrella (/ʌmˈbrelə/), an uncle (/ˈʌŋkl/), an orange.",
+            "BẪY 'H' CÂM — Dùng AN: an hour (/ˈaʊər/), an honest person (/ˈɒnɪst/), an honor (/ˈɒnər/), an heir (/eər/). (Lưu ý: a house, a hotel, a hospital dùng A vì âm /h/ được đọc rõ).",
+            "BẪY CHỮ VIẾT TẮT — Dùng AN khi tên chữ cái đầu đọc bắt đầu bằng nguyên âm (F, H, L, M, N, R, S, X): an MBA (/em.../), an SOS (/es.../), an MP3, an X-ray (/eks.../), an NGO (/en.../).",
+            "BẪY 'U / EU / O' ĐỌC LÀ PHỤ ÂM — Dùng A: a university (/ˌjuːnɪ.../), a uniform (/ˈjuːnɪ.../), a useful tool (/ˈjuːsfl/), a European country (/ˌjʊərə.../), a one-way street (/wʌn/), a one-eyed man (/wʌn/).",
+            "Một số cụm cố định dùng A/AN: once a week, twice a day, 50 km an hour, have a headache / a cold / a toothache, what a pity!, such a nice day, a lot of, a few, a little."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd10-1",
+          "question": "It took us ______ hour to reach ______ university at the end of ______ one-way street.",
+          "options": {
+            "A": "a / an / an",
+            "B": "an / a / a",
+            "C": "an / an / a",
+            "D": "a / a / an"
+          },
+          "correct_answer": "B",
+          "explanation": "'hour' (/ˈaʊər/) có 'h' câm nên dùng 'an'; 'university' (/ˌjuː.../) bắt đầu bằng bán nguyên âm /j/ nên dùng 'a'; 'one-way' (/wʌn/) bắt đầu bằng âm /w/ nên dùng 'a'. Chọn B."
+        },
+        {
+          "type": "theory",
+          "heading": "2. Mạo từ xác định THE — 10 quy tắc cốt lõi hay thi nhất",
+          "body": "Dùng THE cho cả danh từ đếm được (số ít & số nhiều) và danh từ không đếm được khi người nói và người nghe đều xác định rõ đối tượng đang nhắc đến, hoặc trong các nhóm danh từ cố định sau:",
+          "bullets": [
+            "1) Nhắc lại lần thứ 2 hoặc đã xác định bởi cụm giới từ / mệnh đề quan hệ: I saw a dog. The dog was very friendly. / The girl who is wearing a red hat is Lan.",
+            "2) Vật thể duy nhất trong tự nhiên hoặc ngữ cảnh: the sun, the moon, the Earth, the sky, the world, the Internet, the environment, the capital of Vietnam.",
+            "3) So sánh nhất & Số thứ tự: the best student, the most interesting film, the first, the second, the only, the same, the last.",
+            "4) Nhạc cụ (khi đi với play / learn / practice): play the piano, play the guitar, play the violin.",
+            "5) Địa danh có THE: Đại dương (the Pacific Ocean), biển (the East Sea), sông (the Red River, the Nile), kênh đào (the Suez Canal), sa mạc (the Sahara), dãy núi (the Alps, the Himalayas), quần đảo (the Philippines).",
+            "6) Quốc gia số nhiều hoặc chứa Republic / Kingdom / States / Union: the USA (the United States), the UK (the United Kingdom), the Netherlands, the Philippines, the Czech Republic.",
+            "7) THE + Tính từ → chỉ một nhóm người (động từ chia SỐ NHIỀU): the rich (người giàu), the poor (người nghèo), the elderly, the disabled, the unemployed. VD: The rich are getting richer.",
+            "8) THE + Họ (số nhiều) → chỉ cả gia đình: the Smiths (gia đình nhà Smith), the Nguyens.",
+            "9) Phương hướng & Buổi trong ngày: in the north/south/east/west; in the morning / afternoon / evening (NHƯNG: at night, at noon, at midnight).",
+            "10) Phát minh khoa học & loài vật đại diện: Who invented the telephone? / The whale is in danger of extinction."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd10-2",
+          "question": "My brother is very talented; he can play ______ guitar and he dreams of studying in ______ United Kingdom.",
+          "options": {
+            "A": "the / the",
+            "B": "Ø / the",
+            "C": "the / Ø",
+            "D": "a / the"
+          },
+          "correct_answer": "A",
+          "explanation": "Trước tên nhạc cụ đi với 'play' dùng 'the' (play the guitar). Trước tên quốc gia có từ 'Kingdom' dùng 'the' (the United Kingdom). Chọn A."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Mạo từ rỗng (Zero Article — Ø): Những trường hợp KHÔNG dùng mạo từ",
+          "body": "Đề thi vào 10 rất hay gài bẫy bằng cách cho thêm 'the' hoặc 'a/an' vào những vị trí bắt buộc phải để trống (Ø). Hãy thuộc lòng 7 nhóm Zero Article dưới đây:",
+          "bullets": [
+            "1) Danh từ số nhiều & không đếm được mang nghĩa chung chung: Dogs are loyal animals. / Water is essential for life. / I love music.",
+            "2) Bữa ăn hàng ngày: have breakfast / lunch / dinner / supper. (Ngoại lệ: có tính từ mô tả → have a big breakfast; bữa ăn cụ thể → The dinner we had yesterday was great).",
+            "3) Môn thể thao & Trò chơi: play football, play badminton, play chess, play tennis.",
+            "4) Môn học & Ngôn ngữ: study Math, Physics, History; speak English, French, Vietnamese. (Ngoại lệ: the English language — khi có chữ 'language' đi kèm thì DÙNG THE).",
+            "5) Địa danh KHÔNG dùng THE: Châu lục (Asia, Europe), hầu hết quốc gia (Vietnam, Japan, France), thành phố (Hanoi, London), đường phố (Le Loi Street), hồ đơn (Hoan Kiem Lake, Lake Baikal), ngọn núi đơn (Mount Everest, Mount Fansipan), hòn đảo đơn (Phu Quoc Island).",
+            "6) Phương tiện đi lại sau giới từ 'by': by bus, by car, by train, by plane, by bike, on foot.",
+            "7) Ngày trong tuần, tháng, mùa, ngày lễ (nói chung): on Monday, in May, in summer, at Christmas, at Tet."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd10-3",
+          "question": "After having ______ breakfast, Nam usually plays ______ football with his friends before studying ______ English.",
+          "options": {
+            "A": "the / the / Ø",
+            "B": "a / Ø / the",
+            "C": "Ø / Ø / Ø",
+            "D": "Ø / the / Ø"
+          },
+          "correct_answer": "C",
+          "explanation": "Bữa ăn nói chung (have breakfast → Ø), môn thể thao (play football → Ø), ngôn ngữ/môn học đứng một mình (English → Ø). Đáp án chuẩn là C."
+        },
+        {
+          "type": "comparison",
+          "title": "4. So sánh đối chiếu: Khi nào dùng THE vs. Khi nào dùng Ø (Zero Article)?",
+          "columns": [
+            "Dùng THE (Xác định / Nhóm bắt buộc)",
+            "Dùng Ø (Không mạo từ)"
+          ],
+          "rows": [
+            [
+              "play the piano / the violin / the flute (Nhạc cụ)",
+              "play football / basketball / chess (Thể thao, trò chơi)"
+            ],
+            [
+              "the Himalayas, the Alps (Dãy núi số nhiều)",
+              "Mount Everest, Mount Fuji (Một ngọn núi đơn lẻ)"
+            ],
+            [
+              "the Pacific Ocean, the Nile River (Biển, đại dương, sông)",
+              "Hoan Kiem Lake, Lake Victoria (Hồ đơn lẻ)"
+            ],
+            [
+              "the Philippines, the Maldives (Quần đảo số nhiều)",
+              "Phu Quoc Island, Sicily (Một hòn đảo đơn lẻ)"
+            ],
+            [
+              "the USA, the UK, the Netherlands (Quốc gia đặc biệt)",
+              "Vietnam, Thailand, France, Japan (Quốc gia thông thường)"
+            ],
+            [
+              "the English language (Có chữ 'language')",
+              "English, Japanese (Chỉ có tên ngôn ngữ)"
+            ],
+            [
+              "in the morning / afternoon / evening",
+              "at night / at noon / at midnight"
+            ],
+            [
+              "go to the cinema / the theater / the bank / the post office",
+              "go to school / bed / church / hospital / prison (đúng mục đích)"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "5. Quy tắc bẫy kinh điển: go to school / hospital / prison / bed (Ø vs. THE)",
+          "formula": "Đúng mục đích chính → Ø (go to school/hospital/prison/bed)  |  Đến tòa nhà vì việc khác → THE (go to the school/hospital/prison)",
+          "note": "Đây là câu hỏi phân loại học sinh khá - giỏi cực kỳ phổ biến. Hãy đọc kỹ chủ ngữ là ai (học sinh hay phụ huynh? bệnh nhân hay người đi thăm? tù nhân hay người thăm nuôi?).",
+          "examples": [
+            {
+              "en": "My son goes to Ø school every morning. (Học sinh đến trường để học)",
+              "vi": "Con trai tôi đi học mỗi sáng. → Đúng mục đích giáo dục nên dùng Ø."
+            },
+            {
+              "en": "Yesterday, I went to the school to meet my son's teacher. (Phụ huynh đến gặp giáo viên)",
+              "vi": "Hôm qua tôi đến trường để gặp cô giáo của con trai. → Không phải để đi học nên dùng THE."
+            },
+            {
+              "en": "After the accident, he was taken to Ø hospital. / We went to the hospital to visit him.",
+              "vi": "Sau tai nạn anh ấy nhập viện (bệnh nhân → Ø). / Chúng tôi đến bệnh viện thăm anh ấy (khách thăm → THE)."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd10-4",
+          "question": "Mr. Brown had a terrible accident and was taken to ______ hospital. His colleagues went to ______ hospital to visit him this morning.",
+          "options": {
+            "A": "the / the",
+            "B": "Ø / the",
+            "C": "the / Ø",
+            "D": "Ø / Ø"
+          },
+          "correct_answer": "B",
+          "explanation": "Vế 1: ông Brown bị tai nạn phải nhập viện để chữa bệnh (đúng mục đích bệnh viện) → Ø. Vế 2: đồng nghiệp đến thăm (không phải bệnh nhân) → the. Chọn B."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd10-5",
+          "question": "______ Mount Everest is ______ highest mountain in ______ Himalayas.",
+          "options": {
+            "A": "The / the / the",
+            "B": "Ø / the / Ø",
+            "C": "Ø / the / the",
+            "D": "The / a / the"
+          },
+          "correct_answer": "C",
+          "explanation": "Mount Everest là ngọn núi đơn lẻ → Ø; highest là so sánh nhất → the; Himalayas là dãy núi → the. Đáp án C."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh 4 bẫy Mạo từ chết người trong đề thi vào 10",
+          "content": "1) Chú ý danh từ ĐẾM ĐƯỢC hay KHÔNG ĐẾM ĐƯỢC: advice, information, news, furniture, luggage, weather, traffic, homework là danh từ không đếm được → TUYỆT ĐỐI KHÔNG dùng 'a/an' (sai: a good advice / a nice weather; đúng: Ø good advice / Ø nice weather).\n2) Phân biệt 'watch TV' (Ø — xem truyền hình) với 'listen to the radio' (THE — nghe đài) và 'turn off the TV' (THE — chiếc tivi cụ thể trong phòng).\n3) 'in the + thập kỷ/thế kỷ' (in the 1990s, in the 21st century), 'by + phương tiện' (by bus → Ø), nhưng 'on the bus / in a car' lại có mạo từ!\n4) 'the + adj' luôn chia động từ SỐ NHIỀU: The elderly need special care (không chia needs)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd10-6",
+          "question": "What ______ lovely weather! Let's go for ______ walk around ______ Hoan Kiem Lake.",
+          "options": {
+            "A": "a / a / the",
+            "B": "Ø / a / Ø",
+            "C": "Ø / a / the",
+            "D": "a / Ø / Ø"
+          },
+          "correct_answer": "B",
+          "explanation": "'weather' là danh từ không đếm được nên trong câu cảm thán 'What + adj + N không đếm được' KHÔNG dùng a/an (Ø). Cụm cố định 'go for a walk' (a). Tên hồ đơn 'Hoan Kiem Lake' không dùng the (Ø). Chọn B."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd10-7",
+          "question": "She always listens to ______ radio while cooking, and her husband likes watching ______ television after work.",
+          "options": {
+            "A": "the / Ø",
+            "B": "Ø / the",
+            "C": "the / the",
+            "D": "a / Ø"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm cố định kinh điển: 'listen to the radio' (luôn có 'the') đối lập với 'watch Ø TV / television' (khi nói chung về hoạt động xem truyền hình thì không có 'the'). Chọn A."
+        }
+      ]
+    }
+  ]
+}

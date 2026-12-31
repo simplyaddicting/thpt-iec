@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01b-hien-tai-tiep-dien",
+      "category": "grammar",
+      "title": "Thì Hiện tại tiếp diễn (Present Continuous Tense)",
+      "subtitle": "Thành thạo công thức am/is/are + V-ing, quy tắc gấp đôi phụ âm, cách dùng phàn nàn với always và bẫy Stative verbs.",
+      "level": "thcs",
+      "estimated_minutes": 12,
+      "is_free_preview": true,
+      "order_index": 2,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Các cách dùng cơ bản của thì Hiện tại tiếp diễn",
+          "body": "Thì Hiện tại tiếp diễn mô tả những hành động đang vận động ở hiện tại hoặc các kế hoạch gần đã chốt lịch. Học sinh cần nắm rõ cả 4 ngữ cảnh phổ biến sau để không bị lừa khi câu không có từ 'now'.",
+          "bullets": [
+            "a) Diễn tả hành động đang diễn ra ngay tại thời điểm nói: Be quiet! The students are taking a listening test right now. (Trật tự nào! Các bạn học sinh đang làm bài thi nghe ngay lúc này.)",
+            "b) Diễn tả hành động mang tính tạm thời xung quanh hiện tại (không nhất thiết đang làm đúng giây phút nói): I'm staying with my aunt this month while our house is being painted. (Tháng này mình đang ở nhờ nhà cô trong lúc nhà mình đang sơn lại.)",
+            "c) Diễn tả kế hoạch, lịch hẹn cá nhân đã sắp xếp chắc chắn trong tương lai gần (thường đi kèm thời gian/địa điểm cụ thể): We are visiting the Temple of Literature with our class this Sunday. (Chủ nhật này lớp mình sẽ đi tham quan Văn Miếu.)",
+            "d) Diễn tả sự thay đổi, phát triển dần dần (hay đi với get, become, grow, rise, increase): The weather in Hanoi is getting hotter and hotter. (Thời tiết ở Hà Nội đang ngày càng nóng hơn.)"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức chuẩn của thì Hiện tại tiếp diễn",
+          "formula": "(+) S + am / is / are + V-ing\n    [I → am | He, She, It, N số ít → is | You, We, They, N số nhiều → are]\n(-) S + am not / is not (isn't) / are not (aren't) + V-ing\n(?) Am / Is / Are + S + V-ing?\n    → Yes, S + am/is/are. | No, S + am not/isn't/aren't.",
+          "note": "Trong câu Hiện tại tiếp diễn BẮT BUỘC phải có đủ cả 2 thành phần: động từ to be (am/is/are) + V-ing. Thiếu to be là lỗi sai rất phổ biến.",
+          "examples": [
+            {
+              "en": "I am writing an essay about environmental protection at the moment.",
+              "vi": "Lúc này mình đang viết một bài luận về bảo vệ môi trường."
+            },
+            {
+              "en": "They aren't watching TV; they are discussing the math project.",
+              "vi": "Họ không đang xem TV; họ đang thảo luận về dự án môn toán."
+            },
+            {
+              "en": "Is Hoa preparing slides for tomorrow's presentation?",
+              "vi": "Hoa đang chuẩn bị trang trình chiếu cho bài thuyết trình ngày mai phải không?"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Cấu trúc câu hỏi Wh- & Câu phàn nàn với ALWAYS",
+          "formula": "Câu hỏi Wh-:  Wh-word + am / is / are + S + V-ing?\nCâu phàn nàn: S + am / is / are + ALWAYS / CONSTANTLY / CONTINUALLY + V-ing",
+          "note": "Khi 'always' đi với Hiện tại tiếp diễn, câu KHÔNG diễn tả thói quen trung tính mà thể hiện sự bực mình, phàn nàn của người nói về một thói quen xấu lặp đi lặp lại.",
+          "examples": [
+            {
+              "en": "What are you looking for in your backpack?",
+              "vi": "Bạn đang tìm cái gì trong ba lô thế?"
+            },
+            {
+              "en": "He is always leaving his dirty socks on the sofa!",
+              "vi": "Cậu ấy lúc nào cũng vứt tất bẩn lên ghế sô-pha (thật bực mình)!"
+            },
+            {
+              "en": "Why are you constantly interrupting me while I'm speaking?",
+              "vi": "Sao cậu cứ liên tục ngắt lời mình khi mình đang nói thế?"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01b-1",
+          "question": "Kiểm tra nhanh: Listen! Someone ______ the piano beautifully in the music room.",
+          "options": {
+            "A": "plays",
+            "B": "is playing",
+            "C": "are playing",
+            "D": "playing"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh lệnh 'Listen!' báo hiệu hành động đang diễn ra ngay lúc nói → Hiện tại tiếp diễn. Chủ ngữ bất định 'Someone' luôn chia số ít → 'is playing'."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Quy tắc chính tả thêm đuôi -ING (Rất hay hỏi trong bài viết & trắc nghiệm)",
+          "columns": [
+            "Trường hợp động từ",
+            "Quy tắc & Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "Động từ thông thường",
+              "Thêm -ing trực tiếp: work → working, read → reading, play → playing"
+            ],
+            [
+              "Tận cùng bằng một chữ -e (âm câm)",
+              "Bỏ -e rồi thêm -ing: make → making, write → writing, come → coming, take → taking"
+            ],
+            [
+              "Tận cùng bằng -ee",
+              "Giữ nguyên -ee rồi thêm -ing: see → seeing, agree → agreeing, free → freeing"
+            ],
+            [
+              "Tận cùng bằng -ie",
+              "Đổi -ie thành -y rồi thêm -ing: lie → lying, die → dying, tie → tying"
+            ],
+            [
+              "1 âm tiết, tận cùng 1 nguyên âm + 1 phụ âm (CVC)",
+              "Gấp đôi phụ âm cuối rồi thêm -ing: sit → sitting, run → running, swim → swimming, stop → stopping"
+            ],
+            [
+              "Ngoại lệ CVC tận cùng bằng w, x, y",
+              "KHÔNG gấp đôi phụ âm cuối: snow → snowing, fix → fixing, enjoy → enjoying"
+            ],
+            [
+              "2 âm tiết, trọng âm rơi vào âm tiết 2 và kết thúc CVC",
+              "Gấp đôi phụ âm cuối: begin → beginning, prefer → preferring, admit → admitting (nhưng open → opening, listen → listening vì trọng âm âm 1)"
+            ]
+          ]
+        },
+        {
+          "type": "theory",
+          "heading": "3. Động từ trạng thái (Stative Verbs) — Nhóm động từ KHÔNG chia tiếp diễn",
+          "body": "Đây là 'cái bẫy số 1' của thì Hiện tại tiếp diễn trong đề thi vào 10. Dù câu có 'now / at the moment', các động từ chỉ trạng thái nhận thức, cảm xúc, sở hữu và giác quan KHÔNG được chia V-ing mà phải lùi về Hiện tại đơn.",
+          "bullets": [
+            "a) Nhóm tư duy & nhận thức: know (biết), understand (hiểu), believe (tin), remember (nhớ), forget (quên), realize (nhận ra), mean (có nghĩa là), suppose (cho rằng).",
+            "b) Nhóm cảm xúc & mong muốn: love (yêu), like (thích), hate (ghét), prefer (thích hơn), want (muốn), need (cần), wish (ước).",
+            "c) Nhóm sở hữu & tồn tại: have (có — sở hữu), own (sở hữu), belong to (thuộc về), possess (sở hữu), contain (chứa đựng), consist of (bao gồm).",
+            "d) Nhóm giác quan & ấn tượng: seem (dường như), appear (có vẻ), sound (nghe có vẻ), smell (có mùi), taste (có vị), look (trông có vẻ). VD: This soup tastes delicious right now! (Món súp này lúc này có vị ngon tuyệt! — KHÔNG viết 'is tasting')."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01b-2",
+          "question": "Don't disturb Minh! He ______ his luggage because he is flying to Da Nang early tomorrow morning.",
+          "options": {
+            "A": "packs",
+            "B": "is packing",
+            "C": "packed",
+            "D": "pack"
+          },
+          "correct_answer": "B",
+          "explanation": "Lời nhắc 'Don't disturb Minh!' (Đừng làm phiền Minh!) cho biết hành động đang diễn ra ngay tại thời điểm nói → chia Hiện tại tiếp diễn 'is packing'."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Bảng Dấu hiệu nhận biết thì Hiện tại tiếp diễn",
+          "columns": [
+            "Từ / Cụm từ nhận biết",
+            "Ý nghĩa & Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "now / right now / at the moment / at present",
+              "Ngay bây giờ, lúc này — The students are doing a science experiment at present."
+            ],
+            [
+              "Look! / Listen! / Be quiet! / Watch out! / Hurry up!",
+              "Câu mệnh lệnh gây chú ý — Look! The bus is coming!"
+            ],
+            [
+              "today / this week / this month / these days",
+              "Hành động tạm thời — These days, many teenagers are learning coding online."
+            ],
+            [
+              "Where is ...? (hỏi hành động hiện tại)",
+              "Hỏi ai đang làm gì — Where is Dad? — He is fixing my bicycle in the yard."
+            ],
+            [
+              "always / constantly (mang sắc thái phàn nàn)",
+              "Cứ luôn luôn (khó chịu) — You are always losing your house keys!"
+            ],
+            [
+              "tonight / tomorrow / this weekend (đã chốt lịch)",
+              "Kế hoạch đã đặt trước — My parents are having dinner with our neighbors tonight."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01b-3",
+          "question": "I'm so annoyed with my little brother! He ______ my notebooks without asking for permission.",
+          "options": {
+            "A": "always takes",
+            "B": "is always taking",
+            "C": "always took",
+            "D": "has always taken"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm 'I'm so annoyed' (mình rất bực mình) thể hiện sắc thái phàn nàn về thói quen xấu lặp đi lặp lại → dùng cấu trúc 'be + always + V-ing' ('is always taking')."
+        },
+        {
+          "type": "comparison",
+          "title": "5. So sánh Động từ vừa có nghĩa Trạng thái (HTĐ) vừa có nghĩa Hành động (HTTD)",
+          "columns": [
+            "Nghĩa Trạng thái → Hiện tại đơn",
+            "Nghĩa Hành động → Hiện tại tiếp diễn"
+          ],
+          "rows": [
+            [
+              "have = sở hữu: She has a new laptop.",
+              "have = ăn / tắm / tổ chức: She is having lunch right now."
+            ],
+            [
+              "think = cho rằng / tin là: I think this test is easy.",
+              "think = đang suy nghĩ / cân nhắc: I am thinking about joining the art club."
+            ],
+            [
+              "taste = có vị: The pho tastes amazing.",
+              "taste = đang nếm thử: The chef is tasting the broth."
+            ],
+            [
+              "smell = có mùi: These roses smell wonderful.",
+              "smell = đang ngửi: The little girl is smelling the flowers."
+            ],
+            [
+              "look = trông có vẻ: You look tired today.",
+              "look = đang nhìn / tìm: She is looking at the timetable."
+            ],
+            [
+              "see = nhìn thấy / hiểu: I see what you mean.",
+              "see = gặp gỡ / hẹn gặp: I am seeing the dentist at 4 p.m. today."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #1: Thấy 'now / at the moment' đừng vội chọn V-ing ngay!",
+          "content": "Đề thi vào 10 rất thích gài bẫy: đặt 'right now' hoặc 'at the moment' cuối câu nhưng động từ lại là Stative verb (know, belong, understand, want, need, believe, prefer, own). Ví dụ: 'I ______ the answer to this question now.' → Đáp án ĐÚNG là 'know', KHÔNG PHẢI 'am knowing'. Luôn kiểm tra nghĩa của động từ trước khi chia tiếp diễn!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01b-4",
+          "question": "Sorry, I can't lend you this dictionary right now because it ______ to my sister.",
+          "options": {
+            "A": "is belonging",
+            "B": "belongs",
+            "C": "belong",
+            "D": "was belonging"
+          },
+          "correct_answer": "B",
+          "explanation": "Dù có 'right now', động từ 'belong to' (thuộc về) là động từ trạng thái chỉ sự sở hữu nên KHÔNG chia ở thì tiếp diễn → chia Hiện tại đơn 'belongs'."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #2: Phân biệt 'This week / These days' tạm thời với 'Every week' cố định",
+          "content": "Khi đề bài tạo sự đối lập bằng từ nối 'but' (nhưng): vế đầu chỉ thói quen cố định ('usually / every day') chia Hiện tại đơn, vế sau có 'today / this week / at the moment' chỉ sự thay đổi tạm thời sẽ chia Hiện tại tiếp diễn. Ví dụ: 'She normally drinks tea, but today she is drinking orange juice.'"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01b-5",
+          "question": "The chef ______ the soup carefully to check whether it needs more salt.",
+          "options": {
+            "A": "tastes",
+            "B": "is tasting",
+            "C": "taste",
+            "D": "has been tasted"
+          },
+          "correct_answer": "B",
+          "explanation": "Ở đây 'taste' mang nghĩa hành động có chủ ý (đang nếm thử món súp một cách cẩn thận — 'carefully'), không phải nghĩa trạng thái 'có vị', nên dùng Hiện tại tiếp diễn 'is tasting'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01b-6",
+          "question": "Tìm lỗi sai cần sửa: More and more students (A) in our district (B) are preferring (C) online mock tests (D) these days.",
+          "options": {
+            "A": "in our district",
+            "B": "are preferring",
+            "C": "online mock tests",
+            "D": "these days"
+          },
+          "correct_answer": "B",
+          "explanation": "Động từ 'prefer' (thích hơn) là động từ trạng thái (Stative verb) không dùng ở thì tiếp diễn. Sửa 'are preferring' → 'prefer'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01b-7",
+          "question": "We ______ our grandparents in Nam Dinh this Saturday; we have already bought the coach tickets.",
+          "options": {
+            "A": "visit",
+            "B": "are visiting",
+            "C": "visited",
+            "D": "have visited"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm 'we have already bought the coach tickets' (chúng tôi đã mua vé xe khách rồi) chứng tỏ đây là kế hoạch tương lai gần đã được sắp xếp chắc chắn → dùng Hiện tại tiếp diễn 'are visiting'."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01k-tuong-lai-hoan-thanh",
+      "category": "grammar",
+      "title": "Thì Tương lai hoàn thành (Future Perfect Tense)",
+      "subtitle": "Nắm vững công thức will have + V3/ed, cấu trúc đối xứng By the time + Hiện tại đơn và cách phân biệt với Tương lai tiếp diễn & Quá khứ hoàn thành",
+      "level": "thcs",
+      "estimated_minutes": 12,
+      "is_free_preview": false,
+      "order_index": 11,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Bản chất & Cách dùng thì Tương lai hoàn thành (Future Perfect)",
+          "body": "Thì Tương lai hoàn thành dùng để diễn tả một hành động SẼ ĐƯỢC HOÀN TẤT TRƯỚC một thời điểm xác định hoặc TRƯỚC một hành động khác trong tương lai. Hãy đứng ở mốc tương lai đó và nhìn ngược lại: hành động đã xong rồi!",
+          "bullets": [
+            "Cách dùng 1 — Hoàn tất trước một mốc thời gian tương lai: VD 'By 2030, scientists will have developed cleaner energy sources.' (Tính đến năm 2030, các nhà khoa học sẽ đã phát triển được các nguồn năng lượng sạch hơn.)",
+            "Cách dùng 2 — Hoàn tất trước một hành động khác trong tương lai: VD 'By the time you get home, I will have cooked dinner.' (Vào lúc bạn về đến nhà, tôi sẽ đã nấu xong bữa tối rồi.)",
+            "Cách dùng 3 — Nhấn mạnh khoảng thời gian kéo dài tính đến một mốc tương lai (đi với 'for + khoảng thời gian'): VD 'By next June, we will have lived in this town for ten years.' (Tính đến tháng 6 tới, chúng tôi sẽ đã sống ở thị trấn này được 10 năm.)"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức đầy đủ thì Tương lai hoàn thành",
+          "formula": "(+) Khẳng định:  S + will + have + V3/ed\n(-) Phủ định:    S + will not (won't) + have + V3/ed\n(?) Nghi vấn:    Will + S + have + V3/ed ?\n                 → Yes, S + will.  /  No, S + won't.\n(?) Từ để hỏi:   Wh-word + will + S + have + V3/ed ?",
+          "note": "CỰC KỲ QUAN TRỌNG: Sau 'will', trợ động từ LUÔN là 'have' cho TẤT CẢ các ngôi — tuyệt đối KHÔNG đổi thành 'has' với He / She / It (Viết 'She will have finished', KHÔNG viết 'She will has finished').",
+          "examples": [
+            {
+              "en": "By the end of this month, I will have read all five books on the list.",
+              "vi": "Tính đến cuối tháng này, tôi sẽ đã đọc xong cả năm cuốn sách trong danh sách."
+            },
+            {
+              "en": "They won't have completed the new stadium before the tournament begins.",
+              "vi": "Họ sẽ chưa hoàn thành sân vận động mới trước khi giải đấu khởi tranh."
+            },
+            {
+              "en": "Will you have finished your assignment by 9 p.m. tonight?",
+              "vi": "Trước 9 giờ tối nay bạn sẽ làm xong bài tập chứ?"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01k-1",
+          "question": "Kiểm tra nhanh 1: By the end of next year, the city ______ two more metro lines.",
+          "options": {
+            "A": "builds",
+            "B": "will build",
+            "C": "will have built",
+            "D": "has built"
+          },
+          "correct_answer": "C",
+          "explanation": "'By the end of next year' (tính đến cuối năm sau) là dấu hiệu chuẩn của thì Tương lai hoàn thành → 'will have built' (V3 của build là built)."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng Dấu hiệu nhận biết thì Tương lai hoàn thành",
+          "columns": [
+            "Dấu hiệu nhận biết (Signal Words)",
+            "Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "by + mốc thời gian tương lai\n(by 2035, by next Friday, by tomorrow noon)",
+              "By 2035, solar power will have replaced most fossil fuels.\n(Tính đến năm 2035, điện mặt trời sẽ đã thay thế hầu hết nhiên liệu hóa thạch.)"
+            ],
+            [
+              "by the end of + mốc tương lai\n(by the end of this week / this year)",
+              "By the end of this semester, we will have learned 12 tenses.\n(Tính đến cuối học kỳ này, chúng ta sẽ đã học xong 12 thì.)"
+            ],
+            [
+              "by the time + S + V(Hiện tại đơn)",
+              "By the time she wakes up, the sun will have risen.\n(Vào lúc cô ấy thức dậy, mặt trời sẽ đã mọc rồi.)"
+            ],
+            [
+              "before + mốc tương lai / S + V(Hiện tại đơn)",
+              "I will have saved enough money before the summer holiday starts.\n(Tôi sẽ đã tiết kiệm đủ tiền trước khi kỳ nghỉ hè bắt đầu.)"
+            ],
+            [
+              "by then (tính đến lúc đó)",
+              "Come at 7 p.m.; I will have finished all my chores by then.\n(7 giờ tối hãy đến nhé; tính đến lúc đó tôi sẽ làm xong hết việc nhà rồi.)"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức vàng với BY THE TIME ở tương lai",
+          "formula": "By the time + S1 + V(s/es) [Hiện tại đơn],  S2 + will have + V3/ed [TLHT]\nS2 + will have + V3/ed [TLHT]  +  by the time + S1 + V(s/es) [Hiện tại đơn]",
+          "note": "Trong mệnh đề 'by the time' nói về tương lai, động từ PHẢI chia Hiện tại đơn — tuyệt đối KHÔNG dùng 'will' ngay sau 'by the time'!",
+          "examples": [
+            {
+              "en": "By the time the guests arrive, my mother will have prepared all the dishes.",
+              "vi": "Vào lúc khách tới, mẹ tôi sẽ đã chuẩn bị xong tất cả các món ăn."
+            },
+            {
+              "en": "The plane will have taken off by the time we reach the airport.",
+              "vi": "Máy bay sẽ đã cất cánh trước khi chúng ta tới được sân bay."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01k-2",
+          "question": "Kiểm tra nhanh 2: By the time you ______ back from London, we will have moved into our new apartment.",
+          "options": {
+            "A": "will come",
+            "B": "come",
+            "C": "came",
+            "D": "have been coming"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề chính chia Tương lai hoàn thành ('will have moved') → mệnh đề 'By the time' chia Hiện tại đơn (không dùng will). Chủ ngữ 'you' → chọn 'come'."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Phân biệt: Tương lai hoàn thành vs Tương lai tiếp diễn",
+          "columns": [
+            "Tương lai hoàn thành (will have + V3/ed)",
+            "Tương lai tiếp diễn (will be + V-ing)"
+          ],
+          "rows": [
+            [
+              "Nhấn mạnh KẾT QUẢ / ĐÃ HOÀN TẤT TRƯỚC mốc thời gian.",
+              "Nhấn mạnh QUÁ TRÌNH / ĐANG DIỄN RA NGAY TẠI mốc thời gian."
+            ],
+            [
+              "Giới từ điển hình: BY (trước / tính đến)\nBy 8 p.m. tomorrow, I will have finished my report.\n(Trước 8 giờ tối mai tôi đã làm xong báo cáo rồi.)",
+              "Giới từ điển hình: AT (vào đúng lúc)\nAt 8 p.m. tomorrow, I will be writing my report.\n(Đúng 8 giờ tối mai tôi đang ngồi viết báo cáo.)"
+            ],
+            [
+              "Hay đi với 'by the end of...', 'by then', 'for + khoảng thời gian'.",
+              "Hay đi với 'at this time...', 'from ... to ...', 'all morning tomorrow'."
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "4. Cặp đối xứng cực hay thi: Tương lai hoàn thành vs Quá khứ hoàn thành",
+          "columns": [
+            "Tương lai hoàn thành (Mốc tương lai)",
+            "Quá khứ hoàn thành (Mốc quá khứ)"
+          ],
+          "rows": [
+            [
+              "By + mốc TƯƠNG LAI → will have + V3/ed\nBy 2030, she will have graduated.",
+              "By + mốc QUÁ KHỨ → had + V3/ed\nBy 2020, she had graduated."
+            ],
+            [
+              "By the time + HIỆN TẠI ĐƠN → will have + V3/ed\nBy the time he arrives, we will have left.",
+              "By the time + QUÁ KHỨ ĐƠN → had + V3/ed\nBy the time he arrived, we had left."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01k-3",
+          "question": "Kiểm tra nhanh 3: By next September, Mr. Hung ______ English at our secondary school for twenty years.",
+          "options": {
+            "A": "teaches",
+            "B": "will teach",
+            "C": "will have taught",
+            "D": "had taught"
+          },
+          "correct_answer": "C",
+          "explanation": "'By next September' (mốc tương lai) kết hợp với 'for twenty years' (khoảng thời gian kéo dài tới mốc đó) → dùng Tương lai hoàn thành 'will have taught'."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo phòng thi 1: Nhìn vế 'By the time' để quyết định Quá khứ hay Tương lai trong 3 giây",
+          "content": "Khi gặp câu có 'By the time':\n• Nếu động từ ngay sau 'By the time' là HIỆN TẠI ĐƠN (arrives, finishes, get...) → vế kia CHẮC CHẮN là Tương lai hoàn thành (will have + V3/ed).\n• Nếu động từ ngay sau 'By the time' là QUÁ KHỨ ĐƠN (arrived, finished, got...) → vế kia CHẮC CHẮN là Quá khứ hoàn thành (had + V3/ed).\nNhớ cặp đối xứng này sẽ giúp bạn không bao giờ nhầm giữa hai thì hoàn thành!"
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo phòng thi 2: Kiểm tra dạng bị động & lỗi chia 'has'",
+          "content": "• Tuyệt đối không viết 'He will has finished' — sau modal verb 'will' luôn là 'have' nguyên mẫu ('He will have finished').\n• Dạng bị động của Tương lai hoàn thành là: S + will have BEEN + V3/ed (VD: By next month, the bridge will have been repaired — Tính đến tháng sau, cây cầu sẽ đã được sửa xong). Hãy chú ý xem chủ ngữ là người làm hay vật chịu tác động!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01k-4",
+          "question": "Kiểm tra nhanh 4: Don't come at 6 p.m. because I ______ dinner then; come at 7:30 p.m. because I ______ eating by then.",
+          "options": {
+            "A": "will have cooked / will be finishing",
+            "B": "will be cooking / will have finished",
+            "C": "will cook / finish",
+            "D": "am cooking / finished"
+          },
+          "correct_answer": "B",
+          "explanation": "Vế 1: 'at 6 p.m. ... then' (đang diễn ra đúng 6 giờ) → Tương lai tiếp diễn 'will be cooking'. Vế 2: 'by then' (xong trước 7:30) → Tương lai hoàn thành 'will have finished'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01k-5",
+          "question": "Kiểm tra nhanh 5: By the time we got to the theatre last night, the play ______.",
+          "options": {
+            "A": "will have started",
+            "B": "has started",
+            "C": "had started",
+            "D": "starts"
+          },
+          "correct_answer": "C",
+          "explanation": "Đối chiếu Quá khứ vs Tương lai: sau 'By the time' là Quá khứ đơn ('got' + 'last night') → mệnh đề chính phải chia Quá khứ hoàn thành 'had started' (KHÔNG chọn 'will have started')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01k-6",
+          "question": "Kiểm tra nhanh 6: Hopefully, by the time I am 25, I ______ enough money to open my own bookstore.",
+          "options": {
+            "A": "will have saved",
+            "B": "will has saved",
+            "C": "had saved",
+            "D": "saved"
+          },
+          "correct_answer": "A",
+          "explanation": "'by the time I am 25' (HTĐ chỉ mốc tương lai) → mệnh đề chính dùng Tương lai hoàn thành 'will have saved'. Loại B vì sau 'will' không dùng 'has'."
+        }
+      ]
+    }
+  ]
+}

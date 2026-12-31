@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd14-dieu-kien-va-uoc",
+      "category": "grammar",
+      "title": "Chuyên đề 14: Câu điều kiện (Conditionals) & Câu ước (Wish)",
+      "subtitle": "Trọn bộ Câu điều kiện Loại 0, 1, 2, 3, Hỗn hợp, cấu trúc tương đương Unless / Without / But for / Or / Otherwise, Đảo ngữ (Should/Were/Had) & 3 dạng Câu ước Wish",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 24,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Tổng quan 5 loại Câu điều kiện (Loại 0, 1, 2, 3 & Hỗn hợp)",
+          "body": "Câu điều kiện gồm 2 mệnh đề: mệnh đề điều kiện (If-clause) và mệnh đề chính (Main clause). Hai mệnh đề có thể đổi chỗ cho nhau (chỉ dùng dấu phẩy khi mệnh đề If đứng đầu câu). Bí quyết nắm chắc cả 5 loại là phân biệt rõ THỜI ĐIỂM và KHẢ NĂNG XẢY RA của giả thiết:",
+          "bullets": [
+            "Loại 0 (Sự thật hiển nhiên, chân lý khoa học, thói quen): If + S + V(hiện tại đơn), S + V(hiện tại đơn). VD: If you heat ice, it melts.",
+            "Loại 1 (Có thật, có thể xảy ra ở hiện tại/tương lai): If + S + V(hiện tại đơn), S + will / can / may / should / must + V-inf (hoặc câu mệnh lệnh). VD: If it stops raining, we will go out.",
+            "Loại 2 (KHÔNG có thật, trái với thực tế ở HIỆN TẠI): If + S + V2/ed (to be → WERE cho mọi ngôi), S + would / could / might + V-inf. VD: If I were you, I would apply for that scholarship.",
+            "Loại 3 (KHÔNG có thật, trái với thực tế trong QUÁ KHỨ): If + S + had + V3/ed, S + would / could / might + have + V3/ed. VD: If she had studied harder, she would have passed the test.",
+            "Loại Hỗn hợp (Mixed Conditional — phổ biến nhất: 3 + 2): Giả thiết trái quá khứ (Loại 3), nhưng kết quả kéo dài đến HIỆN TẠI (Loại 2, thường có 'now / today'): If + S + had + V3/ed, S + would/could + V-inf + (now). VD: If I had listened to your advice, I wouldn't be in trouble now."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng đối chiếu 5 loại Câu điều kiện & Dấu hiệu nhận diện nhanh",
+          "columns": [
+            "Loại câu điều kiện & Công thức",
+            "Ngữ cảnh sử dụng & Ví dụ điển hình"
+          ],
+          "rows": [
+            [
+              "Loại 0: If + HTĐ, HTĐ",
+              "Chân lý, quy luật tự nhiên: If water reaches 100°C, it boils."
+            ],
+            [
+              "Loại 1: If + HTĐ, will/can/may + V (hoặc V-inf mệnh lệnh)",
+              "Có khả năng xảy ra ở hiện tại/tương lai: If you need help, call me immediately."
+            ],
+            [
+              "Loại 2: If + QKĐ (were), would/could/might + V",
+              "Trái hiện tại / đưa lời khuyên: If I had a car now, I would drive to the beach."
+            ],
+            [
+              "Loại 3: If + had + V3/ed, would/could/might + have + V3/ed",
+              "Trái quá khứ / nuối tiếc: If he hadn't missed the bus yesterday, he wouldn't have been late."
+            ],
+            [
+              "Hỗn hợp (3-2): If + had + V3/ed, would/could + V (+ now/today)",
+              "Nguyên nhân quá khứ → kết quả hiện tại: If she hadn't stayed up late last night, she wouldn't feel so tired now."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd14-1",
+          "question": "If I ______ enough money right now, I ______ a new laptop for my online classes.",
+          "options": {
+            "A": "have / would buy",
+            "B": "had / would buy",
+            "C": "had / will buy",
+            "D": "had had / would have bought"
+          },
+          "correct_answer": "B",
+          "explanation": "Dấu hiệu 'right now' + tình huống giả định trái với thực tế hiện tại → Câu điều kiện Loại 2: If + S + V2/ed ('had'), S + would + V ('would buy'). Chọn B."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd14-2",
+          "question": "If Nam had taken his umbrella this morning, he ______ soaking wet right now.",
+          "options": {
+            "A": "wouldn't be",
+            "B": "won't be",
+            "C": "wouldn't have been",
+            "D": "isn't"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề If ở Quá khứ hoàn thành (giả thiết trái sáng nay — Loại 3), nhưng mệnh đề chính có dấu hiệu 'right now' (kết quả ở hiện tại — Loại 2) → Điều kiện Hỗn hợp: wouldn't be. Chọn A."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Các cấu trúc thay thế IF: Unless, Without / But for, Or / Otherwise & Đảo ngữ",
+          "body": "Phần viết lại câu đồng nghĩa trong đề thi vào 10 gần như chắc chắn có ít nhất 1 câu biến đổi câu điều kiện sang các cấu trúc tương đương hoặc đảo ngữ nâng cao:",
+          "bullets": [
+            "UNLESS = IF ... NOT (Trừ khi / Nếu ... không): Sau Unless dùng động từ THỂ KHẲNG ĐỊNH (tuyệt đối không viết 'Unless you don't...'). Khi đổi If khẳng định sang Unless → đảo thể mệnh đề chính! VD: If it rains, we will stay home = Unless it rains, we won't stay home.",
+            "WITHOUT / BUT FOR + N / V-ing (= Nếu không có...): Dùng thay thế mệnh đề If phủ định ở Loại 2 hoặc Loại 3. VD: Without your help, I couldn't have finished it (= If you hadn't helped me / If it hadn't been for your help...).",
+            "OR / OTHERWISE (Hoặc là / Nếu không thì — đứng sau câu mệnh lệnh): Hurry up, or (else) you will miss the train = If you don't hurry up, you will miss the train = Unless you hurry up, you will miss the train.",
+            "AS LONG AS / PROVIDED (THAT) / ON CONDITION THAT = miễn là (= If); IN CASE = phòng khi (KHÔNG đồng nghĩa hoàn toàn với If: Take an umbrella in case it rains).",
+            "ĐẢO NGỮ CÂU ĐIỀU KIỆN (Bỏ 'If', đảo trợ động từ lên đầu câu — dạng phân loại điểm 9-10): Loại 1: Should + S + V-inf, ... | Loại 2: Were + S + (to V / Adj / N), ... | Loại 3: Had + S + (not) + V3/ed, ... (Chú ý: KHÔNG viết tắt 'Hadn't S...' hay 'Weren't S...', phải tách 'Had S not...'!)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức Đảo ngữ Câu điều kiện (Bỏ IF) & Viết lại với BUT FOR / WITHOUT",
+          "formula": "Loại 1: Should + S + V  |  Loại 2: Were + S + (to V)  |  Loại 3: Had + S + (not) + V3/ed  |  Without / But for + N/V-ing",
+          "note": "Trong đảo ngữ Loại 2 với động từ thường, bắt buộc mượn 'Were + S + to V' (VD: If I knew → Were I to know). Trong đảo ngữ phủ định, đặt 'not' SAU chủ ngữ (Had he not helped us..., KHÔNG viết Hadn't he helped us...).",
+          "examples": [
+            {
+              "en": "Should you need any further information, please contact our office.",
+              "vi": "Nếu bạn cần thêm bất kỳ thông tin nào, vui lòng liên hệ văn phòng của chúng tôi. (= If you need...)"
+            },
+            {
+              "en": "Were I in your position, I would accept the job offer.",
+              "vi": "Nếu tôi ở vị trí của bạn, tôi sẽ chấp nhận lời mời làm việc đó. (= If I were in your position...)"
+            },
+            {
+              "en": "Had they not arrived on time, we would have cancelled the trip.",
+              "vi": "Nếu họ không đến kịp giờ, chúng tôi đã hủy chuyến đi rồi. (= If they hadn't arrived...)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd14-3",
+          "question": "Choose the sentence closest in meaning: 'Study harder, or you will fail the entrance exam.'",
+          "options": {
+            "A": "Unless you don't study harder, you will fail the entrance exam.",
+            "B": "Unless you study harder, you won't fail the entrance exam.",
+            "C": "If you don't study harder, you will fail the entrance exam.",
+            "D": "If you studied harder, you wouldn't fail the entrance exam."
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh lệnh + 'or' + will → tương đương Điều kiện Loại 1 phủ định: 'If you don't study harder, you will fail...' (hoặc 'Unless you study harder, you will fail...'). A sai vì có 'don't' sau Unless; B sai nghĩa; D sai loại (dùng loại 2). Chọn C."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd14-4",
+          "question": "______ your timely encouragement, I would have given up on the competition last year.",
+          "options": {
+            "A": "Unless",
+            "B": "But for",
+            "C": "If not",
+            "D": "Otherwise"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau chỗ trống là một CỤM DANH TỪ ('your timely encouragement', không có chủ ngữ - động từ) + mệnh đề chính Loại 3 ('would have given up') → dùng 'But for' (= Without: Nếu không có...). Chọn B."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd14-5",
+          "question": "______ earlier, we wouldn't have missed the opening ceremony.",
+          "options": {
+            "A": "Had we left",
+            "B": "If we left",
+            "C": "Were we to leave",
+            "D": "Should we leave"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề chính dùng 'wouldn't have missed' (Điều kiện Loại 3) → cần đảo ngữ Loại 3: 'Had + S + V3/ed' ('Had we left' = If we had left). Chọn A."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Câu ước với WISH / IF ONLY (3 thời điểm: Hiện tại — Quá khứ — Tương lai)",
+          "body": "Cấu trúc 'If only' (Giá mà...) có cách chia động từ hoàn toàn giống 'S + wish(es) + S2 + ...' nhưng mang sắc thái cảm xúc mạnh hơn. Quy tắc cốt lõi của câu ước là LÙI THÌ so với thực tế:",
+          "bullets": [
+            "1) Ước cho HIỆN TẠI (trái thực tế đang diễn ra: now, today, at the moment): S1 + wish(es) + S2 + V2/ed (to be → WERE; can → could). VD: I don't have a sister → I wish I had a sister.",
+            "2) Ước cho QUÁ KHỨ (nuối tiếc điều đã/chưa xảy ra: yesterday, last week, ago): S1 + wish(es) + S2 + had + V3/ed (hoặc could have V3/ed). VD: I failed the exam → I wish I hadn't failed / had passed the exam.",
+            "3) Ước cho TƯƠNG LAI (mong điều gì đó thay đổi, phàn nàn thói quen xấu của người khác hoặc thời tiết: tomorrow, next week, someday, stop + V-ing): S1 + wish(es) + S2 + would / could + V-inf. VD: I wish it would stop raining! / I wish my neighbor wouldn't play loud music at night.",
+            "LƯU Ý ĐẶC BIỆT: Không dùng 'I wish I would...' (trùng chủ ngữ I... I would) cho mong ước bản thân; hãy dùng 'I wish I could...' (VD: I wish I could fly) hoặc 'I wish I were/had...'."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "5. Bảng tổng hợp 3 loại Câu ước WISH & Cách đổi từ câu thực tế",
+          "columns": [
+            "Câu thực tế đề bài cho (Fact)",
+            "Câu ước WISH / IF ONLY tương ứng"
+          ],
+          "rows": [
+            [
+              "Hiện tại: I am not tall enough. / I can't swim.",
+              "Ước hiện tại (QKĐ): I wish I were tall enough. / I wish I could swim."
+            ],
+            [
+              "Hiện tại: What a pity! He lives so far away.",
+              "Ước hiện tại (QKĐ): I wish he didn't live so far away (hoặc lived nearer)."
+            ],
+            [
+              "Quá khứ: I regret not going to her party last night.",
+              "Ước quá khứ (QKHT): I wish I had gone to her party last night."
+            ],
+            [
+              "Quá khứ: She didn't revise carefully, so she got a low mark.",
+              "Ước quá khứ (QKHT): She wishes she had revised carefully."
+            ],
+            [
+              "Tương lai / Phàn nàn: It's raining heavily and won't stop.",
+              "Ước tương lai (would + V): I wish it would stop raining soon."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd14-6",
+          "question": "I regret buying that second-hand motorbike last month. I wish I ______ my father's advice.",
+          "options": {
+            "A": "followed",
+            "B": "would follow",
+            "C": "had followed",
+            "D": "have followed"
+          },
+          "correct_answer": "C",
+          "explanation": "'regret buying ... last month' diễn tả sự hối tiếc về một việc đã xảy ra trong QUÁ KHỨ → Câu ước cho quá khứ dùng Quá khứ hoàn thành: 'had followed'. Chọn C."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo thần tốc Viết lại câu Điều kiện & Câu ước từ câu nguyên nhân – kết quả (because / so)",
+          "content": "Khi đề cho câu thực tế nối bằng 'because / so' và yêu cầu viết lại với 'If' hoặc 'Wish', hãy làm đúng 2 thao tác: LÙI 1 THÌ + ĐỔI THỂ (khẳng định ↔ phủ định)!\n• Ví dụ Hiện tại → Điều kiện Loại 2: 'He doesn't have a map, so he gets lost.' → 'If he had a map, he wouldn't get lost.'\n• Ví dụ Quá khứ → Điều kiện Loại 3: 'She missed the train because she woke up late.' (Chú ý: mệnh đề sau 'because' là NGUYÊN NHÂN nên phải đưa vào mệnh đề IF!) → 'If she hadn't woken up late, she wouldn't have missed the train.'\n• Kiểm tra kỹ: 'I'm sorry / What a pity / It's a shame + S + V(hiện tại)' → Wish + QKĐ; 'I regret + V-ing / I'm sorry + S + V(quá khứ)' → Wish + QKHT."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd14-7",
+          "question": "Choose the sentence closest in meaning: 'Tom didn't win the race because he fell near the finish line.'",
+          "options": {
+            "A": "If Tom didn't fall near the finish line, he would win the race.",
+            "B": "If Tom hadn't won the race, he wouldn't have fallen near the finish line.",
+            "C": "If Tom hadn't fallen near the finish line, he would have won the race.",
+            "D": "If Tom had fallen near the finish line, he would have won the race."
+          },
+          "correct_answer": "C",
+          "explanation": "Sự việc ở Quá khứ đơn → dùng Điều kiện Loại 3. Mệnh đề sau 'because' ('he fell...') là nguyên nhân nên đưa vào mệnh đề If và đổi thể (fell → hadn't fallen); mệnh đề kết quả đổi thể (didn't win → would have won). Chọn C."
+        }
+      ]
+    }
+  ]
+}

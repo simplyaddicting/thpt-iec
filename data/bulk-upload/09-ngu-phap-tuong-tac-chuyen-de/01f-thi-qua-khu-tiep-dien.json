@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01f-qua-khu-tiep-dien",
+      "category": "grammar",
+      "title": "Thì Quá khứ tiếp diễn (Past Continuous Tense)",
+      "subtitle": "Chinh phục công thức was/were + V-ing, dấu hiệu giờ cụ thể trong quá khứ và quy tắc vàng kết hợp WHEN / WHILE với Quá khứ đơn.",
+      "level": "thcs",
+      "estimated_minutes": 12,
+      "is_free_preview": false,
+      "order_index": 6,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Các cách dùng cốt lõi của thì Quá khứ tiếp diễn",
+          "body": "Thì Quá khứ tiếp diễn giúp người đọc 'tua chậm' một khoảnh khắc trong quá khứ để thấy hành động đang diễn ra tại đúng thời điểm đó. Trong đề thi vào 10, 80% câu hỏi về thì này xoay quanh dấu hiệu giờ quá khứ và liên từ WHEN / WHILE.",
+          "bullets": [
+            "a) Hành động đang diễn ra tại một THỜI ĐIỂM CỤ THỂ trong quá khứ: At 8:00 p.m. last night, I was doing my math homework. (Vào lúc 8 giờ tối qua, mình đang làm bài tập toán.)",
+            "b) Hành động ĐANG DIỄN RA (Quá khứ tiếp diễn) thì bị một hành động ngắn khác XEN VÀO (Quá khứ đơn): We were playing badminton in the yard when it suddenly started to rain. (Chúng mình đang chơi cầu lông ngoài sân thì trời đột ngột đổ mưa.)",
+            "c) Hai hay nhiều hành động diễn ra SONG SONG, ĐỒNG THỜI cùng một lúc trong quá khứ (thường nối bằng while): While Mom was cooking dinner, Dad was helping my sister with her English essay. (Trong lúc mẹ đang nấu cơm tối, bố đang giúp em gái mình viết bài luận tiếng Anh.)",
+            "d) Miêu tả bối cảnh nền cho một câu chuyện quá khứ hoặc phàn nàn thói quen xấu trong quá khứ (với always): The sun was shining and the birds were singing when we arrived at the campsite. (Nắng đang tỏa sáng và chim đang hót khi chúng mình đến khu cắm trại.)"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức chuẩn của thì Quá khứ tiếp diễn",
+          "formula": "(+) S + was / were + V-ing\n    [I, He, She, It, N số ít → was V-ing]\n    [You, We, They, N số nhiều → were V-ing]\n(-) S + was not (wasn't) / were not (weren't) + V-ing\n(?) Was / Were + S + V-ing?\n    → Yes, S + was/were. | No, S + wasn't/weren't.",
+          "note": "Lưu ý ngôi 'I' đi với 'was' trong Quá khứ tiếp diễn (I was studying), chỉ đổi thành 'were' trong câu ước WISH hoặc Câu điều kiện loại 2.",
+          "examples": [
+            {
+              "en": "At this time yesterday, we were sitting in the exam hall.",
+              "vi": "Vào giờ này hôm qua, chúng mình đang ngồi trong phòng thi."
+            },
+            {
+              "en": "They weren't listening carefully when the teacher explained the rule.",
+              "vi": "Họ đã không chú ý lắng nghe khi cô giáo giảng quy tắc."
+            },
+            {
+              "en": "What were you doing at 9 o'clock last Sunday morning?",
+              "vi": "Bạn đang làm gì vào lúc 9 giờ sáng Chủ nhật tuần trước thế?"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "3 Công thức kết hợp vàng với WHEN & WHILE (Trọng tâm thi vào 10)",
+          "formula": "1) Hành động đang diễn ra bị xen vào (dùng WHEN):\n   S1 + was/were + V-ing  +  WHEN  +  S2 + V2/ed\n   (hoặc: WHEN + S2 + V2/ed, S1 + was/were + V-ing)\n\n2) Hành động đang diễn ra bị xen vào (dùng WHILE / AS):\n   WHILE / AS  +  S1 + was/were + V-ing,  S2 + V2/ed\n   (hoặc: S2 + V2/ed + WHILE + S1 + was/were + V-ing)\n\n3) Hai hành động kéo dài SONG SONG đồng thời:\n   WHILE  +  S1 + was/were + V-ing,  S2 + was/were + V-ing",
+          "note": "Mẹo nhớ cực nhanh: Sau 'WHILE' (trong khi) ưu tiên mệnh đề chia Quá khứ tiếp diễn (hành động dài đang diễn ra); sau 'WHEN' thường là hành động ngắn xen vào (Quá khứ đơn).",
+          "examples": [
+            {
+              "en": "I was walking home from school when I met my old neighbor.",
+              "vi": "Mình đang đi bộ từ trường về nhà thì gặp người hàng xóm cũ."
+            },
+            {
+              "en": "While Linh was reading a novel, the lights suddenly went out.",
+              "vi": "Trong lúc Linh đang đọc tiểu thuyết thì đèn bỗng nhiên tắt phụt."
+            },
+            {
+              "en": "While I was taking notes, my deskmate was drawing a mind map.",
+              "vi": "Trong khi mình đang ghi chép thì bạn cùng bàn đang vẽ sơ đồ tư duy."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01f-1",
+          "question": "Kiểm tra nhanh: At 7:30 last night, my family ______ a documentary about wildlife on TV.",
+          "options": {
+            "A": "watched",
+            "B": "was watching",
+            "C": "is watching",
+            "D": "has watched"
+          },
+          "correct_answer": "B",
+          "explanation": "Có thời điểm giờ giấc cụ thể trong quá khứ ('At 7:30 last night') → chia Quá khứ tiếp diễn. 'my family' xét như một tập thể thống nhất chia số ít → 'was watching'."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Quy tắc chia was / were & Mẹo xác định hành động dài vs. hành động ngắn",
+          "columns": [
+            "Quy tắc / Dấu hiệu ngữ cảnh",
+            "Áp dụng chuẩn & Ví dụ"
+          ],
+          "rows": [
+            [
+              "I / He / She / It / Everyone / Someone / Nobody",
+              "Dùng WAS + V-ing: Everyone was cheering loudly at that moment."
+            ],
+            [
+              "You / We / They / My friends / The children",
+              "Dùng WERE + V-ing: The children were flying kites in the field."
+            ],
+            [
+              "Động từ chỉ hành động DÀI (nền đang diễn ra)",
+              "walk, drive, cook, sleep, study, watch, wait, read → was/were + V-ing"
+            ],
+            [
+              "Động từ chỉ hành động NGẮN (xen vào bất ngờ)",
+              "ring, knock, arrive, fall, break, see, meet, drop, go out → V2/ed"
+            ],
+            [
+              "Trạng từ 'suddenly / all of a sudden' (đột nhiên)",
+              "Báo hiệu hành động ngắn xen vào → vế đó chia Quá khứ đơn (V2/ed)"
+            ],
+            [
+              "Stative verbs (know, want, understand, believe...)",
+              "KHÔNG chia Quá khứ tiếp diễn, phải chia Quá khứ đơn (knew, wanted)"
+            ]
+          ]
+        },
+        {
+          "type": "theory",
+          "heading": "3. Phân biệt 3 tình huống dễ nhầm của Quá khứ tiếp diễn trong đề thi",
+          "body": "Học sinh lớp 9 hay bị mất điểm khi gặp từ 'yesterday' có kèm khung giờ, hoặc khi gặp hai hành động nối tiếp nhau thay vì xen ngang. Hãy chú ý 3 điểm sau:",
+          "bullets": [
+            "a) Khoảng thời gian kéo dài trong quá khứ (from 7 p.m. to 9 p.m. yesterday / between 2 and 4 p.m. last Sunday / all evening yesterday): nhấn mạnh hành động diễn ra liên tục suốt khoảng đó → chia Quá khứ tiếp diễn. VD: Between 8 and 10 a.m. yesterday, we were taking the mock exam.",
+            "b) Phân biệt XEN NGANG (QKTD + QKĐ) với NỐI TIẾP (QKĐ + QKĐ): 'When the phone rang, I was cooking.' (Điện thoại reo lúc tôi đang nấu) ≠ 'When the phone rang, I answered it.' (Điện thoại reo rồi tôi mới nhấc máy — 2 việc nối tiếp nhau → cùng chia Quá khứ đơn!).",
+            "c) Câu phàn nàn về thói quen xấu trong quá khứ với ALWAYS: When he was in grade 8, he was always forgetting his PE uniform. (Hồi học lớp 8, cậu ấy lúc nào cũng quên đồng phục thể dục.)"
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01f-2",
+          "question": "My mother ______ dinner in the kitchen when the doorbell suddenly rang.",
+          "options": {
+            "A": "cooked",
+            "B": "was cooking",
+            "C": "is cooking",
+            "D": "cooks"
+          },
+          "correct_answer": "B",
+          "explanation": "Hành động đang diễn ra (nấu bữa tối) bị hành động ngắn bất ngờ xen vào ('when the doorbell suddenly rang' — Quá khứ đơn) → hành động nền chia Quá khứ tiếp diễn 'was cooking'."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Bảng Dấu hiệu nhận biết thì Quá khứ tiếp diễn",
+          "columns": [
+            "Từ / Cụm từ nhận biết",
+            "Ý nghĩa & Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "at + [giờ] + yesterday / last night / last Sunday",
+              "Vào lúc mấy giờ quá khứ — At 10 p.m. last night, Nam was still revising."
+            ],
+            [
+              "at this time / at that time / at that moment + quá khứ",
+              "Vào lúc đó / giờ này hôm qua — At this time last week, we were camping in Ba Vi."
+            ],
+            [
+              "from [giờ] to [giờ] / between [giờ] and [giờ] + quá khứ",
+              "Suốt khoảng giờ trong quá khứ — From 3 to 5 p.m. yesterday, they were practicing football."
+            ],
+            [
+              "when + S + V2/ed (hành động xen vào)",
+              "Đang làm gì thì... — I was cycling to school when I saw a rainbow."
+            ],
+            [
+              "while / as + S + was/were + V-ing",
+              "Trong khi đang... — While she was crossing the street, she dropped her keys."
+            ],
+            [
+              "all morning / all day + yesterday (nhấn mạnh quá trình)",
+              "Suốt cả buổi/ngày hôm qua — It was raining heavily all morning yesterday."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01f-3",
+          "question": "While the students ______ their group posters, the teacher was walking around to give helpful advice.",
+          "options": {
+            "A": "designed",
+            "B": "design",
+            "C": "were designing",
+            "D": "have designed"
+          },
+          "correct_answer": "C",
+          "explanation": "Liên từ 'While' kết hợp với vế sau 'was walking' diễn tả hai hành động dài xảy ra song song đồng thời trong quá khứ → cả hai vế đều chia Quá khứ tiếp diễn ('were designing')."
+        },
+        {
+          "type": "comparison",
+          "title": "5. So sánh then chốt: Quá khứ tiếp diễn vs. Quá khứ đơn",
+          "columns": [
+            "Quá khứ tiếp diễn (was/were + V-ing)",
+            "Quá khứ đơn (V2 / V-ed)"
+          ],
+          "rows": [
+            [
+              "Hành động ĐANG DIỄN RA tại một giờ cụ thể quá khứ",
+              "Hành động XẢY RA & KẾT THÚC trong quá khứ (chỉ có ngày/tuần/năm)"
+            ],
+            [
+              "VD: At 8 p.m. yesterday, I was reading a book.",
+              "VD: Yesterday, I read a very interesting book."
+            ],
+            [
+              "Hành động DÀI làm nền (bị hành động khác cắt ngang)",
+              "Hành động NGẮN xen ngang vào hành động đang diễn ra"
+            ],
+            [
+              "Hai hành động SONG SONG cùng lúc (While QKTD, QKTD)",
+              "Hai hành động NỐI TIẾP cái trước xong đến cái sau (QKĐ, QKĐ)"
+            ],
+            [
+              "KHÔNG dùng với Stative verbs (know, want, believe)",
+              "DÙNG ĐƯỢC với Stative verbs (knew, wanted, believed)"
+            ],
+            [
+              "Dấu hiệu: at 9 p.m. last night, at that moment, while",
+              "Dấu hiệu: yesterday, last night, 2 days ago, in 2020"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #1: Soi kỹ xem có 'AT + GIỜ' trước 'yesterday / last night' không!",
+          "content": "Đây là bẫy kinh điển khiến học sinh đọc lướt mất điểm: 'Last night, I watched a movie.' (Chỉ có 'last night' → Quá khứ đơn) NHƯNG 'At 9 p.m. last night, I was watching a movie.' (Có thêm mốc giờ cụ thể 'At 9 p.m.' → Quá khứ tiếp diễn!). Tương tự: 'last week' (QKĐ) ≠ 'at this time last week' (QKTD)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01f-4",
+          "question": "At this time last year, my sister ______ for her high school entrance exam.",
+          "options": {
+            "A": "prepared",
+            "B": "was preparing",
+            "C": "prepares",
+            "D": "has prepared"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm 'At this time last year' (vào đúng thời điểm này năm ngoái) xác định một mốc thời gian cụ thể đang diễn ra trong quá khứ → bắt buộc dùng Quá khứ tiếp diễn 'was preparing'."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #2: Không phải cứ thấy 'WHEN' là chia Quá khứ tiếp diễn!",
+          "content": "Hãy đọc nghĩa để phân biệt 2 trường hợp của 'When': (1) Xen ngang (hành động 1 đã bắt đầu trước khi hành động 2 xảy ra): 'When I entered the room, they were arguing.' → QKĐ + QKTD. (2) Nối tiếp (hành động 1 xảy ra rồi hành động 2 mới làm theo ngay sau đó): 'When the teacher entered the room, all students stood up.' (Cô bước vào rồi cả lớp mới đứng dậy → cả hai vế đều chia Quá khứ đơn!)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01f-5",
+          "question": "When the fire alarm ______ off, all the students quickly ______ the building following the teacher's instructions.",
+          "options": {
+            "A": "went / left",
+            "B": "was going / were leaving",
+            "C": "went / were leaving",
+            "D": "was going / left"
+          },
+          "correct_answer": "A",
+          "explanation": "Đây là hai hành động xảy ra nối tiếp nhau (chuông báo cháy reo lên → ngay sau đó học sinh nhanh chóng rời khỏi tòa nhà), không phải hành động rời đi đã xảy ra trước lúc chuông reo → cả hai chia Quá khứ đơn ('went / left')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01f-6",
+          "question": "Tìm lỗi sai cần sửa: While Tuan (A) was riding his bike (B) to the stadium, he (C) was seeing his English teacher (D) at the bookstore.",
+          "options": {
+            "A": "was riding",
+            "B": "to the stadium",
+            "C": "was seeing",
+            "D": "at the bookstore"
+          },
+          "correct_answer": "C",
+          "explanation": "Hành động 'nhìn thấy cô giáo' vừa là hành động ngắn xen vào, vừa là động từ giác quan 'see' (không chia tiếp diễn ở nghĩa nhìn thấy). Phải sửa 'was seeing' → 'saw'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01f-7",
+          "question": "What ______ when the heavy thunderstorm hit the town last night?",
+          "options": {
+            "A": "did you do",
+            "B": "were you doing",
+            "C": "have you done",
+            "D": "are you doing"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu hỏi muốn biết hành động đang diễn ra vào đúng khoảnh khắc cơn giông ập tới ('when the heavy thunderstorm hit the town last night') → dùng Quá khứ tiếp diễn 'were you doing'."
+        }
+      ]
+    }
+  ]
+}

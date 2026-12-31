@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01a-hien-tai-don",
+      "category": "grammar",
+      "title": "Thì Hiện tại đơn (Simple Present Tense)",
+      "subtitle": "Nắm chắc công thức động từ thường & to be, quy tắc thêm -s/-es, trạng từ tần suất và bẫy động từ trạng thái trong đề thi vào 10.",
+      "level": "thcs",
+      "estimated_minutes": 12,
+      "is_free_preview": true,
+      "order_index": 1,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Cách dùng cốt lõi của thì Hiện tại đơn",
+          "body": "Thì Hiện tại đơn là nền tảng quan trọng nhất trong tiếng Anh THCS. Trong đề thi vào lớp 10, thì này thường xuất hiện ở dạng chia động từ theo thói quen, lịch trình cố định, sự thật hiển nhiên và mệnh đề điều kiện/thời gian.",
+          "bullets": [
+            "a) Diễn tả thói quen, hành động lặp đi lặp lại ở hiện tại: My sister cycles to school every morning. (Chị gái mình đạp xe đến trường mỗi sáng.)",
+            "b) Diễn tả sự thật hiển nhiên, chân lý khoa học luôn đúng: Water boils at 100 degrees Celsius. (Nước sôi ở 100 độ C.)",
+            "c) Diễn tả nghề nghiệp, sở thích, trạng thái ổn định lâu dài: Mr. Nam teaches English at a secondary school in Hanoi. (Thầy Nam dạy tiếng Anh ở một trường THCS tại Hà Nội.)",
+            "d) Diễn tả thời gian biểu, lịch trình cố định của tàu xe, máy bay, lịch học, chương trình phát sóng (kể cả mang nghĩa tương lai): The express train to Hai Phong leaves at 6:15 a.m. tomorrow. (Chuyến tàu nhanh đi Hải Phòng khởi hành lúc 6 giờ 15 sáng mai.)"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức với Động từ thường (Ordinary Verbs)",
+          "formula": "(+) S + V(nguyên mẫu)  [I, You, We, They, danh từ số nhiều]\n(+) S + V-s/es          [He, She, It, danh từ số ít / không đếm được]\n(-) S + do not (don't) / does not (doesn't) + V(nguyên mẫu)\n(?) Do / Does + S + V(nguyên mẫu)?\n    → Yes, S + do/does. | No, S + don't/doesn't.",
+          "note": "Khi đã mượn trợ động từ does / doesn't trong câu phủ định và nghi vấn, động từ chính PHẢI trả về dạng nguyên mẫu (KHÔNG thêm -s/-es).",
+          "examples": [
+            {
+              "en": "Lan usually revises her vocabulary before bedtime.",
+              "vi": "Lan thường ôn tập từ vựng trước khi đi ngủ."
+            },
+            {
+              "en": "He doesn't play video games on weekdays.",
+              "vi": "Cậu ấy không chơi trò chơi điện tử vào các ngày trong tuần."
+            },
+            {
+              "en": "Does your school organize an English speaking club every Friday?",
+              "vi": "Trường bạn có tổ chức câu lạc bộ nói tiếng Anh vào thứ Sáu hàng tuần không?"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức với Động từ TO BE (am / is / are)",
+          "formula": "(+) S + am / is / are + Danh từ / Tính từ / Cụm giới từ\n    [I → am | He, She, It, N số ít → is | You, We, They, N số nhiều → are]\n(-) S + am not / is not (isn't) / are not (aren't) + ...\n(?) Am / Is / Are + S + ...?\n    → Yes, S + am/is/are. | No, S + am not/isn't/aren't.",
+          "note": "Tuyệt đối KHÔNG mượn trợ động từ do/does khi câu chỉ có động từ to be (Sai: Does she is a student? → Đúng: Is she a student?).",
+          "examples": [
+            {
+              "en": "The entrance exam is always challenging but fair.",
+              "vi": "Kỳ thi tuyển sinh luôn đầy thử thách nhưng công bằng."
+            },
+            {
+              "en": "They aren't late for their extra math class.",
+              "vi": "Họ không bao giờ đi muộn buổi học thêm toán."
+            },
+            {
+              "en": "Are you ready for the mock test this weekend?",
+              "vi": "Bạn đã sẵn sàng cho bài thi thử cuối tuần này chưa?"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01a-1",
+          "question": "Kiểm tra nhanh: My younger brother ______ to the library twice a week to borrow science books.",
+          "options": {
+            "A": "go",
+            "B": "goes",
+            "C": "is going",
+            "D": "going"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm 'twice a week' (hai lần một tuần) chỉ thói quen lặp lại → dùng Hiện tại đơn. Chủ ngữ 'My younger brother' là ngôi thứ ba số ít và động từ 'go' tận cùng bằng '-o' nên thêm '-es' thành 'goes'."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Quy tắc thêm -s / -es và cách phát âm đuôi -s/-es hay thi vào 10",
+          "columns": [
+            "Quy tắc chính tả / Phát âm",
+            "Ví dụ minh họa & Lưu ý"
+          ],
+          "rows": [
+            [
+              "Động từ thường: thêm -s",
+              "work → works, read → reads, listen → listens"
+            ],
+            [
+              "Tận cùng bằng -o, -s, -ss, -ch, -sh, -x, -z: thêm -es",
+              "go → goes, miss → misses, watch → watches, wash → washes, fix → fixes (Mẹo nhớ: Ông Sáu Chạy Xe SH Zỏm)"
+            ],
+            [
+              "Tận cùng bằng Phụ âm + y: đổi y → i rồi thêm -es",
+              "study → studies, try → tries, carry → carries, fly → flies"
+            ],
+            [
+              "Tận cùng bằng Nguyên âm (u, e, o, a, i) + y: giữ y, thêm -s",
+              "play → plays, enjoy → enjoys, stay → stays, buy → buys"
+            ],
+            [
+              "Động từ bất quy tắc đặc biệt: have → has",
+              "She has two English lessons on Monday. (KHÔNG viết haves)"
+            ],
+            [
+              "Phát âm /s/ sau các âm vô thanh /p, t, k, f, θ/",
+              "stops, books, laughs, months (Mẹo nhớ: Thời Phong Kiến Phương Tây)"
+            ],
+            [
+              "Phát âm /ɪz/ sau các âm gió /s, z, ʃ, ʒ, tʃ, dʒ/",
+              "watches, washes, boxes, changes, finishes, misses"
+            ],
+            [
+              "Phát âm /z/ sau các âm hữu thanh còn lại và nguyên âm",
+              "plays, learns, goes, cleans, lives, studies"
+            ]
+          ]
+        },
+        {
+          "type": "theory",
+          "heading": "3. Cách dùng nâng cao thường gặp trong đề thi vào 10",
+          "body": "Ngoài các câu đơn cơ bản, đề thi tuyển sinh lớp 10 rất hay lồng ghép thì Hiện tại đơn vào câu phức có mệnh đề thời gian, câu điều kiện và nhóm động từ trạng thái.",
+          "bullets": [
+            "a) Trong mệnh đề trạng ngữ chỉ thời gian mang nghĩa tương lai (sau when, as soon as, before, after, until/till): KHÔNG dùng will, mà chia Hiện tại đơn. VD: I will call you as soon as I arrive at the station. (Mình sẽ gọi cho bạn ngay khi mình đến nhà ga.)",
+            "b) Trong mệnh đề If của Câu điều kiện loại 1 (điều kiện có thể xảy ra ở hiện tại/tương lai): If Minh practices speaking every day, he will get a high score. (Nếu Minh luyện nói mỗi ngày, cậu ấy sẽ đạt điểm cao.)",
+            "c) Vị trí Trạng từ tần suất (always, usually, often, sometimes, rarely, never): đứng TRƯỚC động từ thường và SAU động từ to be / trợ động từ. VD: She is always punctual, and she never forgets her homework. (Bạn ấy luôn đúng giờ và không bao giờ quên bài tập về nhà.)",
+            "d) Dùng với Động từ trạng thái (Stative verbs: know, believe, understand, love, hate, want, need, own, belong, seem...) kể cả khi có 'now / at the moment': I understand this grammar rule now. (Bây giờ mình đã hiểu quy tắc ngữ pháp này rồi.)"
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01a-2",
+          "question": "We will start the group presentation as soon as our teacher ______ into the classroom.",
+          "options": {
+            "A": "will come",
+            "B": "comes",
+            "C": "came",
+            "D": "is coming"
+          },
+          "correct_answer": "B",
+          "explanation": "Trong mệnh đề trạng ngữ chỉ thời gian tương lai bắt đầu bằng 'as soon as', động từ chia ở thì Hiện tại đơn (KHÔNG dùng 'will'). Chủ ngữ 'our teacher' số ít → 'comes'."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Bảng Dấu hiệu nhận biết thì Hiện tại đơn",
+          "columns": [
+            "Từ / Cụm từ nhận biết",
+            "Tần suất / Ý nghĩa & Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "always (100%), usually (80%), often (70%)",
+              "Luôn luôn, thường xuyên — He always checks his answers twice."
+            ],
+            [
+              "sometimes (50%), occasionally (30%)",
+              "Thỉnh thoảng — We sometimes have picnics in the park."
+            ],
+            [
+              "seldom / rarely / hardly ever (5–10%), never (0%)",
+              "Hiếm khi, không bao giờ — She rarely eats fast food."
+            ],
+            [
+              "every day / week / month / year / morning",
+              "Mỗi ngày / tuần / tháng — I review 10 new words every day."
+            ],
+            [
+              "once / twice / three times + a day / week / month",
+              "Một / hai / ba lần mỗi... — They have P.E. twice a week."
+            ],
+            [
+              "on Mondays / at weekends / in the morning",
+              "Vào các ngày thứ Hai / cuối tuần — On Sundays, my family visits our grandparents."
+            ],
+            [
+              "How often ...? (câu hỏi tần suất)",
+              "Bao lâu một lần — How often does your class take a mini-test?"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01a-3",
+          "question": "Which sentence has the CORRECT position of the adverb of frequency?",
+          "options": {
+            "A": "Nam goes always to bed before 10:30 p.m.",
+            "B": "Nam always is cheerful in the morning.",
+            "C": "Nam is always ready to help his classmates.",
+            "D": "Nam doesn't never forget to bring his dictionary."
+          },
+          "correct_answer": "C",
+          "explanation": "Trạng từ tần suất đứng SAU động từ 'to be' ('is always') và TRƯỚC động từ thường ('always goes'). Đáp án D sai lỗi phủ định kép ('doesn't never')."
+        },
+        {
+          "type": "comparison",
+          "title": "5. So sánh nhanh: Hiện tại đơn vs. Hiện tại tiếp diễn",
+          "columns": [
+            "Hiện tại đơn (Simple Present)",
+            "Hiện tại tiếp diễn (Present Continuous)"
+          ],
+          "rows": [
+            [
+              "Thói quen, hành động lặp đi lặp lại lâu dài",
+              "Hành động đang xảy ra ngay tại thời điểm nói"
+            ],
+            [
+              "Sự thật hiển nhiên, chân lý, nghề nghiệp cố định",
+              "Hành động mang tính tạm thời xung quanh hiện tại"
+            ],
+            [
+              "Lịch trình tàu xe, thời khóa biểu cố định (The bus leaves at 7.)",
+              "Kế hoạch cá nhân đã sắp xếp chắc chắn (I am meeting Mai tonight.)"
+            ],
+            [
+              "Dùng được với Stative verbs (know, want, believe, own)",
+              "KHÔNG dùng với Stative verbs mang nghĩa trạng thái"
+            ],
+            [
+              "Dấu hiệu: every day, always, usually, often, twice a week",
+              "Dấu hiệu: now, right now, at the moment, Look!, Listen!"
+            ],
+            [
+              "VD: She wears a uniform to school every day.",
+              "VD: Today she is wearing a traditional Ao Dai for the ceremony."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #1: Cẩn thận 'doesn't + V-s' và Chủ ngữ số ít ngụy trang",
+          "content": "Hai lỗi mất điểm oan phổ biến nhất trong đề thi vào 10: (1) Viết 'doesn't likes' hoặc 'Does she has?' — nhớ rằng đã có 'does/doesn't' thì động từ phía sau LUÔN nguyên mẫu ('doesn't like', 'Does she have?'). (2) Các chủ ngữ như 'Everyone / Everybody / Nobody / Each student / The number of students / News / Physics / Maths' đều là CHỦ NGỮ SỐ ÍT nên động từ phải chia ở dạng thêm -s/-es hoặc 'is' (VD: Everyone wants to pass the exam. / Maths is my favorite subject.)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01a-4",
+          "question": "Everyone in my class ______ that practicing past papers is the best way to prepare for the exam.",
+          "options": {
+            "A": "agree",
+            "B": "agrees",
+            "C": "are agreeing",
+            "D": "is agreeing"
+          },
+          "correct_answer": "B",
+          "explanation": "Đại từ bất định 'Everyone' luôn chia động từ ở ngôi thứ ba số ít. Ngoài ra, 'agree' (đồng ý) là động từ trạng thái không chia ở thể tiếp diễn → chọn 'agrees'."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #2: Không dùng phủ định kép với 'never / rarely / seldom / hardly'",
+          "content": "Các trạng từ 'never, rarely, seldom, hardly ever' bản thân đã mang nghĩa phủ định. Vì vậy trong câu có các từ này, tuyệt đối KHÔNG dùng thêm 'don't / doesn't'. Sai: 'He doesn't rarely drink coffee.' → Đúng: 'He rarely drinks coffee.' Ngoài ra, khi gặp câu hỏi về lịch tàu xe/máy bay/giờ chiếu phim có trạng từ tương lai như 'tomorrow / tonight' (VD: The flight to Da Nang departs at 8 a.m. tomorrow), vẫn ưu tiên chia Hiện tại đơn!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01a-5",
+          "question": "According to the timetable, the museum ______ at 8:00 a.m. and closes at 5:00 p.m. every day.",
+          "options": {
+            "A": "open",
+            "B": "is opening",
+            "C": "opens",
+            "D": "will be opening"
+          },
+          "correct_answer": "C",
+          "explanation": "Lịch mở cửa cố định theo thời gian biểu ('According to the timetable', 'every day') dùng Hiện tại đơn. 'The museum' số ít và song song với 'closes' → 'opens'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01a-6",
+          "question": "Tìm lỗi sai cần sửa: (A) My cousin doesn't (B) enjoys eating spicy food, so he (C) usually (D) cooks mild dishes at home.",
+          "options": {
+            "A": "My cousin",
+            "B": "enjoys",
+            "C": "usually",
+            "D": "cooks"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau trợ động từ phủ định 'doesn't', động từ chính phải ở dạng nguyên mẫu không thêm '-s'. Sửa 'enjoys' → 'enjoy'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01a-7",
+          "question": "Phong usually ______ to school by bus, but he ______ his father's bike this week because the bus route is under repair.",
+          "options": {
+            "A": "goes / rides",
+            "B": "is going / rides",
+            "C": "goes / is riding",
+            "D": "go / is riding"
+          },
+          "correct_answer": "C",
+          "explanation": "Vế 1 có 'usually' chỉ thói quen cố định → Hiện tại đơn ('goes'). Vế 2 có 'this week' chỉ hành động tạm thời khác với thường lệ → Hiện tại tiếp diễn ('is riding')."
+        }
+      ]
+    }
+  ]
+}

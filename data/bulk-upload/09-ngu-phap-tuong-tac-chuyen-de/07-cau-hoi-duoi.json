@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd07-cau-hoi-duoi",
+      "category": "grammar",
+      "title": "Chuyên đề 7: Câu hỏi đuôi (Tag Questions)",
+      "subtitle": "Nắm vững nguyên tắc vàng, bảng quy đổi trợ động từ theo thì và trọn bộ 10 trường hợp đặc biệt xuất hiện dày đặc trong đề thi vào 10",
+      "level": "thcs",
+      "estimated_minutes": 13,
+      "is_free_preview": false,
+      "order_index": 17,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Nguyên tắc vàng & 4 Quy tắc bắt buộc của Câu hỏi đuôi",
+          "body": "Câu hỏi đuôi (Tag Question) là một câu hỏi ngắn đặt ở cuối câu trần thuật, ngăn cách bằng dấu phẩy, dùng để xác nhận thông tin hoặc tìm sự đồng tình. Nguyên tắc vàng là ĐỐI LẬP VỀ DẤU: Mệnh đề chính KHẲNG ĐỊNH → Đuôi PHỦ ĐỊNH; Mệnh đề chính PHỦ ĐỊNH → Đuôi KHẲNG ĐỊNH.",
+          "bullets": [
+            "Quy tắc 1 (Viết tắt): Trợ động từ ở phần đuôi phủ định LUÔN ở dạng viết tắt (isn't, don't, didn't, won't, haven't, can't — không viết 'is not she?').",
+            "Quy tắc 2 (Đại từ): Chủ ngữ ở phần đuôi PHẢI là đại từ nhân xưng (I, you, we, they, he, she, it) hoặc 'there' — TUYỆT ĐỐI không lặp lại tên riêng hay danh từ (VD: 'Lan is kind, isn't she?', không viết 'isn't Lan?').",
+            "Quy tắc 3 (Đồng thì): Trợ động từ ở phần đuôi phải tương ứng đúng thì và dạng động từ của mệnh đề chính.",
+            "Quy tắc 4 (Cảnh giác dạng viết tắt 's và 'd): Phải nhìn từ đứng ngay sau 's hoặc 'd để xác định đúng trợ động từ gốc trước khi lập câu hỏi đuôi."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Bảng quy đổi Trợ động từ theo các thì & Động từ khuyết thiếu",
+          "formula": "To be (am/is/are/was/were)    → isn't / aren't / wasn't / weren't + S?\nHiện tại đơn (V / V-s,es)     → don't / doesn't + S?\nQuá khứ đơn (V2/ed)           → didn't + S?\nHiện tại / QK hoàn thành      → haven't / hasn't / hadn't + S?\nTương lai đơn (will)          → won't + S?    (shall → shan't)\nModal (can/could/should/must) → can't / couldn't / shouldn't / mustn't + S?\nThói quen quá khứ (used to V) → didn't + S?",
+          "note": "Phân biệt 'have/has/had' là ĐỘNG TỪ THƯỜNG (nghĩa 'có/ăn/uống' → mượn don't/doesn't/didn't) với 'have/has/had + V3/ed' là TRỢ ĐỘNG TỪ (giữ nguyên haven't/hasn't/hadn't).",
+          "examples": [
+            {
+              "en": "Your sister plays the piano very well, doesn't she?",
+              "vi": "Chị gái bạn chơi đàn piano rất giỏi, phải không?"
+            },
+            {
+              "en": "They won't cancel the field trip if it drizzles, will they?",
+              "vi": "Họ sẽ không hủy chuyến đi thực tế nếu trời chỉ mưa phùn chứ?"
+            },
+            {
+              "en": "My grandfather used to work as a railway engineer, didn't he?",
+              "vi": "Ông tôi từng làm kỹ sư đường sắt, phải không?"
+            }
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Mẹo giải mã dạng viết tắt 'S và 'D (Rất hay bẫy thi vào 10!)",
+          "columns": [
+            "Giải mã 'S (is vs has)",
+            "Giải mã 'D (would vs had)"
+          ],
+          "rows": [
+            [
+              "'s + V-ing / Tính từ / Danh từ / V3(bị động) → 's = IS\nVD: He's studying now, ISN'T he?\nVD: She's very tall, ISN'T she?",
+              "'d + V(bare) / 'd rather / 'd like → 'd = WOULD\nVD: She'd like some tea, WOULDN'T she?\nVD: You'd rather stay here, WOULDN'T you?"
+            ],
+            [
+              "'s + V3/ed (chủ động) / 's been → 's = HAS\nVD: He's finished his essay, HASN'T he?\nVD: It's been raining all day, HASN'T it?",
+              "'d + V3/ed / 'd better → 'd = HAD\nVD: They'd left before 7 a.m., HADN'T they?\nVD: We'd better hurry up, HADN'T we?"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd07-1",
+          "question": "Kiểm tra nhanh: She's already submitted her application form to the high school, ______?",
+          "options": {
+            "A": "hasn't she",
+            "B": "isn't she",
+            "C": "doesn't she",
+            "D": "didn't she"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau 's có 'already submitted' (V3/ed ở thể chủ động, thì Hiện tại hoàn thành) nên 's = 'has' → đuôi phủ định là 'hasn't she'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd07-2",
+          "question": "Kiểm tra nhanh: You'd better review all the irregular verbs before the mock test, ______?",
+          "options": {
+            "A": "wouldn't you",
+            "B": "didn't you",
+            "C": "hadn't you",
+            "D": "shouldn't you"
+          },
+          "correct_answer": "C",
+          "explanation": "Trong cấu trúc 'You'd better + V(bare)', dạng viết tắt 'd là 'had' ('had better') → câu hỏi đuôi chuẩn là 'hadn't you'."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Nhóm Trường hợp đặc biệt 1: I am, Let's, Câu mệnh lệnh, This/That & There",
+          "body": "Đề thi vào 10 hiếm khi chỉ hỏi câu hỏi đuôi cơ bản mà thường tập trung vào các trường hợp ngoại lệ kinh điển dưới đây. Hãy ghi nhớ chính xác từng cặp chuyển đổi:",
+          "bullets": [
+            "I am ... (khẳng định) → đuôi đặc biệt là 'aren't I?' (NHƯNG 'I am not ...' vẫn là 'am I?').",
+            "Let's + V (rủ rê cùng làm) → đuôi là 'shall we?'. Phân biệt với 'Let us / Let me + V' (xin phép ai cho phép mình làm) → đuôi là 'will you?'.",
+            "Câu mệnh lệnh khẳng định ('Open the window') và phủ định ('Don't make noise') → đuôi chuẩn trong chương trình THCS là 'will you?'. (Riêng lời mời lịch sự như 'Have a seat' có thể dùng 'won't you?').",
+            "Chủ ngữ This / That → đổi thành 'it'; chủ ngữ These / Those → đổi thành 'they'.",
+            "Chủ ngữ giả There (There is/are/was/were...) → giữ nguyên 'there' ở phần đuôi."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "Bảng tổng hợp Nhóm Trường hợp đặc biệt 1",
+          "columns": [
+            "Mệnh đề chính",
+            "Phần câu hỏi đuôi CHUẨN"
+          ],
+          "rows": [
+            [
+              "I am late for the meeting, ... (Khẳng định)\nI am not disturbing you, ... (Phủ định)",
+              "aren't I?\nam I?"
+            ],
+            [
+              "Let's go cycling around West Lake, ... (Rủ rê)\nLet me carry this heavy bag for you, ... (Xin phép)",
+              "shall we?\nwill you?"
+            ],
+            [
+              "Close the door quietly, ... (Mệnh lệnh +)\nDon't forget to bring your ID card, ... (Mệnh lệnh -)",
+              "will you?\nwill you?"
+            ],
+            [
+              "This / That is your new backpack, ...\nThese / Those are traditional lanterns, ...",
+              "isn't it?\naren't they?"
+            ],
+            [
+              "There aren't many trees on this street, ...\nThere used to be a pond here, ...",
+              "are there?\ndidn't there?"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd07-3",
+          "question": "Kiểm tra nhanh: I am on the right bus to Hoan Kiem Lake, ______?",
+          "options": {
+            "A": "amn't I",
+            "B": "am not I",
+            "C": "aren't I",
+            "D": "don't I"
+          },
+          "correct_answer": "C",
+          "explanation": "Ngoại lệ kinh điển: Mệnh đề khẳng định với 'I am' luôn có phần câu hỏi đuôi là 'aren't I?' (không tồn tại 'amn't I')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd07-4",
+          "question": "Kiểm tra nhanh: Let's organize a charity book fair to help children in flooded areas, ______?",
+          "options": {
+            "A": "will we",
+            "B": "shall we",
+            "C": "don't we",
+            "D": "will you"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu đề nghị rủ rê bắt đầu bằng 'Let's + V' luôn đi với câu hỏi đuôi là 'shall we?'."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Nhóm Trường hợp đặc biệt 2: Từ phủ định ẩn & Đại từ bất định",
+          "body": "Đây là hai chiếc bẫy có tỷ lệ học sinh làm sai cao nhất trong đề thi vào 10 vì không có chữ 'not' hiện ra rõ ràng và có sự lệch giữa động từ số ít ở đầu với đại từ số nhiều ở cuối:",
+          "bullets": [
+            "Từ mang nghĩa PHỦ ĐỊNH ẨN: never, seldom, rarely, hardly, scarcely, barely, little, few, no, none. Khi mệnh đề chính chứa các từ này, cả mệnh đề ĐÃ mang nghĩa phủ định → phần đuôi BẮT BUỘC là KHẲNG ĐỊNH!",
+            "Cảnh giác phân biệt: 'few / little' (rất ít, hầu như không → nghĩa PHỦ ĐỊNH → đuôi KHẲNG ĐỊNH) khác với 'a few / a little' (một vài / một chút → nghĩa KHẲNG ĐỊNH → đuôi PHỦ ĐỊNH)!",
+            "Đại từ bất định chỉ NGƯỜI (everyone, everybody, someone, somebody, anyone, anybody, no one, nobody) → chia động từ SỐ ÍT ở mệnh đề chính, nhưng phần đuôi đổi thành 'THEY' và chia trợ động từ SỐ NHIỀU!",
+            "Đại từ bất định chỉ VẬT (everything, something, anything, nothing) → phần đuôi đổi thành 'IT' (số ít). Riêng 'nobody, no one, nothing' mang nghĩa phủ định sẵn nên phần đuôi phải ở dạng KHẲNG ĐỊNH!"
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "Bảng tổng hợp Nhóm Trường hợp đặc biệt 2",
+          "columns": [
+            "Mệnh đề chính (Cẩn thận bẫy ẩn!)",
+            "Phần câu hỏi đuôi CHUẨN"
+          ],
+          "rows": [
+            [
+              "Minh seldom / rarely / never eats fast food, ...\nShe can hardly hear what you're saying, ...",
+              "does he? (Đuôi khẳng định!)\ncan she? (Đuôi khẳng định!)"
+            ],
+            [
+              "There is LITTLE hope of winning, ... (Phủ định)\nThere is A LITTLE milk in the fridge, ... (Khẳng định)",
+              "is there? (Đuôi khẳng định)\nisn't there? (Đuôi phủ định)"
+            ],
+            [
+              "Everyone IS ready for the trip, ...\nSomebody HAS taken my umbrella, ...",
+              "aren't they? (Đổi is → aren't theo 'they'!)\nhaven't they? (Đổi has → haven't theo 'they'!)"
+            ],
+            [
+              "Nobody / No one phoned while I was out, ...\nNothing can stop her determination, ...",
+              "did they? (Nghĩa phủ định → đuôi khẳng định, dùng 'they')\ncan it? (Nghĩa phủ định → đuôi khẳng định, dùng 'it')"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd07-5",
+          "question": "Kiểm tra nhanh: Your grandfather rarely drinks soft drinks because they contain too much sugar, ______?",
+          "options": {
+            "A": "does he",
+            "B": "doesn't he",
+            "C": "isn't he",
+            "D": "did he"
+          },
+          "correct_answer": "A",
+          "explanation": "Trạng từ 'rarely' (hiếm khi) mang nghĩa phủ định ẩn nên mệnh đề chính được tính là câu phủ định → đuôi phải ở thể KHẲNG ĐỊNH ('does he')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd07-6",
+          "question": "Kiểm tra nhanh: Nobody in our class knows the answer to that tricky riddle, ______?",
+          "options": {
+            "A": "doesn't he",
+            "B": "does he",
+            "C": "don't they",
+            "D": "do they"
+          },
+          "correct_answer": "D",
+          "explanation": "'Nobody' vừa chỉ NGƯỜI (đại từ đuôi là 'they' → chia trợ động từ số nhiều 'do') vừa mang nghĩa PHỦ ĐỊNH (đuôi phải ở thể khẳng định) → 'do they'."
+        },
+        {
+          "type": "theory",
+          "heading": "5. Câu hỏi đuôi với mệnh đề 'I think / believe / suppose / expect + that + S2 + V2'",
+          "body": "Khi câu có 2 mệnh đề dạng 'Chủ ngữ + think/believe/suppose/guess/imagine/expect + (that) + S2 + V2', bạn phải kiểm tra xem chủ ngữ đầu câu là 'I' hay là ngôi khác:",
+          "bullets": [
+            "Chủ ngữ đầu là 'I' (I think / I believe / I suppose / I don't think...): Chia câu hỏi đuôi theo MỆNH ĐỀ PHỤ (S2 + V2). ĐẶC BIỆT: nếu có 'don't' ở mệnh đề đầu ('I don't think...') thì dấu phủ định được tính cho cả câu nên phần đuôi là KHẲNG ĐỊNH!",
+            "Chủ ngữ đầu KHÁC 'I' (He thinks / She believes / They suppose...): Chia câu hỏi đuôi bình thường theo MỆNH ĐỀ CHÍNH (doesn't he? / doesn't she? / don't they?)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Quy tắc chia đuôi cho câu có think / believe / suppose",
+          "formula": "1) I think / believe / suppose + (that) + S2 + V2  → Chia đuôi theo S2 + V2\n   I DON'T think + (that) + S2 + V2                → Đuôi KHẲNG ĐỊNH theo S2 + V2\n\n2) S1 (khác I) + thinks / believes + S2 + V2       → Chia đuôi theo S1 (Mệnh đề chính)",
+          "note": "Trong câu cảm thán 'What a beautiful day, isn't it?', phần đuôi lấy đại từ phù hợp với danh từ trong câu cảm thán (số ít → isn't it; số nhiều → aren't they).",
+          "examples": [
+            {
+              "en": "I think she will pass the entrance exam with flying colors, won't she?",
+              "vi": "Tôi nghĩ cô ấy sẽ đỗ kỳ thi vào 10 với điểm số xuất sắc, phải không?"
+            },
+            {
+              "en": "I don't believe they have finished the report yet, have they?",
+              "vi": "Tôi không tin là họ đã làm xong báo cáo đâu, đúng không? ('don't' → đuôi khẳng định 'have they')"
+            },
+            {
+              "en": "Hoa believes her team can win the championship, doesn't she?",
+              "vi": "Hoa tin rằng đội mình có thể vô địch, phải không? (Chủ ngữ là Hoa ≠ I → chia theo mệnh đề chính)"
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "3 Bước kiểm tra chéo để đạt 100% điểm Câu hỏi đuôi",
+          "content": "1. Quét tìm 'bẫy đặc biệt' trước khi chia: I am → aren't I; Let's → shall we; Mệnh lệnh → will you; I (don't) think + S2 → chia theo S2.\n2. Kiểm tra từ phủ định ẩn: never, seldom, rarely, hardly, little, few, nobody, no one, nothing → chốt ngay đuôi KHẲNG ĐỊNH.\n3. Kiểm tra đại từ & số của trợ động từ: Everyone/Somebody/Nobody → 'they' (đi với aren't/don't/haven't/do); Everything/Nothing/This/That → 'it'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd07-7",
+          "question": "Kiểm tra nhanh: I don't think Nam will be able to finish the assignment before 5 p.m., ______?",
+          "options": {
+            "A": "do I",
+            "B": "don't I",
+            "C": "won't he",
+            "D": "will he"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu bắt đầu bằng 'I don't think + S2 + V2' → chia đuôi theo mệnh đề phụ ('Nam will'), nhưng vì có 'don't' phủ định ở đầu nên phần đuôi phải ở thể KHẲNG ĐỊNH → 'will he'."
+        }
+      ]
+    }
+  ]
+}

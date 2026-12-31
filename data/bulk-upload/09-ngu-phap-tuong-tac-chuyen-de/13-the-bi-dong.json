@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd13-the-bi-dong",
+      "category": "grammar",
+      "title": "Chuyên đề 13: Câu bị động (Passive Voice)",
+      "subtitle": "Quy tắc chuyển Chủ động → Bị động cho 8 thì cốt lõi & Modal verbs, Bị động đặc biệt (nhờ vả have/get sth done, tường thuật It is said that..., make/need) & trật tự Nơi chốn – by O – Thời gian",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 23,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Bản chất & 4 bước chuyển đổi Chủ động → Bị động",
+          "body": "Câu bị động được dùng khi ta muốn nhấn mạnh ĐỐI TƯỢNG CHỊU TÁC ĐỘNG của hành động, hoặc khi không biết/không cần nêu rõ người thực hiện hành động. Động từ bị động LUÔN có hai thành phần bắt buộc: trợ động từ BE (chia theo đúng thì của câu chủ động và hòa hợp với chủ ngữ mới) + Phân từ hai (V3/ed).",
+          "bullets": [
+            "Bước 1: Đưa Tân ngữ (O) của câu chủ động lên làm Chủ ngữ (S) mới.",
+            "Bước 2: Chia động từ TO BE theo đúng THÌ của động từ chủ động và số ít/nhiều của chủ ngữ mới.",
+            "Bước 3: Đưa động từ chính về dạng Quá khứ phân từ (V3/ed).",
+            "Bước 4: Đưa Chủ ngữ cũ xuống cuối thành 'by + O'. BỎ 'by + O' khi chủ ngữ cũ không xác định: people, they, someone, somebody, everyone, no one, nobody (nếu là no one/nobody nhớ chuyển câu bị động sang thể PHỦ ĐỊNH!)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức tổng quát & Quy tắc vị trí Trạng từ Nơi chốn – by O – Thời gian",
+          "formula": "Chủ động: S + V + O  →  Bị động: O + BE (chia thì) + V3/ed + [Trạng từ Nơi chốn] + (by S) + [Trạng từ Thời gian]",
+          "note": "Thần chú vị trí cuối câu: NƠI — BY — THỜI (Place + by O + Time). VD: The letter was found ON THE DESK by Mary YESTERDAY.",
+          "examples": [
+            {
+              "en": "Active: Workers built this bridge in 1995. → Passive: This bridge was built in 1995.",
+              "vi": "Cây cầu này được xây dựng vào năm 1995. (Bỏ 'by workers' vì không cần thiết hoặc giữ nếu muốn nhấn mạnh)."
+            },
+            {
+              "en": "Active: Nobody has cleaned the classroom yet. → Passive: The classroom hasn't been cleaned yet.",
+              "vi": "Phòng học vẫn chưa được lau dọn. ('Nobody' mất đi nhưng biến động từ thành phủ định 'hasn't been cleaned')."
+            }
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng chuyển đổi Bị động đầy đủ 8 thì thi vào 10 + Động từ khuyết thiếu",
+          "columns": [
+            "Thì / Dạng Chủ động (Active)",
+            "Công thức Bị động (Passive — BE + V3/ed)"
+          ],
+          "rows": [
+            [
+              "Hiện tại đơn: V(s/es)",
+              "am / is / are + V3/ed  (VD: English is spoken worldwide.)"
+            ],
+            [
+              "Quá khứ đơn: V2/ed",
+              "was / were + V3/ed  (VD: The phone was invented in 1876.)"
+            ],
+            [
+              "Hiện tại tiếp diễn: am/is/are + V-ing",
+              "am / is / are + being + V3/ed  (VD: A new road is being built.)"
+            ],
+            [
+              "Quá khứ tiếp diễn: was/were + V-ing",
+              "was / were + being + V3/ed  (VD: Dinner was being cooked at 6 p.m.)"
+            ],
+            [
+              "Hiện tại hoàn thành: have/has + V3/ed",
+              "have / has + been + V3/ed  (VD: The report has been finished.)"
+            ],
+            [
+              "Quá khứ hoàn thành: had + V3/ed",
+              "had + been + V3/ed  (VD: The room had been decorated before we arrived.)"
+            ],
+            [
+              "Tương lai đơn: will + V-inf",
+              "will + be + V3/ed  (VD: The results will be announced tomorrow.)"
+            ],
+            [
+              "Tương lai gần: am/is/are going to + V-inf",
+              "am / is / are going to + be + V3/ed  (VD: A concert is going to be held.)"
+            ],
+            [
+              "Modal verbs: can/could/must/should/may/might/have to/used to + V",
+              "Modal + be + V3/ed  (VD: Plastic waste must be recycled properly.)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd13-1",
+          "question": "A new sports center ______ in our neighborhood at the moment.",
+          "options": {
+            "A": "builds",
+            "B": "is building",
+            "C": "is being built",
+            "D": "has been built"
+          },
+          "correct_answer": "C",
+          "explanation": "Dấu hiệu 'at the moment' → Hiện tại tiếp diễn. Chủ ngữ 'A new sports center' (trung tâm thể thao) không tự xây mà 'được xây dựng' → Bị động Hiện tại tiếp diễn: is being built. Chọn C."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd13-2",
+          "question": "Choose the sentence closest in meaning: 'They placed the statue in the park yesterday.'",
+          "options": {
+            "A": "The statue was placed yesterday in the park.",
+            "B": "The statue was placed in the park yesterday.",
+            "C": "The statue is placed in the park yesterday.",
+            "D": "The statue has been placed in the park yesterday."
+          },
+          "correct_answer": "B",
+          "explanation": "Quá khứ đơn bị động dùng 'was placed', trạng từ nơi chốn ('in the park') đứng trước trạng từ thời gian ('yesterday'), bỏ 'by them'. Chọn B."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Bị động đặc biệt (Phần ăn điểm 9–10 trong đề thi)",
+          "body": "Ngoài 8 thì cơ bản, đề thi tuyển sinh vào 10 (đặc biệt phần Viết lại câu đồng nghĩa) thường xuyên kiểm tra 5 cấu trúc bị động đặc biệt dưới đây:",
+          "bullets": [
+            "1) THỂ NHỜ VẢ (Causative — thuê/nhờ ai làm gì cho mình): Active: have sb V-inf / get sb to V → Passive: have / get + something (vật) + V3/ed + (by sb). VD: I had my bike repaired yesterday. (Tôi đã mang xe đi sửa hôm qua).",
+            "2) BỊ ĐỘNG TƯỜNG THUẬT (say, think, believe, report, expect, know, rumor): Active: People say that S2 + V2. → Cách 1 (chủ ngữ giả): It is said that S2 + V2. → Cách 2 (đưa S2 lên đầu): S2 + is/are said + to V (nếu V2 cùng thì/tương lai với V1) HOẶC to have V3/ed (nếu V2 xảy ra TRƯỚC V1, ví dụ V1 hiện tại còn V2 quá khứ/HTHT).",
+            "3) ĐỘNG TỪ MAKE / SEE / HEAR / WATCH: Active: make sb V-inf → Passive: be made TO V-inf (PHẢI CÓ 'TO'!). VD: They made us wait → We were made to wait. (Còn 'let sb V' khi đổi sang bị động dùng 'be allowed to V').",
+            "4) ĐỘNG TỪ CÓ 2 TÂN NGỮ (give, send, buy, show, tell, offer, lend): Có 2 cách chuyển. Nếu đưa vật lên làm chủ ngữ, nhớ thêm giới từ 'to' (give/send/show/lend/tell) hoặc 'for' (buy/make/cook) trước tân ngữ người. VD: He gave me a book → I was given a book / A book was given TO me.",
+            "5) BỊ ĐỘNG VỚI NEED: Chủ ngữ là NGƯỜI → need + to V (I need to wash my car). Chủ ngữ là VẬT → need + V-ing = need + to be V3/ed (My car needs washing = My car needs to be washed)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức chốt nhanh 3 dạng Bị động đặc biệt hay viết lại câu nhất",
+          "formula": "1) have/get + sth + V3/ed   |   2) S2 + be + said/believed + to V / to have V3/ed   |   3) Vật + need + V-ing / to be V3/ed",
+          "note": "Trong bị động tường thuật (dạng 2), so sánh thì của V1 và V2: V1 hiện tại + V2 hiện tại → to V; V1 hiện tại + V2 quá khứ đơn / hiện tại hoàn thành → to have V3/ed; V1 hiện tại + V2 hiện tại tiếp diễn → to be V-ing.",
+          "examples": [
+            {
+              "en": "People believe that he stole the painting. → He is believed to have stolen the painting.",
+              "vi": "Người ta tin rằng anh ta đã đánh cắp bức tranh. (V1 'believe' hiện tại, V2 'stole' quá khứ → dùng 'to have stolen')."
+            },
+            {
+              "en": "We are going to have our house painted before Tet.",
+              "vi": "Chúng tôi sắp thuê sơn lại nhà trước Tết. (have + vật + V3/ed)."
+            },
+            {
+              "en": "Your hair is too long; it needs cutting / to be cut.",
+              "vi": "Tóc bạn dài quá rồi; nó cần được cắt đi."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd13-3",
+          "question": "My laptop broke down yesterday, so I have to get it ______ this afternoon.",
+          "options": {
+            "A": "repair",
+            "B": "to repair",
+            "C": "repaired",
+            "D": "repairing"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc bị động nhờ vả với vật ('it' = my laptop): get + something + V3/ed → 'get it repaired'. Chọn C."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd13-4",
+          "question": "Choose the correct rewrite: 'People say that the ancient temple was built in the 11th century.'",
+          "options": {
+            "A": "The ancient temple is said to build in the 11th century.",
+            "B": "The ancient temple is said to have been built in the 11th century.",
+            "C": "The ancient temple was said to be built in the 11th century.",
+            "D": "It is said that the ancient temple built in the 11th century."
+          },
+          "correct_answer": "B",
+          "explanation": "V1 'say' ở Hiện tại đơn → 'is said'. V2 'was built' ở Quá khứ đơn (xảy ra trước V1) VÀ mang nghĩa bị động → dùng 'to have been V3/ed' ('to have been built'). Chọn B."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd13-5",
+          "question": "Because the flight was delayed, all the passengers were made ______ at the airport for three hours.",
+          "options": {
+            "A": "wait",
+            "B": "waiting",
+            "C": "to wait",
+            "D": "waited"
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ động là 'make sb + V-inf', nhưng khi chuyển sang Bị động BẮT BUỘC phải trả lại 'to': 'be made to V-inf' → 'were made to wait'. Chọn C."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Phân biệt nhanh: Nội động từ (KHÔNG có bị động) vs. Ngoại động từ",
+          "columns": [
+            "KHÔNG chia bị động (Nội động từ)",
+            "Cần chia bị động (Ngoại động từ)"
+          ],
+          "rows": [
+            [
+              "happen, occur, take place (xảy ra): The accident happened yesterday. (KHÔNG viết 'was happened'!)",
+              "cause (gây ra): The accident was caused by careless driving."
+            ],
+            [
+              "appear, disappear (xuất hiện, biến mất): My keys disappeared.",
+              "steal, hide, lose: My keys were stolen."
+            ],
+            [
+              "arrive, rise, die, sleep, seem, belong to, consist of: This book belongs to me.",
+              "own, compose, produce: This factory is owned by a local company."
+            ],
+            [
+              "Chủ ngữ là NGƯỜI + need + to V: I need to clean the floor.",
+              "Chủ ngữ là VẬT + need + V-ing / to be V3/ed: The floor needs cleaning / to be cleaned."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh 3 bẫy Bị động học sinh hay mất điểm nhất",
+          "content": "1) Bẫy nội động từ 'happen / occur / take place / belong to / disappear': Dù dịch tiếng Việt nghe có vẻ giống bị động (VD: 'Tai nạn xảy ra lúc 8 giờ'), các động từ này TUYỆT ĐỐI KHÔNG chia bị động (sai: was happened / is belonged to).\n2) Bẫy 'by' vs. 'with': Dùng 'by' cho TÁC NHÂN (người, động vật, lực lượng tự nhiên: killed by a hunter, damaged by the storm); dùng 'with' cho CÔNG CỤ / CHẤT LIỆU (cut with a knife, filled with water, covered with snow).\n3) Bẫy 'be made of' vs. 'be made from': 'made of' khi chất liệu KHÔNG biến đổi bản chất (This table is made of wood); 'made from' khi chất liệu ĐÃ biến đổi hoàn toàn (Paper is made from wood; Wine is made from grapes)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd13-6",
+          "question": "Look at those dirty windows! They really need ______ before the guests arrive.",
+          "options": {
+            "A": "clean",
+            "B": "to clean",
+            "C": "cleaning",
+            "D": "cleaned"
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ ngữ 'They' (= those dirty windows, là VẬT) đi với 'need' mang nghĩa bị động → dùng 'need + V-ing' ('need cleaning') hoặc 'need to be cleaned'. Chọn C."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd13-7",
+          "question": "The serious earthquake ______ last night, and hundreds of houses ______ by the strong shaking.",
+          "options": {
+            "A": "was happened / destroyed",
+            "B": "happened / were destroyed",
+            "C": "was happened / were destroyed",
+            "D": "happened / destroyed"
+          },
+          "correct_answer": "B",
+          "explanation": "'happen' là nội động từ nên KHÔNG có dạng bị động → 'happened'. Vế 2 có 'by the strong shaking' và chủ ngữ 'houses' chịu tác động → bị động Quá khứ đơn 'were destroyed'. Chọn B."
+        }
+      ]
+    }
+  ]
+}

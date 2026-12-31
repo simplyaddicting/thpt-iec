@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd17-cum-tu-va-menh-de",
+      "category": "grammar",
+      "title": "Chuyên đề 17: Cụm từ & Mệnh đề (Nguyên nhân, Nhượng bộ, Mục đích, Kết quả)",
+      "subtitle": "Làm chủ 5 cặp chuyển đổi giữa Cụm từ và Mệnh đề (Nhượng bộ, Nguyên nhân, Mục đích, Kết quả, Cách thức) — chiếm trọng số cực lớn ở cả trắc nghiệm lẫn viết lại câu thi vào 10",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 27,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Phân biệt cốt lõi: Cụm từ (Phrase) vs Mệnh đề (Clause)",
+          "body": "Hầu hết các câu bẫy trong chuyên đề này chỉ xoay quanh MỘT câu hỏi duy nhất: 'Phía sau chỗ trống là CỤM TỪ hay MỆNH ĐỀ?' Nếu phân biệt được trong 2 giây, bạn sẽ giải quyết gọn gàng cả phần trắc nghiệm lẫn viết lại câu đồng nghĩa.",
+          "bullets": [
+            "Mệnh đề (Clause) = Chủ ngữ (S) + Động từ chia thì (V). VD: it rained heavily, she was tired, he lacks experience.",
+            "Cụm từ (Phrase) = Danh từ / Cụm danh từ (N/NP) hoặc Danh động từ (V-ing) — KHÔNG có động từ chia thì. VD: the heavy rain, her tiredness, lacking experience.",
+            "Mẹo 'cứu cánh' khi viết lại câu: Cụm 'the fact that + S + V' được tính như một CỤM DANH TỪ, nên luôn dùng được sau Despite / In spite of!"
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Nhượng bộ (Concession): ALTHOUGH vs DESPITE & NO MATTER",
+          "columns": [
+            "Mệnh đề Nhượng bộ (+ S + V)",
+            "Cụm từ Nhượng bộ (+ N / V-ing)"
+          ],
+          "rows": [
+            [
+              "Although / Though / Even though + S + V, S + V\nVD: Although it rained heavily, we went to school on time.",
+              "Despite / In spite of + N / V-ing / the fact that + S + V, S + V\nVD: Despite the heavy rain, we went to school on time."
+            ],
+            [
+              "No matter what/who/where/when + S + V\nNo matter how + adj/adv + S + V\nVD: No matter how hard he tried, he couldn't lift the box.",
+              "Tương đương từ ghép:\nWhatever / Whoever / Wherever / Whenever + S + V\nHowever + adj/adv + S + V\nVD: However hard he tried, he couldn't lift the box."
+            ],
+            [
+              "Cấu trúc nhấn mạnh nâng cao:\nAdj/Adv + as / though + S + V, S + V\nVD: Tired as/though she was, she finished the report.",
+              "Cấm tuyệt đối:\n❌ KHÔNG viết 'Although ... but ...'\n❌ KHÔNG viết 'Despite of ...' (chỉ có 'Despite' hoặc 'In spite of')"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd17-1",
+          "question": "______ having a terrible headache, Minh still tried to complete his assignment.",
+          "options": {
+            "A": "Although",
+            "B": "Because",
+            "C": "Despite",
+            "D": "Even though"
+          },
+          "correct_answer": "C",
+          "explanation": "Phía sau là cụm V-ing ('having a terrible headache'), nghĩa nhượng bộ ('mặc dù đau đầu dữ dội nhưng Minh vẫn cố làm xong bài') → dùng 'Despite'."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Nguyên nhân (Reason): BECAUSE vs BECAUSE OF",
+          "columns": [
+            "Mệnh đề Nguyên nhân (+ S + V)",
+            "Cụm từ Nguyên nhân (+ N / V-ing)"
+          ],
+          "rows": [
+            [
+              "Because / Since / As / Now that + S + V\nVD: We stayed indoors because the weather was awful.",
+              "Because of / Due to / Owing to / Thanks to + N / V-ing\nVD: We stayed indoors because of the awful weather."
+            ],
+            [
+              "Mẹo chuyển MĐ → Cụm từ (4 công thức vàng):\n1) Cùng chủ ngữ: bỏ S, đổi V → V-ing\nVD: Because she was ill → Because of being ill",
+              "2) Đại từ + be + Adj → Tính từ sở hữu + Danh từ\nVD: Because he was careless → Because of his carelessness\n3) The + N + be + Adj → The + Adj + N\nVD: Because the traffic was heavy → Because of the heavy traffic"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd17-2",
+          "question": "The outdoor concert had to be cancelled ______ the sudden storm.",
+          "options": {
+            "A": "because",
+            "B": "since",
+            "C": "although",
+            "D": "due to"
+          },
+          "correct_answer": "D",
+          "explanation": "'the sudden storm' là cụm danh từ (không có động từ), chỉ nguyên nhân buổi hòa nhạc bị hủy → dùng 'due to' (= because of / owing to)."
+        },
+        {
+          "type": "formula",
+          "title": "4. Mục đích (Purpose): SO THAT vs IN ORDER TO / SO AS TO",
+          "formula": "• Cụm từ mục đích (cùng chủ ngữ):  to / in order (not) to / so as (not) to + V(nguyên thể)\n• Mệnh đề mục đích (cùng hoặc khác chủ ngữ):  so that / in order that + S + can/could/will/would + (not) + V",
+          "note": "KHÔNG dùng 'not to V' đứng một mình để chỉ mục đích! Phải viết 'in order not to V' hoặc 'so as not to V'. Khi câu chính ở Quá khứ, trong mệnh đề 'so that' phải dùng 'could / would' (không dùng can/will).",
+          "examples": [
+            {
+              "en": "She spoke softly in order not to wake the baby up. (= so that she wouldn't wake the baby up.)",
+              "vi": "Cô ấy nói khẽ để không làm em bé thức giấc."
+            },
+            {
+              "en": "I gave him my phone number so that he could contact me easily.",
+              "vi": "Tôi đưa anh ấy số điện thoại để anh ấy có thể liên lạc với tôi dễ dàng. (Khác chủ ngữ → dùng 'so that')"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd17-3",
+          "question": "Nam set two alarms ______ oversleep and miss the morning bus.",
+          "options": {
+            "A": "in order not to",
+            "B": "not to",
+            "C": "so that not to",
+            "D": "in order to not"
+          },
+          "correct_answer": "A",
+          "explanation": "Chỉ mục đích phủ định dùng 'in order not to V' hoặc 'so as not to V'. Lưu ý vị trí 'not' đứng ngay trước 'to'."
+        },
+        {
+          "type": "formula",
+          "title": "5. Kết quả (Result): SO...THAT, SUCH...THAT, TOO...TO, ENOUGH...TO",
+          "formula": "1) S + V + SO + adj/adv + THAT + S + V\n   (Nâng cao: SO + many/few + N(đếm được số nhiều) | SO + much/little + N(không đếm được) + THAT)\n2) S + V + SUCH + (a/an) + adj + N + THAT + S + V\n3) S + V + TOO + adj/adv + (for O) + TO V  (quá... đến nỗi KHÔNG thể)\n4) S + V + adj/adv + ENOUGH + (for O) + TO V  |  ENOUGH + N + TO V  (đủ... để)",
+          "note": "Cẩn thận danh từ không đếm được hoặc danh từ số nhiều sau SUCH: KHÔNG có 'a/an' (VD: such bad weather, such nice people — KHÔNG viết 'such a bad weather'!).",
+          "examples": [
+            {
+              "en": "The math problem was so difficult that nobody could solve it. = It was such a difficult math problem that nobody could solve it.",
+              "vi": "Bài toán khó đến nỗi không ai giải được."
+            },
+            {
+              "en": "The coffee is too hot for me to drink. = The coffee isn't cool enough for me to drink.",
+              "vi": "Cà phê quá nóng đối với tôi để uống. (Lưu ý: KHÔNG thêm 'it' sau 'drink'!)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd17-4",
+          "question": "It was ______ that we decided to go for a picnic by the lake.",
+          "options": {
+            "A": "so nice weather",
+            "B": "such a nice weather",
+            "C": "such nice weather",
+            "D": "too nice weather"
+          },
+          "correct_answer": "C",
+          "explanation": "'weather' là danh từ KHÔNG đếm được nên dùng 'such + adj + N' KHÔNG có 'a/an' → 'such nice weather'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd17-5",
+          "question": "There were ______ applicants for the scholarship that the committee had to hold two rounds.",
+          "options": {
+            "A": "such many",
+            "B": "so many",
+            "C": "so much",
+            "D": "too much"
+          },
+          "correct_answer": "B",
+          "explanation": "Đi với 'many / much / few / little' luôn dùng SO (không dùng SUCH). 'applicants' là danh từ đếm được số nhiều → dùng 'so many'."
+        },
+        {
+          "type": "formula",
+          "title": "6. Mệnh đề chỉ Cách thức (Manner): AS IF / AS THOUGH",
+          "formula": "• Có thể có thật ở hiện tại:  S + V(HTĐ) + as if / as though + S + V(HTĐ/HTTD)\n• Giả định trái hiện tại:     S + V(HTĐ) + as if / as though + S + V2/ed (to be → were)\n• Giả định trái quá khứ:      S + V(QKĐ) + as if / as though + S + had + V3/ed",
+          "note": "'as if / as though' nghĩa là 'như thể là'. Trong đề thi vào 10, dạng giả định trái thực tế (lùi 1 thì, dùng 'were' cho mọi ngôi) xuất hiện phổ biến nhất.",
+          "examples": [
+            {
+              "en": "He talks as if he knew everything about astrophysics (but in fact he doesn't).",
+              "vi": "Anh ta nói như thể anh ta biết mọi thứ về vật lý thiên văn vậy (thực tế không biết)."
+            },
+            {
+              "en": "Look at those dark clouds! It looks as if it is going to rain.",
+              "vi": "Nhìn những đám mây đen kia kìa! Trông như thể trời sắp mưa đấy. (Có thật → không lùi thì)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd17-6",
+          "question": "She spends money extravagantly as though she ______ a billionaire.",
+          "options": {
+            "A": "is",
+            "B": "will be",
+            "C": "has been",
+            "D": "were"
+          },
+          "correct_answer": "D",
+          "explanation": "Giả định trái với thực tế ở hiện tại sau 'as though' (thực tế cô ấy không phải tỷ phú) → lùi thì về Quá khứ giả định, dùng 'were' cho mọi ngôi."
+        },
+        {
+          "type": "tip",
+          "title": "7. 4 cái bẫy 'chết người' cần né trong bài Viết lại câu",
+          "content": "1) Cấm lặp cặp: KHÔNG viết 'Although ... but ...' và KHÔNG viết 'Because ... so ...'. Trong 1 câu tiếng Anh chỉ dùng MỘT liên từ.\n2) Cấm lặp tân ngữ cuối câu 'too...to / enough...to': Viết 'The box is too heavy for me to lift' (KHÔNG thêm 'it' ở cuối vì 'The box' đã là chủ ngữ rồi).\n3) Phân biệt vị trí ENOUGH: Tính từ/Trạng từ đứng TRƯỚC enough (tall enough, quickly enough), nhưng Danh từ đứng SAU enough (enough money, enough time).\n4) Đổi nghĩa khi chuyển 'too...to' ↔ 'not...enough': Phải dùng tính từ TRÁI NGHĨA! VD: 'too young to drive' = 'not old enough to drive'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd17-7",
+          "question": "Chọn câu đồng nghĩa đúng nhất: 'The suitcase was so heavy that the little boy couldn't carry it.'",
+          "options": {
+            "A": "The suitcase was too heavy for the little boy to carry it.",
+            "B": "The suitcase was too heavy for the little boy to carry.",
+            "C": "The suitcase was not heavy enough for the little boy to carry.",
+            "D": "It was such heavy suitcase that the little boy couldn't carry it."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu A sai vì thừa tân ngữ 'it' ở cuối; câu C sai nghĩa (phải là 'not light enough'); câu D thiếu mạo từ 'a' (such a heavy suitcase). Chỉ câu B đúng chuẩn!"
+        }
+      ]
+    }
+  ]
+}

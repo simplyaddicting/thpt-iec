@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01i-tuong-lai-gan",
+      "category": "grammar",
+      "title": "Thì Tương lai gần (Near Future — Be Going To)",
+      "subtitle": "Hiểu sâu cấu trúc am/is/are going to + V, phân biệt chuẩn xác với Will và Hiện tại tiếp diễn mang nghĩa tương lai trong bài thi vào 10",
+      "level": "thcs",
+      "estimated_minutes": 12,
+      "is_free_preview": false,
+      "order_index": 9,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Hai cách dùng cốt lõi của thì Tương lai gần (Be Going To)",
+          "body": "Khác với 'will' mang tính tự phát hoặc cảm tính, cấu trúc 'be going to + V-inf' nhấn mạnh sự CHẮC CHẮN CÓ CƠ SỞ — thể hiện qua 2 tình huống vàng sau đây:",
+          "bullets": [
+            "Cách dùng 1 — Kế hoạch, dự định đã có từ trước (Pre-decided plans & intentions): Hành động đã được suy nghĩ, quyết định trước thời điểm nói (thường có dấu hiệu chuẩn bị như đã mua sơn, đã tiết kiệm tiền, đã đặt vé...).",
+            "Cách dùng 2 — Dự đoán có bằng chứng rõ ràng ở hiện tại (Predictions with visible present evidence): Mắt thấy, tai nghe dấu hiệu ngay lúc nói nên chắc chắn sự việc sắp xảy ra (mây đen kéo tới → sắp mưa; ai đó cầm chén nghiêng → sắp làm rơi).",
+            "Mở rộng: 'was / were going to + V' diễn tả một dự định trong quá khứ nhưng cuối cùng đã KHÔNG thực hiện được (VD: I was going to call you, but my phone died.)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức đầy đủ của Be Going To",
+          "formula": "(+) Khẳng định:  S + am / is / are + going to + V-inf\n(-) Phủ định:    S + am not / isn't / aren't + going to + V-inf\n(?) Nghi vấn:    Am / Is / Are + S + going to + V-inf ?\n                 → Yes, S + am / is / are.  /  No, S + am not / isn't / aren't.\n(?) Từ để hỏi:   Wh-word + am / is / are + S + going to + V-inf ?",
+          "note": "Chia động từ 'to be' đúng theo chủ ngữ: I → am | He, She, It, Danh từ số ít → is | You, We, They, Danh từ số nhiều → are. Động từ phía sau 'going to' LUÔN là động từ nguyên mẫu (V-inf).",
+          "examples": [
+            {
+              "en": "We have bought some paint. We are going to redecorate our bedroom this weekend.",
+              "vi": "Chúng tôi đã mua sơn rồi. Cuối tuần này chúng tôi dự định sơn sửa lại phòng ngủ."
+            },
+            {
+              "en": "Look at those dark clouds! It is going to rain heavily.",
+              "vi": "Nhìn những đám mây đen kia kìa! Trời sắp mưa to rồi đấy."
+            },
+            {
+              "en": "Are you going to join the English speaking club next semester?",
+              "vi": "Kỳ tới bạn có dự định tham gia câu lạc bộ nói tiếng Anh không?"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01i-1",
+          "question": "Kiểm tra nhanh 1: Look at those thick black clouds in the sky! It ______ soon.",
+          "options": {
+            "A": "rains",
+            "B": "is going to rain",
+            "C": "will have rained",
+            "D": "rained"
+          },
+          "correct_answer": "B",
+          "explanation": "'Look at those thick black clouds' là bằng chứng rõ ràng mắt thấy ngay ở hiện tại → dự đoán có căn cứ dùng 'is going to rain'."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Dấu hiệu ngữ cảnh nhận biết Be Going To trong đề thi",
+          "columns": [
+            "Tình huống / Dấu hiệu trong đề",
+            "Ví dụ điển hình"
+          ],
+          "rows": [
+            [
+              "Có hành động chuẩn bị trước:\nbought tickets / saved money / bought paint / decided to...",
+              "She has saved enough money. She is going to buy a new laptop.\n(Cô ấy đã tiết kiệm đủ tiền. Cô ấy định mua một chiếc laptop mới.)"
+            ],
+            [
+              "Câu cảm thán chỉ dấu hiệu hiện tại:\nLook! / Watch out! / Be careful! / Listen!",
+              "Watch out! That boy is going to fall off his bike!\n(Cẩn thận! Cậu bé kia sắp ngã xe đạp rồi!)"
+            ],
+            [
+              "Tình huống hiện tại dẫn tới kết quả hiển nhiên:\n80-0 in the last minute, 8 months pregnant, running late...",
+              "It's 7:55 and the exam starts at 8:00. We are going to be late!\n(7 giờ 55 rồi mà 8 giờ thi. Chúng ta sắp muộn mất rồi!)"
+            ],
+            [
+              "Trạng từ thời gian tương lai đi kèm ngữ cảnh kế hoạch:\ntonight, this weekend, next month, this summer",
+              "What are you going to wear to the graduation party tonight?\n(Tối nay bạn định mặc gì tới tiệc tốt nghiệp?)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01i-2",
+          "question": "Kiểm tra nhanh 2: My parents have already booked the hotel rooms. We ______ three days in Nha Trang next month.",
+          "options": {
+            "A": "spend",
+            "B": "spent",
+            "C": "are going to spend",
+            "D": "were spending"
+          },
+          "correct_answer": "C",
+          "explanation": "Bố mẹ đã đặt phòng khách sạn từ trước ('have already booked') → kế hoạch đã định sẵn → dùng Tương lai gần 'are going to spend'."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Phân biệt: Be Going To vs Will",
+          "columns": [
+            "Be Going To (Có kế hoạch / Có căn cứ)",
+            "Will (Tức thời / Dự đoán cảm tính)"
+          ],
+          "rows": [
+            [
+              "Đã quyết định TRƯỚC khi nói:\n'Why did you buy flour and eggs?' — 'I'm going to make a cake.'",
+              "Quyết định NGAY LÚC NÓI:\n'We're out of milk.' — 'Really? I'll go and buy some now.'"
+            ],
+            [
+              "Dự đoán dựa vào DẤU HIỆU HIỆN TẠI:\nThe traffic is terrible. We are going to miss the train.",
+              "Dự đoán theo SUY NGHĨ CHỦ QUAN (think, hope, probably):\nI think Vietnam will win the match tonight."
+            ],
+            [
+              "Nhấn mạnh ý định cá nhân đã ấp ủ:\nI'm going to study harder this term.",
+              "Dùng cho lời hứa, giúp đỡ, yêu cầu:\nI'll help you with your math homework."
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "4. Phân biệt nâng cao: Be Going To vs Hiện tại tiếp diễn (nghĩa tương lai)",
+          "columns": [
+            "Be Going To (Dự định cá nhân)",
+            "Hiện tại tiếp diễn: am/is/are + V-ing (Lịch hẹn cố định)"
+          ],
+          "rows": [
+            [
+              "Thể hiện Ý ĐỊNH (intention) trong đầu, chưa nhất thiết chốt giờ giấc hay đối tác cụ thể.",
+              "Thể hiện SẮP XẾP CỤ THỂ (fixed arrangement): đã chốt giờ, địa điểm, đặt lịch hẹn với người khác."
+            ],
+            [
+              "VD: I'm going to learn Japanese someday.\n(Tôi dự định học tiếng Nhật — mới là ý định.)",
+              "VD: I'm meeting Dr. Minh at 3 p.m. tomorrow.\n(Tôi có lịch hẹn gặp bác sĩ Minh lúc 3 giờ chiều mai.)"
+            ],
+            [
+              "Dùng được cho DỰ ĐOÁN thời tiết / vật vô tri:\nIt is going to rain. (ĐÚNG)",
+              "KHÔNG dùng cho dự đoán thời tiết / việc ngoài tầm kiểm soát:\nIt is raining tomorrow. (SAI!)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01i-3",
+          "question": "Kiểm tra nhanh 3: Be careful with that ladder! You ______ off if you don't hold on tightly.",
+          "options": {
+            "A": "are going to fall",
+            "B": "fell",
+            "C": "have fallen",
+            "D": "fall"
+          },
+          "correct_answer": "A",
+          "explanation": "'Be careful with that ladder!' chỉ tình huống nguy hiểm đang thấy ngay trước mắt → dự đoán sự việc sắp xảy ra có căn cứ → chọn 'are going to fall'."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo phòng thi 1: Tránh lặp từ với động từ 'go' và 'come'",
+          "content": "Trong tiếng Anh tự nhiên, người ta thường TRÁNH nói lặp 'be going to go' hoặc 'be going to come'. Thay vào đó, hãy rút gọn bằng thì Hiện tại tiếp diễn:\n• Thay vì: We are going to go to Da Nang next week. → Tự nhiên hơn: We are going to Da Nang next week.\n• Thay vì: Is she going to come to the party? → Tự nhiên hơn: Is she coming to the party?\nTuy nhiên trong bài tập ngữ pháp cơ bản, nếu chỉ có đáp án 'is going to go' hợp ngữ pháp nhất thì vẫn đúng quy tắc."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo phòng thi 2: Coi chừng bẫy 'going to + V-ing' hoặc thiếu 'to be'!",
+          "content": "Học sinh rất hay mất điểm oan vì 2 lỗi hình thức sau:\n1. Quên động từ 'to be': viết 'She going to buy...' (SAI) → phải có 'is': 'She is going to buy...'.\n2. Chia sai động từ sau 'going to': viết 'He is going to playing...' hoặc 'He is going to plays...' (SAI) → sau 'going to' LUÔN là V nguyên mẫu ('He is going to play...').\n3. Lưu ý câu phân biệt kinh điển: 'Look! It's going to rain' (có bằng chứng) khác hoàn toàn 'I think it will rain' (ý kiến cá nhân)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01i-4",
+          "question": "Kiểm tra nhanh 4: 'Why are you turning on the television?' — 'I ______ the news.'",
+          "options": {
+            "A": "will watch",
+            "B": "am going to watch",
+            "C": "watch",
+            "D": "watched"
+          },
+          "correct_answer": "B",
+          "explanation": "Người nói bật tivi vì ĐÃ CÓ Ý ĐỊNH xem tin tức từ trước khi trả lời câu hỏi → chọn Tương lai gần 'am going to watch'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01i-5",
+          "question": "Kiểm tra nhanh 5: 'Oh no, I left my wallet at home!' — 'Don't worry, I ______ you some money.'",
+          "options": {
+            "A": "am going to lend",
+            "B": "lend",
+            "C": "will lend",
+            "D": "lent"
+          },
+          "correct_answer": "C",
+          "explanation": "Đối chiếu Will vs Be going to: người nghe mới biết bạn quên ví ngay lúc nói nên đưa ra lời đề nghị giúp tức thời → phải dùng 'will lend' (KHÔNG dùng 'am going to lend')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01i-6",
+          "question": "Kiểm tra nhanh 6: What ______ your brother ______ after he graduates from high school?",
+          "options": {
+            "A": "is / going to do",
+            "B": "does / going to do",
+            "C": "is / going to doing",
+            "D": "are / going to do"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu hỏi với 'be going to': 'Wh-word + am/is/are + S + going to + V-inf?'. Chủ ngữ 'your brother' số ít → 'is / going to do'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01i-7",
+          "question": "Kiểm tra nhanh 7: Choose the correct sentence to describe a fixed appointment with a specific time and person:",
+          "options": {
+            "A": "I am meeting my English tutor at 5 p.m. tomorrow.",
+            "B": "I meet my English tutor at 5 p.m. tomorrow.",
+            "C": "It is raining at 5 p.m. tomorrow.",
+            "D": "I am going to meeting my English tutor at 5 p.m. tomorrow."
+          },
+          "correct_answer": "A",
+          "explanation": "Lịch hẹn đã chốt cụ thể thời gian (5 p.m. tomorrow) và đối tác (my English tutor) dùng Hiện tại tiếp diễn ('am meeting'). Câu C sai vì không dùng HTTD dự đoán thời tiết; câu D sai cấu trúc 'going to + V-ing'."
+        }
+      ]
+    }
+  ]
+}

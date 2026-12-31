@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd12-tu-chi-dinh-luong",
+      "category": "grammar",
+      "title": "Chuyên đề 12: Từ chỉ định lượng (Expressions of Quantity)",
+      "subtitle": "Hệ thống lượng từ đếm được/không đếm được, phân biệt a few/few & a little/little, some/any, most/most of, each/every, both/either/neither & other/another/others",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 22,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Phân loại Lượng từ theo Danh từ Đếm được (Countable) & Không đếm được (Uncountable)",
+          "body": "Chìa khóa số 1 của chuyên đề Lượng từ là nhìn ngay vào DANH TỪ ĐỨNG SAU chỗ trống: nó là danh từ đếm được số nhiều (books, students, people, children), danh từ đếm được số ít (book, student), hay danh từ không đếm được (water, money, time, information, advice, news, traffic, pollution, homework, furniture).",
+          "bullets": [
+            "CHỈ đi với Danh từ ĐẾM ĐƯỢC SỐ NHIỀU (N-s/es): many, few, a few, several, a (large/great) number of, the number of, a couple of, both.",
+            "CHỈ đi với Danh từ KHÔNG ĐẾM ĐƯỢC (N-uncountable): much, little, a little, a great deal of, a large amount of, a bit of.",
+            "Đi được với CẢ HAI (N-s/es VÀ N-uncountable): some, any, a lot of, lots of, plenty of, most, all, no, enough, half of, a lack of.",
+            "LƯU Ý HÒA HỢP ĐỘNG TỪ CỰC QUAN TRỌNG: 'A number of + N-s/es + V (SỐ NHIỀU)' (nhiều...), NHƯNG 'The number of + N-s/es + V (SỐ ÍT)' (số lượng của...)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng đối chiếu Đếm được vs. Không đếm được & Sắc thái Tích cực vs. Tiêu cực",
+          "columns": [
+            "Danh từ Đếm được số nhiều (N-s/es)",
+            "Danh từ Không đếm được (N-unc)"
+          ],
+          "rows": [
+            [
+              "many (nhiều — hay dùng trong phủ định, nghi vấn, hoặc sau too/so/very)",
+              "much (nhiều — hay dùng trong phủ định, nghi vấn, hoặc sau too/so/very)"
+            ],
+            [
+              "a large / great number of + N-s/es + V(số nhiều)",
+              "a great deal of / a large amount of + N-unc + V(số ít)"
+            ],
+            [
+              "a few (một vài — TÍCH CỰC, đủ dùng). VD: I have a few close friends, so I'm not lonely.",
+              "a little (một chút — TÍCH CỰC, đủ dùng). VD: We have a little time left; let's grab a coffee."
+            ],
+            [
+              "few (rất ít, hầu như không — TIÊU CỰC). VD: Few students understood that hard problem.",
+              "little (rất ít, hầu như không — TIÊU CỰC). VD: Hurry up! We have little time left."
+            ],
+            [
+              "fewer ... than (ít ... hơn): fewer cars",
+              "less ... than (ít ... hơn): less pollution, less money"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd12-1",
+          "question": "Hurry up! We have very ______ time left before the train departs, and there are too ______ passengers at the gate.",
+          "options": {
+            "A": "few / much",
+            "B": "little / many",
+            "C": "a little / many",
+            "D": "a few / much"
+          },
+          "correct_answer": "B",
+          "explanation": "'Hurry up!' báo hiệu tình huống cấp bách (tiêu cực, hầu như không còn thời gian) + 'time' không đếm được → 'very little'. 'passengers' là danh từ đếm được số nhiều → 'too many'. Chọn B."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd12-2",
+          "question": "Don't worry! I still have ______ close friends in this city who can help us find a flat.",
+          "options": {
+            "A": "few",
+            "B": "little",
+            "C": "a few",
+            "D": "a little"
+          },
+          "correct_answer": "C",
+          "explanation": "'Don't worry!' thể hiện sắc thái tích cực (vẫn còn một vài người bạn đủ để giúp đỡ) + 'close friends' đếm được số nhiều → chọn 'a few'."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Phân biệt SOME vs. ANY & MOST vs. MOST OF",
+          "columns": [
+            "SOME & MOST (Không có 'of')",
+            "ANY & MOST OF (Có 'of')"
+          ],
+          "rows": [
+            [
+              "SOME: Dùng trong câu khẳng định (I bought some apples).",
+              "ANY: Dùng trong câu phủ định (I didn't buy any apples) và câu hỏi thông thường (Do you have any questions?)."
+            ],
+            [
+              "NGOẠI LỆ CỦA SOME: Dùng trong câu MỜI / ĐỀ NGHỊ / YÊU CẦU lịch sự (mong câu trả lời Yes): Would you like some tea? / Can I have some water?",
+              "NGOẠI LỆ CỦA ANY: Dùng trong câu khẳng định với nghĩa 'BẤT CỨ ... NÀO': You can take any bus to get there. / Dùng sau từ mang nghĩa phủ định: hardly, never, without, refuse (without any help)."
+            ],
+            [
+              "MOST + N (không có mạo từ/tính từ sở hữu): Most students like English. (KHÔNG viết 'Most of students').",
+              "MOST OF + the / my / this / these / us / them + N: Most of the students in my class like English. / Most of us agree."
+            ],
+            [
+              "ALMOST (trạng từ = gần như) KHÔNG đứng trực tiếp trước danh từ! Phải đi với all/every/no/any/a số đếm: Almost all students... (KHÔNG viết 'Almost students').",
+              "Hầu hết lượng từ khác cũng theo quy tắc 'OF': some/many/much/a few/all + OF + the/my/these + N."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd12-3",
+          "question": "Would you like ______ more coffee? — No, thanks. I hardly drink ______ coffee in the evening.",
+          "options": {
+            "A": "any / some",
+            "B": "some / some",
+            "C": "some / any",
+            "D": "any / any"
+          },
+          "correct_answer": "C",
+          "explanation": "Vế 1 là câu mời lịch sự ('Would you like...?') → dùng 'some'. Vế 2 có trạng từ phủ định 'hardly' (hầu như không) → dùng 'any'. Chọn C."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd12-4",
+          "question": "______ the books in this library were donated by local residents.",
+          "options": {
+            "A": "Most",
+            "B": "Most of",
+            "C": "Almost",
+            "D": "Almost of"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau chỗ trống có mạo từ xác định 'the' ('the books') nên bắt buộc phải dùng 'Most of' (không dùng 'Most the books' hay 'Almost the books'). Chọn B."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Phân biệt EACH vs. EVERY và Bộ ba BOTH / EITHER / NEITHER (dùng cho 2 đối tượng)",
+          "body": "Hai nhóm lượng từ này xuất hiện dày đặc trong bài đọc điền từ (Cloze test) và câu trắc nghiệm chọn từ đúng.",
+          "bullets": [
+            "EACH vs. EVERY: Đều đi với Danh từ ĐẾM ĐƯỢC SỐ ÍT + Động từ SỐ ÍT (Each student has... / Every student has...). Khác biệt: EACH dùng cho từ 2 đối tượng trở lên (nhấn mạnh từng cá nhân riêng lẻ) và ĐỨNG ĐƯỢC TRƯỚC 'OF' (each of the students); EVERY dùng cho từ 3 đối tượng trở lên (nhấn mạnh tổng thể) và KHÔNG đứng trực tiếp trước 'of' (phải viết every one of...).",
+            "BOTH (Cả hai — 2 đối tượng): both + N-s/es + V(số nhiều); both of the + N-s/es + V(số nhiều); both A and B + V(số nhiều).",
+            "EITHER (Một trong hai — 2 đối tượng): either + N(số ít) + V(số ít); either of the + N-s/es + V(số ít); either A or B (V chia theo B).",
+            "NEITHER (Cả hai đều KHÔNG — 2 đối tượng, bản thân đã mang nghĩa phủ định nên động từ để khẳng định!): neither + N(số ít) + V(số ít); neither of the + N-s/es + V(số ít); neither A nor B (V chia theo B)."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd12-5",
+          "question": "I have two brothers, and ______ of them is interested in football; they both prefer swimming.",
+          "options": {
+            "A": "both",
+            "B": "either",
+            "C": "neither",
+            "D": "all"
+          },
+          "correct_answer": "C",
+          "explanation": "Có 2 người anh (two brothers), động từ 'is' ở thể khẳng định số ít, vế sau giải thích 'cả hai đều thích bơi hơn' → cả hai đều KHÔNG thích bóng đá → chọn 'neither' (neither of + N-s/es + V số ít)."
+        },
+        {
+          "type": "formula",
+          "title": "5. Bộ tứ kinh điển: ANOTHER — OTHER — THE OTHER — OTHERS — THE OTHERS",
+          "formula": "another + N(số ít)  |  other + N(số nhiều/KĐĐ)  |  others (= other + N-s)  |  the other (cái còn lại trong 2)  |  the others (những cái còn lại cuối cùng)",
+          "note": "Tuyệt đối nhớ: 'another' và 'other' là tính từ định lượng nên cần có danh từ theo sau (trừ khi another đứng một mình thay thế danh từ số ít); còn 'others' và 'the others' là đại từ (có 's') nên KHÔNG BAO GIỜ có danh từ đứng ngay sau nó!",
+          "examples": [
+            {
+              "en": "This cup is dirty. Can I have another cup, please? (= thêm 1 cái khác bất kỳ)",
+              "vi": "Chiếc cốc này bẩn rồi. Cho tôi xin một chiếc cốc khác được không?"
+            },
+            {
+              "en": "I have two pens: one is blue, and the other is red. (= cái còn lại duy nhất trong 2 cái)",
+              "vi": "Tôi có hai cây bút: một cây màu xanh, cây còn lại màu đỏ."
+            },
+            {
+              "en": "Some students like pop music, while others prefer rock. (= một số học sinh khác nói chung)",
+              "vi": "Một số học sinh thích nhạc pop, trong khi những bạn khác lại thích nhạc rock."
+            },
+            {
+              "en": "There are 5 apples in the basket. Two are green, and the others are red. (= tất cả 3 quả còn lại)",
+              "vi": "Có 5 quả táo trong giỏ. Hai quả màu xanh và những quả còn lại đều màu đỏ."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd12-6",
+          "question": "Some people prefer living in the countryside, while ______ enjoy the fast pace of big cities.",
+          "options": {
+            "A": "other",
+            "B": "another",
+            "C": "others",
+            "D": "the other"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau chỗ trống là động từ 'enjoy' (không có danh từ), nghĩa là 'những người khác nói chung' (không xác định tổng số lượng cố định) → dùng đại từ 'others' (= other people). Chọn C."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy 'ANOTHER + Số đếm + Danh từ số nhiều' & Bẫy danh từ không đếm được",
+          "content": "1) Ngoại lệ cực hay ra thi của 'another': 'another + số đếm (two/three/five...) + N(số nhiều)' mang nghĩa 'thêm ... nữa' (coi như một khối thời gian/khoảng cách/tiền bạc): We need another ten minutes (Chúng ta cần thêm 10 phút nữa); another two kilometers.\n2) Danh sách 8 danh từ KHÔNG ĐẾM ĐƯỢC học sinh Việt Nam hay tưởng đếm được (vì tiếng Việt đếm được): information, advice, news (có 's' nhưng số ít!), furniture, luggage/baggage, equipment, homework, traffic. Luôn đi với much / little / a little / a great deal of (KHÔNG dùng many/few/a few!)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd12-7",
+          "question": "She gave me a ______ of useful advice before the interview, and I only needed ______ ten minutes to prepare.",
+          "options": {
+            "A": "number / other",
+            "B": "great deal / another",
+            "C": "few / another",
+            "D": "many / others"
+          },
+          "correct_answer": "B",
+          "explanation": "'advice' là danh từ không đếm được → dùng 'a great deal of' (không dùng a number of / a few). Cấu trúc 'thêm 10 phút nữa' → 'another ten minutes' (another + số đếm + N số nhiều). Chọn B."
+        }
+      ]
+    }
+  ]
+}

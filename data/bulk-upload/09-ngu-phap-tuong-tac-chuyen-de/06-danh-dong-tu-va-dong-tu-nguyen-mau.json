@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd06-gerund-infinitive",
+      "category": "grammar",
+      "title": "Chuyên đề 6: Danh động từ (V-ing), Động từ nguyên mẫu (to V / V) & Lối nói phụ họa",
+      "subtitle": "Trọn bộ động từ theo sau bởi V-ing / to V / V(bare), 7 động từ đổi nghĩa kinh điển, động từ tri giác và lối nói phụ họa So/Too/Either/Neither",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 16,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Danh động từ (Gerund: V-ing) & Bộ động từ bắt buộc đi với V-ing",
+          "body": "Danh động từ (V-ing) mang chức năng như một danh từ (làm chủ ngữ, tân ngữ sau động từ hoặc đứng ngay sau mọi giới từ). Trong chương trình Tiếng Anh 9 và đề thi vào 10, bạn phải nằm lòng 3 nhóm cấu trúc LUÔN theo sau bởi V-ing:",
+          "bullets": [
+            "Nhóm động từ theo sau bởi V-ing: enjoy, fancy, adore, detest, mind, avoid, suggest, finish, practice, deny, admit, keep, risk, postpone, delay, consider, involve, miss, imagine, quit, dislike, recommend, appreciate.",
+            "Nhóm cụm thành ngữ cố định + V-ing: can't stand / can't bear (không chịu nổi), can't help (không nhịn được), it's no use / it's no good (vô ích khi...), it's (not) worth (đáng/không đáng...), be busy (bận rộn), have difficulty / trouble (in) + V-ing, spend / waste + time/money + V-ing.",
+            "Nhóm CỰC HAY BẪY — Cụm kết thúc bằng giới từ 'TO' nhưng theo sau là V-ing: look forward to (mong đợi), be/get used to (quen với), be accustomed to (quen với), object to / be opposed to (phản đối), devote/dedicate...to (cống hiến cho), confess to (thú nhận), contribute to (đóng góp vào), in addition to (ngoài ra)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Các cấu trúc V-ing trọng tâm thi vào 10",
+          "formula": "S + enjoy / fancy / adore / mind / avoid / suggest / finish / practice + V-ing\nGiới từ (in, on, at, of, for, without, about, before, after...) + V-ing\nS + look forward to / be used to / object to / can't stand / can't help + V-ing\nS + spend / waste + (time / money) + V-ing  (↔ It takes sb time + TO V)",
+          "note": "Để phủ định V-ing, đặt 'not' ngay trước nó: 'avoid not being punctual', 'suggest not going out in the storm'.",
+          "examples": [
+            {
+              "en": "I'm really looking forward to hearing from you soon.",
+              "vi": "Tôi thực sự mong chờ nhận được hồi âm từ bạn sớm. ('to' là giới từ → hearing)"
+            },
+            {
+              "en": "Would you mind turning down the volume while I'm revising for my exam?",
+              "vi": "Bạn có phiền vặn nhỏ âm lượng trong lúc mình đang ôn thi không?"
+            },
+            {
+              "en": "She spent two hours practicing English pronunciation every evening.",
+              "vi": "Cô ấy dành hai tiếng mỗi tối để luyện phát âm tiếng Anh."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd06-1",
+          "question": "Kiểm tra nhanh: Many Grade 9 students are looking forward to ______ a relaxing summer holiday after the entrance exam.",
+          "options": {
+            "A": "have",
+            "B": "had",
+            "C": "be had",
+            "D": "having"
+          },
+          "correct_answer": "D",
+          "explanation": "Trong cụm 'look forward to' (mong đợi điều gì), 'to' là GIỚI TỪ nên động từ theo sau bắt buộc chia ở dạng V-ing ('having')."
+        },
+        {
+          "type": "theory",
+          "heading": "2. Động từ nguyên mẫu có 'to' (To-Infinitive: to V)",
+          "body": "Động từ nguyên mẫu có 'to' thường diễn tả mục đích, ý định, kế hoạch hướng về tương lai hoặc đi sau tính từ và một loạt động từ cố định:",
+          "bullets": [
+            "Nhóm động từ + to V: want, decide, hope, plan, agree, promise, refuse, manage, afford, offer, expect, fail, intend, pretend, seem, appear, tend, threaten, volunteer, learn, choose, would like / would love / would prefer.",
+            "Nhóm động từ + Tân ngữ (O) + (not) to V: advise, allow, permit, encourage, ask, tell, remind, warn, invite, force, persuade, order, urge, want, expect, enable.",
+            "Cấu trúc với Tính từ & Từ để hỏi: It + be + adj + (for/of sb) + to V; too + adj/adv + (for sb) + to V; adj/adv + enough + (for sb) + to V; S + V + Wh-word (what/where/how/when) + to V (VD: I don't know how to solve this problem).",
+            "CHÚ Ý BẪY với 'advise / allow / permit / recommend': KHÔNG có tân ngữ → dùng V-ing (They don't allow smoking here); CÓ tân ngữ → dùng to V (They don't allow visitors TO SMOKE here)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức To-Infinitive & Quy tắc Có/Không có Tân ngữ",
+          "formula": "S + want / decide / hope / plan / agree / promise / refuse / manage + (not) + to V\nS + advise / allow / permit / encourage / remind / warn + O + (not) + to V\n\nSo sánh bẫy:\n  advise / allow / permit / recommend + V-ing          (Không có tân ngữ)\n  advise / allow / permit / recommend + O + to V       (Có tân ngữ)",
+          "note": "Trong câu bị động của 'allow / advise / permit', luôn dùng 'to V': 'Visitors are not allowed TO SMOKE here'.",
+          "examples": [
+            {
+              "en": "Despite the heavy rain, they managed to reach the village before dark.",
+              "vi": "Mặc dù trời mưa to, họ vẫn xoay xở đến được ngôi làng trước khi trời tối."
+            },
+            {
+              "en": "The doctor advised cutting down on sugar. / The doctor advised him to cut down on sugar.",
+              "vi": "Bác sĩ khuyên cắt giảm đường. / Bác sĩ khuyên anh ấy cắt giảm đường."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd06-2",
+          "question": "Kiểm tra nhanh: The library does not allow ______ food or drinks inside, and students are reminded ______ quiet at all times.",
+          "options": {
+            "A": "to bring / keeping",
+            "B": "bringing / to keep",
+            "C": "bringing / keeping",
+            "D": "bring / to keep"
+          },
+          "correct_answer": "B",
+          "explanation": "Vế 1: 'allow' không có tân ngữ chỉ người đứng sau nên dùng V-ing ('bringing'). Vế 2: 'be reminded + to V' (bị động của remind sb to V) → 'to keep'."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Động từ nguyên mẫu không 'to' (Bare Infinitive: V) & Động từ tri giác",
+          "body": "Động từ nguyên mẫu không 'to' (V bare) xuất hiện trong 4 nhóm cấu trúc trọng tâm sau:",
+          "bullets": [
+            "Sau Động từ khuyết thiếu (can, could, may, might, must, should, will, would) và các cụm 'had better', 'would rather', 'why not + V(bare)?'.",
+            "Sau Động từ sai khiến / cho phép (ở thể CHỦ ĐỘNG): make + O + V(bare) (bắt ai làm gì), let + O + V(bare) (cho phép ai làm gì), have + O(người) + V(bare) (nhờ ai làm gì).",
+            "Sau 'help': help + O + (to) V(bare) (dùng có 'to' hay không 'to' đều đúng).",
+            "Sau Động từ tri giác (see, hear, watch, notice, feel, observe, listen to): đi với V(bare) khi chứng kiến TOÀN BỘ hành động từ đầu đến cuối; đi với V-ing khi bắt gặp hành động ĐANG DIỄN RA nửa chừng."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "So sánh: Chủ động ↔ Bị động của Make/Let & Động từ tri giác",
+          "columns": [
+            "Dùng V(bare) (Không 'to')",
+            "Dùng TO V hoặc V-ing (Bẫy hay gặp)"
+          ],
+          "rows": [
+            [
+              "MAKE / LET ở thể CHỦ ĐỘNG:\nMy parents made me DO my homework.\nThey let us USE dictionaries in class.",
+              "MAKE / LET khi chuyển sang BỊ ĐỘNG:\nI was made TO DO my homework. (Bắt buộc thêm 'to'!)\nWe were allowed TO USE dictionaries. (let → be allowed to V)"
+            ],
+            [
+              "Động từ tri giác + O + V(bare):\nChứng kiến TOÀN BỘ sự việc từ đầu đến cuối.\nVD: I saw him CROSS the street and enter the shop.",
+              "Động từ tri giác + O + V-ing:\nBắt gặp hành động ĐANG diễn ra tại thời điểm đó.\nVD: When I looked out, I saw him CROSSING the street."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd06-3",
+          "question": "Kiểm tra nhanh: Because he arrived twenty minutes late, the boy was made ______ outside the classroom until the break.",
+          "options": {
+            "A": "wait",
+            "B": "waiting",
+            "C": "to wait",
+            "D": "waited"
+          },
+          "correct_answer": "C",
+          "explanation": "Ở thể chủ động dùng 'make + O + V(bare)', nhưng ở thể BỊ ĐỘNG ('was made') bắt buộc phải trả lại 'to' → 'be made + to V' ('to wait')."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Bảng 'VÀNG': 8 Động từ THAY ĐỔI NGHĨA hoàn toàn giữa TO V và V-ING",
+          "columns": [
+            "Động từ + TO V",
+            "Động từ + V-ING"
+          ],
+          "rows": [
+            [
+              "REMEMBER + to V: Nhớ phải làm việc gì (nhiệm vụ chưa làm).\nVD: Remember to lock the door before leaving.",
+              "REMEMBER + V-ing: Nhớ lại việc ĐÃ làm trong quá khứ.\nVD: I still remember visiting Hue when I was ten."
+            ],
+            [
+              "FORGET + to V: Quên mất phải làm việc gì (nên đã không làm).\nVD: She forgot to turn off the fan.",
+              "FORGET + V-ing: Quên kỷ niệm / việc ĐÃ từng làm trong quá khứ.\nVD: I'll never forget meeting my favorite author."
+            ],
+            [
+              "REGRET + to V: Lấy làm tiếc khi SẮP báo tin xấu (say/tell/inform).\nVD: We regret to inform you that your application failed.",
+              "REGRET + V-ing: Hối hận vì ĐÃ làm việc gì trong quá khứ.\nVD: He regrets not studying harder for the test."
+            ],
+            [
+              "STOP + to V: Dừng việc đang làm ĐỂ làm một việc khác.\nVD: On the way home, he stopped to buy some bread.",
+              "STOP + V-ing: Dừng hẳn, bỏ hẳn việc đang làm / thói quen.\nVD: My uncle stopped smoking three years ago."
+            ],
+            [
+              "TRY + to V: Cố gắng, nỗ lực hết sức làm việc khó.\nVD: I tried to solve the puzzle, but it was too hard.",
+              "TRY + V-ing: Thử làm cách nào đó xem kết quả ra sao.\nVD: Try restarting your computer if it freezes."
+            ],
+            [
+              "GO ON + to V: Làm xong việc cũ rồi chuyển sang làm việc MỚI.\nVD: After greeting us, she went on to explain the rules.",
+              "GO ON + V-ing: Tiếp tục làm mãi chính việc đang làm.\nVD: Despite the noise, he went on reading his book."
+            ],
+            [
+              "MEAN + to V: Có ý định, cố ý làm gì (= intend to V).\nVD: I'm sorry; I didn't mean to hurt your feelings.",
+              "MEAN + V-ing: Có nghĩa là, kéo theo hậu quả là.\nVD: Passing this exam means studying every single day."
+            ],
+            [
+              "NEED + to V (Nghĩa CHỦ ĐỘNG — chủ ngữ thường là NGƯỜI):\nVD: You need to wash your motorbike.",
+              "NEED + V-ing = NEED + to be V3 (Nghĩa BỊ ĐỘNG — chủ ngữ là VẬT):\nVD: Your motorbike needs washing (= needs to be washed)."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo nhớ siêu tốc 3 giây cho nhóm động từ đổi nghĩa",
+          "content": "• Với REMEMBER / FORGET / REGRET: Hãy hỏi 'Việc đó đã xảy ra chưa?'. ĐÃ XẢY RA rồi → chọn V-ing; CHƯA XẢY RA (nhiệm vụ phải làm / tin sắp báo) → chọn to V.\n• Với STOP: Dịch thêm chữ 'để' vào chỗ trống — nếu hợp nghĩa ('dừng lại ĐỂ mua nước') → chọn to V; nếu nghĩa là 'bỏ hẳn / ngừng việc đó lại' → chọn V-ing.\n• Với TRY: Thấy cụm chỉ giải pháp gợi ý ('Why don't you try...', 'If the soup is bland, try adding...') → chọn V-ing (thử xem sao)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd06-4",
+          "question": "Kiểm tra nhanh: After driving for three hours straight, Mr. Hung stopped ______ a cup of coffee at a roadside café.",
+          "options": {
+            "A": "to drink",
+            "B": "drinking",
+            "C": "drink",
+            "D": "drank"
+          },
+          "correct_answer": "A",
+          "explanation": "Ngữ cảnh: sau 3 tiếng lái xe liên tục, ông Hưng dừng lại ĐỂ uống một cốc cà phê → dùng 'stop + to V' ('to drink'). Nếu viết 'stopped drinking' sẽ thành 'cai cà phê' (sai nghĩa)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd06-5",
+          "question": "Kiểm tra nhanh: The roof of this old community house is leaking badly; it really needs ______ before the rainy season starts.",
+          "options": {
+            "A": "repair",
+            "B": "to repair",
+            "C": "repaired",
+            "D": "repairing"
+          },
+          "correct_answer": "D",
+          "explanation": "Chủ ngữ là vật ('it' = the roof) cần ĐƯỢC sửa chữa → dùng cấu trúc bị động 'need + V-ing' (= need to be repaired) → 'repairing'."
+        },
+        {
+          "type": "theory",
+          "heading": "5. Lối nói phụ họa / Đồng tình (So / Too và Neither / Either)",
+          "body": "Lối nói phụ họa dùng để thể hiện sự đồng tình ('Tôi cũng vậy' hoặc 'Tôi cũng không') mà không phải lặp lại cả câu của người nói trước. Quy tắc cực kỳ gọn: câu trước KHẲNG ĐỊNH thì dùng SO / TOO; câu trước PHỦ ĐỊNH thì dùng NEITHER / EITHER.",
+          "bullets": [
+            "Phụ họa KHẲNG ĐỊNH ('cũng vậy'): Đặt 'too' ở CUỐI câu (không đảo ngữ); đặt 'So' ở ĐẦU câu (BẮT BUỘC đảo trợ động từ lên trước chủ ngữ).",
+            "Phụ họa PHỦ ĐỊNH ('cũng không'): Đặt 'either' ở CUỐI câu với trợ động từ PHỦ ĐỊNH; đặt 'Neither' ở ĐẦU câu với trợ động từ KHẲNG ĐỊNH (vì 'Neither' đã mang nghĩa phủ định 'not + either', KHÔNG dùng phủ định kép!).",
+            "Trợ động từ ở câu phụ họa phải CÙNG LOẠI và CÙNG THÌ với câu gốc (to be → be; động từ thường hiện tại → do/does; quá khứ → did; hoàn thành → have/has; khuyết thiếu → can/will/should...)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức Lối nói phụ họa (So / Too / Neither / Either)",
+          "formula": "ĐỒNG TÌNH KHẲNG ĐỊNH (câu gốc khẳng định):\n  Cách 1: S + trợ V (khẳng định), too.\n  Cách 2: So + trợ V (khẳng định) + S.\n\nĐỒNG TÌNH PHỦ ĐỊNH (câu gốc phủ định / có never, seldom, hardly...):\n  Cách 1: S + trợ V (phủ định), either.\n  Cách 2: Neither + trợ V (KHẲNG ĐỊNH) + S.",
+          "note": "Tuyệt đối KHÔNG viết 'Neither don't I' hay 'I do, either'. Khi câu gốc có 'never / seldom / rarely', bản thân câu đó là PHỦ ĐỊNH nên phải phụ họa bằng 'Neither / Either'!",
+          "examples": [
+            {
+              "en": "— 'I love eating pho for breakfast.'  — 'So do I.' / 'I do, too.'",
+              "vi": "— 'Mình thích ăn phở vào bữa sáng.'  — 'Mình cũng vậy.'"
+            },
+            {
+              "en": "— 'Lan hasn't finished her project yet.'  — 'Neither have I.' / 'I haven't, either.'",
+              "vi": "— 'Lan vẫn chưa làm xong dự án.'  — 'Mình cũng chưa.'"
+            }
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "Bảng đối chiếu Trợ động từ trong So / Too và Neither / Either",
+          "columns": [
+            "Câu khẳng định → So / Too",
+            "Câu phủ định → Neither / Either"
+          ],
+          "rows": [
+            [
+              "She IS a Grade 9 student.\n→ So AM I. / I am, too.",
+              "She ISN'T afraid of spiders.\n→ Neither AM I. / I'm not, either."
+            ],
+            [
+              "Minh WENT to the book fair yesterday.\n→ So DID we. / We did, too.",
+              "Minh DIDN'T go to the book fair yesterday.\n→ Neither DID we. / We didn't, either."
+            ],
+            [
+              "My sister CAN speak French fluently.\n→ So CAN her husband. / Her husband can, too.",
+              "My sister NEVER drinks coffee at night.\n→ Neither DO I. / I don't, either. (Chú ý 'never' = phủ định!)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd06-6",
+          "question": "Kiểm tra nhanh: — 'My brother took part in the city's English Olympiad last month.' — '______.'",
+          "options": {
+            "A": "So do I",
+            "B": "So did I",
+            "C": "Neither did I",
+            "D": "I was, too"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu gốc khẳng định ở Quá khứ đơn với động từ thường 'took' → phụ họa khẳng định dùng trợ động từ 'did' đảo ngữ với 'So': 'So did I'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd06-7",
+          "question": "Kiểm tra nhanh: — 'Hoa has never been to Phu Quoc Island before.' — '______.'",
+          "options": {
+            "A": "Neither have I",
+            "B": "Neither haven't I",
+            "C": "So have I",
+            "D": "I have, either"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu gốc có 'never' mang nghĩa PHỦ ĐỊNH ở thì Hiện tại hoàn thành ('has...been') → phụ họa phủ định dùng 'Neither + trợ V khẳng định + S' → 'Neither have I'."
+        }
+      ]
+    }
+  ]
+}

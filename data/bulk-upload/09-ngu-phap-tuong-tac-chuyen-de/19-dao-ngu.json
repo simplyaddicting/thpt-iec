@@ -1,0 +1,244 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd19-dao-ngu",
+      "category": "grammar",
+      "title": "Chuyên đề 19: Cấu trúc Đảo ngữ (Inversion)",
+      "subtitle": "Chinh phục câu điểm 9–10 và thi Chuyên: Đảo ngữ trạng từ phủ định, Hardly...when / No sooner...than, Not only...but also, Only, So/Such...that, Đảo ngữ Điều kiện và So/Neither",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 29,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Đảo ngữ (Inversion) là gì & Công thức xương sống?",
+          "body": "Đảo ngữ là hiện tượng đưa Trợ động từ (do/does/did, have/has/had, am/is/are/was/were, modal verbs) lên TRƯỚC Chủ ngữ — giống hệt trật tự của câu nghi vấn nhưng cuối câu vẫn là dấu chấm (.). Đảo ngữ dùng để nhấn mạnh sắc thái cảm xúc, phủ định hoặc tạo văn phong trang trọng.",
+          "bullets": [
+            "Công thức xương sống:  [Từ/Cụm từ nhấn mạnh] + Trợ động từ (Aux / Be / Modal) + S + V",
+            "Khi câu gốc dùng động từ thường ở Hiện tại đơn hoặc Quá khứ đơn (không sẵn trợ động từ) → PHẢI mượn do / does / did, và đưa động từ chính về NGUYÊN THỂ!",
+            "Khi câu gốc đã có be, have/has/had (hoàn thành), hoặc động từ khuyết thiếu (can, will, should, must...) → chỉ việc đưa trực tiếp lên trước S."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "2. Đảo ngữ với Trạng từ phủ định / giới hạn đứng đầu câu",
+          "formula": "Never / Rarely / Seldom / Little / Nowhere / Never before\nIn no way / Under no circumstances / On no account / At no time\n+ Aux / Be / Modal + S + V",
+          "note": "Đặc biệt chú ý 'Not until + Thời gian / Mệnh đề phụ + Aux + S + V': Đảo ngữ CHỈ diễn ra ở MỆNH ĐỀ CHÍNH đứng phía sau!",
+          "examples": [
+            {
+              "en": "Never have I seen such a breathtaking sunset. (= I have never seen...)",
+              "vi": "Chưa bao giờ tôi thấy cảnh hoàng hôn ngoạn mục đến thế."
+            },
+            {
+              "en": "Little did she know that he had prepared a surprise party for her.",
+              "vi": "Cô ấy hầu như không hề biết rằng anh ấy đã chuẩn bị một bữa tiệc bất ngờ cho mình."
+            },
+            {
+              "en": "Not until he got home did he realize he had lost his keys.",
+              "vi": "Mãi cho đến khi về đến nhà, anh ấy mới nhận ra mình đã làm mất chìa khóa."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd19-1",
+          "question": "Seldom ______ such a dedicated and inspiring teacher as Ms. Lan.",
+          "options": {
+            "A": "I have met",
+            "B": "have I met",
+            "C": "did I met",
+            "D": "I met"
+          },
+          "correct_answer": "B",
+          "explanation": "'Seldom' (hiếm khi) đứng đầu câu phải đảo ngữ: Aux + S + V → 'have I met'. Câu C sai vì sau 'did' phải dùng động từ nguyên thể 'meet'."
+        },
+        {
+          "type": "formula",
+          "title": "3. Bộ 3 cặp Đảo ngữ 'vàng': HARDLY...WHEN, NO SOONER...THAN, NOT ONLY...BUT ALSO",
+          "formula": "1) Hardly / Scarcely / Barely + had + S + V3/ed + WHEN + S + V2/ed  (Vừa mới... thì đã...)\n2) No sooner + had + S + V3/ed + THAN + S + V2/ed                   (Vừa mới... thì đã...)\n3) Not only + Aux + S + V + BUT + S + also + V  (hoặc ... but ... as well)",
+          "note": "BẪY CỰC HAY RA: 'Hardly / Scarcely / Barely' LUÔN đi với WHEN; còn 'No sooner' (có dạng so sánh hơn '-er') LUÔN đi với THAN! Tuyệt đối không tráo cặp!",
+          "examples": [
+            {
+              "en": "Hardly had the train left the station when it started to pour.",
+              "vi": "Đoàn tàu vừa mới rời ga thì trời bắt đầu đổ mưa như trút."
+            },
+            {
+              "en": "No sooner had I closed my eyes than the alarm clock went off.",
+              "vi": "Tôi vừa mới nhắm mắt lại thì đồng hồ báo thức reo lên."
+            },
+            {
+              "en": "Not only does she speak English fluently, but she also plays the piano well.",
+              "vi": "Cô ấy không những nói tiếng Anh lưu loát mà còn chơi piano giỏi."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd19-2",
+          "question": "No sooner ______ the classroom ______ the bell rang.",
+          "options": {
+            "A": "had the teacher entered / when",
+            "B": "the teacher had entered / than",
+            "C": "had the teacher entered / than",
+            "D": "did the teacher enter / when"
+          },
+          "correct_answer": "C",
+          "explanation": "Công thức chuẩn: 'No sooner + had + S + V3/ed + THAN + S + V2/ed'. Nhớ 'sooner' là so sánh hơn nên đi với 'than'!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd19-3",
+          "question": "Not only ______ the math competition, but he also broke the school record.",
+          "options": {
+            "A": "did he win",
+            "B": "he won",
+            "C": "did he won",
+            "D": "won he"
+          },
+          "correct_answer": "A",
+          "explanation": "Vế sau chia Quá khứ đơn ('broke'), nên vế đầu đảo ngữ quá khứ đơn: mượn trợ động từ 'did' + S + V(nguyên thể) → 'did he win'."
+        },
+        {
+          "type": "formula",
+          "title": "4. Đảo ngữ với ONLY (Only after / when / if / by / then)",
+          "formula": "• Đảo ngữ ngay lập tức:\n  Only then / Only once / Only later / Only by + V-ing / Only in this way + Aux + S + V\n• Đảo ngữ ở MỆNH ĐỀ CHÍNH phía sau (khi theo sau Only là cả 1 mệnh đề):\n  Only after / Only when / Only if + [S1 + V1 (KHÔNG đảo)] + Aux + S2 + V2",
+          "note": "Hãy đọc kỹ để tránh đảo ngữ sai vế! Khi có 'Only when / Only after / Only if + Mệnh đề', giữ nguyên mệnh đề phụ và chỉ đảo ngữ ở mệnh đề chính ngay sau đó.",
+          "examples": [
+            {
+              "en": "Only by practicing every day can you improve your speaking skills.",
+              "vi": "Chỉ bằng cách luyện tập mỗi ngày bạn mới có thể cải thiện kỹ năng nói."
+            },
+            {
+              "en": "Only when the results were announced did we breathe a sigh of relief.",
+              "vi": "Chỉ đến khi kết quả được công bố, chúng tôi mới thở phào nhẹ nhõm."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd19-4",
+          "question": "Only after finishing all her chores ______ to watch television.",
+          "options": {
+            "A": "she was allowed",
+            "B": "was she allowed",
+            "C": "did she allow",
+            "D": "she allowed"
+          },
+          "correct_answer": "B",
+          "explanation": "'Only after + V-ing' đứng đầu câu → đảo ngữ mệnh đề chính. Cô ấy 'được cho phép' (bị động: was allowed) → đảo 'was' lên trước 'she': 'was she allowed'."
+        },
+        {
+          "type": "formula",
+          "title": "5. Đảo ngữ với SO...THAT & SUCH...THAT",
+          "formula": "1) SO + adj / adv + Aux / Be + S + (V) + THAT + S + V\n2) SUCH + Be + (a/an + adj) + N + THAT + S + V\n   (hoặc: SUCH + a/an + adj + N + Aux + S + V + THAT + S + V)",
+          "note": "Dùng để nhấn mạnh mức độ quá cao dẫn đến một kết quả rõ rệt. Với 'So', đưa cả 'So + adj/adv' lên đầu câu rồi mới đảo trợ động từ.",
+          "examples": [
+            {
+              "en": "So fast did he run that nobody could catch up with him.",
+              "vi": "Anh ấy chạy nhanh đến nỗi không ai có thể đuổi kịp."
+            },
+            {
+              "en": "Such was the storm's fury that hundreds of trees were uprooted.",
+              "vi": "Cơn bão dữ dội đến mức hàng trăm cái cây đã bị bật gốc."
+            }
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "6. Đảo ngữ Câu điều kiện (Bỏ IF — Siêu quan trọng!)",
+          "columns": [
+            "Câu điều kiện thường (có IF)",
+            "Câu đảo ngữ tương đương (Bỏ IF)"
+          ],
+          "rows": [
+            [
+              "Loại 1:\nIf you need any help, please call me.",
+              "SHOULD + S + (not) + V(nguyên thể), ...\n→ Should you need any help, please call me."
+            ],
+            [
+              "Loại 2 (với to be):\nIf I were in your shoes, I would accept it.",
+              "WERE + S + (not) + N/Adj, ...\n→ Were I in your shoes, I would accept it."
+            ],
+            [
+              "Loại 2 (với động từ thường):\nIf she knew the truth, she would be shocked.",
+              "WERE + S + (not) + TO V, ...\n→ Were she to know the truth, she would be shocked."
+            ],
+            [
+              "Loại 3:\nIf they hadn't missed the bus, they would have arrived on time.",
+              "HAD + S + (not) + V3/ed, ...\n→ Had they not missed the bus, they would have arrived on time."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd19-5",
+          "question": "______ harder last semester, he would have passed the final exam easily.",
+          "options": {
+            "A": "If he studied",
+            "B": "Were he to study",
+            "C": "Should he study",
+            "D": "Had he studied"
+          },
+          "correct_answer": "D",
+          "explanation": "Vế sau có 'would have passed' và 'last semester' → Câu điều kiện loại 3. Đảo ngữ loại 3 bỏ 'If' và đưa 'Had' lên đầu: 'Had he studied'."
+        },
+        {
+          "type": "comparison",
+          "title": "7. Đảo ngữ đồng tình: SO / NEITHER / NOR (Rất hay ra thi vào 10!)",
+          "columns": [
+            "Đồng tình Khẳng định (Cũng vậy)",
+            "Đồng tình Phủ định (Cũng không)"
+          ],
+          "rows": [
+            [
+              "SO + Aux / Be / Modal + S\n(Tương đương: S + Aux, too)",
+              "NEITHER / NOR + Aux / Be / Modal + S\n(Tương đương: S + Aux + not, either)"
+            ],
+            [
+              "A: 'I love classical music.'\nB: 'So do I.' (= I do, too.)",
+              "A: 'I haven't been to Sapa.'\nB: 'Neither have I.' (= I haven't, either.)"
+            ],
+            [
+              "A: 'She can swim very well.'\nB: 'So can my brother.'",
+              "A: 'Nam didn't go to school yesterday.'\nB: 'Neither did Minh.' (KHÔNG viết Neither didn't Minh!)"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd19-6",
+          "question": "Nam: 'I have never tried bun cha in Hanoi before.' — Hoa: '______.'",
+          "options": {
+            "A": "So have I",
+            "B": "Neither haven't I",
+            "C": "Neither have I",
+            "D": "I have, either"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu của Nam có 'never' (mang nghĩa phủ định) và thì HTHT ('have') → đồng tình phủ định dùng 'Neither have I'. Không dùng phủ định kép 'Neither haven't'."
+        },
+        {
+          "type": "tip",
+          "title": "8. 4 lỗi sai kinh điển khi viết lại câu Đảo ngữ",
+          "content": "1) Đặt 'not' sai chỗ trong đảo ngữ điều kiện: Phải viết 'Had I not been late' / 'Were I not busy' — TUYỆT ĐỐI KHÔNG viết dạng rút gọn 'Hadn't I been...' hay 'Weren't I...'.\n2) Đảo ngữ cả 2 vế hoặc đảo nhầm vế phụ với 'Not until' / 'Only when' / 'Only after': Chỉ đảo ngữ ở MỆNH ĐỀ CHÍNH!\n3) Quên trả động từ về nguyên thể sau 'did / does' (VD: ❌ 'Never did he went' → ✅ 'Never did he go').\n4) Tráo cặp 'Hardly...when' và 'No sooner...than', hoặc dùng phủ định kép với 'Neither' (❌ Neither didn't I → ✅ Neither did I)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd19-7",
+          "question": "So ______ that all the tickets were sold out within ten minutes.",
+          "options": {
+            "A": "the concert was popular",
+            "B": "was the concert popular",
+            "C": "popular was the concert",
+            "D": "popular the concert was"
+          },
+          "correct_answer": "C",
+          "explanation": "Công thức đảo ngữ 'So + adj + be + S + that': phải đưa tính từ 'popular' lên ngay sau 'So', rồi mới đảo 'was' lên trước chủ ngữ → 'So popular was the concert'."
+        }
+      ]
+    }
+  ]
+}

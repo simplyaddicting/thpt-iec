@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01d-hien-tai-hoan-thanh-tiep-dien",
+      "category": "grammar",
+      "title": "Thì Hiện tại hoàn thành tiếp diễn (Present Perfect Continuous Tense)",
+      "subtitle": "Hiểu sâu sắc thái nhấn mạnh tính liên tục & dấu hiệu hiện tại, phân biệt chuẩn xác với Hiện tại hoàn thành trong các câu phân loại điểm 9–10.",
+      "level": "thcs",
+      "estimated_minutes": 12,
+      "is_free_preview": false,
+      "order_index": 4,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Bản chất & 2 cách dùng quan trọng nhất của Hiện tại hoàn thành tiếp diễn",
+          "body": "Nếu Hiện tại hoàn thành tập trung vào KẾT QUẢ đạt được thì Hiện tại hoàn thành tiếp diễn nhấn mạnh vào QUÁ TRÌNH diễn ra liên tục và ĐỘ DÀI THỜI GIAN của hành động.",
+          "bullets": [
+            "a) Hành động bắt đầu trong quá khứ, diễn ra liên tục không ngừng nghỉ cho đến hiện tại và vẫn đang tiếp tục (nhấn mạnh sự kéo dài, đôi khi thể hiện sự mệt mỏi hoặc kiên trì): I have been revising for the entrance exam all morning. (Mình đã ôn thi vào 10 liên tục suốt cả buổi sáng nay.)",
+            "b) Hành động diễn ra trong quá khứ và VỪA MỚI DỪNG LẠI, nhưng để lại DẤU HIỆU / HỆ QUẢ RÕ RỆT nhìn thấy ngay ở hiện tại: Why are your clothes so muddy? — I have been gardening in the backyard. (Sao quần áo bạn dính đầy bùn thế? — Mình vừa mới làm vườn ở sân sau.)",
+            "c) Hành động lặp đi lặp lại liên tục trong thời gian gần đây: She has been taking extra English classes since September. (Bạn ấy liên tục học thêm tiếng Anh từ tháng 9 tới giờ.)"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức chuẩn của thì Hiện tại hoàn thành tiếp diễn",
+          "formula": "(+) S + have / has + been + V-ing\n    [I, You, We, They, N số nhiều → have been V-ing]\n    [He, She, It, N số ít → has been V-ing]\n(-) S + haven't / hasn't + been + V-ing\n(?) Have / Has + S + been + V-ing?\n    → Yes, S + have/has. | No, S + haven't/hasn't.",
+          "note": "Tuyệt đối không quên chữ 'been' ở giữa 'have/has' và 'V-ing' (Sai: has studying → Đúng: has been studying).",
+          "examples": [
+            {
+              "en": "It has been raining heavily for three hours, so the streets are flooded.",
+              "vi": "Trời đã mưa to liên tục suốt 3 tiếng đồng hồ nên đường phố bị ngập."
+            },
+            {
+              "en": "He hasn't been sleeping well lately because he's worried about the exam.",
+              "vi": "Gần đây cậu ấy không ngủ ngon giấc vì lo lắng cho kỳ thi."
+            },
+            {
+              "en": "Have you been waiting for the bus for a long time?",
+              "vi": "Bạn đã đứng đợi xe buýt lâu lắm rồi phải không?"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Cấu trúc câu hỏi 'How long' & Câu có ngữ cảnh dấu hiệu hiện tại",
+          "formula": "Câu hỏi thời lượng:  How long + have / has + S + been + V-ing?\nNgữ cảnh dấu hiệu:   [Dấu hiệu hiện tại: tired / sweating / eyes are red / out of breath]\n                     ← S + have / has + been + V-ing",
+          "note": "Khi câu trước mô tả trạng thái hiện tại (mệt mỏi, thở hổn hển, tay dính sơn, mắt đỏ hoe, đường ướt nhẹp) để hỏi nguyên nhân, câu trả lời gần như luôn dùng Hiện tại hoàn thành tiếp diễn.",
+          "examples": [
+            {
+              "en": "How long have they been practicing for the school English contest?",
+              "vi": "Họ đã luyện tập cho cuộc thi tiếng Anh của trường bao lâu rồi?"
+            },
+            {
+              "en": "You look out of breath! Have you been running?",
+              "vi": "Cậu trông thở hổn hển quá! Cậu vừa mới chạy bộ phải không?"
+            },
+            {
+              "en": "Her eyes are red because she has been chopping onions.",
+              "vi": "Mắt cô ấy đỏ hoe vì cô ấy vừa mới thái hành."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01d-1",
+          "question": "Kiểm tra nhanh: Look at the wet ground! It ______ all night.",
+          "options": {
+            "A": "rained",
+            "B": "has been raining",
+            "C": "is raining",
+            "D": "rains"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm 'Look at the wet ground!' là dấu hiệu rõ rệt ở hiện tại + 'all night' (suốt cả đêm) nhấn mạnh quá trình kéo dài liên tục → dùng Hiện tại hoàn thành tiếp diễn 'has been raining'."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Ôn nhanh cách chia have/has been + V-ing & Các động từ dễ viết sai chính tả",
+          "columns": [
+            "Quy tắc chia / Nhóm động từ",
+            "Ví dụ chuẩn & Lưu ý"
+          ],
+          "rows": [
+            [
+              "Chủ ngữ số ít (He/She/It/Lan/The rain)",
+              "has been + V-ing: The rain has been falling since 5 a.m."
+            ],
+            [
+              "Chủ ngữ số nhiều & I/You/We/They",
+              "have been + V-ing: We have been working on this poster all afternoon."
+            ],
+            [
+              "Động từ bỏ -e trước khi thêm -ing",
+              "write → writing, prepare → preparing, practice → practicing"
+            ],
+            [
+              "Động từ gấp đôi phụ âm cuối (CVC)",
+              "run → running, sit → sitting, swim → swimming, plan → planning"
+            ],
+            [
+              "Động từ đổi -ie thành -y",
+              "lie → lying (He has been lying on the sofa for two hours.)"
+            ],
+            [
+              "Động từ giữ nguyên -y khi thêm -ing",
+              "study → studying, try → trying, carry → carrying"
+            ]
+          ]
+        },
+        {
+          "type": "theory",
+          "heading": "3. Khi nào KHÔNG ĐƯỢC dùng Hiện tại hoàn thành tiếp diễn?",
+          "body": "Trong đề thi phân loại học sinh giỏi và thi vào 10 chuyên/cận chuyên, người ra đề rất hay đưa dấu hiệu 'for / since / all day' nhưng lại gài những động từ KHÔNG THỂ chia tiếp diễn. Bạn phải lập tức lùi về Hiện tại hoàn thành đơn!",
+          "bullets": [
+            "a) Động từ trạng thái (Stative verbs): know, believe, understand, love, hate, want, own, belong, have (sở hữu), be. VD: I have known Tuan for five years. (KHÔNG viết 'have been knowing').",
+            "b) Khi câu nêu rõ SỐ LƯỢNG / KẾT QUẢ hoàn thành (how many, how much, three times, ten pages, five emails...): She has written five essays this week. (KHÔNG dùng 'has been writing five essays').",
+            "c) Các động từ chỉ hành động tức thời, kết thúc trong tích tắc: finish, stop, break, arrive, start, lose, find. VD: He has just finished his homework. (KHÔNG dùng 'has been finishing').",
+            "d) Các trạng từ 'already, yet, ever, never, just' thường đi với Hiện tại hoàn thành đơn thay vì tiếp diễn."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01d-2",
+          "question": "My brother is exhausted because he ______ football under the hot sun for two hours.",
+          "options": {
+            "A": "has been playing",
+            "B": "plays",
+            "C": "was playing",
+            "D": "had played"
+          },
+          "correct_answer": "A",
+          "explanation": "Kết quả hiện tại ('is exhausted' — đang kiệt sức) là hệ quả trực tiếp của một hành động kéo dài liên tục ('for two hours') → dùng Hiện tại hoàn thành tiếp diễn 'has been playing'."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Bảng Dấu hiệu nhận biết thì Hiện tại hoàn thành tiếp diễn",
+          "columns": [
+            "Dấu hiệu nhận biết",
+            "Ngữ cảnh & Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "all morning / all day / all afternoon / all week",
+              "Suốt cả buổi sáng / cả ngày — I have been studying all afternoon."
+            ],
+            [
+              "for + khoảng thời gian (nhấn mạnh liên tục)",
+              "Trong suốt... — She has been typing the report for three hours straight."
+            ],
+            [
+              "since + mốc thời gian / mệnh đề QKĐ",
+              "Từ lúc... đến giờ vẫn đang làm — It has been snowing since noon."
+            ],
+            [
+              "How long ...? (với động từ hành động)",
+              "Đã làm việc gì liên tục bao lâu — How long have you been learning to play the guitar?"
+            ],
+            [
+              "for the whole + [day / week / month]",
+              "Trọn cả ngày/tuần — They have been preparing for the festival for the whole week."
+            ],
+            [
+              "Ngữ cảnh dấu hiệu rõ rệt ở hiện tại",
+              "tired, sweating, dirty hands, red eyes, wet road — Your hands are covered in paint! Have you been painting your room?"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01d-3",
+          "question": "How long ______ for the school bus? You look freezing!",
+          "options": {
+            "A": "do you wait",
+            "B": "did you wait",
+            "C": "have you been waiting",
+            "D": "are you waiting"
+          },
+          "correct_answer": "C",
+          "explanation": "'How long...?' kết hợp với dấu hiệu hiện tại 'You look freezing!' (Bạn trông lạnh cóng rồi!) nhấn mạnh khoảng thời gian đứng đợi liên tục cho đến hiện tại → 'have you been waiting'."
+        },
+        {
+          "type": "comparison",
+          "title": "5. So sánh then chốt: Hiện tại hoàn thành vs. Hiện tại hoàn thành tiếp diễn",
+          "columns": [
+            "Hiện tại hoàn thành (have/has + V3)",
+            "Hiện tại hoàn thành tiếp diễn (have/has been + V-ing)"
+          ],
+          "rows": [
+            [
+              "Nhấn mạnh KẾT QUẢ / HÀNH ĐỘNG ĐÃ HOÀN TẤT",
+              "Nhấn mạnh QUÁ TRÌNH LIÊN TỤC / ĐỘ DÀI THỜI GIAN"
+            ],
+            [
+              "Trả lời câu hỏi: How many? / How much? / How many times?",
+              "Trả lời câu hỏi: How long? (liên tục bao lâu)"
+            ],
+            [
+              "VD: I have painted my bedroom. (Sơn xong xuôi, phòng đã đẹp)",
+              "VD: I have been painting my bedroom. (Đang sơn dở hoặc vừa dừng, người dính sơn)"
+            ],
+            [
+              "VD: She has read 40 pages of the book today.",
+              "VD: She has been reading that book all afternoon."
+            ],
+            [
+              "DÙNG ĐƯỢC với Stative verbs (have known, have owned)",
+              "KHÔNG DÙNG với Stative verbs (Sai: have been knowing)"
+            ],
+            [
+              "Đi với: already, yet, just, ever, never, twice, 3 times",
+              "Đi với: all day, all morning, for the whole week, non-stop"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #1: Nguyên tắc 'CON SỐ → Hoàn thành đơn | THỜI LƯỢNG LIÊN TỤC → Hoàn thành tiếp diễn'",
+          "content": "Khi đề cho 2 đáp án cạnh tranh nhau là 'have/has + V3' và 'have/has been + V-ing', hãy soi ngay phần cuối câu: (1) Nếu thấy CON SỐ chỉ số lượng sản phẩm hoặc số lần (3 books, 50 words, twice, several emails, how many...) → CHẮC CHẮN chọn Hiện tại hoàn thành đơn! (2) Nếu thấy 'all morning / all day / non-stop / straight' hoặc tình huống mệt mỏi/dấu hiệu bề ngoài → chọn Hiện tại hoàn thành tiếp diễn!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01d-4",
+          "question": "Lan ______ twenty vocabulary flashcards so far this morning.",
+          "options": {
+            "A": "has been making",
+            "B": "has made",
+            "C": "is making",
+            "D": "made"
+          },
+          "correct_answer": "B",
+          "explanation": "Có số lượng kết quả cụ thể ('twenty vocabulary flashcards' — 20 thẻ từ vựng) cùng 'so far' → bắt buộc dùng Hiện tại hoàn thành đơn 'has made' (KHÔNG dùng tiếp diễn khi nêu số lượng hoàn thành)."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy #2: Động từ 'live' và 'work' dùng được cả hai, nhưng Stative verb thì KHÔNG!",
+          "content": "Với hai động từ 'live' và 'work', cả 'have lived / have been living' và 'have worked / have been working' đều đúng ngữ pháp (dạng tiếp diễn mang sắc thái tạm thời hơn một chút). Tuy nhiên với 'know, have (sở hữu), belong, like, love, want, be', chỉ có duy nhất Hiện tại hoàn thành đơn là đúng! VD: 'We have had this car since 2019.' (KHÔNG bao giờ viết 'have been having this car')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01d-5",
+          "question": "Mr. Hung ______ that vintage motorbike since he graduated from university.",
+          "options": {
+            "A": "has been owning",
+            "B": "has owned",
+            "C": "is owning",
+            "D": "owns"
+          },
+          "correct_answer": "B",
+          "explanation": "Có 'since + mệnh đề QKĐ' nên dùng thì Hoàn thành, nhưng 'own' (sở hữu) là động từ trạng thái KHÔNG chia ở dạng tiếp diễn → chọn 'has owned'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01d-6",
+          "question": "Tìm lỗi sai cần sửa: (A) My cousin (B) has been knowing his English tutor (C) for more than (D) three years.",
+          "options": {
+            "A": "My cousin",
+            "B": "has been knowing",
+            "C": "for more than",
+            "D": "three years"
+          },
+          "correct_answer": "B",
+          "explanation": "'know' là động từ trạng thái (Stative verb) không được chia ở thì Hiện tại hoàn thành tiếp diễn. Sửa 'has been knowing' → 'has known'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01d-7",
+          "question": "I ______ to solve this geometry problem for forty minutes, and I still haven't found the answer!",
+          "options": {
+            "A": "try",
+            "B": "tried",
+            "C": "have been trying",
+            "D": "am trying"
+          },
+          "correct_answer": "C",
+          "explanation": "Hành động cố gắng giải bài toán kéo dài liên tục suốt 40 phút ('for forty minutes') và đến hiện tại vẫn chưa xong ('and I still haven't found the answer') → nhấn mạnh quá trình liên tục → 'have been trying'."
+        }
+      ]
+    }
+  ]
+}

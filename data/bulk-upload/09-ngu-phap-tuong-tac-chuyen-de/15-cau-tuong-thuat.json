@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd15-cau-tuong-thuat",
+      "category": "grammar",
+      "title": "Chuyên đề 15: Câu tường thuật (Reported Speech)",
+      "subtitle": "Trọn bộ 3 quy tắc vàng (đại từ, lùi thì, trạng từ), tường thuật câu kể – câu hỏi – câu mệnh lệnh, động từ tường thuật đặc biệt với V-ing và các trường hợp ngoại lệ không lùi thì",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 25,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Bản chất Câu tường thuật & 3 thay đổi vàng bắt buộc nhớ",
+          "body": "Câu tường thuật (Reported Speech / Indirect Speech) dùng để thuật lại lời nói của người khác mà không trích dẫn nguyên văn trong ngoặc kép. Khi động từ tường thuật chia ở quá khứ (said, told, asked...), bạn PHẢI thực hiện đồng thời 3 quy tắc vàng sau:",
+          "bullets": [
+            "Quy tắc 1 — Đổi đại từ nhân xưng, tính từ sở hữu & tân ngữ theo đúng người nói và người nghe (I/me/my → he/she, him/her, his/her; we/us/our → they/them/their; you/your → đổi theo tân ngữ nghe).",
+            "Quy tắc 2 — Lùi 1 bậc thì (Backshift): Hiện tại → Quá khứ, Quá khứ đơn / Hiện tại hoàn thành → Quá khứ hoàn thành, will/can/may → would/could/might.",
+            "Quy tắc 3 — Đổi trạng từ chỉ thời gian, nơi chốn và đại từ chỉ định từ 'gần' sang 'xa' (now → then, today → that day, here → there, this → that...)."
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng lùi thì đầy đủ (Tense Backshift)",
+          "columns": [
+            "Câu trực tiếp (Direct Speech)",
+            "Câu tường thuật (Reported Speech)"
+          ],
+          "rows": [
+            [
+              "Hiện tại đơn (V / V-s/es)\nVD: 'I live in Hanoi.'",
+              "Quá khứ đơn (V2/ed)\n→ He said he lived in Hanoi."
+            ],
+            [
+              "Hiện tại tiếp diễn (am/is/are + V-ing)\nVD: 'I am studying now.'",
+              "Quá khứ tiếp diễn (was/were + V-ing)\n→ She said she was studying then."
+            ],
+            [
+              "Hiện tại hoàn thành (have/has + V3/ed)\nVD: 'We have finished.'",
+              "Quá khứ hoàn thành (had + V3/ed)\n→ They said they had finished."
+            ],
+            [
+              "Quá khứ đơn (V2/ed)\nVD: 'I bought this book yesterday.'",
+              "Quá khứ hoàn thành (had + V3/ed)\n→ He said he had bought that book the day before."
+            ],
+            [
+              "Quá khứ tiếp diễn (was/were + V-ing)\nVD: 'I was sleeping at 9 p.m.'",
+              "Quá khứ hoàn thành tiếp diễn (had been + V-ing)\n→ She said she had been sleeping at 9 p.m."
+            ],
+            [
+              "Tương lai đơn / Khuyết thiếu\nwill / can / may / must (bổn phận)",
+              "Lùi về dạng quá khứ tương ứng\nwould / could / might / had to"
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "title": "3. Bảng đổi trạng từ chỉ thời gian & nơi chốn",
+          "columns": [
+            "Trực tiếp (Direct)",
+            "Gián tiếp (Reported)"
+          ],
+          "rows": [
+            [
+              "now / right now",
+              "then / at that moment"
+            ],
+            [
+              "today / tonight",
+              "that day / that night"
+            ],
+            [
+              "yesterday",
+              "the day before / the previous day"
+            ],
+            [
+              "tomorrow",
+              "the next day / the following day / the day after"
+            ],
+            [
+              "... ago (VD: two days ago)",
+              "... before (VD: two days before)"
+            ],
+            [
+              "last week / month / year",
+              "the previous week / the week before"
+            ],
+            [
+              "next week / month / year",
+              "the following week / the week after"
+            ],
+            [
+              "here / this / these",
+              "there / that / those"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "4. Tường thuật Câu kể (Statements): SAID vs TOLD",
+          "formula": "S + said (to O) + (that) + S + V(lùi thì)\nS + told + O + (that) + S + V(lùi thì)",
+          "note": "Tuyệt đối KHÔNG viết 'said me' hay 'told to me'. 'told' BẮT BUỘC đi liền với tân ngữ (told him/me/us), còn 'said' không có tân ngữ trực tiếp (nếu có phải dùng 'said to sb').",
+          "examples": [
+            {
+              "en": "Lan said to me, 'I will visit my grandparents tomorrow.' → Lan told me (that) she would visit her grandparents the next day.",
+              "vi": "Lan nói với tôi rằng cô ấy sẽ đi thăm ông bà vào ngày hôm sau."
+            },
+            {
+              "en": "'We haven't met Minh since last month,' they said. → They said (that) they hadn't met Minh since the previous month.",
+              "vi": "Họ nói rằng họ đã không gặp Minh kể từ tháng trước đó."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd15-1",
+          "question": "Nam ______ me that he ______ his English project two days before.",
+          "options": {
+            "A": "said / finished",
+            "B": "told / had finished",
+            "C": "told to / had finished",
+            "D": "said / has finished"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước tân ngữ 'me' phải dùng 'told' (không dùng 'said me' hay 'told to me'). 'two days before' bắt nguồn từ 'two days ago' (QKĐ) → lùi về Quá khứ hoàn thành 'had finished'."
+        },
+        {
+          "type": "formula",
+          "title": "5. Tường thuật Câu hỏi Yes/No (Yes/No Questions)",
+          "formula": "S + asked (+ O) / wanted to know / wondered + if / whether + S + V(lùi thì)",
+          "note": "LỖI SAI PHỔ BIẾN NHẤT: KHÔNG đảo trợ động từ lên trước chủ ngữ! Bỏ 'do/does/did', bỏ dấu chấm hỏi '?' và đưa về trật tự câu trần thuật (S + V). Nếu có '... or not', ưu tiên dùng 'whether'.",
+          "examples": [
+            {
+              "en": "'Do you like reading science books?' the teacher asked me. → The teacher asked me if/whether I liked reading science books.",
+              "vi": "Giáo viên hỏi tôi liệu tôi có thích đọc sách khoa học không."
+            },
+            {
+              "en": "'Have you finished your homework yet?' Mom asked Nam. → Mom asked Nam whether he had finished his homework yet.",
+              "vi": "Mẹ hỏi Nam xem cậu ấy đã làm xong bài tập về nhà chưa."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "6. Tường thuật Câu hỏi có từ để hỏi (Wh-Questions)",
+          "formula": "S + asked (+ O) / wanted to know / wondered + Wh-word + S + V(lùi thì)",
+          "note": "Giữ nguyên từ để hỏi (what, where, when, why, how, how long, whose...), sau đó đặt CHỦ NGỮ rồi mới đến ĐỘNG TỪ đã lùi thì. Không dùng 'that' sau từ để hỏi!",
+          "examples": [
+            {
+              "en": "'Where are you going now?' she asked him. → She asked him where he was going then.",
+              "vi": "Cô ấy hỏi anh ấy lúc đó anh ấy đang đi đâu."
+            },
+            {
+              "en": "'How long did it take you to get here?' he asked me. → He asked me how long it had taken me to get there.",
+              "vi": "Anh ấy hỏi tôi đã mất bao lâu để đến đó."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd15-2",
+          "question": "My friend asked me ______ the previous weekend.",
+          "options": {
+            "A": "where did I go",
+            "B": "where I went",
+            "C": "where had I gone",
+            "D": "where I had gone"
+          },
+          "correct_answer": "D",
+          "explanation": "Trong câu hỏi tường thuật không đảo ngữ (loại A, C). Dấu hiệu 'the previous weekend' (gốc: last weekend - QKĐ) nên lùi thì về Quá khứ hoàn thành → 'where I had gone'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd15-3",
+          "question": "She wanted to know ______ to the farewell party the following Sunday.",
+          "options": {
+            "A": "whether I would come",
+            "B": "if would I come",
+            "C": "that I would come",
+            "D": "if I will come"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu hỏi Yes/No dùng 'if/whether + S + V(lùi thì)' (không dùng 'that', không đảo ngữ, lùi 'will' thành 'would')."
+        },
+        {
+          "type": "formula",
+          "title": "7. Tường thuật Câu mệnh lệnh, Yêu cầu, Lời khuyên (to V)",
+          "formula": "S + told / asked / ordered / advised / invited / reminded / warned / begged / encouraged + O + (not) to V\nS + promised / offered / refused / agreed / threatened + (not) to V",
+          "note": "Rất hay ra trong bài Viết lại câu thi vào 10! Ghi nhớ các mẫu câu chuyển đổi nhanh:\n• 'If I were you, I would...' / 'You should...' → advised sb to V\n• 'Don't forget to...' / 'Remember to...' → reminded sb to V\n• 'Would you like to...?' → invited sb to V\n• 'Don't touch... / Be careful not to...' → warned sb not to V",
+          "examples": [
+            {
+              "en": "'Don't stay up too late before the exam,' my mother said to me. → My mother told/advised me not to stay up too late before the exam.",
+              "vi": "Mẹ bảo/khuyên tôi đừng thức quá khuya trước kỳ thi."
+            },
+            {
+              "en": "'Remember to lock the front door before leaving,' Dad said to Hoa. → Dad reminded Hoa to lock the front door before leaving.",
+              "vi": "Bố nhắc Hoa khóa cửa trước khi ra ngoài."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd15-4",
+          "question": "Chọn câu viết lại đúng nhất cho: 'If I were you, I wouldn't spend so much time playing games,' Lan said to Minh.",
+          "options": {
+            "A": "Lan advised Minh not to spend so much time playing games.",
+            "B": "Lan reminded Minh not to spend so much time playing games.",
+            "C": "Lan invited Minh not to spend so much time playing games.",
+            "D": "Lan advised Minh to not spend so much time playing games."
+          },
+          "correct_answer": "A",
+          "explanation": "'If I were you, I wouldn't...' là lời khuyên → dùng 'advised + O + not to V' (chú ý vị trí 'not' đứng TRƯỚC 'to')."
+        },
+        {
+          "type": "comparison",
+          "title": "8. Động từ tường thuật đặc biệt đi với V-ing (Bắt buộc thuộc)",
+          "columns": [
+            "Cấu trúc với V-ing",
+            "Ví dụ chuyển đổi hay gặp trong đề thi"
+          ],
+          "rows": [
+            [
+              "suggest + V-ing\n(hoặc suggest + that + S + (should) + V)",
+              "'Let's go / Why don't we go / How about going camping?'\n→ He suggested going camping."
+            ],
+            [
+              "apologize (to sb) for + (not) V-ing\n(xin lỗi ai vì đã/không làm gì)",
+              "'I'm sorry I broke your vase.'\n→ She apologized (to me) for breaking my vase."
+            ],
+            [
+              "congratulate sb on + V-ing\n(chúc mừng ai về việc gì)",
+              "'Congratulations! You passed the entrance exam.'\n→ They congratulated me on passing the entrance exam."
+            ],
+            [
+              "accuse sb of + V-ing\n(buộc tội ai làm gì)",
+              "'You stole my bike!' he said to the boy.\n→ He accused the boy of stealing his bike."
+            ],
+            [
+              "thank sb for + V-ing\n(cảm ơn ai vì đã làm gì)",
+              "'Thank you very much for helping me.'\n→ She thanked me for helping her."
+            ],
+            [
+              "deny + V-ing (phủ nhận)\nadmit + V-ing (thừa nhận)",
+              "'No, I didn't copy your paper.' → He denied copying my paper.\n'Yes, I made a mistake.' → She admitted making a mistake."
+            ],
+            [
+              "insist on + V-ing (khăng khăng)\nwarn sb against + V-ing (cảnh báo đừng)",
+              "'I must pay for the meal.' → He insisted on paying for the meal.\n'Don't swim in this deep river.' → He warned us against swimming in that deep river."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd15-5",
+          "question": "My teacher congratulated me ______ the first prize in the English speaking contest.",
+          "options": {
+            "A": "to win",
+            "B": "for winning",
+            "C": "on winning",
+            "D": "about winning"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc cố định: congratulate sb ON + V-ing/N (chúc mừng ai về điều gì). Rất hay bị bẫy bởi 'for'."
+        },
+        {
+          "type": "tip",
+          "title": "9. Mẹo tránh bẫy: Các trường hợp KHÔNG lùi thì trong câu tường thuật",
+          "content": "Đừng máy móc lúc nào cũng lùi thì! Giữ nguyên thì trong 4 trường hợp sau:\n1) Động từ tường thuật ở Hiện tại hoặc Tương lai (says, tells, has asked, will say): He says he is busy today.\n2) Câu nói diễn tả chân lý, sự thật hiển nhiên, quy luật khoa học: The teacher said that the Earth revolves around the Sun.\n3) Câu điều kiện loại 2, loại 3 và cấu trúc wish / would rather / it's high time: He said that if he were rich, he would travel the world.\n4) Các động từ khuyết thiếu đã ở dạng quá khứ sẵn: could, would, should, might, ought to, used to, had better (giữ nguyên, không lùi thêm!)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd15-6",
+          "question": "The geography teacher told the class that water ______ at 100 degrees Celsius.",
+          "options": {
+            "A": "boiled",
+            "B": "boils",
+            "C": "had boiled",
+            "D": "would boil"
+          },
+          "correct_answer": "B",
+          "explanation": "Nước sôi ở 100 độ C là chân lý khoa học hiển nhiên → KHÔNG lùi thì, vẫn chia Hiện tại đơn 'boils'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd15-7",
+          "question": "'I'm terribly sorry I didn't call you last night,' Hung said to Mai. Chọn câu tường thuật đúng:",
+          "options": {
+            "A": "Hung apologized Mai for not calling her the night before.",
+            "B": "Hung apologized to Mai not to call her the night before.",
+            "C": "Hung thanked Mai for not calling him the night before.",
+            "D": "Hung apologized to Mai for not calling her the night before."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc chuẩn là 'apologize TO sb FOR (not) V-ing'. Thiếu 'to' (câu A) là lỗi sai ngữ pháp rất hay bị cài bẫy!"
+        }
+      ]
+    }
+  ]
+}

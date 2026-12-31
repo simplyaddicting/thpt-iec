@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd04-dong-tu-khiem-khuyet",
+      "category": "grammar",
+      "title": "Chuyên đề 4: Động từ khuyết thiếu (Modal Verbs)",
+      "subtitle": "Hệ thống toàn diện can/could, may/might, must/have to, should/had better, used to vs be used to và Modal Perfect (suy đoán quá khứ)",
+      "level": "thcs",
+      "estimated_minutes": 15,
+      "is_free_preview": false,
+      "order_index": 14,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Bản chất & Hệ thống Động từ khuyết thiếu (Modal Verbs)",
+          "body": "Động từ khuyết thiếu (can, could, may, might, will, would, shall, should, must, ought to...) là nhóm động từ đặc biệt dùng để diễn đạt sắc thái như khả năng, sự xin phép, nghĩa vụ, lời khuyên hoặc mức độ chắc chắn khi suy đoán. Nhớ 3 nguyên tắc ngữ pháp bất di bất dịch:",
+          "bullets": [
+            "KHÔNG chia theo chủ ngữ (không thêm -s/-es ở ngôi thứ 3 số ít: He can swim, không viết He cans swim).",
+            "Theo sau LUÔN là động từ nguyên mẫu không 'to' — V(bare) (trừ bán khuyết thiếu 'ought to', 'have to', 'used to').",
+            "Tự thêm 'not' để phủ định và tự đảo lên trước chủ ngữ để hỏi (trừ 'have to' phải mượn trợ động từ do/does/did).",
+            "Trong câu bị động, công thức luôn là: Modal + be + V3/ed (VD: Traffic rules must be strictly obeyed)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Nhóm Khả năng, Xin phép & Dự đoán (can / could / may / might)",
+          "formula": "Khả năng hiện tại / quá khứ:  S + can / could / be able to + V(bare)\nXin phép lịch sự:             Can / Could / May + I + V(bare)...?\nDự đoán có khả năng (30–50%): S + may / might / could + V(bare)",
+          "note": "'Could' là dạng quá khứ của 'can' (chỉ năng lực chung trong quá khứ) VÀ cũng dùng ở hiện tại để xin phép lịch sự hơn 'can'. Khi nói xoay xở làm được 1 việc khó trong 1 tình huống cụ thể ở quá khứ, dùng 'was/were able to' hoặc 'managed to' (không dùng 'could').",
+          "examples": [
+            {
+              "en": "When I was seven, I could ride a bicycle, and yesterday I was able to fix my chain by myself.",
+              "vi": "Hồi 7 tuổi tôi biết đi xe đạp, còn hôm qua tôi đã xoay xở tự sửa được xích xe."
+            },
+            {
+              "en": "Take an umbrella with you; it might rain heavily this afternoon.",
+              "vi": "Hãy mang theo ô; chiều nay trời có thể mưa to đấy."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd04-1",
+          "question": "Kiểm tra nhanh: Look at those dark clouds! Don't forget your raincoat because it ______ rain on your way home.",
+          "options": {
+            "A": "mustn't",
+            "B": "might",
+            "C": "needn't",
+            "D": "had better"
+          },
+          "correct_answer": "B",
+          "explanation": "Diễn tả khả năng có thể xảy ra ở hiện tại/tương lai dựa trên dấu hiệu mây đen → dùng 'might' (hoặc 'may')."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Phân biệt cốt lõi: MUST vs HAVE TO và MUSTN'T vs DON'T HAVE TO / NEEDN'T",
+          "columns": [
+            "MUST / MUSTN'T",
+            "HAVE TO / DON'T HAVE TO / NEEDN'T"
+          ],
+          "rows": [
+            [
+              "MUST + V(bare): Sự bắt buộc xuất phát từ ý chí chủ quan người nói, cảm thấy tự mình cần làm; hoặc nội quy/luật lệ viết trang trọng.\nVD: I must study harder for the Grade 10 exam.",
+              "HAVE TO + V(bare): Sự bắt buộc xuất phát từ ngoại cảnh, quy định bên ngoài; dùng được ở mọi thì (had to, will have to).\nVD: Students have to wear uniforms on Mondays."
+            ],
+            [
+              "MUSTN'T + V(bare) = CẤM ĐOÁN (Không được phép làm, làm là vi phạm!).\nVD: You mustn't use mobile phones in the exam room.",
+              "DON'T HAVE TO + V(bare) = NEEDN'T + V(bare) = KHÔNG CẦN THIẾT (Không bắt buộc, làm hay không đều được).\nVD: Tomorrow is Sunday, so we don't have to get up early."
+            ],
+            [
+              "MUST + V (Suy luận logic gần như 99% ở hiện tại):\nVD: Her lights are on. She must be at home now.",
+              "CAN'T + V (Suy luận logic gần như 99% là KHÔNG THỂ ở hiện tại — đối lập với 'must', không dùng 'mustn't'!):\nVD: That can't be Minh; he is in London now."
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo tránh bẫy kinh điển: MUSTN'T khác hoàn toàn DON'T HAVE TO!",
+          "content": "Trong đề thi vào 10 (đặc biệt phần Biển báo – Thông báo & Trắc nghiệm ngữ pháp):\n• Thấy dấu hiệu CẤM (Prohibited, No smoking, Forbidden, Not allowed, Against the rules) → CHỌN 'mustn't' (hoặc 'cannot').\n• Thấy dấu hiệu KHÔNG CẦN (Not necessary, Free entrance, Optional, Already finished) → CHỌN 'don't have to' hoặc 'needn't'.\n• Nhớ: Phủ định của suy đoán chắc chắn 'She must be tired' là 'She CAN'T be tired', tuyệt đối không dùng 'She mustn't be tired'!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd04-2",
+          "question": "Kiểm tra nhanh: Entrance to the museum is completely free for students under 16, so you ______ buy a ticket.",
+          "options": {
+            "A": "mustn't",
+            "B": "can't",
+            "C": "shouldn't",
+            "D": "don't have to"
+          },
+          "correct_answer": "D",
+          "explanation": "Vé vào cửa miễn phí nên việc mua vé là KHÔNG CẦN THIẾT (không phải bị cấm) → dùng 'don't have to' (hoặc 'needn't')."
+        },
+        {
+          "type": "theory",
+          "heading": "3. Nhóm Lời khuyên & Cảnh báo: SHOULD, OUGHT TO và HAD BETTER",
+          "body": "Ba cấu trúc này đều dịch là 'nên làm gì', nhưng có sự khác biệt rất rõ về cấu trúc phủ định và sắc thái cảnh báo trong đề thi:",
+          "bullets": [
+            "should + V(bare) / shouldn't + V(bare): Lời khuyên khách quan, lịch sự, phổ biến nhất (nên / không nên).",
+            "ought to + V(bare) / ought not to + V(bare): Tương đương 'should', hơi trang trọng hơn hoặc mang hàm ý bổn phận đạo đức. CHÚ Ý có giới từ 'to'!",
+            "had better ('d better) + V(bare) / had better not + V(bare): Lời khuyên MẠNH, mang tính cảnh báo cho 1 tình huống cụ thể (tốt hơn hết là nên làm, nếu không sẽ gặp rắc rối/hậu quả). KHÔNG dùng 'to' sau 'had better'!"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức Lời khuyên (should / ought to / had better)",
+          "formula": "Khẳng định: S + should / ought to / had better + V(bare)\nPhủ định:   S + shouldn't / ought not to / had better not + V(bare)",
+          "note": "Tuyệt đối KHÔNG viết 'had better to go' hay 'hadn't better go'. Dạng phủ định chuẩn bắt buộc là 'had better not + V(bare)'.",
+          "examples": [
+            {
+              "en": "You had better not stay up too late before the entrance exam, or you will feel exhausted.",
+              "vi": "Bạn tốt hơn hết đừng thức quá khuya trước kỳ thi vào 10, nếu không bạn sẽ kiệt sức đấy."
+            },
+            {
+              "en": "Teenagers ought to balance their study time and physical exercise.",
+              "vi": "Thanh thiếu niên nên cân bằng giữa thời gian học tập và tập thể dục."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd04-3",
+          "question": "Kiểm tra nhanh: The traffic is getting heavier every minute. We ______ leave right now if we don't want to miss the train.",
+          "options": {
+            "A": "had better",
+            "B": "had better to",
+            "C": "ought",
+            "D": "would rather to"
+          },
+          "correct_answer": "A",
+          "explanation": "Lời khuyên gấp có hậu quả đi kèm ('miss the train') dùng 'had better + V(bare)' (không có 'to'). 'ought' thiếu 'to', còn 'had better to' và 'would rather to' đều sai ngữ pháp."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Phân biệt kinh điển: USED TO vs BE / GET USED TO",
+          "columns": [
+            "USED TO + V(bare) (Thói quen QUÁ KHỨ)",
+            "BE / GET USED TO + V-ing / N (Quen với việc gì)"
+          ],
+          "rows": [
+            [
+              "Nghĩa: Đã từng làm gì thường xuyên trong quá khứ nhưng BÂY GIỜ KHÔNG CÒN NỮA.",
+              "Nghĩa: Quen với ('be used to') / Dần quen với ('get used to') một việc ở hiện tại, quá khứ hoặc tương lai."
+            ],
+            [
+              "Phủ định: S + didn't use to + V(bare)\nNghi vấn: Did + S + use to + V(bare)?\n(Chú ý bỏ '-d' sau 'did/didn't'!)",
+              "Phủ định: S + be not used to + V-ing/N\n(Hoặc: S + don't/didn't get used to + V-ing/N)\n('to' ở đây là GIỚI TỪ nên theo sau là V-ing/N!)"
+            ],
+            [
+              "VD: My grandfather used to live in a thatched cottage when he was young.",
+              "VD: After a month in Hanoi, he got used to driving in heavy traffic."
+            ],
+            [
+              "CẢNH BÁO BẪY BỊ ĐỘNG: 'be used to + V(bare)' mang nghĩa 'ĐƯỢC DÙNG ĐỂ làm gì' (chủ ngữ là đồ vật/công cụ)!\nVD: This app is used to practice English listening.",
+              "Phân biệt nhanh: Chủ ngữ là NGƯỜI + be used to + V-ing (quen với); Chủ ngữ là VẬT + be used to + V(bare) (được dùng để)."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd04-4",
+          "question": "Kiểm tra nhanh: At first, Mai found it hard to wake up at 5:30 a.m., but now she is completely used to ______ early.",
+          "options": {
+            "A": "get up",
+            "B": "getting up",
+            "C": "got up",
+            "D": "be getting up"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'be used to + V-ing/N' mang nghĩa 'đã quen với việc gì'. Sau giới từ 'to' phải dùng V-ing ('getting up')."
+        },
+        {
+          "type": "theory",
+          "heading": "5. Động từ khuyết thiếu hoàn thành (Modal Perfect: Modal + have + V3/ed)",
+          "body": "Để SUY ĐOÁN về một sự việc đã xảy ra trong QUÁ KHỨ hoặc bày tỏ sự TIẾC NUỐI/TRÁCH MÓC về điều đáng lẽ nên (hoặc không nên) làm trong quá khứ, ta không dùng 'Modal + V' mà bắt buộc dùng cấu trúc 'Modal + have + V3/ed'. Đây là chuyên đề phân loại điểm 9–10 trong đề thi vào 10!",
+          "bullets": [
+            "must have + V3/ed: Chắc hẳn đã làm gì (suy đoán có cơ sở chắc chắn ~95% trong quá khứ).",
+            "can't / couldn't have + V3/ed: Chắc chắn KHÔNG THỂ đã làm gì (suy đoán phủ định chắc chắn trong quá khứ — KHÔNG dùng 'mustn't have V3').",
+            "may / might / could have + V3/ed: Có lẽ / Có thể đã làm gì (suy đoán không chắc chắn ~40–50% trong quá khứ).",
+            "should have + V3/ed: Đáng lẽ nên làm gì (nhưng thực tế ĐÃ KHÔNG làm → tiếc nuối/chỉ trích).",
+            "shouldn't have + V3/ed: Đáng lẽ không nên làm gì (nhưng thực tế ĐÃ LỠ làm rồi).",
+            "needn't have + V3/ed: Đáng lẽ không cần làm gì (nhưng thực tế ĐÃ làm rồi, hơi phí công)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức Modal Perfect (Suy đoán & Tiếc nuối Quá khứ)",
+          "formula": "Chắc hẳn đã (+):            S + must have + V3/ed\nChắc chắn không thể đã (-): S + can't / couldn't have + V3/ed\nCó lẽ đã (50%):             S + may / might / could have + V3/ed\nĐáng lẽ nên / không nên:    S + should / shouldn't have + V3/ed\nĐáng lẽ không cần (đã làm): S + needn't have + V3/ed",
+          "note": "Phân biệt 'needn't have + V3' (đã làm rồi mới biết là không cần) với 'didn't need to + V' (biết trước không cần nên đã không làm).",
+          "examples": [
+            {
+              "en": "The streets are completely wet this morning. It must have rained heavily last night.",
+              "vi": "Sáng nay đường ướt sũng. Đêm qua chắc hẳn trời đã mưa rất to."
+            },
+            {
+              "en": "You shouldn't have shouted at your little brother; he was only trying to help.",
+              "vi": "Đáng lẽ bạn không nên quát em trai; em ấy chỉ đang cố giúp thôi mà."
+            },
+            {
+              "en": "He can't have broken the window because he was with me the whole afternoon.",
+              "vi": "Chắc chắn cậu ấy không thể làm vỡ cửa sổ vì cậu ấy ở cùng tôi cả buổi chiều."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Chiến thuật 2 bước giải nhanh bài Modal Perfect",
+          "content": "Bước 1: Nhìn ngữ cảnh xem sự việc đã xảy ra ở QUÁ KHỨ chưa (thấy last night, yesterday, V2/ed, hoặc kết quả hiện tại của việc vừa xong) → chốt ngay dạng 'Modal + have + V3/ed'.\nBước 2: Xác định sắc thái:\n• Có bằng chứng rõ ràng khẳng định → must have V3.\n• Có bằng chứng loại trừ tuyệt đối → can't have V3.\n• Từ khóa 'perhaps / maybe / I'm not sure' → might / may have V3.\n• Từ khóa 'It was wrong of you / What a pity / I regret' → should / shouldn't have V3."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd04-5",
+          "question": "Kiểm tra nhanh: Nam got full marks on the challenging math test without making a single mistake. He ______ very hard for it.",
+          "options": {
+            "A": "must study",
+            "B": "can't have studied",
+            "C": "should have studied",
+            "D": "must have studied"
+          },
+          "correct_answer": "D",
+          "explanation": "Kết quả 'got full marks' (quá khứ) là bằng chứng rõ ràng để suy đoán chắc chắn việc Nam đã học rất chăm trước đó → dùng 'must have studied'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd04-6",
+          "question": "Kiểm tra nhanh: I failed the speaking test because I didn't practice enough. I ______ more time rehearsing my answers.",
+          "options": {
+            "A": "should have spent",
+            "B": "shouldn't have spent",
+            "C": "must have spent",
+            "D": "needn't have spent"
+          },
+          "correct_answer": "A",
+          "explanation": "Thực tế đã không luyện tập đủ và bị trượt → bày tỏ sự hối tiếc 'đáng lẽ nên dành nhiều thời gian hơn' → dùng 'should have spent'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd04-7",
+          "question": "Chọn câu đồng nghĩa: Perhaps Linh left her student card in the school library yesterday.",
+          "options": {
+            "A": "Linh must have left her student card in the school library yesterday.",
+            "B": "Linh should have left her student card in the school library yesterday.",
+            "C": "Linh might have left her student card in the school library yesterday.",
+            "D": "Linh can't have left her student card in the school library yesterday."
+          },
+          "correct_answer": "C",
+          "explanation": "'Perhaps + S + V2/ed' (có lẽ đã làm gì trong quá khứ) tương đương hoàn toàn với 'S + might/may have + V3/ed'."
+        }
+      ]
+    }
+  ]
+}

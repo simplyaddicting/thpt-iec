@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd11-cau-tao-tu",
+      "category": "grammar",
+      "title": "Chuyên đề 11: Cấu tạo từ & Từ loại (Word Formation)",
+      "subtitle": "Nắm chắc vị trí Danh – Động – Tính – Trạng trong câu, bảng hậu tố nhận diện từ loại, tính từ -ED/-ING & các cặp trạng từ bẫy (hard/hardly, late/lately, friendly)",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 21,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Quy trình 2 bước làm bài Từ loại (Word Form) đạt điểm tuyệt đối",
+          "body": "Bài tập Cấu tạo từ (cả trắc nghiệm chọn từ loại lẫn tự luận điền dạng đúng của từ trong ngoặc) xuất hiện trong 100% đề thi vào 10. Để không bao giờ đoán mò, hãy luôn đi theo 2 bước: (1) Xác định TỪ LOẠI cần điền dựa vào từ đứng trước và sau chỗ trống; (2) Kiểm tra NGỮ NGHĨA (khẳng định hay tiền tố phủ định un-/in-/im-/dis-, số ít hay số nhiều, người hay vật).",
+          "bullets": [
+            "DANH TỪ (Noun — N): Đứng sau mạo từ (a/an/the), tính từ sở hữu (my/your/his/her/their/our/its), từ chỉ định (this/that/these/those), lượng từ (many/much/some/any/every/each/a lot of), giới từ (in/on/at/of/for/with/without), hoặc đứng sau tính từ (adj + N). Làm chủ ngữ (đầu câu, trước V) hoặc tân ngữ (sau ngoại động từ).",
+            "TÍNH TỪ (Adjective — Adj): Đứng TRƯỚC danh từ (a/an/the + [adv] + adj + N); đứng SAU động từ nối (be, seem, look, sound, feel, taste, smell, become, get, remain, stay); đứng trong cấu trúc make / keep / find + O + Adj; đứng sau đại từ bất định (something/anything/nothing + adj).",
+            "TRẠNG TỪ (Adverb — Adv): Bổ nghĩa cho ĐỘNG TỪ THƯỜNG (S + V + (O) + Adv hoặc S + Adv + V); đứng TRƯỚC TÍNH TỪ (Adv + Adj: extremely difficult) hoặc trước trạng từ khác (very quickly); đứng đầu câu trước dấu phẩy để bổ nghĩa cho cả câu (Unfortunately, ... / Surprisingly, ...).",
+            "ĐỘNG TỪ (Verb — V): Đứng sau chủ ngữ (S + V), sau động từ khuyết thiếu (can/must/should/will + V-inf), sau 'to' chỉ mục đích (to + V-inf). Lưu ý chia đúng thì, số ít/nhiều hoặc bị động!"
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức cụm từ vàng hay gặp nhất trong đề thi Word Form",
+          "formula": "a / an / the / my / very + [Adv] + [Adj] + Noun   |   make / keep / find + O + Adj",
+          "note": "Mẹo nhìn cực nhanh: Nếu trước chỗ trống là 'a/an/the' và ngay SAU chỗ trống là giới từ (of, in, on, for...) hoặc động từ → chỗ trống chắc chắn là DANH TỪ. Nếu sau chỗ trống đã có sẵn một danh từ → chỗ trống thường là TÍNH TỪ (hoặc danh từ ghép). Nếu sau chỗ trống là một tính từ → chỗ trống là TRẠNG TỪ.",
+          "examples": [
+            {
+              "en": "She delivered an extremely impressive presentation yesterday.",
+              "vi": "Cô ấy đã có một bài thuyết trình cực kỳ ấn tượng hôm qua. (an + Adv + Adj + N)"
+            },
+            {
+              "en": "Regular exercise keeps us healthy and makes our lives happier.",
+              "vi": "Tập thể dục đều đặn giữ cho chúng ta khỏe mạnh và làm cuộc sống hạnh phúc hơn. (keep/make + O + Adj)"
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd11-1",
+          "question": "The new policy has brought about a significant ______ in the quality of local education.",
+          "options": {
+            "A": "improve",
+            "B": "improvement",
+            "C": "improved",
+            "D": "improving"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'a + adj (significant) + Noun + giới từ (in)'. Ta cần một Danh từ → 'improvement' (sự cải thiện). Chọn B."
+        },
+        {
+          "type": "comparison",
+          "title": "2. Bảng hệ thống Hậu tố (Suffixes) nhận diện 4 từ loại cốt lõi",
+          "columns": [
+            "Từ loại & Hậu tố đặc trưng",
+            "Ví dụ điển hình hay thi vào 10"
+          ],
+          "rows": [
+            [
+              "DANH TỪ chỉ vật/khái niệm: -tion / -sion, -ment, -ness, -ity / -ty, -ance / -ence, -ship, -hood, -th",
+              "pollution, decision, development, happiness, popularity, importance, difference, friendship, childhood, growth"
+            ],
+            [
+              "DANH TỪ chỉ người: -er, -or, -ist, -ian, -ee, -ant / -ent",
+              "teacher, inventor, scientist, musician, employee, applicant, participant, tourist"
+            ],
+            [
+              "TÍNH TỪ: -al, -ful, -less, -ous, -ive, -able / -ible, -ic, -y, -ed / -ing, -ant / -ent",
+              "traditional, careful, careless, dangerous, creative, comfortable, historic, rainy, interested/interesting, different"
+            ],
+            [
+              "ĐỘNG TỪ: -ize / -ise, -ify, -en, -ate (và tiền tố en-)",
+              "modernize, beautify, simplify, widen, strengthen, educate, decorate, encourage, enrich"
+            ],
+            [
+              "TRẠNG TỪ: Adj + -ly (Lưu ý: tính từ tận cùng -y đổi thành -ily; -le bỏ e thêm -y; -ic thêm -ally)",
+              "quickly, happily, comfortably, automatically, economically (Ngoại lệ: publicly)"
+            ],
+            [
+              "TIỀN TỐ PHỦ ĐỊNH: un-, in-, im- (trước m/p/b), il- (trước l), ir- (trước r), dis-",
+              "unhappy, inconvenient, impossible, impolite, illegal, irregular, dishonest, disappear"
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd11-2",
+          "question": "If we want to ______ our town, we should plant more trees along the streets.",
+          "options": {
+            "A": "beauty",
+            "B": "beautiful",
+            "C": "beautifully",
+            "D": "beautify"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau 'want to' cần một Động từ nguyên mẫu (V-inf). 'beautify' (hậu tố -ify) có nghĩa là 'làm đẹp'. Chọn D."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Phân biệt Tính từ đuôi -ED vs. -ING & Các cặp từ bẫy đuôi -LY",
+          "columns": [
+            "Nhóm 1: Tính từ -ED / Dạng gốc",
+            "Nhóm 2: Tính từ -ING / Dạng thêm -LY dễ bẫy"
+          ],
+          "rows": [
+            [
+              "Tính từ -ED: Mô tả CẢM XÚC, TRẠNG THÁI bị tác động (thường dùng cho NGƯỜI): bored, tired, excited, interested, amazed, disappointed.",
+              "Tính từ -ING: Mô tả BẢN CHẤT, TÍNH CHẤT gây ra cảm xúc (dùng cho VẬT/VIỆC hoặc tính cách người): boring, tiring, exciting, interesting, amazing, disappointing."
+            ],
+            [
+              "hard (adj/adv): chăm chỉ, vất vả, cứng. VD: She works very hard.",
+              "hardly (adv): hầu như không (mang nghĩa phủ định!). VD: I can hardly hear you."
+            ],
+            [
+              "late (adj/adv): muộn, trễ. VD: Don't arrive late.",
+              "lately (adv) = recently: gần đây (hay dùng với Hiện tại hoàn thành). VD: Have you seen him lately?"
+            ],
+            [
+              "near (adj/adv/prep): gần (về khoảng cách). VD: He lives near here.",
+              "nearly (adv) = almost: gần như, suýt nữa. VD: It's nearly midnight."
+            ],
+            [
+              "high (adj/adv): cao (vị trí vật lý). VD: Birds fly high.",
+              "highly (adv): rất, hết sức (mức độ). VD: a highly recommended book."
+            ],
+            [
+              "fast, early, straight, enough: Vừa là Tính từ vừa là Trạng từ (KHÔNG có 'fastly').",
+              "friendly, lovely, lonely, lively, silly, costly, daily, elderly: Tận cùng -LY nhưng là TÍNH TỪ (không phải trạng từ!)."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd11-3",
+          "question": "We were all ______ because the documentary about ancient Egypt was truly ______.",
+          "options": {
+            "A": "fascinating / fascinated",
+            "B": "fascinated / fascinating",
+            "C": "fascinated / fascinated",
+            "D": "fascinating / fascinating"
+          },
+          "correct_answer": "B",
+          "explanation": "Vế 1 chỉ cảm xúc của con người ('We were...') → dùng đuôi -ED ('fascinated'). Vế 2 chỉ bản chất bộ phim tài liệu gây cuốn hút → dùng đuôi -ING ('fascinating'). Chọn B."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd11-4",
+          "question": "It was so foggy on the mountain road that the driver could ______ see ten meters ahead.",
+          "options": {
+            "A": "hard",
+            "B": "hardly",
+            "C": "harder",
+            "D": "hardness"
+          },
+          "correct_answer": "B",
+          "explanation": "Ngữ cảnh trời quá nhiều sương mù nên tài xế 'hầu như không thể' nhìn thấy phía trước 10 mét → dùng 'hardly' (hầu như không). 'hard' nghĩa là chăm chỉ/mạnh, sai nghĩa."
+        },
+        {
+          "type": "theory",
+          "heading": "4. Cẩn thận với Động từ nối (Linking Verbs) & Cách biến đổi 'friendly' sang trạng từ",
+          "body": "Một bẫy kinh điển khiến hàng nghìn thí sinh mất điểm là thấy động từ thường như look, feel, smell, taste, sound rồi vội vàng chọn Trạng từ (-ly). Hãy phân biệt rõ khi nào chúng là Linking Verb (đi với Tính từ) và khi nào là động từ chỉ hành động (đi với Trạng từ).",
+          "bullets": [
+            "Linking Verb (+ Adj): The soup tastes delicious (Món súp có vị ngon — mô tả tính chất món súp). / She looks happy (Cô ấy trông có vẻ vui).",
+            "Action Verb (+ Adv): The chef tasted the soup carefully (Đầu bếp nếm thử món súp một cách cẩn thận — mô tả hành động nếm). / She looked at me angrily (Cô ấy nhìn tôi một cách giận dữ).",
+            "Vì 'friendly, lovely, silly, lively' là TÍNH TỪ nên KHÔNG dùng để bổ nghĩa trực tiếp cho động từ thường! Muốn diễn đạt trạng từ, ta dùng cấu trúc: in a friendly / lovely / lively way (hoặc manner). VD: They welcomed us in a friendly way (KHÔNG viết 'welcomed us friendly')."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd11-5",
+          "question": "Although she has been working very ______ this month, she hasn't felt well ______.",
+          "options": {
+            "A": "hardly / late",
+            "B": "hard / late",
+            "C": "hard / lately",
+            "D": "hardly / lately"
+          },
+          "correct_answer": "C",
+          "explanation": "Vế 1: 'working very hard' (làm việc rất chăm chỉ → hard). Vế 2: thì Hiện tại hoàn thành với nghĩa 'gần đây' → 'lately'. Chọn C."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo kiểm tra 3 bước chống mất điểm oan ở câu Word Formation",
+          "content": "Sau khi chọn xong từ loại (N/V/Adj/Adv), LUÔN kiểm tra thêm 3 chi tiết vàng:\n1) Nếu là DANH TỪ: Có cần thêm '-s/-es' (số nhiều) không? Nhìn từ phía trước: many, several, a few, various, one of the, hoặc không có mạo từ a/an với danh từ đếm được → thường phải chia SỐ NHIỀU (VD: tourists, solutions, traditions).\n2) Nếu là TÍNH TỪ/TRẠNG TỪ: Nghĩa câu đang tích cực hay tiêu cực? Đề thi cực thích bẫy tiền tố phủ định: polite → impolite, comfortable → uncomfortable, responsible → irresponsible, convenient → inconvenient.\n3) Nếu sau 'look / feel / sound / taste / smell / become / remain / find sth' → ưu tiên TÍNH TỪ (Adj), trừ khi đó là hành động có tân ngữ tác động (look at sb angrily)."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd11-6",
+          "question": "The soup smells ______, and the local people here are really ______ to visitors.",
+          "options": {
+            "A": "wonderfully / friend",
+            "B": "wonderful / friendly",
+            "C": "wonderful / friend",
+            "D": "wonderfully / friendliness"
+          },
+          "correct_answer": "B",
+          "explanation": "'smell' là động từ nối (có mùi như thế nào) nên đi với Tính từ 'wonderful'. Sau 'are really' cũng cần Tính từ → 'friendly' (đuôi -ly nhưng là tính từ!). Chọn B."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd11-7",
+          "question": "Living in a remote mountainous area without electricity is quite ______ for young people.",
+          "options": {
+            "A": "convenience",
+            "B": "convenient",
+            "C": "inconvenient",
+            "D": "inconveniently"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau 'is quite' cần Tính từ. Xét nghĩa câu: sống ở vùng núi hẻo lánh không có điện thì khá 'bất tiện' → cần tiền tố phủ định 'inconvenient'. Chọn C."
+        }
+      ]
+    }
+  ]
+}

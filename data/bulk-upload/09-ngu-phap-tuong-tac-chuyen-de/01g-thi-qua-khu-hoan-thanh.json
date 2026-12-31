@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.0",
+  "content_type": "lesson",
+  "lessons": [
+    {
+      "id": "gram-cd01g-qua-khu-hoan-thanh",
+      "category": "grammar",
+      "title": "Thì Quá khứ hoàn thành (Past Perfect Tense)",
+      "subtitle": "Nắm trọn công thức had + V3/ed, cách dùng 'quá khứ của quá khứ', bảng dấu hiệu Before / After / By the time và đảo ngữ nâng cao cho đề thi vào 10",
+      "level": "thcs",
+      "estimated_minutes": 14,
+      "is_free_preview": false,
+      "order_index": 7,
+      "blocks": [
+        {
+          "type": "theory",
+          "heading": "1. Bản chất của thì Quá khứ hoàn thành",
+          "body": "Thì Quá khứ hoàn thành (Past Perfect) dùng để diễn tả một hành động đã xảy ra và HOÀN TẤT TRƯỚC một hành động khác hoặc trước một mốc thời gian xác định trong quá khứ.\nHãy tưởng tượng trên trục thời gian: Quá khứ hoàn thành chính là 'quá khứ của quá khứ' — hành động xảy ra trước chia Quá khứ hoàn thành, hành động xảy ra sau chia Quá khứ đơn.",
+          "bullets": [
+            "Diễn tả hành động xảy ra và kết thúc trước một hành động quá khứ khác (VD: Khi tôi đến ga, tàu đã rời đi rồi).",
+            "Diễn tả hành động đã hoàn tất trước một mốc thời gian cụ thể trong quá khứ (VD: Trước năm 2020, gia đình tôi đã sống ở Huế được 5 năm).",
+            "Dùng trong Câu điều kiện loại 3 (giả định trái thực tế quá khứ) và Câu ước WISH cho quá khứ.",
+            "Dùng trong văn kể chuyện để giải thích nguyên nhân cho một sự việc ở quá khứ (VD: Cô ấy rất mệt vì trước đó cô ấy đã làm việc cả ngày)."
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Công thức đầy đủ (Khẳng định / Phủ định / Nghi vấn)",
+          "formula": "(+) Khẳng định:  S + had + V3/ed\n(-) Phủ định:    S + had not (hadn't) + V3/ed\n(?) Nghi vấn:    Had + S + V3/ed ?\n                 → Yes, S + had.  /  No, S + hadn't.\n(?) Từ để hỏi:   Wh-word + had + S + V3/ed ?",
+          "note": "Trợ động từ 'had' dùng chung cho TẤT CẢ các ngôi (I, you, we, they, he, she, it). Dạng viết tắt của 'had' là 'd (VD: I'd finished = I had finished). Với động từ 'to be', V3 là 'been' (had been).",
+          "examples": [
+            {
+              "en": "By the time we arrived at the cinema, the film had already started.",
+              "vi": "Vào lúc chúng tôi tới rạp chiếu phim, bộ phim đã bắt đầu rồi."
+            },
+            {
+              "en": "She hadn't seen snow before she moved to Canada.",
+              "vi": "Cô ấy chưa từng nhìn thấy tuyết trước khi cô ấy chuyển sang Canada."
+            },
+            {
+              "en": "Had you finished your homework before your mother came home?",
+              "vi": "Bạn đã làm xong bài tập về nhà trước khi mẹ bạn về chưa?"
+            }
+          ]
+        },
+        {
+          "type": "theory",
+          "heading": "2. Quy tắc chia V3/ed & Các động từ bất quy tắc dễ nhầm",
+          "body": "Động từ sau 'had' luôn phải ở dạng Quá khứ phân từ (Past Participle — ký hiệu V3 hoặc V-ed). Lỗi sai phổ biến nhất của học sinh lớp 9 là nhầm cột 2 (V2 — Quá khứ đơn) sang cột 3 (V3 — Quá khứ phân từ).",
+          "bullets": [
+            "Động từ có quy tắc (V-ed): thêm -ed (worked, played); tận cùng bằng -e chỉ thêm -d (lived, arrived); phụ âm + y đổi thành -ied (studied, tried); 1 âm tiết kết thúc phụ âm–nguyên âm–phụ âm (CVC) gấp đôi phụ âm cuối rồi thêm -ed (stopped, planned).",
+            "Nhóm bất quy tắc KHÁC NHAU giữa V2 và V3 (rất hay bẫy): go → went → gone | see → saw → seen | do → did → done | eat → ate → eaten | write → wrote → written | speak → spoke → spoken | break → broke → broken | take → took → taken.",
+            "Nhóm đổi nguyên âm i → a → u: begin → began → begun | drink → drank → drunk | sing → sang → sung | swim → swam → swum | ring → rang → rung.",
+            "Động từ 'to be' và 'have': be → was/were → been (had been) | have → had → had (cụm 'had had' hoàn toàn đúng ngữ pháp, VD: We had had dinner before 7 p.m.)."
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01g-1",
+          "question": "Kiểm tra nhanh 1: Before Lan went to bed last night, she ______ all her English exercises.",
+          "options": {
+            "A": "has finished",
+            "B": "had finished",
+            "C": "finished",
+            "D": "was finishing"
+          },
+          "correct_answer": "B",
+          "explanation": "Hành động 'làm xong bài tập' xảy ra và hoàn tất TRƯỚC hành động 'đi ngủ' trong quá khứ (Before + QKĐ, QKHT) → chọn 'had finished'."
+        },
+        {
+          "type": "comparison",
+          "title": "3. Bảng Dấu hiệu nhận biết thì Quá khứ hoàn thành",
+          "columns": [
+            "Dấu hiệu nhận biết (Signal Words)",
+            "Ý nghĩa & Ví dụ minh họa"
+          ],
+          "rows": [
+            [
+              "before (trước khi)",
+              "Hành động hoàn thành trước: She had left before I called.\n(Cô ấy đã rời đi trước khi tôi gọi.)"
+            ],
+            [
+              "after (sau khi)",
+              "Theo sau 'after' là hành động xảy ra trước: After he had eaten lunch, he took a nap.\n(Sau khi ăn trưa xong, anh ấy đi ngủ trưa.)"
+            ],
+            [
+              "by the time (vào lúc / trước lúc)",
+              "By the time the police arrived, the thief had escaped.\n(Vào lúc cảnh sát đến, tên trộm đã tẩu thoát.)"
+            ],
+            [
+              "by + mốc thời gian quá khứ\n(by 2018, by last week, by 8 p.m. yesterday)",
+              "Tính đến một mốc quá khứ đã xong: By 2022, she had written three novels.\n(Tính đến năm 2022, cô ấy đã viết được 3 cuốn tiểu thuyết.)"
+            ],
+            [
+              "already / just / never / ever\n(trong ngữ cảnh quá khứ)",
+              "When I arrived, they had already left. / It was the best film I had ever seen.\n(Đó là bộ phim hay nhất tôi từng xem [tính đến lúc đó].)"
+            ],
+            [
+              "until / till / when / as soon as",
+              "He didn't go home until he had finished his report.\n(Anh ấy không về nhà cho đến khi làm xong báo cáo.)"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "title": "Bộ công thức vàng: BEFORE / AFTER / BY THE TIME",
+          "formula": "1. BEFORE:       Before + S + V2/ed (QKĐ), S + had + V3/ed (QKHT)\n                 S + had + V3/ed (QKHT) + before + S + V2/ed (QKĐ)\n\n2. AFTER:        After + S + had + V3/ed (QKHT), S + V2/ed (QKĐ)\n                 S + V2/ed (QKĐ) + after + S + had + V3/ed (QKHT)\n\n3. BY THE TIME:  By the time + S + V2/ed (QKĐ), S + had + V3/ed (QKHT)",
+          "note": "Mẹo nhớ siêu tốc: Sau BEFORE và BY THE TIME luôn chia Quá khứ đơn (V2/ed), vế còn lại chia Quá khứ hoàn thành. Ngược lại, sau AFTER luôn chia Quá khứ hoàn thành (had + V3/ed), vế còn lại chia Quá khứ đơn!",
+          "examples": [
+            {
+              "en": "After the guests had left, we cleaned the living room.",
+              "vi": "Sau khi khách đã ra về, chúng tôi dọn dẹp phòng khách."
+            },
+            {
+              "en": "Before they built this bridge, people had crossed the river by ferry.",
+              "vi": "Trước khi họ xây cây cầu này, người dân đã qua sông bằng phà."
+            }
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01g-2",
+          "question": "Kiểm tra nhanh 2: After Nam ______ his lunch, he washed the dishes and went out.",
+          "options": {
+            "A": "ate",
+            "B": "has eaten",
+            "C": "had eaten",
+            "D": "was eating"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'After + S + had + V3/ed, S + V2/ed'. Lưu ý phân từ hai (V3) của 'eat' là 'eaten' → 'had eaten'."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01g-3",
+          "question": "Kiểm tra nhanh 3: By the time the firemen reached the building, the fire ______ most of the top floor.",
+          "options": {
+            "A": "destroyed",
+            "B": "had destroyed",
+            "C": "has destroyed",
+            "D": "will have destroyed"
+          },
+          "correct_answer": "B",
+          "explanation": "'By the time + QKĐ (reached)' → mệnh đề chính chia Quá khứ hoàn thành ('had destroyed')."
+        },
+        {
+          "type": "comparison",
+          "title": "4. Phân biệt Quá khứ hoàn thành vs Quá khứ đơn",
+          "columns": [
+            "Quá khứ hoàn thành (had + V3/ed)",
+            "Quá khứ đơn (V2/ed)"
+          ],
+          "rows": [
+            [
+              "Hành động xảy ra TRƯỚC một thời điểm / hành động khác trong quá khứ.",
+              "Hành động xảy ra và kết thúc tại một thời điểm xác định trong quá khứ, hoặc các hành động nối tiếp nhau."
+            ],
+            [
+              "VD: When I arrived at the station, the train had left.\n→ Tàu đã rời đi TRƯỚC khi tôi tới (tôi bị lỡ tàu).",
+              "VD: When I arrived at the station, the train left.\n→ Tôi vừa tới nơi thì tàu bắt đầu chạy (xảy ra nối tiếp)."
+            ],
+            [
+              "Dùng với 'by + mốc quá khứ':\nBy 9 p.m. last night, I had finished the project.",
+              "Dùng với 'at / in / on + mốc quá khứ':\nAt 9 p.m. last night, I finished the project."
+            ],
+            [
+              "Giải thích nguyên nhân xảy ra trước:\nShe was crying because she had lost her key.",
+              "Kể chuỗi sự kiện theo đúng trình tự thời gian:\nShe opened the door, turned on the light, and sat down."
+            ]
+          ]
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01g-4",
+          "question": "Kiểm tra nhanh 4: Mai looked really exhausted yesterday because she ______ for over ten hours without a break.",
+          "options": {
+            "A": "had worked",
+            "B": "works",
+            "C": "has worked",
+            "D": "will work"
+          },
+          "correct_answer": "A",
+          "explanation": "Hành động làm việc hơn 10 tiếng xảy ra TRƯỚC kết quả 'trông rất kiệt sức ngày hôm qua (looked)' → chia Quá khứ hoàn thành 'had worked'."
+        },
+        {
+          "type": "formula",
+          "title": "Ứng dụng trong Câu điều kiện Loại 3 & Câu ước quá khứ",
+          "formula": "1. Câu điều kiện Loại 3 (trái thực tế quá khứ):\n   If + S + had + V3/ed, S + would / could / might + have + V3/ed\n\n2. Câu ước WISH cho quá khứ:\n   S1 + wish(es) + S2 + had + V3/ed  (tiếc nuối chuyện đã xảy ra)",
+          "note": "Trong đề thi vào 10, dạng viết lại câu với 'If' loại 3 hoặc 'I wish I hadn't...' rất thường xuyên xuất hiện ở phần chuyển đổi câu.",
+          "examples": [
+            {
+              "en": "If he had studied harder, he would have passed the entrance exam.",
+              "vi": "Nếu anh ấy đã học chăm hơn, anh ấy đã đỗ kỳ thi tuyển sinh rồi."
+            },
+            {
+              "en": "I wish I hadn't forgotten to bring my umbrella yesterday.",
+              "vi": "Giá mà hôm qua tôi đã không quên mang theo ô."
+            }
+          ]
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo phòng thi 1: Dấu phẩy & Rút gọn cùng chủ ngữ với Before / After",
+          "content": "• Quy tắc dấu phẩy: Khi mệnh đề thời gian (Before / After / By the time...) đứng ĐẦU câu, BẮT BUỘC có dấu phẩy ngăn cách với mệnh đề chính (VD: Before she left, she had locked the door.). Khi mệnh đề thời gian đứng GIỮA câu, KHÔNG dùng dấu phẩy.\n• Rút gọn cùng chủ ngữ: Nếu 2 vế có cùng chủ ngữ, có thể rút gọn thành 'Before / After + V-ing' (VD: After finishing his dinner, he watched TV = After he had finished his dinner, he watched TV)."
+        },
+        {
+          "type": "tip",
+          "title": "Mẹo phòng thi 2: Cấu trúc đảo ngữ nâng cao 'Vừa mới... thì...' (Thi chuyên / Điểm 9+)",
+          "content": "Đề thi nâng cao rất hay ra viết lại câu bằng đảo ngữ Quá khứ hoàn thành:\n• No sooner + had + S + V3/ed + than + S + V2/ed\n• Hardly / Scarcely / Barely + had + S + V3/ed + when + S + V2/ed\nVí dụ: No sooner had I stepped out of the house than it started to rain. (= Hardly had I stepped out of the house when it started to rain.)\nLưu ý bẫy: 'No sooner' LUÔN đi với 'than'; còn 'Hardly / Scarcely / Barely' LUÔN đi với 'when' — không được tráo cặp!"
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01g-5",
+          "question": "Kiểm tra nhanh 5: By the end of 2023, the local volunteers ______ more than 5,000 trees in the district.",
+          "options": {
+            "A": "planted",
+            "B": "have planted",
+            "C": "had planted",
+            "D": "were planting"
+          },
+          "correct_answer": "C",
+          "explanation": "'By the end of 2023' là cụm 'by + mốc thời gian quá khứ' → dấu hiệu đặc trưng của thì Quá khứ hoàn thành ('had planted')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01g-6",
+          "question": "Kiểm tra nhanh 6: If we ______ earlier, we wouldn't have missed the opening ceremony.",
+          "options": {
+            "A": "left",
+            "B": "had left",
+            "C": "have left",
+            "D": "would leave"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề chính là 'wouldn't have missed' (wouldn't have + V3) → Câu điều kiện loại 3 → mệnh đề If chia Quá khứ hoàn thành ('had left')."
+        },
+        {
+          "type": "quick_check",
+          "id": "qc-cd01g-7",
+          "question": "Kiểm tra nhanh 7: No sooner ______ the classroom than the school bell rang.",
+          "options": {
+            "A": "the teacher entered",
+            "B": "did the teacher enter",
+            "C": "the teacher had entered",
+            "D": "had the teacher entered"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc đảo ngữ: 'No sooner + had + S + V3/ed + than + S + V2/ed' → phải đảo 'had' lên trước chủ ngữ 'the teacher' → 'had the teacher entered'."
+        }
+      ]
+    }
+  ]
+}
