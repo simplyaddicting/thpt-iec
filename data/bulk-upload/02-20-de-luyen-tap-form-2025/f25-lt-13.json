@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT13",
+  "exam_title": "Đề luyện tập Form 2025 — Test 13",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt13-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "urg<u>e</u>nt",
+            "B": "p<u>e</u>rmit",
+            "C": "west<u>e</u>rn",
+            "D": "aff<u>e</u>ct"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 'e' trong 'affect' /əˈfekt/ phát âm là /e/, còn các từ khác (urgent /ˈɜːdʒənt/, permit (v) /pəˈmɪt/, western /ˈwestən/) phát âm là /ə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "locat<u>ed</u>",
+            "B": "repair<u>ed</u>",
+            "C": "fill<u>ed</u>",
+            "D": "titl<u>ed</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Đuôi '-ed' trong 'located' phát âm là /ɪd/ (vì từ gốc kết thúc bằng âm /t/), còn các từ khác (repaired, filled, titled) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "occur",
+            "B": "feature",
+            "C": "wander",
+            "D": "grassland"
+          },
+          "correct_answer": "A",
+          "explanation": "'occur' /əˈkɜː(r)/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (feature, wander, grassland) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "camcorder",
+            "B": "pesticide",
+            "C": "paradise",
+            "D": "engineer"
+          },
+          "correct_answer": "D",
+          "explanation": "'engineer' /ˌendʒɪˈnɪə(r)/ có trọng âm rơi vào âm tiết thứ 3 (đuôi '-eer'); các từ còn lại (camcorder, pesticide, paradise) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "In order to achieve your dream, you must know your ______ and abilities first.",
+          "options": {
+            "A": "career",
+            "B": "passions",
+            "C": "knowledge",
+            "D": "skill"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ song song 'your passions and abilities' (đam mê và năng lực của bản thân) phù hợp cả về nghĩa lẫn dạng số nhiều.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "My daughter would like ______ a prom dress for her graduation party.",
+          "options": {
+            "A": "to buy",
+            "B": "buying",
+            "C": "bought",
+            "D": "buy"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'would like + to-V' (muốn làm gì) → chọn 'to buy'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Tourists enjoy travelling to the South ______ to watch penguins.",
+          "options": {
+            "A": "Pole",
+            "B": "reserve",
+            "C": "national park",
+            "D": "grassland"
+          },
+          "correct_answer": "A",
+          "explanation": "'the South Pole' nghĩa là Nam Cực, nơi sinh sống của chim cánh cụt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "When you ______ a new set of clothes in the store, ask the shop assistant for the right size.",
+          "options": {
+            "A": "pick up",
+            "B": "look up",
+            "C": "try on",
+            "D": "cut down on"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'try on' có nghĩa là mặc thử quần áo.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Mary and Ben are searching for their missing luggage at the airport.\nMary: \"I have already filled in the form. Hopefully, they'll find our luggage soon.\"\nBen: \"______\"",
+          "options": {
+            "A": "I hope so, too.",
+            "B": "Thank you, but I don't think it will work.",
+            "C": "Where did you put it?",
+            "D": "I am terribly sorry for the inconvenience."
+          },
+          "correct_answer": "A",
+          "explanation": "Mary bày tỏ hy vọng sớm tìm lại được hành lý thất lạc → Ben đồng tình, chia sẻ hy vọng: 'I hope so, too.' (Tôi cũng mong vậy).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "______ everyone was discussing students' mental health, the speaker raised a question about teachers' wellbeing.",
+          "options": {
+            "A": "When",
+            "B": "While",
+            "C": "So",
+            "D": "Though"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng 'While' (trong khi) với mệnh đề Quá khứ tiếp diễn ('was discussing') để chỉ hành động đang diễn ra thì có hành động khác ('raised') xen vào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "The assistant suggested that he ______ the touchscreen frequently to assure effective use.",
+          "options": {
+            "A": "cleans",
+            "B": "cleaning",
+            "C": "cleaned",
+            "D": "clean"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc giả định với 'suggest': 'suggest that + S + (should) + V nguyên thể' → chọn 'clean'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "______ you want to pass the English test with a high score, you don't need to take many extra classes.",
+          "options": {
+            "A": "Unless",
+            "B": "If",
+            "C": "Provided",
+            "D": "Should"
+          },
+          "correct_answer": "A",
+          "explanation": "'Unless' (= If ... not: Trừ khi): Trừ khi bạn muốn đạt điểm cao trong kỳ thi tiếng Anh, bạn không cần học thêm nhiều lớp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ul class='list-disc pl-5 space-y-1.5'><li><b>Packing Essentials:</b> Focus {{1}} lightweight, essential items. Use waterproof bags. Include strong footwear and extra underwear.</li><li><b>Safety:</b> Check fire warnings {{2}} download emergency apps.</li><li><b>Tent Selection and Setup:</b> Choose a spacious, waterproof, three-season tent. Avoid trees and set up away from riverbanks; use a tarp for moisture protection.</li><li><b>Compact Gear:</b> Pack {{3}} chairs and a small table.</li><li><b>Food Planning:</b> Research campsite facilities; share food responsibilities with {{4}} group.</li><li><b>Travel Tips:</b> Depart early, plan rest stops, and pack snacks; check car readiness.</li></ul>",
+      "passage_title": "HOW TO PLAN FOR A CAMPING TRIP",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "at",
+            "D": "with"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ: 'focus on sth' (tập trung vào thứ gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "and",
+            "B": "so",
+            "C": "because",
+            "D": "but"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng liên từ 'and' để nối hai hành động song song cần thực hiện: kiểm tra cảnh báo cháy và tải ứng dụng khẩn cấp.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "port",
+            "B": "portion",
+            "C": "portable",
+            "D": "portability"
+          },
+          "correct_answer": "C",
+          "explanation": "Cần tính từ bổ nghĩa cho danh từ 'chairs' → 'portable chairs' (ghế gấp gọn, dễ mang theo).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "Ø",
+            "B": "an",
+            "C": "a",
+            "D": "the"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng mạo từ xác định 'the' trước 'group' để chỉ nhóm cùng đi cắm trại đã được xác định theo ngữ cảnh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Emily had been looking forward to her weekend visit to Grandma's cozy cottage in the woods. As she arrived, the sweet smell of freshly baked cookies filled the air, making her feel at home. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> As the sun set, they sat on the sofa, drinking lemonade and watching fireflies dance in the twilight.</p><p><b>b.</b> Grandma greeted her with a warm hug and a cheeky smile.</p><p><b>c.</b> They spent the afternoon in the garden, planting flowers and laughing at old family tales.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-a-c",
+            "B": "c-b-a",
+            "C": "b-c-a",
+            "D": "a-b-c"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự thời gian hợp lý: Khi Emily vừa đến nơi → (b) bà đón chào cô bằng cái ôm ấm áp → (c) hai bà cháu dành buổi chiều trồng hoa và trò chuyện trong vườn → (a) khi mặt trời lặn, họ ngồi ngắm đom đóm.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Before she went to her grandmother's house, she bought some of her favorite mangoes.",
+            "B": "Relaxing time with her grandmother was something Emily loved the most.",
+            "C": "Emily felt a deep connection to her grandmother, knowing these moments would stay in her heart forever.",
+            "D": "In the end, Emily cooked for her grandmother and helped her clean the kitchen."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu C khép lại khung cảnh hoàng hôn ấm áp bằng cảm xúc gắn kết sâu sắc với bà ('knowing these moments would stay in her heart forever'), khớp với mạch cảm xúc của đoạn văn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Throughout my 15-year relationship with my wife, I have generally seen myself as the provider, {{1}} breadwinner of the family. I had a career, I brought in the money, I made the big family decisions, I {{2}} of our lives. Perhaps this dynamic was not always healthy, but this is how {{3}}. This dynamic has now changed. The Covid-19 pandemic has {{4}} me to quit my job and take care of our two children. My wife has got a new job; she is the one going out to work and I'm the one staying at home. I'm making dinners, cleaning the house, raising the children. She is going to work, making money, providing {{5}}. She is the provider and I am the provided-for. For the first time ever, she is the breadwinner. We've dealt {{6}} the division of chores. I do the washing and the cleaning, I get the kids ready in the morning, I make sure dinners are cooked and prepared for everyone. My wife goes out to work, she brings in a salary, pays the bills, buys the food, and so on.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "the",
+            "B": "a",
+            "C": "an",
+            "D": "Ø"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng mạo từ xác định 'the' trong 'the breadwinner of the family' (trụ cột gia đình, song song với 'the provider').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "took place",
+            "B": "took off",
+            "C": "took charge",
+            "D": "took part"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'take charge of sth' có nghĩa là đảm nhận, nắm quyền kiểm soát việc gì đó.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "it has been",
+            "B": "it was",
+            "C": "has it been",
+            "D": "has been"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề danh ngữ sau 'how' giữ trật tự chủ ngữ + động từ (không đảo ngữ), dùng Hiện tại hoàn thành 'it has been' để chỉ thực trạng kéo dài suốt 15 năm qua cho đến khi vừa thay đổi.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "avoided",
+            "B": "forced",
+            "C": "allowed",
+            "D": "let"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'force sb to do sth' (buộc ai phải làm gì): đại dịch Covid-19 đã buộc tôi phải nghỉ việc để chăm sóc hai con.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "mentally",
+            "B": "physically",
+            "C": "domestically",
+            "D": "financially"
+          },
+          "correct_answer": "D",
+          "explanation": "'providing financially' nghĩa là chu cấp về mặt tài chính (đi làm, kiếm tiền cho gia đình).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "with",
+            "B": "to",
+            "C": "in",
+            "D": "on"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'deal with' có nghĩa là giải quyết, xử lý (việc phân chia công việc nhà).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Mr. Duc is my teacher. We cannot wait to join the talk by Mr. Duc.",
+          "options": {
+            "A": "We cannot wait to join the talk by Mr. Duc, who is my teacher.",
+            "B": "We cannot wait to join the talk by Mr. Duc who is my teacher.",
+            "C": "Mr. Duc, who we cannot wait to join the talk by, is my teacher.",
+            "D": "Mr. Duc, who cannot wait to join the talk by us, is my teacher."
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề quan hệ không xác định đứng sau danh từ riêng ('Mr. Duc') phải có dấu phẩy ngăn cách → 'We cannot wait to join the talk by Mr. Duc, who is my teacher.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "The town gets more crowded. Therefore, it becomes less peaceful.",
+          "options": {
+            "A": "The more crowded the town gets, the peacefuler it becomes.",
+            "B": "The more crowded the town gets, the less peaceful it becomes.",
+            "C": "The more crowded the town get, the less peaceful it become.",
+            "D": "The more crowded the town gets, the less peacefuler it becomes."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc so sánh kép với tính từ dài: 'The more crowded the town gets, the less peaceful it becomes.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "You / have / manage / time / by / plan / schedule / give / priority / your work.",
+          "options": {
+            "A": "You have to manage your time by planning your schedule and giving priority to your work.",
+            "B": "You have manage your time by planning your schedule and giving priority to your work.",
+            "C": "You have to manage your time by plan your schedule and give priority to your work.",
+            "D": "You have to manage your time to planning your schedule and giving priority to your work."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'have to + V', 'by + V-ing and V-ing', và cụm 'give priority to sth' (ưu tiên cho việc gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I / find / travel / space / exciting / because / I / want / be / astronaut.",
+          "options": {
+            "A": "I find travelling into space exciting because I want to be an astronaut.",
+            "B": "I find travelling into space excited because I want to be an astronaut.",
+            "C": "I find travelling into space exciting because I want an astronaut.",
+            "D": "I find travel into space exciting because I want to be an astronaut."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'find + V-ing + adj (-ing chỉ bản chất sự việc)' và 'want to be an astronaut'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": "/exam-media/f25-lt-img23.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "There is an intersection ahead.",
+            "B": "There is a hospital ahead.",
+            "C": "There is no road ahead.",
+            "D": "You cannot go straight or turn left here."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển cảnh báo hình tam giác có biểu tượng ngã tư giao nhau báo hiệu phía trước có giao lộ ('There is an intersection ahead.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": "/exam-media/f25-lt-img24.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "The computer room doesn't offer snacks and drinks.",
+            "B": "You mustn't eat or drink in the computer room.",
+            "C": "You can eat and drink in the computer room during break time.",
+            "D": "Food and drinks are not available in the computer room."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo 'COMPUTER ROOM — NO FOOD OR DRINKS ALLOWED' nghĩa là cấm ăn uống trong phòng máy tính ('You mustn't eat or drink in the computer room.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In the world of social media, TikTok is relatively new. But since its creation in 2016, it's quickly climbed the charts when it comes to popularity. Data shows TikTok has about 1.2 billion active users every month, which is more than X and Instagram. The people who use it tend to spend more than an hour a day on it.</p><p>\"The way TikTok is set up to have really brief, really intense, and easily available engagement in videos adds to that dopamine release and that inconsistent but always available input into your brain,\" said Mary Gabriel, a child and adolescent psychiatrist for University Hospitals. She said she had noticed the impact the app had had on her patients. \"You get <b><u>constant</u></b> feedback in the form of likes, comments and notifications. I mean, those frequent, but inconsistent feedback are the combination that <b><u>reinforces</u></b> a behavior,\" Gabriel said.</p><p>In many cases, the app as a whole adds to the peer pressure children can face at school. Gabriel believes it's a big reason why she is seeing more kids these days either facing depression or anxiety-related issues. There is science behind the impact. Gabriel points to one area of the brain that usually doesn't become fully developed until people reach their mid-20s. Until then, she said, their decision-making process may not be as logical or as rational, leading them to be more vulnerable to be influenced by what they see on the app.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt13-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "TikTok is a new and popular social media platform.",
+            "B": "TikTok has a significant impact on the mental health of its young users.",
+            "C": "TikTok has more active users than any other major social media platforms.",
+            "D": "TikTok's design features contribute to addictive user behavior."
+          },
+          "correct_answer": "B",
+          "explanation": "Phần lớn bài đọc phân tích tác động lớn của TikTok đối với sức khỏe tâm thần của trẻ em và thanh thiếu niên (dopamine, áp lực đồng trang lứa, trầm cảm, lo âu và não bộ chưa phát triển hoàn thiện).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-reading-q2",
+          "order_in_group": 2,
+          "prompt": "According to the passage, how many active monthly users does TikTok have?",
+          "options": {
+            "A": "500 million",
+            "B": "800 million",
+            "C": "1 billion",
+            "D": "1.2 billion"
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 1 nêu rõ: 'Data shows TikTok has about 1.2 billion active users every month'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-reading-q3",
+          "order_in_group": 3,
+          "prompt": "According to the passage, what contributes to the \"dopamine release\" and \"inconsistent but always available input\" that users experience on TikTok?",
+          "options": {
+            "A": "The length of the videos and the constant feedback",
+            "B": "The frequency of notifications",
+            "C": "The number of likes and comments",
+            "D": "The briefness and intensity of the videos"
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 dẫn lời bác sĩ Mary Gabriel: 'The way TikTok is set up to have really brief, really intense, and easily available engagement in videos adds to that dopamine release...'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>constant</u> is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "nonstop",
+            "B": "continuous",
+            "C": "rare",
+            "D": "interrupted"
+          },
+          "correct_answer": "D",
+          "explanation": "'constant' (liên tục, không ngừng = nonstop, continuous) trái nghĩa trực tiếp với 'interrupted' (bị gián đoạn, ngắt quãng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What does the passage say about the development of the decision-making part of the brain in children and teenagers?",
+          "options": {
+            "A": "It is fully developed by the time they reach their 20s.",
+            "B": "It is fully developed and makes them less vulnerable to the influence of TikTok.",
+            "C": "It may not be as developed, leading them to be more influenced by TikTok.",
+            "D": "It is more logical and rational than in adults."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 3 nêu vùng não ra quyết định chưa phát triển đầy đủ cho đến giữa độ tuổi 20, khiến trẻ em và thanh thiếu niên dễ bị ảnh hưởng bởi nội dung trên TikTok hơn.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word <u>reinforces</u> is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "strengthens",
+            "B": "repeats",
+            "C": "improves",
+            "D": "changes"
+          },
+          "correct_answer": "A",
+          "explanation": "'reinforces' (củng cố, tăng cường một hành vi) gần nghĩa nhất với 'strengthens'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt13-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 13",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Mark Zuckerberg just announced that we are rolling out a Trending Now feature on Threads, to {{1}} you care about. At this time, the feature is only available in the US. {{2}}.</p><p>Our AI systems identify trending topics based on a number of signals including {{3}}, and how many people have engaged with those posts. After the topics are selected, a team of content specialists review the topics to ensure nothing violates our Community Guidelines or Recommendation Guidelines, and that themes are not repetitive, nonsensical, or misleading. {{4}}. When you select a topic, you'll be taken to search results for that topic and can explore and engage in the conversation more easily.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "You can find Trending Now on the search page and in your For You feed on Threads",
+        "B": "how many posts are made about a given topic",
+        "C": "We will show up to five topics that are trending across the US",
+        "D": "help you find popular topics and join conversations"
+      },
+      "questions": [
+        {
+          "id": "f25-lt13-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Sau 'to' cần cụm động từ nguyên thể chỉ mục đích nối với 'you care about' → D ('help you find popular topics and join conversations').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Nối tiếp câu 'only available in the US' cần câu giải thích tính năng tại Mỹ → C ('We will show up to five topics that are trending across the US').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Song song với 'and how many people have engaged with those posts' cần mệnh đề 'how many...' nhắc tới 'posts' → B ('how many posts are made about a given topic').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt13-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Ngay trước câu hướng dẫn 'When you select a topic...' cần câu chỉ vị trí tìm thấy tính năng Trending Now → A ('You can find Trending Now on the search page and in your For You feed on Threads').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

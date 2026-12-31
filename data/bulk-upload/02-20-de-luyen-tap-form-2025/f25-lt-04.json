@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT04",
+  "exam_title": "Đề luyện tập Form 2025 — Test 4",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt04-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "cou<u>gh</u>",
+            "B": "spa<u>gh</u>etti",
+            "C": "lau<u>gh</u>",
+            "D": "enou<u>gh</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Tổ hợp 'gh' trong 'spaghetti' /spəˈɡeti/ phát âm là /ɡ/; còn trong 'cough' /kɒf/, 'laugh' /lɑːf/ và 'enough' /ɪˈnʌf/ phát âm là /f/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "c<u>ou</u>gh",
+            "B": "sc<u>ou</u>t",
+            "C": "s<u>ou</u>nd",
+            "D": "n<u>ou</u>n"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân 'ou' trong 'cough' /kɒf/ phát âm là /ɒ/; còn trong 'scout' /skaʊt/, 'sound' /saʊnd/ và 'noun' /naʊn/ phát âm là /aʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "curious",
+            "B": "athletic",
+            "C": "delicious",
+            "D": "terrific"
+          },
+          "correct_answer": "A",
+          "explanation": "'curious' /ˈkjʊəriəs/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('athletic', 'delicious', 'terrific') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "creation",
+            "B": "occasion",
+            "C": "equity",
+            "D": "decision"
+          },
+          "correct_answer": "C",
+          "explanation": "'equity' /ˈekwəti/ (đuôi -ity) có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('creation', 'occasion', 'decision') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "This is ______ time I have overworked on a homework assignment.",
+          "options": {
+            "A": "hardest",
+            "B": "the hardest",
+            "C": "the most hardly",
+            "D": "most hard"
+          },
+          "correct_answer": "B",
+          "explanation": "So sánh nhất của tính từ ngắn 'hard' bổ nghĩa cho danh từ 'time' phải có 'the' → 'the hardest'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Can you pass me ______ salt from the table?",
+          "options": {
+            "A": "a",
+            "B": "a few",
+            "C": "this",
+            "D": "some"
+          },
+          "correct_answer": "D",
+          "explanation": "'salt' là danh từ không đếm được và câu là lời yêu cầu lịch sự ('Can you pass me...?') → dùng 'some'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Luong cannot remember the name of the café ______ she enjoyed her favourite cheesecake.",
+          "options": {
+            "A": "whose",
+            "B": "where",
+            "C": "which",
+            "D": "when"
+          },
+          "correct_answer": "B",
+          "explanation": "Thay thế cho trạng ngữ chỉ nơi chốn ('at the café') trong mệnh đề quan hệ → dùng trạng từ quan hệ 'where'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "If you had revised the lesson, you ______ higher in the examination.",
+          "options": {
+            "A": "might have scored",
+            "B": "could score",
+            "C": "will score",
+            "D": "would score"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 3 (giả định trái với quá khứ): 'If + S + had + V3, S + would/could/might + have + V3' → chọn 'might have scored'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "- Mom: \"You did a great job with the photo album! Just a heads-up, some of the frames are looking a bit worn out.\"\n- Dad: \"______\"",
+          "options": {
+            "A": "Got it, I'll get on that soon.",
+            "B": "What do you think?",
+            "C": "It looks wonderful!",
+            "D": "Thank you, I worked hard on it."
+          },
+          "correct_answer": "A",
+          "explanation": "Mẹ nhắc khéo ('Just a heads-up') rằng vài khung ảnh hơi cũ rồi → bố tiếp nhận lời nhắc và hẹn sẽ xử lý sớm: 'Got it, I'll get on that soon.' (A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "John told his best friend that he ______ a promotion at work.",
+          "options": {
+            "A": "is getting",
+            "B": "gets",
+            "C": "will get",
+            "D": "had got"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu tường thuật có động từ tường thuật 'told' ở quá khứ → mệnh đề sau 'that' phải lùi thì sang quá khứ ('had got').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "She was ______ about the diverse accents during her travels in Europe.",
+          "options": {
+            "A": "excited",
+            "B": "exciting",
+            "C": "excite",
+            "D": "excitement"
+          },
+          "correct_answer": "A",
+          "explanation": "Diễn tả cảm xúc của chủ ngữ chỉ người ('She') đi với giới từ 'about' → dùng tính từ đuôi -ed: 'excited'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "People in our town believe that preserving old traditions can ______ community bonds.",
+          "options": {
+            "A": "lengthen",
+            "B": "widen",
+            "C": "brighten",
+            "D": "strengthen"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'strengthen community bonds' (củng cố, thắt chặt sự gắn kết cộng đồng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Move to higher ground as soon as a flood warning is issued. Refrain {{1}} walking, driving, or swimming through floodwaters. If trapped, go to the highest floor but avoid {{2}} attics without windows or access points.</li><li>Be aware that floodwaters may contain {{3}} debris or contamination.</li><li>Shut off utilities such as gas and electricity if instructed.</li><li>Stay informed through emergency {{4}} or alerts. Prepare a flood emergency kit with essentials like water, food, and first aid supplies.</li></ol>",
+      "passage_title": "What to Do in a Flood",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "at",
+            "B": "in",
+            "C": "from",
+            "D": "to"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc cố định: 'refrain from + V-ing' (tránh/kiềm chế không làm điều gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Ø (no article)",
+            "B": "a",
+            "C": "an",
+            "D": "the"
+          },
+          "correct_answer": "A",
+          "explanation": "'attics' là danh từ đếm được số nhiều nói chung chung nên không dùng mạo từ (Ø).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "hazard",
+            "B": "hazardous",
+            "C": "hazardously",
+            "D": "hazarded"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước danh từ 'debris or contamination' cần tính từ bổ nghĩa → 'hazardous' (nguy hiểm, độc hại).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "broadside",
+            "B": "broad hands",
+            "C": "broadcasts",
+            "D": "broadsheets"
+          },
+          "correct_answer": "C",
+          "explanation": "'emergency broadcasts or alerts' (các bản tin phát sóng hoặc cảnh báo khẩn cấp) phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>A new invention was introduced at the tech expo today. This device blends AI with robotics to make daily tasks easier. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> It uses voice control to manage schedules and handle chores.</p><p><b>b.</b> Through such tasks, the device aims to improve convenience and efficiency.</p><p><b>c.</b> Demonstrations showed it organizing rooms and providing updates on the weather.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự hợp lý: (a) Nêu cách thiết bị hoạt động (điều khiển giọng nói quản lý lịch và việc nhà) → (c) Minh họa thực tế tại buổi trình diễn (dọn phòng, cập nhật thời tiết) → (b) Tổng kết mục tiêu của 'such tasks' (những công việc đó) là tăng tiện lợi và hiệu quả.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "The sleek design of the device was a hit among the attendees.",
+            "B": "Many people were eager to test the device and see how it could work.",
+            "C": "This invention could be a major advance in smart technology.",
+            "D": "Experts at the expo discussed its potential impact on various industries."
+          },
+          "correct_answer": "C",
+          "explanation": "Sau khi giới thiệu phát minh mới kết hợp AI và robot giúp cuộc sống tiện lợi hơn, câu C ('Phát minh này có thể là một bước tiến lớn trong công nghệ thông minh') kết đoạn tổng quát và tự nhiên nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Fast food is one of the things that the USA has given to the world. In fact, the Americans did not invent fast food; they just made it {{1}} a lifestyle. For many years, British fish and chip shops had been offering customers a real meal to eat in the street. Other forms of fast food were also common all over the world. For {{2}}, the \"packed lunch\", some bread and something to eat with, was part of the daily {{3}} of millions of workers all over Europe and North America for over a century.</p><p>American-style \"fast food\" took existing models, improved them, and created a new style of eating {{4}} can adapt to today's fast-paced lifestyle. \"Hamburger\", {{5}} a German dish, is known as the most popular type of fast food thanks to America, {{6}} it was the first nation in the world to master large-scale food production, distribution and conservation.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "on",
+            "B": "in",
+            "C": "from",
+            "D": "into"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'make something into something' (biến cái gì thành cái gì: biến đồ ăn nhanh thành một lối sống).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "instance",
+            "B": "sure",
+            "C": "now",
+            "D": "sale"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định 'For instance' (= For example: ví dụ như).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "schedule",
+            "B": "routine",
+            "C": "habit",
+            "D": "tasks"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'daily routine' (nếp sinh hoạt / thói quen hằng ngày).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "who",
+            "B": "which",
+            "C": "where",
+            "D": "what"
+          },
+          "correct_answer": "B",
+          "explanation": "Cần đại từ quan hệ thay thế cho danh từ chỉ vật 'a new style of eating' làm chủ ngữ cho 'can adapt' → dùng 'which'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "origin",
+            "B": "originally",
+            "C": "original",
+            "D": "originate"
+          },
+          "correct_answer": "B",
+          "explanation": "Cần trạng từ bổ nghĩa cho cụm đồng vị 'a German dish' ('originally a German dish' = vốn ban đầu là một món ăn của Đức).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "as",
+            "B": "although",
+            "C": "despite",
+            "D": "thus"
+          },
+          "correct_answer": "A",
+          "explanation": "Liên từ chỉ nguyên nhân 'as' (= because: bởi vì) nối mệnh đề giải thích lý do nhờ nước Mỹ mà hamburger trở nên phổ biến nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"Where did you go on vacation last summer?\" I asked her.",
+          "options": {
+            "A": "I asked her where she had gone on vacation the previous summer.",
+            "B": "I asked her where did she go on vacation the previous summer.",
+            "C": "I asked her where she went on vacation the previous summer.",
+            "D": "I asked her where had she gone on vacation the previous summer."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu hỏi Wh- tường thuật: không đảo ngữ, lùi thì Quá khứ đơn → Quá khứ hoàn thành ('had gone') và đổi 'last summer' → 'the previous summer' (A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "They decorated the tree with colorful Christmas balls.",
+          "options": {
+            "A": "The tree was decorated with colorful Christmas balls.",
+            "B": "Colorful Christmas balls had been decorated under the tree.",
+            "C": "The tree had been decorated with colorful Christmas balls.",
+            "D": "They had decorated colorful Christmas balls and the tree."
+          },
+          "correct_answer": "A",
+          "explanation": "Chuyển sang câu bị động ở thì Quá khứ đơn: 'S + was/were + V3/V-ed' → 'The tree was decorated with colorful Christmas balls.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "More people / probably / use / solar energy / the future.",
+          "options": {
+            "A": "More people probably will use solar energy in the future.",
+            "B": "More people will probably use solar energy in the future.",
+            "C": "More people is probably use solar energy on the future.",
+            "D": "More people probably uses solar energy on the future."
+          },
+          "correct_answer": "B",
+          "explanation": "Trạng từ 'probably' đứng sau trợ động từ 'will' trong câu khẳng định và dùng cụm 'in the future' → B chuẩn xác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Flora and fauna / Earth / create / ecological balance / make life possible / humans.",
+          "options": {
+            "A": "Flora and fauna on Earth creates an ecological balance, which makes life possible for humans.",
+            "B": "Flora and fauna in Earth create an ecological balance, which makes life possible to humans.",
+            "C": "The flora and fauna on Earth create an ecological balance, which makes life possible for humans.",
+            "D": "The flora and fauna in Earth creates an ecological balance, which makes life possible to humans."
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ ngữ số nhiều 'The flora and fauna' chia động từ 'create', kết hợp đúng giới từ 'on Earth' và 'possible for humans' → C đúng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": "/exam-media/f25-lt-img07.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Student ID cards are unavailable after 14 January.",
+            "B": "The earliest students can pick up their ID cards is 14 January.",
+            "C": "Students should bring in their ID card on 14 January.",
+            "D": "Students must collect their ID card on 14 January."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo ghi thẻ sinh viên có sẵn để nhận từ ngày 14 tháng 1 ('available for collection from 14 January') → thời điểm sớm nhất sinh viên có thể đến lấy là 14/1 (B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": "/exam-media/f25-lt-img08.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Do not leave your bicycle touching the window.",
+            "B": "Broken glass may damage your bicycle tyres.",
+            "C": "Your bicycle may not be safe here.",
+            "D": "Do not break the glass using your bicycle."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo ghi 'NO BICYCLES AGAINST GLASS PLEASE' (Xin đừng dựng xe đạp tựa vào mặt kính) → đồng nghĩa với không để xe đạp chạm/tựa vào cửa kính (A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>If you use instant messaging services, it's very likely that WhatsApp is one of them. But what do you know about it? Did you know that it was invented by Jan Koum, a Ukrainian-born entrepreneur? After he had bought his first iPhone, he got annoyed of missing calls when he went to the gym and WhatsApp grew out of the simple idea that it is good to let people know if you're available. He came up with the name WhatsApp because it sounded like 'What's up?'</p><p>There was nothing in Koum's upbringing to suggest that the young Ukrainian would one day change the world of social media. He was brought up in a small village near Kiev. When Koum was sixteen, he emigrated to California with his mother and grandmother, while his father stayed behind and never left Ukraine. It was a hard time for the family who lived in very run-down accommodation.</p><p>Koum studied Computer Science and Maths, but at school he came up against bullying from other boys and often got into trouble. In Ukraine, Koum had left behind his close friends and at that time, he looked down on the <b><u>casual</u></b> friendships that people had at high school in America and he eventually dropped out of college.</p><p>Things changed when he got a job at Yahoo in the early 2000s. First he met Brian Acton, who would go on to co-found WhatsApp. When Koum and Acton left Yahoo in 2007, they applied for jobs at Facebook. Both were turned down. Following rejection from Facebook, the two friends decided to go travelling in South America, and it was when they returned to the USA that they co-founded WhatsApp. The app didn't <b><u>take off</u></b> straight away, which was a real let down for Koum and Acton. However, in 2014 it had more than 400 million users globally. In the end, the huge success of WhatsApp came down to the excellent user experience. Facebook paid more than $19 billion to acquire WhatsApp, which more than made up for their earlier rejection, turning both Koum and Acton into billionaires.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt04-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "The life of Koum, the inventor of WhatsApp",
+            "B": "The way Koum and Acton tried to sell WhatsApp to Facebook",
+            "C": "The way WhatsApp changed social media",
+            "D": "The journey of Koum finding his way to America"
+          },
+          "correct_answer": "A",
+          "explanation": "Bài đọc kể lại toàn bộ cuộc đời Jan Koum từ thời thơ ấu ở Ukraine, sang Mỹ, đi học, làm việc ở Yahoo cho đến khi sáng lập và thành công vang dội với WhatsApp → A.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-reading-q2",
+          "order_in_group": 2,
+          "prompt": "Which of the following things inspired Jan Koum to create WhatsApp?",
+          "options": {
+            "A": "His gym class",
+            "B": "His first iPhone",
+            "C": "Missing calls",
+            "D": "The name 'What's up?'"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 1 nêu rõ Koum khó chịu vì bị nhỡ cuộc gọi ('got annoyed of missing calls') khi đi tập gym và từ đó nảy ra ý tưởng tạo WhatsApp.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What is the challenge that Koum and his family faced after moving to California?",
+          "options": {
+            "A": "Living in unpleasant living conditions",
+            "B": "Leaving his father in Ukraine",
+            "C": "Studying computer science and maths",
+            "D": "Bullying from other schoolmates"
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 nêu sau khi sang California: 'It was a hard time for the family who lived in very run-down accommodation' (sống trong chỗ ở rất tồi tàn, điều kiện sống khắc nghiệt) → A.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>casual</u> in paragraph 3 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "informal",
+            "B": "serious",
+            "C": "strange",
+            "D": "intentional"
+          },
+          "correct_answer": "A",
+          "explanation": "'casual' (xã giao, không thân thiết/không trang trọng) gần nghĩa nhất với 'informal'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>take off</u> in paragraph 4 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "achieve",
+            "B": "prosper",
+            "C": "flop",
+            "D": "decline"
+          },
+          "correct_answer": "C",
+          "explanation": "'take off' (phất lên, nhanh chóng thành công rực rỡ) trái nghĩa trực tiếp với 'flop' (thất bại ngay từ đầu, xịt).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following statements is NOT true about WhatsApp?",
+          "options": {
+            "A": "WhatsApp is an instant messaging service.",
+            "B": "There is only one inventor who created WhatsApp.",
+            "C": "WhatsApp was sold at the price of about $19 billion.",
+            "D": "In the beginning, WhatsApp was not a success."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 4 nêu rõ Jan Koum và Brian Acton đã ĐỒNG sáng lập WhatsApp ('co-founded WhatsApp'), nên nói chỉ có một nhà phát minh (B) là sai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt04-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>A prolonged strike could seriously hurt Boeing's already struggling finances. Although the company reached a tentative deal with union leaders, workers rejected the offer, {{1}}. Boeing stated its willingness to return to the negotiation table and work towards a better agreement. {{2}} As a result, many have been protesting outside Boeing's factories in the Seattle area, {{3}}. The strike is also expected to delay deliveries to airlines and disrupt Boeing's financial recovery. {{4}}</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "affecting the production of key planes",
+        "B": "saying the terms weren't good enough",
+        "C": "The proposed contract included a signing bonus and a promise to build Boeing's next commercial jet in Seattle, but workers were unhappy about losing an annual bonus.",
+        "D": "Past strikes have caused major issues for the company, leading to factory shutdowns and significant losses in revenue."
+      },
+      "questions": [
+        {
+          "id": "f25-lt04-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Nối sau dấu phẩy để giải thích lý do công nhân từ chối đề nghị ('workers rejected the offer,') → B ('saying the terms weren't good enough').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Giải thích chi tiết nguyên nhân công nhân bất mãn (mất thưởng năm) làm tiền đề cho câu sau 'As a result, many have been protesting...' → C.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Nối sau dấu phẩy chỉ hệ quả của việc biểu tình bên ngoài các nhà máy Boeing → A ('affecting the production of key planes').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt04-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Nêu thêm dẫn chứng về hậu quả tài chính của các cuộc đình công trong quá khứ để kết đoạn → D.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

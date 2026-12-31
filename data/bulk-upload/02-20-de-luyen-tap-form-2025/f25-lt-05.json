@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT05",
+  "exam_title": "Đề luyện tập Form 2025 — Test 5",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt05-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>a</u>ncient",
+            "B": "b<u>a</u>sic",
+            "C": "c<u>a</u>mpus",
+            "D": "<u>a</u>gent"
+          },
+          "correct_answer": "C",
+          "explanation": "Chữ 'a' trong 'campus' /ˈkæmpəs/ phát âm là /æ/; còn trong 'ancient' /ˈeɪnʃənt/, 'basic' /ˈbeɪsɪk/ và 'agent' /ˈeɪdʒənt/ phát âm là /eɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "take<u>s</u>",
+            "B": "breathe<u>s</u>",
+            "C": "stay<u>s</u>",
+            "D": "blow<u>s</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Đuôi '-s' trong 'takes' /teɪks/ phát âm là /s/ (sau âm vô thanh /k/); còn trong 'breathes', 'stays' và 'blows' phát âm là /z/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "metro",
+            "B": "pursue",
+            "C": "visit",
+            "D": "carry"
+          },
+          "correct_answer": "B",
+          "explanation": "'pursue' /pəˈsjuː/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('metro', 'visit', 'carry') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "communal",
+            "B": "density",
+            "C": "performance",
+            "D": "majestic"
+          },
+          "correct_answer": "B",
+          "explanation": "'density' /ˈdensəti/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('communal' /kəˈmjuːnl/, 'performance' /pəˈfɔːməns/, 'majestic' /məˈdʒestɪk/) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "- \"______ the newest A24 movie?\"\n- \"Not yet. I haven't had the time.\"",
+          "options": {
+            "A": "Have you seen",
+            "B": "Are you seeing",
+            "C": "Were you seeing",
+            "D": "Will you see"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu trả lời có 'Not yet' và 'haven't had' → câu hỏi về trải nghiệm tính đến hiện tại dùng thì Hiện tại hoàn thành 'Have you seen'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "He told me he ______ watch a movie with me after work the next day.",
+          "options": {
+            "A": "did",
+            "B": "will",
+            "C": "would",
+            "D": "had"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu tường thuật có động từ 'told' ở quá khứ và trạng ngữ 'the next day' → lùi thì 'will' thành 'would'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "My deskmate, ______ pencil case is always full, lent me an extra pen when mine ran out of ink.",
+          "options": {
+            "A": "whom",
+            "B": "whose",
+            "C": "who",
+            "D": "which"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước danh từ 'pencil case' cần đại từ quan hệ chỉ sự sở hữu → dùng 'whose' ('hộp bút của bạn cùng bàn tôi').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "The researcher's ______ to the problem was innovative and effective.",
+          "options": {
+            "A": "approach",
+            "B": "approached",
+            "C": "approaching",
+            "D": "approaches"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau sở hữu cách 'The researcher's' và trước động từ số ít 'was' cần danh từ số ít → 'approach' (cách tiếp cận vấn đề).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "- \"Can you help me with this project this weekend?\"\n- \"______\"",
+          "options": {
+            "A": "Sure, I'd be happy to help.",
+            "B": "I need to buy more ink for the printer.",
+            "C": "OK! The movie starts at 7 p.m.",
+            "D": "Why don't you tell your professor?"
+          },
+          "correct_answer": "A",
+          "explanation": "Đáp lại lời nhờ giúp đỡ ('Can you help me...?') một cách tự nhiên và lịch sự → 'Sure, I'd be happy to help.' (A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The boss ______ our deadline by a week, which means we have more time to reach the quota.",
+          "options": {
+            "A": "pushed back",
+            "B": "pushed away",
+            "C": "pushed over",
+            "D": "pushed forward"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'push back a deadline' nghĩa là lùi hạn chót lại (giúp có thêm thời gian đạt chỉ tiêu).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "There were ______ people at the concert than we expected.",
+          "options": {
+            "A": "less",
+            "B": "fewer",
+            "C": "much",
+            "D": "little"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước danh từ đếm được số nhiều 'people' trong cấu trúc so sánh hơn ('than') → dùng 'fewer'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Had we known about the traffic jam, we ______ an earlier departure.",
+          "options": {
+            "A": "plan",
+            "B": "had planned",
+            "C": "would plan",
+            "D": "would have planned"
+          },
+          "correct_answer": "D",
+          "explanation": "Đảo ngữ câu điều kiện loại 3: 'Had + S + V3, S + would have + V3' → chọn 'would have planned'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>Be prepared to take the following actions:</p><ul class='list-disc pl-5 space-y-1.5'><li>Determine the location and quickest route to the nearest emergency department before an emergency happens.</li><li>Keep emergency phone numbers {{1}} in your home where you can easily access them. Also enter the numbers into your cell phone. These numbers include: fire department, police department, poison control center, ambulance center, your health care provider's phone numbers, contact numbers of neighbors or nearby friends or relatives, and work phone numbers.</li><li>Know at which hospital(s) your provider practices and, if {{2}}, go there in an emergency.</li><li>Wear a medical identification tag if you have {{3}} chronic condition or look {{4}} one on a person who has any of the symptoms mentioned.</li><li>Get a personal emergency response system if you're an older adult, especially if you live alone.</li></ul>",
+      "passage_title": "What to Do in a Medical Emergency",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "posting",
+            "B": "posted",
+            "C": "poster",
+            "D": "post"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'keep + O + V3/V-ed' mang nghĩa bị động: 'Keep emergency phone numbers posted' (dán sẵn các số điện thoại khẩn cấp ở nơi dễ thấy).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "musical",
+            "B": "whimsical",
+            "C": "practical",
+            "D": "ethical"
+          },
+          "correct_answer": "C",
+          "explanation": "'if practical' (nếu khả thi / thuận tiện trên thực tế) là lựa chọn duy nhất hợp nghĩa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Ø (no article)",
+            "B": "a",
+            "C": "an",
+            "D": "the"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước danh từ đếm được số ít 'chronic condition' (bắt đầu bằng âm phụ âm /k/) dùng mạo từ 'a'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "into",
+            "B": "for",
+            "C": "at",
+            "D": "around"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'look for' (tìm kiếm thẻ nhận diện y tế trên người bệnh nhân có triệu chứng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>S'more is easy to make and brings a sweet, nostalgic touch to any outdoor experience. To make a s'more, take a long stick, put a marshmallow on the end, and roast it over a fire. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Girl Scouts later popularized it and called it \"some more,\" which turned into \"s'more.\"</p><p><b>b.</b> The s'more first appeared in a 1920s cookbook as a \"graham cracker sandwich.\"</p><p><b>c.</b> When it's toasted to your liking, place it between two pieces of graham cracker with some chocolate.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "D",
+          "explanation": "Trình tự hợp lý: (c) Hoàn tất bước nướng kẹo dẻo ('When it's toasted...') nối tiếp câu mở đầu → (b) Giới thiệu lịch sử xuất hiện đầu tiên thập niên 1920 → (a) 'later popularized it' (sau đó được Nữ Hướng đạo sinh phổ biến và đặt tên 's'more').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Some people even use a microwave to quickly make s'mores.",
+            "B": "Also, there are even recipes for s'more-flavored ice cream and other desserts.",
+            "C": "This tasty treat remains a favorite at campfires and outdoor gatherings.",
+            "D": "You can add different types of chocolate or use flavored marshmallows."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu C ('Món ăn ngon này vẫn luôn được yêu thích tại các buổi đốt lửa trại và tụ tập ngoài trời') kết nối lịch sử của món s'more đến hiện tại và hô ứng với câu mở đầu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Many people seem to think that Artificial Intelligence only exists on the digital cloud. {{1}}, AI and other digital media take up huge amounts of space {{2}} as data centres. It is estimated that approximately 7,000 data centres have been built or are in {{3}} all around the world. These centres require much more energy than the average factory. Researchers have found that one ChatGPT request is equivalent to {{4}} a light bulb for 15 minutes, or talking on the phone for an hour. This much energy requires data servers to run hotter, {{5}} creates negative effects to the surrounding environment. Even Microsoft has expressed worries that their quest for AI may {{6}} their plan to go carbon negative by 2030.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "In reality",
+            "B": "In hindsight",
+            "C": "In case",
+            "D": "In retrospect"
+          },
+          "correct_answer": "A",
+          "explanation": "Đặt đối lập giữa quan niệm phổ biến ('Many people seem to think...') với thực tế ('In reality' = Trên thực tế).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "known",
+            "B": "called",
+            "C": "seen",
+            "D": "accepted"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định 'known as' (được biết đến với tên gọi là); 'called' không đi với giới từ 'as'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "reduction",
+            "B": "enforcement",
+            "C": "development",
+            "D": "production"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'in development' (đang được phát triển/xây dựng) phù hợp khi nói về khoảng 7.000 trung tâm dữ liệu đã xây hoặc đang triển khai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "powered",
+            "B": "powering",
+            "C": "powers",
+            "D": "power"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'be equivalent to + V-ing' (tương đương với việc làm gì) và song song với 'or talking' → dùng 'powering'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "when",
+            "B": "what",
+            "C": "who",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Đại từ quan hệ 'which' thay thế cho cả mệnh đề phía trước (việc các máy chủ chạy nóng hơn) làm chủ ngữ cho động từ 'creates'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "reduce",
+            "B": "restrict",
+            "C": "hinder",
+            "D": "loosen"
+          },
+          "correct_answer": "C",
+          "explanation": "'hinder a plan' (cản trở, gây trở ngại cho kế hoạch trung hòa carbon) phù hợp nhất về ngữ nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "This project accounts for 70% of your final grade. You must pick the topic carefully.",
+          "options": {
+            "A": "This project accounts for 70% of your final grade; however, you must pick the topic carefully.",
+            "B": "Although this project accounts for 70% of your final grade, you must pick the topic carefully.",
+            "C": "This project accounts for 70% of your final grade that you must pick the topic carefully.",
+            "D": "Since this project accounts for 70% of your final grade, you must pick the topic carefully."
+          },
+          "correct_answer": "D",
+          "explanation": "Hai câu có quan hệ nguyên nhân – kết quả (vì dự án chiếm 70% điểm cuối kỳ nên bạn phải chọn đề tài cẩn thận) → dùng liên từ 'Since' (= Because) ở câu D.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "That picture reminds me of our first family holiday abroad.",
+          "options": {
+            "A": "I think of our first family holiday abroad when I see that picture.",
+            "B": "That is a picture of our first family holiday abroad.",
+            "C": "I think of that picture on our first family holiday abroad.",
+            "D": "That picture was taken on our first family holiday abroad."
+          },
+          "correct_answer": "A",
+          "explanation": "'remind somebody of something' (gợi nhớ ai về điều gì) đồng nghĩa với 'Tôi nghĩ đến kỳ nghỉ gia đình đầu tiên ở nước ngoài khi nhìn bức ảnh đó' (A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "He / advise / his friend / apologize / her mistake.",
+          "options": {
+            "A": "He advised his friend apologizing for her mistake.",
+            "B": "He advised his friend to apologize for her mistake.",
+            "C": "He advised his friend that she will apologize for her mistake.",
+            "D": "He advised his friend to have apologized for her mistake."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc chuẩn: 'advise somebody to do something' và 'apologize for something' → B đúng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "We / hope / our country / switch to / sustainable fossil fuel alternatives / future.",
+          "options": {
+            "A": "We hope our country would have switched to sustainable fossil fuel alternatives in the future.",
+            "B": "We hope our country would switched to sustainable fossil fuel alternatives in the future.",
+            "C": "We hope our country had switched to sustainable fossil fuel alternatives in the future.",
+            "D": "We hope our country will switch to sustainable fossil fuel alternatives in the future."
+          },
+          "correct_answer": "D",
+          "explanation": "Sau 'hope' ở hiện tại diễn tả hy vọng cho tương lai ('in the future') → dùng thì Tương lai đơn 'will switch' (D).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": "/exam-media/f25-lt-img09.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You need a special type of ticket if you travel regularly.",
+            "B": "The Super Weekly Saver ticket can help all travellers to save money.",
+            "C": "Cheaper tickets are available for people who travel often.",
+            "D": "You must not buy the ticket if you are a one-time traveller."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo ghi 'For regular travelers: SAVE MONEY WITH SUPER WEEKLY SAVER TICKET' → có loại vé tiết kiệm (rẻ hơn) dành cho những người đi lại thường xuyên (C).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": "/exam-media/f25-lt-img10.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "Students who do not sign up before Friday lunchtime ______.",
+          "options": {
+            "A": "won't be able to choose their afternoon activities next week.",
+            "B": "will not be able to do afternoon activities next week.",
+            "C": "will have to work in the afternoons next week.",
+            "D": "will be selected for certain activities next week."
+          },
+          "correct_answer": "A",
+          "explanation": "Thông báo nêu nếu học sinh không đăng ký trước giờ trưa thứ Sáu thì nhà trường sẽ tự chọn hoạt động thay ('we will select activities for you') → học sinh sẽ không được tự chọn hoạt động buổi chiều tuần tới (A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p><b>COFFEE</b></p><p>We all know that a cup of coffee helps to wake you up in the morning, but several studies show that drinking coffee helps to prevent some illnesses like diabetes and Parkinson's disease. Experts say that you can safely drink three cups of espresso during the day, but if you drink too much coffee it can make you feel anxious or keep you awake at night.</p><p><b>SUNLIGHT</b></p><p>Spending a long time in the sun is dangerous and can give you skin cancer. But on the other hand, not spending enough time in the sunlight is also bad for you, as it helps us to produce vitamin D. This vitamin is <b><u>essential</u></b> for strong bones and a healthy immune system and it also makes people feel happier. Nowadays many people don't get enough sunlight because they wear sunscreen all the time, especially on their faces. However, don't spend too long in the sun — 15 minutes a day without sunscreen is a healthy amount, and not at midday.</p><p><b>COMPUTER GAMES</b></p><p>You probably worry about how much time you or your children waste playing computer games. But in fact some studies show that these games can help us learn important skills. It seems that computer games <b><u>stimulate</u></b> the brain and that people who often play them are probably better at solving problems and making quick decisions. But don't spend too many hours in front of the computer — not more than about two hours a day.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt05-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the best title for the passage?",
+          "options": {
+            "A": "Daily Dangers",
+            "B": "Everything Bad is Good for You",
+            "C": "Too Little Too Much",
+            "D": "Best in Small Doses"
+          },
+          "correct_answer": "D",
+          "explanation": "Cả ba mục (cà phê, ánh nắng, trò chơi máy tính) đều cho thấy chúng có lợi khi dùng ở mức vừa phải và gây hại nếu lạm dụng → tiêu đề 'Best in Small Doses' (Tốt nhất khi ở liều lượng vừa phải) sát nghĩa nhất.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-reading-q2",
+          "order_in_group": 2,
+          "prompt": "According to the passage, what are TWO positive effects of sunlight?",
+          "options": {
+            "A": "They can strengthen your bones and immune system.",
+            "B": "They prevent diabetes.",
+            "C": "They can improve problem-solving and critical thinking.",
+            "D": "They are more prone to skin cancer."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn về ánh nắng nêu vitamin D từ ánh nắng 'is essential for strong bones and a healthy immune system' → A đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-reading-q3",
+          "order_in_group": 3,
+          "prompt": "According to the passage, which of the following is true about spending time in the sun?",
+          "options": {
+            "A": "Wearing sunscreen is unnecessary as long as you are in the sun for less than 15 minutes a day.",
+            "B": "Spending too much time in the sun is beneficial for vitamin D production.",
+            "C": "Spending 15 minutes a day in the sun without sunscreen is considered healthy.",
+            "D": "Sunscreen is not needed if you are only in the sun during midday."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 khẳng định rõ: '15 minutes a day without sunscreen is a healthy amount, and not at midday' → C chính xác.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>essential</u> in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "crucial",
+            "B": "fundamental",
+            "C": "trivial",
+            "D": "necessary"
+          },
+          "correct_answer": "C",
+          "explanation": "'essential' (thiết yếu, rất quan trọng) trái nghĩa với 'trivial' (tầm thường, không đáng kể); còn 'crucial', 'fundamental', 'necessary' đều đồng nghĩa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>stimulate</u> in paragraph 3 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "activate",
+            "B": "encourage",
+            "C": "delay",
+            "D": "trigger"
+          },
+          "correct_answer": "A",
+          "explanation": "'stimulate the brain' (kích thích não bộ hoạt động) gần nghĩa nhất với 'activate' (kích hoạt).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following is NOT mentioned in the passage?",
+          "options": {
+            "A": "Digital games teach players quick thinking.",
+            "B": "You shouldn't drink more than three cups of espresso per day.",
+            "C": "Wearing sunscreen has prevented people from getting enough sunlight.",
+            "D": "Coffee can increase your heart rate."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn về cà phê chỉ nhắc việc uống quá nhiều gây lo âu ('feel anxious') hoặc mất ngủ ('keep you awake'), không hề đề cập đến việc làm tăng nhịp tim (D).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt05-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The Hague has made history by becoming the first city globally to pass a law banning advertisements for fossil fuel products and high-carbon services. Effective from the start of next year, this groundbreaking legislation will eliminate all public and private ads for petrol, diesel, aviation, and cruise ships from the city's streets, including billboards and bus shelters. {{1}} While some cities like Edinburgh have limited high-carbon advertising through voluntary agreements or council motions, {{2}}. It excludes political advertising and general brand promotions but targets ads for high-carbon products and services. The legislation, {{3}}, is seen as a bold step in addressing climate change. Advocates believe it will redirect government resources from combating the effects of fossil fuel advertising to supporting sustainable alternatives like public transport. {{4}}</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "The Hague's action is expected to inspire similar initiatives worldwide, with proposals also being considered in Toronto, Graz, and Amsterdam.",
+        "B": "The Hague's ban is legally binding and marks the first local legislation of its kind",
+        "C": "which took two years to pass",
+        "D": "This move follows a call from UN Secretary-General Antonio Guterres earlier this year for governments to implement similar bans as those for tobacco."
+      },
+      "questions": [
+        {
+          "id": "f25-lt05-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Bổ sung bối cảnh ra đời của đạo luật cấm quảng cáo nhiên liệu hóa thạch theo lời kêu gọi của Tổng Thư ký Liên Hợp Quốc → D.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Cần mệnh đề chính đối lập với mệnh đề 'While some cities like Edinburgh have limited... through voluntary agreements' → B ('The Hague's ban is legally binding...').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ không xác định nằm giữa hai dấu phẩy bổ nghĩa cho 'The legislation' → C ('which took two years to pass').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt05-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Câu kết nêu tầm ảnh hưởng lan tỏa toàn cầu của lệnh cấm tại The Hague đối với các thành phố khác → A.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

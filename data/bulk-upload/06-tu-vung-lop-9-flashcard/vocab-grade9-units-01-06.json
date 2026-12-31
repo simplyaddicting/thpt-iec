@@ -1,0 +1,3014 @@
+{
+  "schema_version": "1.0",
+  "content_type": "vocab",
+  "decks": [
+    {
+      "id": "vocab-g9-u1-local-community",
+      "title": "Unit 1: Local Community (Cộng đồng địa phương)",
+      "topic": "Local Community",
+      "level": "thcs",
+      "description": "Từ vựng trọng tâm Unit 1 Tiếng Anh 9 Global Success về làng nghề thủ công, người phục vụ cộng đồng và tiện ích địa phương phục vụ ôn thi vào lớp 10.",
+      "is_free_preview": true,
+      "order_index": 1,
+      "cards": [
+        {
+          "id": "vg9-u1-01",
+          "word": "artisan",
+          "phonetic": "/ˌɑːtɪˈzæn/",
+          "part_of_speech": "n",
+          "meaning_vi": "nghệ nhân, thợ làm nghề thủ công lành nghề",
+          "example_en": "Skilled artisans in Bat Trang village make traditional pottery by hand.",
+          "example_vi": "Các nghệ nhân lành nghề ở làng Bát Tràng làm đồ gốm truyền thống bằng tay.",
+          "collocations": [
+            "skilled artisan",
+            "local artisan",
+            "artisan craft"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 3 (/ˌɑː.tɪˈzæn/); hay gặp cùng 'handicraft' và 'craft village'."
+        },
+        {
+          "id": "vg9-u1-02",
+          "word": "community",
+          "phonetic": "/kəˈmjuːnəti/",
+          "part_of_speech": "n",
+          "meaning_vi": "cộng đồng",
+          "example_en": "Everyone in our local community joined hands to clean up the park.",
+          "example_vi": "Mọi người trong cộng đồng địa phương chúng tôi đã chung tay dọn sạch công viên.",
+          "collocations": [
+            "local community",
+            "community service",
+            "community centre"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 2 (/kəˈmjuː-/); rất hay gặp cụm 'local community'."
+        },
+        {
+          "id": "vg9-u1-03",
+          "word": "community helper",
+          "phonetic": "/kəˈmjuːnəti ˈhelpə/",
+          "part_of_speech": "np",
+          "meaning_vi": "người phục vụ cộng đồng",
+          "example_en": "Firefighters, doctors, and garbage collectors are all dedicated community helpers.",
+          "example_vi": "Lính cứu hỏa, bác sĩ và nhân viên thu gom rác đều là những người phục vụ cộng đồng tận tụy.",
+          "collocations": [
+            "dedicated community helper",
+            "thank community helpers"
+          ],
+          "tip": "Cụm danh từ chỉ các nghề phục vụ đời sống hằng ngày trong khu dân cư."
+        },
+        {
+          "id": "vg9-u1-04",
+          "word": "craft village",
+          "phonetic": "/ˌkrɑːft ˈvɪlɪdʒ/",
+          "part_of_speech": "np",
+          "meaning_vi": "làng nghề thủ công",
+          "example_en": "Van Phuc is a famous silk craft village on the outskirts of Ha Noi.",
+          "example_vi": "Vạn Phúc là một làng nghề dệt lụa nổi tiếng ở vùng ngoại ô Hà Nội.",
+          "collocations": [
+            "traditional craft village",
+            "visit a craft village"
+          ],
+          "tip": "Chủ đề rất hay xuất hiện trong bài đọc hiểu và viết câu thi vào 10."
+        },
+        {
+          "id": "vg9-u1-05",
+          "word": "cut down on",
+          "phonetic": "/kʌt daʊn ɒn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "cắt giảm (lượng tiêu thụ cái gì)",
+          "example_en": "Our family is trying to cut down on plastic bags to protect the environment.",
+          "example_vi": "Gia đình tôi đang cố gắng cắt giảm túi ni-lông để bảo vệ môi trường.",
+          "collocations": [
+            "cut down on sugar",
+            "cut down on electricity",
+            "cut down on plastic"
+          ],
+          "tip": "Cụm động từ 3 thành phần cực hay ra thi; đồng nghĩa với 'reduce'."
+        },
+        {
+          "id": "vg9-u1-06",
+          "word": "delivery person",
+          "phonetic": "/dɪˈlɪvəri ˈpɜːsn/",
+          "part_of_speech": "np",
+          "meaning_vi": "nhân viên giao hàng",
+          "example_en": "The delivery person brought our parcels right to the front door.",
+          "example_vi": "Nhân viên giao hàng đã mang các kiện hàng đến tận cửa trước nhà chúng tôi.",
+          "collocations": [
+            "fast delivery",
+            "food delivery person"
+          ],
+          "tip": "Từ 'delivery' nhấn trọng âm âm tiết thứ 2 (/dɪˈlɪvəri/), động từ gốc là 'deliver'."
+        },
+        {
+          "id": "vg9-u1-07",
+          "word": "electrician",
+          "phonetic": "/ɪˌlekˈtrɪʃn/",
+          "part_of_speech": "n",
+          "meaning_vi": "thợ điện",
+          "example_en": "We called an electrician to fix the broken light switch in the kitchen.",
+          "example_vi": "Chúng tôi đã gọi thợ điện đến sửa công tắc đèn bị hỏng trong bếp.",
+          "collocations": [
+            "call an electrician",
+            "qualified electrician"
+          ],
+          "tip": "Đuôi '-ian' kéo trọng âm rơi vào âm tiết ngay trước nó: /ɪˌlekˈtrɪʃn/."
+        },
+        {
+          "id": "vg9-u1-08",
+          "word": "facilities",
+          "phonetic": "/fəˈsɪlətiz/",
+          "part_of_speech": "n",
+          "meaning_vi": "cơ sở vật chất, tiện nghi công cộng",
+          "example_en": "Our neighbourhood has modern sports facilities and a clean public library.",
+          "example_vi": "Khu phố chúng tôi có cơ sở thể thao hiện đại và thư viện công cộng sạch đẹp.",
+          "collocations": [
+            "public facilities",
+            "sports facilities",
+            "medical facilities"
+          ],
+          "tip": "Thường dùng ở dạng số nhiều 'facilities'; số ít là 'facility' (/fəˈsɪləti/)."
+        },
+        {
+          "id": "vg9-u1-09",
+          "word": "firefighter",
+          "phonetic": "/ˈfaɪəfaɪtə/",
+          "part_of_speech": "n",
+          "meaning_vi": "lính cứu hỏa",
+          "example_en": "The brave firefighters quickly put out the fire in the apartment building.",
+          "example_vi": "Những người lính cứu hỏa dũng cảm đã nhanh chóng dập tắt đám cháy ở tòa chung cư.",
+          "collocations": [
+            "brave firefighter",
+            "volunteer firefighter"
+          ],
+          "tip": "Có thể viết liền 'firefighter' hoặc tách 'fire fighter'; nhấn âm tiết thứ 1."
+        },
+        {
+          "id": "vg9-u1-10",
+          "word": "fragrance",
+          "phonetic": "/ˈfreɪɡrəns/",
+          "part_of_speech": "n",
+          "meaning_vi": "hương thơm, mùi thơm dịu",
+          "example_en": "The sweet fragrance of lotus flowers filled the morning air.",
+          "example_vi": "Hương thơm dịu ngọt của hoa sen lan tỏa trong không khí buổi sáng.",
+          "collocations": [
+            "sweet fragrance",
+            "natural fragrance",
+            "fragrant (adj)"
+          ],
+          "tip": "Tính từ tương ứng là 'fragrant' (/ˈfreɪɡrənt/: thơm ngát); nhấn âm tiết thứ 1."
+        },
+        {
+          "id": "vg9-u1-11",
+          "word": "function",
+          "phonetic": "/ˈfʌŋkʃn/",
+          "part_of_speech": "n",
+          "meaning_vi": "chức năng, công dụng",
+          "example_en": "The main function of this community centre is to host cultural events.",
+          "example_vi": "Chức năng chính của trung tâm cộng đồng này là tổ chức các sự kiện văn hóa.",
+          "collocations": [
+            "main function",
+            "perform a function",
+            "social function"
+          ],
+          "tip": "Chú ý chữ 'u' đọc là /ʌ/ (/ˈfʌŋkʃn/), thường hỏi trong câu phát âm nguyên âm."
+        },
+        {
+          "id": "vg9-u1-12",
+          "word": "garbage collector",
+          "phonetic": "/ˈɡɑːbɪdʒ kəˈlektə/",
+          "part_of_speech": "np",
+          "meaning_vi": "nhân viên thu gom rác, công nhân vệ sinh",
+          "example_en": "The garbage collector empties the bins along our street every evening.",
+          "example_vi": "Nhân viên thu gom rác dọn sạch các thùng rác dọc con phố mỗi tối.",
+          "collocations": [
+            "local garbage collector",
+            "collect garbage"
+          ],
+          "tip": "Đồng nghĩa Anh-Anh là 'rubbish collector' hoặc 'binman'."
+        },
+        {
+          "id": "vg9-u1-13",
+          "word": "get on with",
+          "phonetic": "/ɡet ɒn wɪð/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "hòa thuận, có quan hệ tốt với ai",
+          "example_en": "I get on well with all of my neighbours in this apartment block.",
+          "example_vi": "Tôi sống rất hòa thuận với tất cả hàng xóm trong khu chung cư này.",
+          "collocations": [
+            "get on well with sb",
+            "get along with sb"
+          ],
+          "tip": "Đồng nghĩa với 'get along with' và 'have a good relationship with'."
+        },
+        {
+          "id": "vg9-u1-14",
+          "word": "hand down",
+          "phonetic": "/hænd daʊn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "truyền lại (cho thế hệ sau)",
+          "example_en": "This secret recipe has been handed down from my grandmother to my mother.",
+          "example_vi": "Công thức bí mật này đã được truyền lại từ bà tôi cho mẹ tôi.",
+          "collocations": [
+            "hand down traditions",
+            "hand down skills"
+          ],
+          "tip": "Đồng nghĩa trực tiếp với 'pass down'; rất hay xuất hiện trong câu đồng nghĩa vào 10."
+        },
+        {
+          "id": "vg9-u1-15",
+          "word": "handicraft",
+          "phonetic": "/ˈhændikrɑːft/",
+          "part_of_speech": "n",
+          "meaning_vi": "sản phẩm thủ công mỹ nghệ",
+          "example_en": "Foreign tourists love buying bamboo handicrafts as souvenirs.",
+          "example_vi": "Du khách nước ngoài rất thích mua đồ thủ công bằng tre làm quà lưu niệm.",
+          "collocations": [
+            "traditional handicraft",
+            "make handicrafts",
+            "handicraft shop"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 1 (/ˈhæn-/); hay đi với động từ 'make' hoặc 'sell'."
+        },
+        {
+          "id": "vg9-u1-16",
+          "word": "look around",
+          "phonetic": "/lʊk əˈraʊnd/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "ngắm nghía, tham quan xung quanh",
+          "example_en": "We spent the whole afternoon looking around the old quarter.",
+          "example_vi": "Chúng tôi đã dành cả buổi chiều để đi dạo ngắm nghía khu phố cổ.",
+          "collocations": [
+            "look around the village",
+            "look around the museum"
+          ],
+          "tip": "Thường dùng khi đi du lịch hoặc lần đầu đến thăm một địa điểm mới."
+        },
+        {
+          "id": "vg9-u1-17",
+          "word": "original",
+          "phonetic": "/əˈrɪdʒənl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "nguyên bản, ban đầu, độc đáo",
+          "example_en": "The temple still keeps its original wooden roof from the 17th century.",
+          "example_vi": "Ngôi đền vẫn giữ nguyên mái gỗ nguyên bản từ thế kỷ 17.",
+          "collocations": [
+            "original design",
+            "original meaning",
+            "originally (adv)"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 2 (/əˈrɪdʒənl/); danh từ là 'origin' (/ˈɒrɪdʒɪn/, âm 1)."
+        },
+        {
+          "id": "vg9-u1-18",
+          "word": "pass down",
+          "phonetic": "/pɑːs daʊn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "truyền lại (cho thế hệ sau)",
+          "example_en": "Elders in the village pass down weaving skills to younger generations.",
+          "example_vi": "Các bậc cao niên trong làng truyền lại kỹ năng dệt cho thế hệ trẻ.",
+          "collocations": [
+            "pass down a craft",
+            "pass down from generation to generation"
+          ],
+          "tip": "Cụm động từ trọng tâm Unit 1; đồng nghĩa với 'hand down'."
+        },
+        {
+          "id": "vg9-u1-19",
+          "word": "police officer",
+          "phonetic": "/pəˈliːs ˈɒfɪsə/",
+          "part_of_speech": "np",
+          "meaning_vi": "cảnh sát, công an",
+          "example_en": "A friendly police officer helped the lost child find her parents.",
+          "example_vi": "Một chú cảnh sát thân thiện đã giúp em bé bị lạc tìm lại bố mẹ.",
+          "collocations": [
+            "traffic police officer",
+            "local police officer"
+          ],
+          "tip": "Từ 'police' nhấn âm tiết thứ 2 (/pəˈliːs/), rất dễ nhầm trọng âm sang âm 1!"
+        },
+        {
+          "id": "vg9-u1-20",
+          "word": "pottery",
+          "phonetic": "/ˈpɒtəri/",
+          "part_of_speech": "n",
+          "meaning_vi": "đồ gốm, nghề làm gốm",
+          "example_en": "Bat Trang is renowned nationwide for its fine porcelain and pottery.",
+          "example_vi": "Bát Tràng nổi tiếng khắp cả nước với đồ sứ và đồ gốm tinh xảo.",
+          "collocations": [
+            "traditional pottery",
+            "pottery workshop",
+            "make pottery"
+          ],
+          "tip": "Danh từ không đếm được khi chỉ đồ gốm nói chung; nhấn âm tiết thứ 1."
+        },
+        {
+          "id": "vg9-u1-21",
+          "word": "preserve",
+          "phonetic": "/prɪˈzɜːv/",
+          "part_of_speech": "v",
+          "meaning_vi": "bảo tồn, gìn giữ",
+          "example_en": "We must preserve our traditional crafts for future generations.",
+          "example_vi": "Chúng ta phải bảo tồn các nghề thủ công truyền thống cho các thế hệ tương lai.",
+          "collocations": [
+            "preserve heritage",
+            "preserve traditions",
+            "preservation (n)"
+          ],
+          "tip": "Hay xuất hiện trong câu CLOSEST in meaning (= protect / maintain); danh từ là 'preservation'."
+        },
+        {
+          "id": "vg9-u1-22",
+          "word": "run out of",
+          "phonetic": "/rʌn aʊt əv/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "hết, cạn kiệt (cái gì)",
+          "example_en": "We ran out of milk this morning, so I went to the corner shop.",
+          "example_vi": "Sáng nay nhà tôi hết sạch sữa nên tôi phải ra cửa hàng góc phố mua.",
+          "collocations": [
+            "run out of time",
+            "run out of money",
+            "run out of petrol"
+          ],
+          "tip": "Đồng nghĩa với 'have no ... left'; rất hay xuất hiện ở dạng viết lại câu."
+        },
+        {
+          "id": "vg9-u1-23",
+          "word": "speciality",
+          "phonetic": "/ˌspeʃiˈæləti/",
+          "part_of_speech": "n",
+          "meaning_vi": "đặc sản (địa phương)",
+          "example_en": "Com Lang Vong is one of the most famous autumn specialities of Ha Noi.",
+          "example_vi": "Cốm làng Vòng là một trong những đặc sản mùa thu nổi tiếng nhất của Hà Nội.",
+          "collocations": [
+            "local speciality",
+            "regional speciality",
+            "try a speciality"
+          ],
+          "tip": "Anh-Anh viết 'speciality' (5 âm tiết), Anh-Mỹ viết 'specialty' (3 âm tiết)."
+        },
+        {
+          "id": "vg9-u1-24",
+          "word": "suburb",
+          "phonetic": "/ˈsʌbɜːb/",
+          "part_of_speech": "n",
+          "meaning_vi": "vùng ngoại ô",
+          "example_en": "Many families prefer living in a quiet suburb rather than the noisy city centre.",
+          "example_vi": "Nhiều gia đình thích sống ở vùng ngoại ô yên tĩnh hơn là trung tâm thành phố ồn ào.",
+          "collocations": [
+            "in the suburbs",
+            "quiet suburb",
+            "suburban (adj)"
+          ],
+          "tip": "Chú ý giới từ 'in the suburbs' (ở vùng ngoại ô); tính từ là 'suburban' (/səˈbɜːbən/)."
+        },
+        {
+          "id": "vg9-u1-25",
+          "word": "tourist attraction",
+          "phonetic": "/ˈtʊərɪst əˈtrækʃn/",
+          "part_of_speech": "np",
+          "meaning_vi": "điểm thu hút khách du lịch, điểm du lịch",
+          "example_en": "Hoan Kiem Lake is a must-see tourist attraction in the heart of Ha Noi.",
+          "example_vi": "Hồ Hoàn Kiếm là một điểm du lịch không thể bỏ qua giữa lòng Hà Nội.",
+          "collocations": [
+            "popular tourist attraction",
+            "famous tourist attraction"
+          ],
+          "tip": "Danh từ 'attraction' nhấn âm tiết thứ 2 (/əˈtrækʃn/), động từ gốc là 'attract'."
+        },
+        {
+          "id": "vg9-u1-26",
+          "word": "art gallery",
+          "phonetic": "/ˈɑːt ˈɡæləri/",
+          "part_of_speech": "np",
+          "meaning_vi": "phòng trưng bày, triển lãm nghệ thuật",
+          "example_en": "Last weekend, our class visited a modern art gallery near the opera house.",
+          "example_vi": "Cuối tuần trước, lớp tôi đã đến thăm một phòng trưng bày nghệ thuật hiện đại gần nhà hát lớn.",
+          "collocations": [
+            "visit an art gallery",
+            "local art gallery"
+          ],
+          "tip": "Từ 'gallery' nhấn âm tiết thứ 1 (/ˈɡæləri/)."
+        },
+        {
+          "id": "vg9-u1-27",
+          "word": "artwork",
+          "phonetic": "/ˈɑːtwɜːk/",
+          "part_of_speech": "n",
+          "meaning_vi": "tác phẩm nghệ thuật",
+          "example_en": "Each piece of artwork on display was created by local students.",
+          "example_vi": "Mỗi tác phẩm nghệ thuật được trưng bày đều do học sinh địa phương sáng tác.",
+          "collocations": [
+            "piece of artwork",
+            "original artwork",
+            "display artwork"
+          ],
+          "tip": "Thường đi với 'a piece of artwork' khi đếm số lượng."
+        },
+        {
+          "id": "vg9-u1-28",
+          "word": "bike rack",
+          "phonetic": "/ˈbaɪk ˌræk/",
+          "part_of_speech": "np",
+          "meaning_vi": "giá đỡ xe đạp (ở bãi đỗ xe)",
+          "example_en": "The school installed new bike racks near the main gate for students.",
+          "example_vi": "Nhà trường đã lắp đặt thêm các giá để xe đạp mới gần cổng chính cho học sinh.",
+          "collocations": [
+            "park at a bike rack",
+            "lock a bike to the rack"
+          ],
+          "tip": "Danh từ ghép quen thuộc khi mô tả cơ sở vật chất đô thị thân thiện môi trường."
+        },
+        {
+          "id": "vg9-u1-29",
+          "word": "breathtaking",
+          "phonetic": "/ˈbreθteɪkɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "đẹp tuyệt vời, đẹp đến ngỡ ngàng",
+          "example_en": "The view of Ha Long Bay from the top of the mountain is truly breathtaking.",
+          "example_vi": "Khung cảnh vịnh Hạ Long nhìn từ đỉnh núi thực sự đẹp đến ngỡ ngàng.",
+          "collocations": [
+            "breathtaking view",
+            "breathtaking scenery"
+          ],
+          "tip": "Có thể viết liền 'breathtaking' hoặc có gạch nối 'breath-taking'; đồng nghĩa với 'stunning / magnificent'."
+        },
+        {
+          "id": "vg9-u1-30",
+          "word": "cliff",
+          "phonetic": "/klɪf/",
+          "part_of_speech": "n",
+          "meaning_vi": "vách đá, vách núi dựng đứng",
+          "example_en": "Waves crashed loudly against the steep limestone cliffs.",
+          "example_vi": "Những con sóng vỗ ầm ầm vào các vách đá vôi dựng đứng.",
+          "collocations": [
+            "steep cliff",
+            "cliff edge",
+            "coastal cliff"
+          ],
+          "tip": "Phân biệt phát âm với 'clever'; số nhiều theo quy tắc là 'cliffs' (không đổi sang -ves)."
+        },
+        {
+          "id": "vg9-u1-31",
+          "word": "concrete",
+          "phonetic": "/ˈkɒŋkriːt/",
+          "part_of_speech": "adj",
+          "meaning_vi": "(làm bằng) bê tông; cụ thể",
+          "example_en": "A new concrete bridge was built to connect the two riverbanks.",
+          "example_vi": "Một cây cầu bê tông mới đã được xây để nối liền hai bờ sông.",
+          "collocations": [
+            "concrete bridge",
+            "concrete building",
+            "concrete jungle"
+          ],
+          "tip": "Nhấn trọng âm âm tiết thứ 1 (/ˈkɒŋkriːt/); dùng làm cả danh từ và tính từ."
+        },
+        {
+          "id": "vg9-u1-32",
+          "word": "miserable",
+          "phonetic": "/ˈmɪzrəbl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "khổ sở, khốn đốn, tồi tệ",
+          "example_en": "Sitting in heavy traffic for two hours in the pouring rain made everyone miserable.",
+          "example_vi": "Ngồi kẹt xe suốt hai tiếng dưới cơn mưa như trút khiến ai cũng thấy khổ sở.",
+          "collocations": [
+            "feel miserable",
+            "miserable weather"
+          ],
+          "tip": "Chú ý cách đọc chỉ có 3 âm tiết (/ˈmɪz.rə.bl/), nhấn âm tiết thứ 1."
+        },
+        {
+          "id": "vg9-u1-33",
+          "word": "futuristic",
+          "phonetic": "/ˌfjuːtʃəˈrɪstɪk/",
+          "part_of_speech": "adj",
+          "meaning_vi": "(thuộc về) tương lai, mang kiểu dáng hiện đại của tương lai",
+          "example_en": "The new metro station has a sleek, futuristic design.",
+          "example_vi": "Nhà ga tàu điện ngầm mới có thiết kế tinh gọn và mang dáng dấp tương lai.",
+          "collocations": [
+            "futuristic design",
+            "futuristic city",
+            "futuristic building"
+          ],
+          "tip": "Đuôi '-ic' kéo trọng âm chính rơi vào âm tiết ngay trước nó (/ˌfjuː.tʃəˈrɪs.tɪk/)."
+        },
+        {
+          "id": "vg9-u1-34",
+          "word": "skate park",
+          "phonetic": "/ˈskeɪtpɑːk/",
+          "part_of_speech": "np",
+          "meaning_vi": "sân trượt ván",
+          "example_en": "Teenagers often gather at the neighbourhood skate park after school.",
+          "example_vi": "Các bạn thanh thiếu niên thường tụ tập ở sân trượt ván trong khu phố sau giờ học.",
+          "collocations": [
+            "public skate park",
+            "local skate park"
+          ],
+          "tip": "Thường xuất hiện trong chủ đề tiện ích giải trí dành cho giới trẻ ở địa phương."
+        },
+        {
+          "id": "vg9-u1-35",
+          "word": "on one's own",
+          "phonetic": "/ɒn wʌnz əʊn/",
+          "part_of_speech": "phr",
+          "meaning_vi": "một mình, tự mình làm",
+          "example_en": "My little sister can now walk to school on her own.",
+          "example_vi": "Em gái tôi giờ đã có thể tự đi bộ đến trường một mình.",
+          "collocations": [
+            "be on my own",
+            "do sth on one's own",
+            "live on one's own"
+          ],
+          "tip": "Đồng nghĩa với 'alone' hoặc 'by oneself' (on my own = by myself)."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-u2-city-life",
+      "title": "Unit 2: City Life (Cuộc sống đô thị)",
+      "topic": "City Life",
+      "level": "thcs",
+      "description": "Từ vựng và cụm động từ trọng tâm Unit 2 Tiếng Anh 9 Global Success về giao thông, tiện ích công cộng và đời sống thành thị ôn thi vào lớp 10.",
+      "is_free_preview": false,
+      "order_index": 2,
+      "cards": [
+        {
+          "id": "vg9-u2-01",
+          "word": "bustling",
+          "phonetic": "/ˈbʌslɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "hối hả, nhộn nhịp, náo nhiệt",
+          "example_en": "Ho Chi Minh City is a bustling metropolis that never seems to sleep.",
+          "example_vi": "Thành phố Hồ Chí Minh là một đô thị nhộn nhịp dường như không bao giờ ngủ.",
+          "collocations": [
+            "bustling city",
+            "bustling street",
+            "bustling market"
+          ],
+          "tip": "Chú ý âm 't' câm khi phát âm (/ˈbʌs.lɪŋ/); đồng nghĩa với 'lively / busy'."
+        },
+        {
+          "id": "vg9-u2-02",
+          "word": "carry out",
+          "phonetic": "/ˈkæri aʊt/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "tiến hành, thực hiện (nghiên cứu, khảo sát, nhiệm vụ)",
+          "example_en": "The city council will carry out a survey on public transport satisfaction.",
+          "example_vi": "Hội đồng thành phố sẽ tiến hành một cuộc khảo sát về mức độ hài lòng với giao thông công cộng.",
+          "collocations": [
+            "carry out a survey",
+            "carry out research",
+            "carry out a plan"
+          ],
+          "tip": "Đồng nghĩa với 'conduct'; cực kỳ phổ biến trong bài đọc điền và trắc nghiệm vào 10."
+        },
+        {
+          "id": "vg9-u2-03",
+          "word": "come down with",
+          "phonetic": "/kʌm daʊn wɪð/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "bị ốm, mắc phải (một căn bệnh nhẹ như cảm, cúm)",
+          "example_en": "Nam couldn't join the football match because he came down with the flu.",
+          "example_vi": "Nam không thể tham gia trận bóng đá vì cậu ấy bị cảm cúm.",
+          "collocations": [
+            "come down with a cold",
+            "come down with the flu"
+          ],
+          "tip": "Rất hay bị bẫy với 'come up with' (nảy ra ý tưởng) — cần phân biệt kỹ!"
+        },
+        {
+          "id": "vg9-u2-04",
+          "word": "concrete jungle",
+          "phonetic": "/ˌkɒŋkriːt ˈdʒʌŋɡl/",
+          "part_of_speech": "np",
+          "meaning_vi": "rừng bê tông (khu đô thị dày đặc nhà cao tầng, thiếu cây xanh)",
+          "example_en": "Without enough parks, a big city can quickly turn into a concrete jungle.",
+          "example_vi": "Nếu không có đủ công viên, một thành phố lớn có thể nhanh chóng biến thành rừng bê tông.",
+          "collocations": [
+            "live in a concrete jungle",
+            "escape the concrete jungle"
+          ],
+          "tip": "Cụm từ mang sắc thái phê phán tình trạng đô thị hóa thiếu không gian xanh."
+        },
+        {
+          "id": "vg9-u2-05",
+          "word": "congested",
+          "phonetic": "/kənˈdʒestɪd/",
+          "part_of_speech": "adj",
+          "meaning_vi": "tắc nghẽn (giao thông), đông nghịt",
+          "example_en": "Main roads into the city centre are heavily congested every Monday morning.",
+          "example_vi": "Các tuyến đường chính vào trung tâm thành phố bị tắc nghẽn nghiêm trọng mỗi sáng thứ Hai.",
+          "collocations": [
+            "heavily congested",
+            "congested streets",
+            "traffic congestion (n)"
+          ],
+          "tip": "Danh từ là 'congestion' (/kənˈdʒestʃən/); hay đi với 'traffic' (= traffic jam)."
+        },
+        {
+          "id": "vg9-u2-06",
+          "word": "construction site",
+          "phonetic": "/kənˈstrʌkʃn saɪt/",
+          "part_of_speech": "np",
+          "meaning_vi": "công trường xây dựng",
+          "example_en": "Noise and dust from the nearby construction site disturb local residents.",
+          "example_vi": "Tiếng ồn và bụi từ công trường xây dựng gần đó làm phiền cư dân địa phương.",
+          "collocations": [
+            "noisy construction site",
+            "work at a construction site"
+          ],
+          "tip": "Từ 'construction' nhấn âm tiết thứ 2 (/kənˈstrʌkʃn/), động từ là 'construct'."
+        },
+        {
+          "id": "vg9-u2-07",
+          "word": "downtown",
+          "phonetic": "/ˌdaʊnˈtaʊn/",
+          "part_of_speech": "n",
+          "meaning_vi": "khu trung tâm thành phố, khu thương mại trung tâm",
+          "example_en": "We took the bus to downtown to visit the book street.",
+          "example_vi": "Chúng tôi đi xe buýt vào khu trung tâm thành phố để thăm phố sách.",
+          "collocations": [
+            "go downtown",
+            "downtown area",
+            "in downtown Ha Noi"
+          ],
+          "tip": "Dùng làm trạng từ không cần giới từ 'to' (go downtown), hoặc làm danh từ/tính từ."
+        },
+        {
+          "id": "vg9-u2-08",
+          "word": "get around",
+          "phonetic": "/ɡet əˈraʊnd/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "đi lại, di chuyển xung quanh một khu vực",
+          "example_en": "It is easy to get around Tokyo using the efficient metro network.",
+          "example_vi": "Rất dễ di chuyển quanh Tokyo bằng mạng lưới tàu điện ngầm hiệu quả.",
+          "collocations": [
+            "get around the city",
+            "get around by bus",
+            "easy to get around"
+          ],
+          "tip": "Cụm động từ chủ đạo của Unit 2 khi nói về phương tiện giao thông đô thị."
+        },
+        {
+          "id": "vg9-u2-09",
+          "word": "hang out with",
+          "phonetic": "/hæŋ aʊt wɪð/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "đi chơi, tụ tập cùng ai",
+          "example_en": "At weekends, I usually hang out with my close friends at a small café.",
+          "example_vi": "Vào cuối tuần, tôi thường đi chơi cùng nhóm bạn thân ở một quán cà phê nhỏ.",
+          "collocations": [
+            "hang out with friends",
+            "hang out at the mall"
+          ],
+          "tip": "Quá khứ của 'hang' trong cụm này là 'hung' (hung out), không phải 'hanged'."
+        },
+        {
+          "id": "vg9-u2-10",
+          "word": "hygiene",
+          "phonetic": "/ˈhaɪdʒiːn/",
+          "part_of_speech": "n",
+          "meaning_vi": "vệ sinh, vấn đề giữ gìn vệ sinh",
+          "example_en": "Street food vendors must pay close attention to food hygiene.",
+          "example_vi": "Những người bán hàng ăn đường phố phải đặc biệt chú ý đến vệ sinh thực phẩm.",
+          "collocations": [
+            "food hygiene",
+            "personal hygiene",
+            "hygienic (adj)"
+          ],
+          "tip": "Chú ý chính tả 'ie' và trọng âm âm tiết thứ 1 (/ˈhaɪdʒiːn/); tính từ là 'hygienic'."
+        },
+        {
+          "id": "vg9-u2-11",
+          "word": "itchy",
+          "phonetic": "/ˈɪtʃi/",
+          "part_of_speech": "adj",
+          "meaning_vi": "ngứa, gây ngứa",
+          "example_en": "Air pollution in big cities often gives me itchy eyes and a sore throat.",
+          "example_vi": "Ô nhiễm không khí ở các thành phố lớn thường khiến mắt tôi bị ngứa và đau họng.",
+          "collocations": [
+            "itchy eyes",
+            "itchy skin",
+            "feel itchy"
+          ],
+          "tip": "Hay xuất hiện trong bài nghe/đọc Unit 2 về tác hại của khói bụi đô thị."
+        },
+        {
+          "id": "vg9-u2-12",
+          "word": "leftover",
+          "phonetic": "/ˈleftəʊvə/",
+          "part_of_speech": "n",
+          "meaning_vi": "thức ăn thừa (thường dùng số nhiều: leftovers)",
+          "example_en": "Don't throw away the leftovers; we can warm them up for lunch tomorrow.",
+          "example_vi": "Đừng vứt thức ăn thừa đi; chúng ta có thể hâm nóng lại cho bữa trưa ngày mai.",
+          "collocations": [
+            "eat leftovers",
+            "leftover food",
+            "reduce food waste"
+          ],
+          "tip": "Khi làm danh từ thường dùng số nhiều 'leftovers'; làm tính từ đứng trước danh từ 'leftover food'."
+        },
+        {
+          "id": "vg9-u2-13",
+          "word": "liveable",
+          "phonetic": "/ˈlɪvəbl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "(nơi chốn, thành phố) đáng sống",
+          "example_en": "Da Nang is widely regarded as one of the most liveable cities in Viet Nam.",
+          "example_vi": "Đà Nẵng được nhiều người coi là một trong những thành phố đáng sống nhất Việt Nam.",
+          "collocations": [
+            "liveable city",
+            "highly liveable",
+            "liveable neighbourhood"
+          ],
+          "tip": "Anh-Anh viết 'liveable', Anh-Mỹ viết 'livable'; trọng âm rơi vào âm tiết thứ 1."
+        },
+        {
+          "id": "vg9-u2-14",
+          "word": "metro",
+          "phonetic": "/ˈmetrəʊ/",
+          "part_of_speech": "n",
+          "meaning_vi": "hệ thống tàu điện ngầm / tàu điện đô thị",
+          "example_en": "Taking the metro helps commuters avoid terrible traffic jams.",
+          "example_vi": "Đi tàu điện đô thị giúp người đi làm tránh được cảnh tắc đường kinh khủng.",
+          "collocations": [
+            "take the metro",
+            "metro station",
+            "metro line"
+          ],
+          "tip": "Tương đương với 'underground' (Anh) và 'subway' (Mỹ)."
+        },
+        {
+          "id": "vg9-u2-15",
+          "word": "pricey",
+          "phonetic": "/ˈpraɪsi/",
+          "part_of_speech": "adj",
+          "meaning_vi": "đắt đỏ, đắt tiền",
+          "example_en": "Renting a flat near the city centre can be quite pricey for students.",
+          "example_vi": "Thuê một căn hộ gần trung tâm thành phố có thể khá đắt đỏ đối với sinh viên.",
+          "collocations": [
+            "a bit pricey",
+            "pricey restaurant",
+            "pricey accommodation"
+          ],
+          "tip": "Đồng nghĩa với 'expensive / costly'; trái nghĩa với 'affordable / cheap'."
+        },
+        {
+          "id": "vg9-u2-16",
+          "word": "process",
+          "phonetic": "/ˈprəʊses/",
+          "part_of_speech": "v",
+          "meaning_vi": "xử lí, chế biến",
+          "example_en": "Modern waste plants can process thousands of tonnes of rubbish every day.",
+          "example_vi": "Các nhà máy rác thải hiện đại có thể xử lí hàng nghìn tấn rác mỗi ngày.",
+          "collocations": [
+            "process waste",
+            "process data",
+            "processed food"
+          ],
+          "tip": "Nhấn âm tiết thứ 1 (/ˈprəʊses/); vừa là động từ (xử lí) vừa là danh từ (quá trình)."
+        },
+        {
+          "id": "vg9-u2-17",
+          "word": "public amenities",
+          "phonetic": "/ˈpʌblɪk əˈmiːnətiz/",
+          "part_of_speech": "np",
+          "meaning_vi": "những tiện ích công cộng (công viên, thư viện, khu vui chơi...)",
+          "example_en": "Residents enjoy easy access to public amenities such as parks and swimming pools.",
+          "example_vi": "Cư dân được tiếp cận dễ dàng với các tiện ích công cộng như công viên và bể bơi.",
+          "collocations": [
+            "modern public amenities",
+            "access to public amenities"
+          ],
+          "tip": "Từ 'amenity' nhấn âm tiết thứ 2 (/əˈmiːnəti/), gần nghĩa với 'public facilities'."
+        },
+        {
+          "id": "vg9-u2-18",
+          "word": "rush hour",
+          "phonetic": "/ˈrʌʃ aʊə/",
+          "part_of_speech": "np",
+          "meaning_vi": "giờ cao điểm",
+          "example_en": "You should leave early to avoid getting stuck in rush hour traffic.",
+          "example_vi": "Bạn nên đi sớm để tránh bị mắc kẹt trong dòng xe giờ cao điểm.",
+          "collocations": [
+            "during rush hour",
+            "rush hour traffic",
+            "morning rush hour"
+          ],
+          "tip": "Đồng nghĩa với 'peak hour'; chú ý chữ 'h' câm trong 'hour' (/aʊə/)."
+        },
+        {
+          "id": "vg9-u2-19",
+          "word": "sky train",
+          "phonetic": "/skaɪ treɪn/",
+          "part_of_speech": "np",
+          "meaning_vi": "tàu điện trên không",
+          "example_en": "The new sky train lets passengers admire the city skyline while commuting.",
+          "example_vi": "Tuyến tàu điện trên không mới cho phép hành khách ngắm đường chân trời thành phố khi đi lại.",
+          "collocations": [
+            "take the sky train",
+            "sky train line"
+          ],
+          "tip": "Phương tiện giao thông công cộng chạy trên đường ray trên cao để giảm ùn tắc."
+        },
+        {
+          "id": "vg9-u2-20",
+          "word": "tram",
+          "phonetic": "/træm/",
+          "part_of_speech": "n",
+          "meaning_vi": "xe điện (chạy trên đường ray mặt đất)",
+          "example_en": "Old electric trams were once an iconic sight on the streets of Ha Noi.",
+          "example_vi": "Những chiếc xe điện cũ từng là một hình ảnh biểu tượng trên đường phố Hà Nội.",
+          "collocations": [
+            "ride a tram",
+            "tram network",
+            "historic tram"
+          ],
+          "tip": "Anh-Anh dùng 'tram', Anh-Mỹ thường dùng 'streetcar'."
+        },
+        {
+          "id": "vg9-u2-21",
+          "word": "underground",
+          "phonetic": "/ˌʌndəˈɡraʊnd/",
+          "part_of_speech": "n",
+          "meaning_vi": "(hệ thống) tàu điện ngầm",
+          "example_en": "Millions of Londoners travel to work by underground every single day.",
+          "example_vi": "Hàng triệu người dân Luân Đôn đi làm bằng tàu điện ngầm mỗi ngày.",
+          "collocations": [
+            "travel by underground",
+            "underground station"
+          ],
+          "tip": "Khi là danh từ chỉ tàu điện ngầm thường dùng với 'the' (the Underground) hoặc 'by underground'."
+        },
+        {
+          "id": "vg9-u2-22",
+          "word": "grow up",
+          "phonetic": "/ɡrəʊ ʌp/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "lớn lên, trưởng thành",
+          "example_en": "Although my father grew up in a small town, he now works in the capital.",
+          "example_vi": "Mặc dù bố tôi lớn lên ở một thị trấn nhỏ, nhưng hiện nay ông làm việc ở thủ đô.",
+          "collocations": [
+            "grow up in the city",
+            "grow up fast"
+          ],
+          "tip": "Quá khứ là 'grew up', phân từ hai là 'grown up'; phân biệt với 'bring up' (nuôi dưỡng ai)."
+        },
+        {
+          "id": "vg9-u2-23",
+          "word": "show around",
+          "phonetic": "/ʃəʊ əˈraʊnd/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "dẫn ai đi tham quan xung quanh",
+          "example_en": "My cousin promised to show me around Ho Chi Minh City when I visit.",
+          "example_vi": "Anh họ tôi hứa sẽ dẫn tôi đi tham quan quanh Thành phố Hồ Chí Minh khi tôi đến thăm.",
+          "collocations": [
+            "show sb around the city",
+            "show visitors around"
+          ],
+          "tip": "Tân ngữ chỉ người luôn đặt ở giữa: 'show someone around (a place)'."
+        },
+        {
+          "id": "vg9-u2-24",
+          "word": "pull down",
+          "phonetic": "/pʊl daʊn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "phá dỡ, kéo sập (một tòa nhà cũ)",
+          "example_en": "The council decided to pull down the old warehouse to build a public park.",
+          "example_vi": "Hội đồng quyết định phá dỡ nhà kho cũ để xây một công viên công cộng.",
+          "collocations": [
+            "pull down an old building",
+            "pull down a wall"
+          ],
+          "tip": "Đồng nghĩa với 'knock down' hoặc 'demolish' — rất hay hỏi đồng nghĩa trong đề thi."
+        },
+        {
+          "id": "vg9-u2-25",
+          "word": "go over",
+          "phonetic": "/ɡəʊ ˈəʊvə/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "xem xét kỹ, kiểm tra lại, ôn lại",
+          "example_en": "Always go over your answers carefully before handing in the exam paper.",
+          "example_vi": "Hãy luôn kiểm tra kỹ các câu trả lời của bạn trước khi nộp bài thi.",
+          "collocations": [
+            "go over your notes",
+            "go over the details"
+          ],
+          "tip": "Đồng nghĩa với 'examine / review / check carefully'."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-u3-healthy-living",
+      "title": "Unit 3: Healthy Living for Teens (Lối sống lành mạnh cho tuổi teen)",
+      "topic": "Healthy Living for Teens",
+      "level": "thcs",
+      "description": "Từ vựng trọng tâm Unit 3 Tiếng Anh 9 Global Success về sức khỏe thể chất, tinh thần, quản lý thời gian và vượt qua áp lực thi cử.",
+      "is_free_preview": false,
+      "order_index": 3,
+      "cards": [
+        {
+          "id": "vg9-u3-01",
+          "word": "accomplish",
+          "phonetic": "/əˈkʌmplɪʃ/",
+          "part_of_speech": "v",
+          "meaning_vi": "hoàn thành, đạt được (mục đích, nhiệm vụ)",
+          "example_en": "With a clear study plan, you can accomplish all your goals before the exam.",
+          "example_vi": "Với một kế hoạch học tập rõ ràng, bạn có thể hoàn thành mọi mục tiêu trước kỳ thi.",
+          "collocations": [
+            "accomplish a goal",
+            "accomplish a task",
+            "accomplishment (n)"
+          ],
+          "tip": "Đồng nghĩa với 'achieve / complete'; danh từ là 'accomplishment' (thành tựu)."
+        },
+        {
+          "id": "vg9-u3-02",
+          "word": "additional",
+          "phonetic": "/əˈdɪʃənl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "thêm, bổ sung",
+          "example_en": "Students who need additional practice can join the afternoon English club.",
+          "example_vi": "Những học sinh cần luyện tập thêm có thể tham gia câu lạc bộ tiếng Anh buổi chiều.",
+          "collocations": [
+            "additional information",
+            "additional support",
+            "in addition"
+          ],
+          "tip": "Trọng âm âm tiết thứ 2 (/əˈdɪʃənl/); trạng từ là 'additionally', cụm nối là 'in addition'."
+        },
+        {
+          "id": "vg9-u3-03",
+          "word": "anxiety",
+          "phonetic": "/æŋˈzaɪəti/",
+          "part_of_speech": "n",
+          "meaning_vi": "nỗi lo, sự lo lắng, mối băn khoăn",
+          "example_en": "Getting enough sleep helps teenagers reduce exam anxiety significantly.",
+          "example_vi": "Ngủ đủ giấc giúp thanh thiếu niên giảm đáng kể nỗi lo lắng trước kỳ thi.",
+          "collocations": [
+            "exam anxiety",
+            "anxiety about sth",
+            "anxious (adj)"
+          ],
+          "tip": "Tính từ là 'anxious' (/ˈæŋkʃəs/) đi với giới từ 'about' (anxious about sth)."
+        },
+        {
+          "id": "vg9-u3-04",
+          "word": "appropriately",
+          "phonetic": "/əˈprəʊpriətli/",
+          "part_of_speech": "adv",
+          "meaning_vi": "một cách phù hợp, thích đáng",
+          "example_en": "You should manage your time appropriately between studying and resting.",
+          "example_vi": "Bạn nên sắp xếp thời gian một cách hợp lý giữa việc học và nghỉ ngơi.",
+          "collocations": [
+            "dress appropriately",
+            "act appropriately",
+            "appropriate (adj)"
+          ],
+          "tip": "Tính từ gốc là 'appropriate' (/əˈprəʊpriət/), trái nghĩa là 'inappropriate'."
+        },
+        {
+          "id": "vg9-u3-05",
+          "word": "assignment",
+          "phonetic": "/əˈsaɪnmənt/",
+          "part_of_speech": "n",
+          "meaning_vi": "nhiệm vụ, bài tập được giao",
+          "example_en": "We have to submit our science assignment by Friday afternoon.",
+          "example_vi": "Chúng tôi phải nộp bài tập môn khoa học trước chiều thứ Sáu.",
+          "collocations": [
+            "complete an assignment",
+            "submit an assignment",
+            "assign (v)"
+          ],
+          "tip": "Chú ý chữ 'g' câm trong 'assign' và 'assignment' (/əˈsaɪnmənt/)."
+        },
+        {
+          "id": "vg9-u3-06",
+          "word": "counsellor",
+          "phonetic": "/ˈkaʊnsələ/",
+          "part_of_speech": "n",
+          "meaning_vi": "cố vấn, người tư vấn (học đường, tâm lý)",
+          "example_en": "If you feel overwhelmed, talking to a school counsellor can really help.",
+          "example_vi": "Nếu bạn cảm thấy quá tải, trò chuyện với cố vấn học đường thực sự có thể giúp ích.",
+          "collocations": [
+            "school counsellor",
+            "career counsellor",
+            "seek advice from a counsellor"
+          ],
+          "tip": "Đồng nghĩa với 'advisor'; Anh-Anh viết 'counsellor', Anh-Mỹ viết 'counselor'."
+        },
+        {
+          "id": "vg9-u3-07",
+          "word": "deadline",
+          "phonetic": "/ˈdedlaɪn/",
+          "part_of_speech": "n",
+          "meaning_vi": "thời hạn cuối cùng, hạn chót",
+          "example_en": "Making a to-do list helps me meet every deadline without panicking.",
+          "example_vi": "Lập danh sách việc cần làm giúp tôi kịp mọi hạn chót mà không bị hoảng loạn.",
+          "collocations": [
+            "meet a deadline",
+            "miss a deadline",
+            "tight deadline"
+          ],
+          "tip": "Collocation kinh điển: 'meet a deadline' (kịp hạn) >< 'miss a deadline' (trễ hạn)."
+        },
+        {
+          "id": "vg9-u3-08",
+          "word": "delay",
+          "phonetic": "/dɪˈleɪ/",
+          "part_of_speech": "v",
+          "meaning_vi": "trì hoãn, làm chậm trễ",
+          "example_en": "Never delay doing your homework until the last minute.",
+          "example_vi": "Đừng bao giờ trì hoãn việc làm bài tập về nhà đến phút chót.",
+          "collocations": [
+            "delay doing sth",
+            "without delay",
+            "flight delay"
+          ],
+          "tip": "Theo sau 'delay' là V-ing; đồng nghĩa với 'put off' và 'postpone'."
+        },
+        {
+          "id": "vg9-u3-09",
+          "word": "distraction",
+          "phonetic": "/dɪˈstrækʃn/",
+          "part_of_speech": "n",
+          "meaning_vi": "điều làm sao lãng, sự phân tâm",
+          "example_en": "Turn off phone notifications to remove distractions while you study.",
+          "example_vi": "Hãy tắt thông báo điện thoại để loại bỏ những thứ gây xao nhãng khi học bài.",
+          "collocations": [
+            "avoid distractions",
+            "free from distractions",
+            "distract sb from sth"
+          ],
+          "tip": "Động từ 'distract' đi với giới từ 'from' (distract someone from their work)."
+        },
+        {
+          "id": "vg9-u3-10",
+          "word": "due date",
+          "phonetic": "/ˈdjuː deɪt/",
+          "part_of_speech": "np",
+          "meaning_vi": "ngày đến hạn, hạn chót",
+          "example_en": "Write the due date of each project on your calendar so you won't forget.",
+          "example_vi": "Hãy ghi ngày đến hạn của từng dự án lên lịch để bạn không quên.",
+          "collocations": [
+            "before the due date",
+            "past the due date",
+            "set a due date"
+          ],
+          "tip": "Gần nghĩa với 'deadline', đặc biệt dùng cho ngày nộp bài hoặc ngày trả sách thư viện."
+        },
+        {
+          "id": "vg9-u3-11",
+          "word": "fattening",
+          "phonetic": "/ˈfætnɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "gây béo, dễ làm tăng cân",
+          "example_en": "Teens should avoid eating too much fattening fast food late at night.",
+          "example_vi": "Thanh thiếu niên nên tránh ăn quá nhiều đồ ăn nhanh dễ gây béo vào tối muộn.",
+          "collocations": [
+            "fattening food",
+            "fattening snacks"
+          ],
+          "tip": "Phân biệt với 'obesity' (n: bệnh béo phì) và 'overweight' (adj: thừa cân)."
+        },
+        {
+          "id": "vg9-u3-12",
+          "word": "mental",
+          "phonetic": "/ˈmentl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "(thuộc) tinh thần, trí tuệ, trí óc",
+          "example_en": "Regular exercise is beneficial for both physical and mental health.",
+          "example_vi": "Tập thể dục đều đặn có lợi cho cả sức khỏe thể chất lẫn tinh thần.",
+          "collocations": [
+            "mental health",
+            "mental illness",
+            "mental well-being"
+          ],
+          "tip": "Thường đi thành cặp tương phản với 'physical' (thể chất); nhấn âm tiết thứ 1."
+        },
+        {
+          "id": "vg9-u3-13",
+          "word": "minimise",
+          "phonetic": "/ˈmɪnɪmaɪz/",
+          "part_of_speech": "v",
+          "meaning_vi": "giảm đến mức tối thiểu",
+          "example_en": "Good planning can minimise stress during the final exam week.",
+          "example_vi": "Lập kế hoạch tốt có thể giảm thiểu căng thẳng trong tuần thi cuối kỳ.",
+          "collocations": [
+            "minimise stress",
+            "minimise risks",
+            "minimise distractions"
+          ],
+          "tip": "Trái nghĩa là 'maximise' (tối đa hóa); Anh-Mỹ viết 'minimize'."
+        },
+        {
+          "id": "vg9-u3-14",
+          "word": "mood",
+          "phonetic": "/muːd/",
+          "part_of_speech": "n",
+          "meaning_vi": "tâm trạng",
+          "example_en": "Listening to upbeat music always puts me in a good mood.",
+          "example_vi": "Nghe nhạc sôi động luôn khiến tâm trạng tôi trở nên vui vẻ hơn.",
+          "collocations": [
+            "in a good mood",
+            "in a bad mood",
+            "improve one's mood"
+          ],
+          "tip": "Nhớ cụm giới từ 'in a good/bad mood' (có tâm trạng tốt/xấu)."
+        },
+        {
+          "id": "vg9-u3-15",
+          "word": "optimistic",
+          "phonetic": "/ˌɒptɪˈmɪstɪk/",
+          "part_of_speech": "adj",
+          "meaning_vi": "lạc quan",
+          "example_en": "Stay optimistic and believe in the effort you have put into your studies.",
+          "example_vi": "Hãy luôn lạc quan và tin tưởng vào nỗ lực bạn đã bỏ ra cho việc học.",
+          "collocations": [
+            "stay optimistic",
+            "optimistic about sth",
+            "pessimistic (trái nghĩa)"
+          ],
+          "tip": "Trái nghĩa là 'pessimistic' (bi quan); đi với giới từ 'about', nhấn âm tiết thứ 3."
+        },
+        {
+          "id": "vg9-u3-16",
+          "word": "physical",
+          "phonetic": "/ˈfɪzɪkl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "(thuộc) cơ thể, thể chất",
+          "example_en": "Students need at least thirty minutes of physical activity every day.",
+          "example_vi": "Học sinh cần ít nhất ba mươi phút hoạt động thể chất mỗi ngày.",
+          "collocations": [
+            "physical health",
+            "physical activity",
+            "physical education"
+          ],
+          "tip": "Chú ý trọng âm rơi vào âm tiết thứ 1 (/ˈfɪzɪkl/), thường đối lập với 'mental'."
+        },
+        {
+          "id": "vg9-u3-17",
+          "word": "priority",
+          "phonetic": "/praɪˈɒrəti/",
+          "part_of_speech": "n",
+          "meaning_vi": "sự ưu tiên, điều được ưu tiên hàng đầu",
+          "example_en": "During Grade 9, preparing for the entrance exam is my top priority.",
+          "example_vi": "Trong năm lớp 9, chuẩn bị cho kỳ thi vào lớp 10 là ưu tiên hàng đầu của tôi.",
+          "collocations": [
+            "give priority to",
+            "top priority",
+            "first priority"
+          ],
+          "tip": "Rất hay thi cụm 'give priority to sth' (dành ưu tiên cho việc gì); nhấn âm tiết thứ 2."
+        },
+        {
+          "id": "vg9-u3-18",
+          "word": "stressed out",
+          "phonetic": "/strest aʊt/",
+          "part_of_speech": "adj",
+          "meaning_vi": "căng thẳng, áp lực nặng nề",
+          "example_en": "Many students feel stressed out when they have too many tests in one week.",
+          "example_vi": "Nhiều học sinh cảm thấy vô cùng căng thẳng khi có quá nhiều bài kiểm tra trong một tuần.",
+          "collocations": [
+            "feel stressed out",
+            "get stressed out about sth"
+          ],
+          "tip": "Mức độ mạnh hơn 'stressed'; hay đi với động từ nối 'feel / get / be'."
+        },
+        {
+          "id": "vg9-u3-19",
+          "word": "well-balanced",
+          "phonetic": "/ˌwel ˈbælənst/",
+          "part_of_speech": "adj",
+          "meaning_vi": "cân bằng, điều độ, hợp lý",
+          "example_en": "A well-balanced diet with plenty of vegetables keeps teens energetic.",
+          "example_vi": "Một chế độ ăn uống cân bằng với nhiều rau xanh giúp thanh thiếu niên tràn đầy năng lượng.",
+          "collocations": [
+            "well-balanced diet",
+            "well-balanced life",
+            "well-balanced schedule"
+          ],
+          "tip": "Tính từ ghép trọng tâm của Unit 3, thường đi với 'diet' và 'life'."
+        },
+        {
+          "id": "vg9-u3-20",
+          "word": "concentrate",
+          "phonetic": "/ˈkɒnsntreɪt/",
+          "part_of_speech": "v",
+          "meaning_vi": "tập trung (tư tưởng, sự chú ý)",
+          "example_en": "It is hard to concentrate on my reading when the television is too loud.",
+          "example_vi": "Thật khó để tập trung đọc bài khi tiếng ti vi quá to.",
+          "collocations": [
+            "concentrate on sth",
+            "concentration (n)",
+            "lose concentration"
+          ],
+          "tip": "Luôn đi với giới từ 'on' (concentrate on = focus on); danh từ là 'concentration'."
+        },
+        {
+          "id": "vg9-u3-21",
+          "word": "confident",
+          "phonetic": "/ˈkɒnfɪdənt/",
+          "part_of_speech": "adj",
+          "meaning_vi": "tự tin",
+          "example_en": "Regular mock tests helped Lan feel much more confident before the real exam.",
+          "example_vi": "Làm đề thi thử thường xuyên giúp Lan cảm thấy tự tin hơn nhiều trước kỳ thi thật.",
+          "collocations": [
+            "feel confident",
+            "confident about sth",
+            "confidence (n)"
+          ],
+          "tip": "Phân biệt cực kỳ quan trọng: 'confident' (tự tin) ≠ 'confidential' (bí mật, kín đáo)."
+        },
+        {
+          "id": "vg9-u3-22",
+          "word": "delighted",
+          "phonetic": "/dɪˈlaɪtɪd/",
+          "part_of_speech": "adj",
+          "meaning_vi": "vui mừng, hài lòng",
+          "example_en": "My parents were delighted to hear that I passed the mock exam with high marks.",
+          "example_vi": "Bố mẹ tôi rất vui mừng khi nghe tin tôi vượt qua kỳ thi thử với điểm cao.",
+          "collocations": [
+            "be delighted to do sth",
+            "delighted with/at sth",
+            "delightful (adj)"
+          ],
+          "tip": "Phân biệt đuôi -ed/-ful: 'delighted' (cảm thấy vui) >< 'delightful' (thú vị, đáng yêu)."
+        },
+        {
+          "id": "vg9-u3-23",
+          "word": "depressed",
+          "phonetic": "/dɪˈprest/",
+          "part_of_speech": "adj",
+          "meaning_vi": "chán nản, thất vọng, trầm cảm",
+          "example_en": "Don't get depressed over one bad score; learn from your mistakes and move on.",
+          "example_vi": "Đừng chán nản chỉ vì một điểm kém; hãy rút kinh nghiệm từ lỗi sai và bước tiếp.",
+          "collocations": [
+            "feel depressed",
+            "depressing news",
+            "depression (n)"
+          ],
+          "tip": "Phân biệt: 'depressed' (chỉ cảm xúc của người) >< 'depressing' (gây buồn chán)."
+        },
+        {
+          "id": "vg9-u3-24",
+          "word": "frustrated",
+          "phonetic": "/frʌˈstreɪtɪd/",
+          "part_of_speech": "adj",
+          "meaning_vi": "bực bội, nản lòng (vì không làm được điều mong muốn)",
+          "example_en": "He felt frustrated because he couldn't solve the last maths problem.",
+          "example_vi": "Cậu ấy cảm thấy nản lòng vì không thể giải được bài toán cuối cùng.",
+          "collocations": [
+            "feel frustrated",
+            "frustrating experience",
+            "frustration (n)"
+          ],
+          "tip": "Đuôi '-ed' mô tả cảm giác của người; 'frustrating' mô tả tình huống gây ức chế."
+        },
+        {
+          "id": "vg9-u3-25",
+          "word": "resolve",
+          "phonetic": "/rɪˈzɒlv/",
+          "part_of_speech": "v",
+          "meaning_vi": "giải quyết (vấn đề, mâu thuẫn)",
+          "example_en": "Open communication is the best way to resolve conflicts between parents and teens.",
+          "example_vi": "Giao tiếp cởi mở là cách tốt nhất để giải quyết mâu thuẫn giữa cha mẹ và thanh thiếu niên.",
+          "collocations": [
+            "resolve a conflict",
+            "resolve a problem",
+            "resolution (n)"
+          ],
+          "tip": "Đồng nghĩa với 'solve / settle'; danh từ là 'resolution' (/ˌrezəˈluːʃn/)."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-u4-remembering-the-past",
+      "title": "Unit 4: Remembering the Past (Nhớ về quá khứ)",
+      "topic": "Remembering the Past",
+      "level": "thcs",
+      "description": "Từ vựng trọng tâm Unit 4 Tiếng Anh 9 Global Success về di sản, phong tục truyền thống, kiến trúc cổ và ký ức lịch sử.",
+      "is_free_preview": false,
+      "order_index": 4,
+      "cards": [
+        {
+          "id": "vg9-u4-01",
+          "word": "ancient",
+          "phonetic": "/ˈeɪnʃənt/",
+          "part_of_speech": "adj",
+          "meaning_vi": "cổ đại, lâu đời",
+          "example_en": "Hoi An Ancient Town attracts millions of visitors with its yellow wooden houses.",
+          "example_vi": "Phố cổ Hội An thu hút hàng triệu du khách nhờ những ngôi nhà gỗ tường vàng.",
+          "collocations": [
+            "ancient town",
+            "ancient architecture",
+            "ancient times"
+          ],
+          "tip": "Chú ý cách đọc âm 'ci' thành /ʃ/ (/ˈeɪnʃənt/), nhấn âm tiết thứ 1."
+        },
+        {
+          "id": "vg9-u4-02",
+          "word": "anniversary",
+          "phonetic": "/ˌænɪˈvɜːsəri/",
+          "part_of_speech": "n",
+          "meaning_vi": "ngày kỉ niệm, lễ kỉ niệm",
+          "example_en": "My grandparents celebrated their 50th wedding anniversary last Sunday.",
+          "example_vi": "Ông bà tôi đã tổ chức lễ kỉ niệm 50 năm ngày cưới vào Chủ nhật tuần trước.",
+          "collocations": [
+            "wedding anniversary",
+            "celebrate an anniversary",
+            "founding anniversary"
+          ],
+          "tip": "Trọng âm chính rơi vào âm tiết thứ 3 (/ˌæn.ɪˈvɜː.sə.ri/)."
+        },
+        {
+          "id": "vg9-u4-03",
+          "word": "barefoot",
+          "phonetic": "/ˈbeəfʊt/",
+          "part_of_speech": "adj/adv",
+          "meaning_vi": "chân trần, đi chân đất",
+          "example_en": "In the past, many village children used to walk to school barefoot.",
+          "example_vi": "Trước đây, nhiều trẻ em ở nông thôn thường đi chân trần đến trường.",
+          "collocations": [
+            "walk barefoot",
+            "go barefoot",
+            "barefoot on the sand"
+          ],
+          "tip": "Vừa là tính từ vừa là trạng từ; không thêm '-ly' khi dùng làm trạng từ."
+        },
+        {
+          "id": "vg9-u4-04",
+          "word": "basic",
+          "phonetic": "/ˈbeɪsɪk/",
+          "part_of_speech": "adj",
+          "meaning_vi": "cơ bản, thiết yếu",
+          "example_en": "Decades ago, life was much simpler with only basic household items.",
+          "example_vi": "Nhiều thập kỷ trước, cuộc sống đơn giản hơn nhiều với chỉ những vật dụng gia đình cơ bản.",
+          "collocations": [
+            "basic needs",
+            "basic skills",
+            "basic necessities"
+          ],
+          "tip": "Trạng từ là 'basically' (/ˈbeɪsɪkli/); trọng âm rơi vào âm tiết thứ 1."
+        },
+        {
+          "id": "vg9-u4-05",
+          "word": "castle",
+          "phonetic": "/ˈkɑːsl/",
+          "part_of_speech": "n",
+          "meaning_vi": "lâu đài",
+          "example_en": "Edinburgh Castle stands proudly on top of a volcanic rock in Scotland.",
+          "example_vi": "Lâu đài Edinburgh sừng sững trên đỉnh một ngọn đá núi lửa ở Scotland.",
+          "collocations": [
+            "historic castle",
+            "royal castle",
+            "sandcastle"
+          ],
+          "tip": "Chữ 't' hoàn toàn câm khi phát âm (/ˈkɑːsl/) — câu bẫy phát âm rất phổ biến!"
+        },
+        {
+          "id": "vg9-u4-06",
+          "word": "communal",
+          "phonetic": "/kəˈmjuːnl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "dùng chung, thuộc về cộng đồng",
+          "example_en": "The communal house is the cultural heart of a traditional Vietnamese village.",
+          "example_vi": "Đình làng là trung tâm văn hóa của một ngôi làng truyền thống Việt Nam.",
+          "collocations": [
+            "communal house",
+            "communal space",
+            "communal activities"
+          ],
+          "tip": "Gặp cực nhiều cụm 'communal house' (đình làng / nhà rông); nhấn âm tiết thứ 2."
+        },
+        {
+          "id": "vg9-u4-07",
+          "word": "complex",
+          "phonetic": "/ˈkɒmpleks/",
+          "part_of_speech": "n",
+          "meaning_vi": "khu phức hợp, quần thể (di tích, công trình)",
+          "example_en": "The Complex of Hue Monuments was recognised by UNESCO in 1993.",
+          "example_vi": "Quần thể di tích Cố đô Huế được UNESCO công nhận vào năm 1993.",
+          "collocations": [
+            "temple complex",
+            "historic complex",
+            "sports complex"
+          ],
+          "tip": "Khi là danh từ (quần thể) nhấn âm tiết thứ 1 (/ˈkɒmpleks/)."
+        },
+        {
+          "id": "vg9-u4-08",
+          "word": "deep-rooted",
+          "phonetic": "/ˌdiːp ˈruːtɪd/",
+          "part_of_speech": "adj",
+          "meaning_vi": "lâu đời, ăn sâu bén rễ",
+          "example_en": "Worshipping ancestors is a deep-rooted tradition in Vietnamese culture.",
+          "example_vi": "Thờ cúng tổ tiên là một truyền thống lâu đời ăn sâu trong văn hóa Việt Nam.",
+          "collocations": [
+            "deep-rooted tradition",
+            "deep-rooted custom",
+            "deep-rooted belief"
+          ],
+          "tip": "Tính từ ghép rất đẹp dùng trong bài viết về văn hóa và truyền thống."
+        },
+        {
+          "id": "vg9-u4-09",
+          "word": "face to face",
+          "phonetic": "/ˌfeɪs tə ˈfeɪs/",
+          "part_of_speech": "adv",
+          "meaning_vi": "trực tiếp, trực diện (mặt đối mặt)",
+          "example_en": "Before smartphones existed, friends mostly talked to each other face to face.",
+          "example_vi": "Trước khi điện thoại thông minh ra đời, bạn bè chủ yếu trò chuyện trực tiếp với nhau.",
+          "collocations": [
+            "talk face to face",
+            "meet face to face",
+            "face-to-face communication"
+          ],
+          "tip": "Đồng nghĩa với 'in person' >< trái nghĩa với 'online'; dùng gạch nối khi đứng trước danh từ."
+        },
+        {
+          "id": "vg9-u4-10",
+          "word": "fish and chips",
+          "phonetic": "/ˌfɪʃ ən ˈtʃɪps/",
+          "part_of_speech": "np",
+          "meaning_vi": "món cá và khoai tây chiên (món ăn truyền thống của Anh)",
+          "example_en": "Fish and chips is a classic takeaway dish enjoyed across the United Kingdom.",
+          "example_vi": "Cá và khoai tây chiên là một món ăn mang về kinh điển được yêu thích khắp Vương quốc Anh.",
+          "collocations": [
+            "traditional fish and chips",
+            "fish and chips shop"
+          ],
+          "tip": "Dù có 'and', khi chỉ một món ăn hoàn chỉnh vẫn chia động từ số ít ('Fish and chips is...')."
+        },
+        {
+          "id": "vg9-u4-11",
+          "word": "found",
+          "phonetic": "/faʊnd/",
+          "part_of_speech": "v",
+          "meaning_vi": "thành lập, sáng lập",
+          "example_en": "The Temple of Literature was founded in 1070 under Emperor Ly Thanh Tong.",
+          "example_vi": "Văn Miếu được thành lập vào năm 1070 dưới thời vua Lý Thánh Tông.",
+          "collocations": [
+            "found a school",
+            "found a city",
+            "founder (n)"
+          ],
+          "tip": "CẨN THẬN BẪY: 'found' (thành lập) là động từ có quy tắc: found – founded – founded (khác với quá khứ của 'find')!"
+        },
+        {
+          "id": "vg9-u4-12",
+          "word": "generation",
+          "phonetic": "/ˌdʒenəˈreɪʃn/",
+          "part_of_speech": "n",
+          "meaning_vi": "thế hệ",
+          "example_en": "Folk songs have been treasured by generations of Vietnamese people.",
+          "example_vi": "Dân ca đã được nhiều thế hệ người Việt Nam trân trọng gìn giữ.",
+          "collocations": [
+            "future generations",
+            "older generation",
+            "from generation to generation"
+          ],
+          "tip": "Đuôi '-tion' kéo trọng âm rơi vào âm tiết ngay trước nó (/ˌdʒen.əˈreɪ.ʃn/)."
+        },
+        {
+          "id": "vg9-u4-13",
+          "word": "monument",
+          "phonetic": "/ˈmɒnjumənt/",
+          "part_of_speech": "n",
+          "meaning_vi": "tượng đài, di tích lịch sử",
+          "example_en": "Visitors gathered around the national monument to take photos.",
+          "example_vi": "Du khách tập trung quanh tượng đài quốc gia để chụp ảnh.",
+          "collocations": [
+            "ancient monument",
+            "national monument",
+            "war monument"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 1 (/ˈmɒnjumənt/)."
+        },
+        {
+          "id": "vg9-u4-14",
+          "word": "observe",
+          "phonetic": "/əbˈzɜːv/",
+          "part_of_speech": "v",
+          "meaning_vi": "duy trì, tuân theo (phong tục, luật lệ); quan sát",
+          "example_en": "People in this village still strictly observe traditional festival customs.",
+          "example_vi": "Người dân trong ngôi làng này vẫn tuân thủ nghiêm ngặt các phong tục lễ hội truyền thống.",
+          "collocations": [
+            "observe a custom",
+            "observe a tradition",
+            "observation (n)"
+          ],
+          "tip": "Trong Unit 4, 'observe' mang nghĩa 'tuân theo/duy trì phong tục' (= follow / celebrate), không chỉ là 'quan sát'!"
+        },
+        {
+          "id": "vg9-u4-15",
+          "word": "occupied",
+          "phonetic": "/ˈɒkjupaɪd/",
+          "part_of_speech": "adj",
+          "meaning_vi": "có người ở, đang có người sử dụng, bận rộn",
+          "example_en": "All the seats in the heritage museum were occupied during the morning tour.",
+          "example_vi": "Tất cả các chỗ ngồi trong bảo tàng di sản đều đã kín người trong chuyến tham quan buổi sáng.",
+          "collocations": [
+            "fully occupied",
+            "keep sb occupied",
+            "occupied house"
+          ],
+          "tip": "Trái nghĩa là 'unoccupied' hoặc 'vacant' (bỏ trống)."
+        },
+        {
+          "id": "vg9-u4-16",
+          "word": "occupy",
+          "phonetic": "/ˈɒkjupaɪ/",
+          "part_of_speech": "v",
+          "meaning_vi": "chiếm giữ, cư ngụ, làm bận rộn",
+          "example_en": "The royal family occupied the palace for more than three centuries.",
+          "example_vi": "Hoàng gia đã cư ngụ tại cung điện này trong hơn ba thế kỷ.",
+          "collocations": [
+            "occupy a building",
+            "occupy space",
+            "occupation (n)"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 1 (/ˈɒkjupaɪ/); danh từ 'occupation' mang nghĩa nghề nghiệp hoặc sự chiếm đóng."
+        },
+        {
+          "id": "vg9-u4-17",
+          "word": "promote",
+          "phonetic": "/prəˈməʊt/",
+          "part_of_speech": "v",
+          "meaning_vi": "thúc đẩy, quảng bá, thăng chức",
+          "example_en": "Festivals help promote Vietnamese cultural heritage to international friends.",
+          "example_vi": "Các lễ hội giúp quảng bá di sản văn hóa Việt Nam tới bạn bè quốc tế.",
+          "collocations": [
+            "promote heritage",
+            "promote tourism",
+            "promotion (n)"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 2 (/prəˈməʊt/); danh từ là 'promotion'."
+        },
+        {
+          "id": "vg9-u4-18",
+          "word": "recognise",
+          "phonetic": "/ˈrekəɡnaɪz/",
+          "part_of_speech": "v",
+          "meaning_vi": "công nhận, nhận ra",
+          "example_en": "UNESCO recognised Ha Long Bay as a World Natural Heritage Site.",
+          "example_vi": "UNESCO đã công nhận vịnh Hạ Long là Di sản Thiên nhiên Thế giới.",
+          "collocations": [
+            "recognise as",
+            "gain recognition",
+            "recognition (n)"
+          ],
+          "tip": "Hay dùng cấu trúc bị động 'be recognised as + N'; Anh-Mỹ viết 'recognize'."
+        },
+        {
+          "id": "vg9-u4-19",
+          "word": "religious",
+          "phonetic": "/rɪˈlɪdʒəs/",
+          "part_of_speech": "adj",
+          "meaning_vi": "(thuộc) tôn giáo, sùng đạo",
+          "example_en": "Pagodas and churches are important religious sites in our country.",
+          "example_vi": "Chùa chiền và nhà thờ là những địa điểm tôn giáo quan trọng ở nước ta.",
+          "collocations": [
+            "religious site",
+            "religious festival",
+            "religion (n)"
+          ],
+          "tip": "Danh từ gốc là 'religion' (/rɪˈlɪdʒən/); cả hai đều nhấn âm tiết thứ 2."
+        },
+        {
+          "id": "vg9-u4-20",
+          "word": "structure",
+          "phonetic": "/ˈstrʌktʃə/",
+          "part_of_speech": "n",
+          "meaning_vi": "cấu trúc, công trình kiến trúc",
+          "example_en": "The One Pillar Pagoda is a unique wooden structure standing on a single stone pillar.",
+          "example_vi": "Chùa Một Cột là một công trình kiến trúc bằng gỗ độc đáo đứng trên một cột đá duy nhất.",
+          "collocations": [
+            "historic structure",
+            "wooden structure",
+            "social structure"
+          ],
+          "tip": "Chú ý đuôi '-ture' đọc là /tʃə/ (/ˈstrʌktʃə/), nhấn âm tiết thứ 1."
+        },
+        {
+          "id": "vg9-u4-21",
+          "word": "takeaway",
+          "phonetic": "/ˈteɪkəweɪ/",
+          "part_of_speech": "n",
+          "meaning_vi": "đồ ăn bán sẵn để mang về",
+          "example_en": "We were too tired to cook, so we ordered some Vietnamese takeaway for dinner.",
+          "example_vi": "Chúng tôi quá mệt để nấu ăn nên đã gọi một ít đồ ăn Việt mang về cho bữa tối.",
+          "collocations": [
+            "order a takeaway",
+            "takeaway food",
+            "takeaway shop"
+          ],
+          "tip": "Anh-Anh dùng 'takeaway', Anh-Mỹ dùng 'takeout'."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-u5-our-experiences",
+      "title": "Unit 5: Our Experiences (Những trải nghiệm của chúng ta)",
+      "topic": "Our Experiences",
+      "level": "thcs",
+      "description": "Từ vựng trọng tâm Unit 5 Tiếng Anh 9 Global Success về cảm xúc, chuyến du lịch sinh thái, hoạt động ngoại khóa và trải nghiệm đáng nhớ.",
+      "is_free_preview": false,
+      "order_index": 5,
+      "cards": [
+        {
+          "id": "vg9-u5-01",
+          "word": "amazing",
+          "phonetic": "/əˈmeɪzɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "tuyệt vời, đáng kinh ngạc",
+          "example_en": "Watching the sunrise over the sea was an amazing experience for our class.",
+          "example_vi": "Ngắm bình minh trên biển là một trải nghiệm tuyệt vời đối với lớp chúng tôi.",
+          "collocations": [
+            "amazing experience",
+            "amazing view",
+            "amazed at (adj)"
+          ],
+          "tip": "Phân biệt: 'amazing' (gây ngạc nhiên — cho sự vật) >< 'amazed' (cảm thấy ngạc nhiên — cho người)."
+        },
+        {
+          "id": "vg9-u5-02",
+          "word": "army-like",
+          "phonetic": "/ˈɑːmi laɪk/",
+          "part_of_speech": "adj",
+          "meaning_vi": "như trong quân đội (nghiêm khắc, kỷ luật)",
+          "example_en": "The summer camp followed an army-like schedule starting at 5:30 a.m.",
+          "example_vi": "Trại hè tuân theo một lịch trình nghiêm khắc như trong quân đội, bắt đầu từ 5 giờ 30 sáng.",
+          "collocations": [
+            "army-like course",
+            "army-like routine",
+            "army-like discipline"
+          ],
+          "tip": "Tính từ ghép đặc trưng của Unit 5 khi nói về khóa học kỳ quân đội cho học sinh."
+        },
+        {
+          "id": "vg9-u5-03",
+          "word": "brilliant",
+          "phonetic": "/ˈbrɪliənt/",
+          "part_of_speech": "adj",
+          "meaning_vi": "rất ấn tượng, xuất sắc, rất thông minh",
+          "example_en": "Everyone applauded after her brilliant piano performance on stage.",
+          "example_vi": "Mọi người đều vỗ tay sau màn trình diễn piano xuất sắc của cô ấy trên sân khấu.",
+          "collocations": [
+            "brilliant idea",
+            "brilliant performance",
+            "brilliant student"
+          ],
+          "tip": "Đồng nghĩa với 'excellent / outstanding / clever'; nhấn âm tiết thứ 1."
+        },
+        {
+          "id": "vg9-u5-04",
+          "word": "campus",
+          "phonetic": "/ˈkæmpəs/",
+          "part_of_speech": "n",
+          "meaning_vi": "khuôn viên (trường học, đại học)",
+          "example_en": "Our school organised a tour of a university campus for Grade 9 students.",
+          "example_vi": "Trường tôi đã tổ chức một chuyến tham quan khuôn viên đại học cho học sinh lớp 9.",
+          "collocations": [
+            "university campus",
+            "on campus",
+            "live on campus"
+          ],
+          "tip": "Chú ý giới từ đi kèm là 'on campus' (trong khuôn viên trường)."
+        },
+        {
+          "id": "vg9-u5-05",
+          "word": "confidence",
+          "phonetic": "/ˈkɒnfɪdəns/",
+          "part_of_speech": "n",
+          "meaning_vi": "niềm tin, sự tự tin",
+          "example_en": "Joining the debate club helped Minh gain a lot of confidence in public speaking.",
+          "example_vi": "Tham gia câu lạc bộ tranh biện đã giúp Minh có thêm nhiều tự tin khi nói trước đám đông.",
+          "collocations": [
+            "gain confidence",
+            "lack confidence",
+            "self-confidence"
+          ],
+          "tip": "Tính từ là 'confident' (tự tin); hay dùng với động từ 'gain / build / boost / lack'."
+        },
+        {
+          "id": "vg9-u5-06",
+          "word": "coral reef",
+          "phonetic": "/ˈkɒrəl riːf/",
+          "part_of_speech": "np",
+          "meaning_vi": "rặng san hô",
+          "example_en": "We saw colourful tropical fish swimming around the coral reef in Nha Trang.",
+          "example_vi": "Chúng tôi nhìn thấy những đàn cá nhiệt đới sặc sỡ bơi quanh rặng san hô ở Nha Trang.",
+          "collocations": [
+            "protect coral reefs",
+            "explore a coral reef"
+          ],
+          "tip": "Chủ đề thường gặp cùng 'snorkelling' và 'seabed' trong Unit 5."
+        },
+        {
+          "id": "vg9-u5-07",
+          "word": "eco-tour",
+          "phonetic": "/ˈiːkəʊ ˌtʊə/",
+          "part_of_speech": "n",
+          "meaning_vi": "chuyến du lịch sinh thái",
+          "example_en": "Our family booked an eco-tour to Cuc Phuong National Park to learn about wildlife.",
+          "example_vi": "Gia đình tôi đã đặt một chuyến du lịch sinh thái tới Vườn quốc gia Cúc Phương để tìm hiểu về động vật hoang dã.",
+          "collocations": [
+            "go on an eco-tour",
+            "eco-tourism (n)"
+          ],
+          "tip": "Tiền tố 'eco-' liên quan đến sinh thái, môi trường thân thiện với thiên nhiên."
+        },
+        {
+          "id": "vg9-u5-08",
+          "word": "embarrassing",
+          "phonetic": "/ɪmˈbærəsɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "gây bối rối, ngượng ngùng, xấu hổ",
+          "example_en": "Forgetting my lines during the school play was the most embarrassing moment of my life.",
+          "example_vi": "Quên lời thoại trong vở kịch của trường là khoảnh khắc ngượng ngùng nhất đời tôi.",
+          "collocations": [
+            "embarrassing moment",
+            "embarrassing mistake",
+            "feel embarrassed"
+          ],
+          "tip": "Phân biệt kỹ: 'embarrassing' (sự việc gây xấu hổ) >< 'embarrassed' (người cảm thấy xấu hổ)."
+        },
+        {
+          "id": "vg9-u5-09",
+          "word": "exhilarating",
+          "phonetic": "/ɪɡˈzɪləreɪtɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "đầy phấn khích, hào hứng",
+          "example_en": "Zip-lining across the green valley was an exhilarating adventure.",
+          "example_vi": "Trượt dây băng qua thung lũng xanh mướt là một cuộc phiêu lưu đầy phấn khích.",
+          "collocations": [
+            "exhilarating experience",
+            "exhilarating feeling"
+          ],
+          "tip": "Chữ 'h' câm (/ɪɡˈzɪləreɪtɪŋ/); đồng nghĩa với 'thrilling / very exciting'."
+        },
+        {
+          "id": "vg9-u5-10",
+          "word": "experience",
+          "phonetic": "/ɪkˈspɪəriəns/",
+          "part_of_speech": "n",
+          "meaning_vi": "sự trải nghiệm (đếm được); kinh nghiệm (không đếm được)",
+          "example_en": "Volunteering in the mountainous village gave me an unforgettable experience.",
+          "example_vi": "Đi tình nguyện ở ngôi làng miền núi đã mang lại cho tôi một trải nghiệm khó quên.",
+          "collocations": [
+            "unforgettable experience",
+            "hands-on experience",
+            "gain experience"
+          ],
+          "tip": "Đếm được khi nghĩa là 'một trải nghiệm' (an experience); không đếm được khi nghĩa là 'kinh nghiệm làm việc'."
+        },
+        {
+          "id": "vg9-u5-11",
+          "word": "explore",
+          "phonetic": "/ɪkˈsplɔː/",
+          "part_of_speech": "v",
+          "meaning_vi": "khám phá, tìm tòi, thám hiểm",
+          "example_en": "Tourists love to explore the hidden caves of Phong Nha – Ke Bang.",
+          "example_vi": "Du khách rất thích khám phá những hang động ẩn mình ở Phong Nha – Kẻ Bàng.",
+          "collocations": [
+            "explore a cave",
+            "explore nature",
+            "exploration (n)"
+          ],
+          "tip": "Danh từ là 'exploration' (sự khám phá) và 'explorer' (nhà thám hiểm)."
+        },
+        {
+          "id": "vg9-u5-12",
+          "word": "fauna",
+          "phonetic": "/ˈfɔːnə/",
+          "part_of_speech": "n",
+          "meaning_vi": "hệ động vật (tất cả động vật của một khu vực)",
+          "example_en": "Cat Tien National Park is famous for its rich flora and fauna.",
+          "example_vi": "Vườn quốc gia Cát Tiên nổi tiếng với hệ thực vật và động vật phong phú.",
+          "collocations": [
+            "flora and fauna",
+            "native fauna",
+            "local fauna"
+          ],
+          "tip": "Luôn nhớ cặp từ học thuật 'flora and fauna' (hệ thực vật và động vật)."
+        },
+        {
+          "id": "vg9-u5-13",
+          "word": "flora",
+          "phonetic": "/ˈflɔːrə/",
+          "part_of_speech": "n",
+          "meaning_vi": "hệ thực vật (tất cả thực vật của một khu vực)",
+          "example_en": "Climate change poses a serious threat to the island's unique flora.",
+          "example_vi": "Biến đổi khí hậu đe dọa nghiêm trọng tới hệ thực vật độc đáo của hòn đảo.",
+          "collocations": [
+            "flora and fauna",
+            "tropical flora",
+            "rare flora"
+          ],
+          "tip": "Mẹo nhớ: 'flora' gần giống 'flower' → thực vật; 'fauna' → động vật."
+        },
+        {
+          "id": "vg9-u5-14",
+          "word": "lack",
+          "phonetic": "/læk/",
+          "part_of_speech": "v",
+          "meaning_vi": "thiếu (cái gì)",
+          "example_en": "Some students lack confidence when speaking English with foreigners.",
+          "example_vi": "Một số học sinh thiếu tự tin khi nói tiếng Anh với người nước ngoài.",
+          "collocations": [
+            "lack confidence",
+            "lack experience",
+            "a lack of sth (n)"
+          ],
+          "tip": "CẨN THẬN GIỚI TỪ: Động từ 'lack' KHÔNG đi với 'of' (lack confidence), còn danh từ 'a lack of' CÓ 'of'!"
+        },
+        {
+          "id": "vg9-u5-15",
+          "word": "learn by rote",
+          "phonetic": "/lɜːn baɪ rəʊt/",
+          "part_of_speech": "phr",
+          "meaning_vi": "học vẹt, học thuộc lòng máy móc",
+          "example_en": "Instead of learning by rote, students should understand how to apply the rules.",
+          "example_vi": "Thay vì học vẹt, học sinh nên hiểu cách áp dụng các quy tắc.",
+          "collocations": [
+            "learn vocabulary by rote",
+            "rote learning"
+          ],
+          "tip": "Thành ngữ rất hay gặp trong Unit 5 và Unit 6; trái nghĩa với học hiểu, tư duy phản biện."
+        },
+        {
+          "id": "vg9-u5-16",
+          "word": "memorable",
+          "phonetic": "/ˈmemərəbl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "đáng nhớ, khó quên",
+          "example_en": "Our graduation trip to Da Lat was the most memorable event of secondary school.",
+          "example_vi": "Chuyến đi chia tay ở Đà Lạt là sự kiện đáng nhớ nhất thời cấp hai của chúng tôi.",
+          "collocations": [
+            "memorable trip",
+            "memorable experience",
+            "memory (n)"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 1 (/ˈmemərəbl/); đồng nghĩa với 'unforgettable'."
+        },
+        {
+          "id": "vg9-u5-17",
+          "word": "performance",
+          "phonetic": "/pəˈfɔːməns/",
+          "part_of_speech": "n",
+          "meaning_vi": "buổi biểu diễn, màn trình diễn; hiệu suất",
+          "example_en": "The students practised for weeks to prepare for the gong performance.",
+          "example_vi": "Các bạn học sinh đã tập luyện nhiều tuần để chuẩn bị cho màn trình diễn cồng chiêng.",
+          "collocations": [
+            "live performance",
+            "give a performance",
+            "perform (v)"
+          ],
+          "tip": "Động từ 'perform' và danh từ 'performance' đều nhấn âm tiết thứ 2."
+        },
+        {
+          "id": "vg9-u5-18",
+          "word": "seabed",
+          "phonetic": "/ˈsiːbed/",
+          "part_of_speech": "n",
+          "meaning_vi": "đáy biển",
+          "example_en": "Through the clear water, we could see starfish resting on the sandy seabed.",
+          "example_vi": "Qua làn nước trong vắt, chúng tôi có thể thấy sao biển nằm trên đáy biển đầy cát.",
+          "collocations": [
+            "on the seabed",
+            "explore the seabed"
+          ],
+          "tip": "Danh từ ghép nhấn âm tiết thứ 1 (/ˈsiːbed/), đồng nghĩa với 'ocean floor'."
+        },
+        {
+          "id": "vg9-u5-19",
+          "word": "snorkelling",
+          "phonetic": "/ˈsnɔːkəlɪŋ/",
+          "part_of_speech": "n",
+          "meaning_vi": "môn lặn biển có ống thở",
+          "example_en": "Going snorkelling in Phu Quoc was the highlight of our summer holiday.",
+          "example_vi": "Đi lặn ngắm san hô bằng ống thở ở Phú Quốc là điểm nhấn của kỳ nghỉ hè nhà tôi.",
+          "collocations": [
+            "go snorkelling",
+            "snorkelling gear"
+          ],
+          "tip": "Anh-Anh viết hai chữ 'l' ('snorkelling'), Anh-Mỹ viết một chữ 'l' ('snorkeling')."
+        },
+        {
+          "id": "vg9-u5-20",
+          "word": "theme",
+          "phonetic": "/θiːm/",
+          "part_of_speech": "n",
+          "meaning_vi": "chủ đề, đề tài",
+          "example_en": "The main theme of this year's summer camp is protecting marine life.",
+          "example_vi": "Chủ đề chính của trại hè năm nay là bảo vệ sinh vật biển.",
+          "collocations": [
+            "main theme",
+            "theme park",
+            "central theme"
+          ],
+          "tip": "Hay gặp cụm 'theme park' (công viên giải trí theo chủ đề); chú ý âm đầu /θ/."
+        },
+        {
+          "id": "vg9-u5-21",
+          "word": "thrilling",
+          "phonetic": "/ˈθrɪlɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "rất hồi hộp, đầy phấn khích và thú vị",
+          "example_en": "Riding the giant roller coaster for the first time was truly thrilling.",
+          "example_vi": "Lần đầu tiên đi tàu lượn siêu tốc khổng lồ thực sự vô cùng phấn khích.",
+          "collocations": [
+            "thrilling ride",
+            "thrilling match",
+            "thrilled (adj)"
+          ],
+          "tip": "Đồng nghĩa với 'exciting / exhilarating'; người cảm thấy phấn khích dùng 'thrilled'."
+        },
+        {
+          "id": "vg9-u5-22",
+          "word": "touching",
+          "phonetic": "/ˈtʌtʃɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "gây xúc động, cảm động",
+          "example_en": "Everyone cried at the touching farewell speech given by our homeroom teacher.",
+          "example_vi": "Ai cũng rơi nước mắt trước bài phát biểu chia tay đầy xúc động của cô giáo chủ nhiệm.",
+          "collocations": [
+            "touching story",
+            "touching moment",
+            "deeply touching"
+          ],
+          "tip": "Đồng nghĩa với 'moving' (cảm động); người cảm thấy xúc động dùng 'touched'."
+        },
+        {
+          "id": "vg9-u5-23",
+          "word": "tribal dance",
+          "phonetic": "/ˈtraɪbl dɑːns/",
+          "part_of_speech": "np",
+          "meaning_vi": "điệu múa của bộ tộc, vũ điệu dân tộc thiểu số",
+          "example_en": "Around the campfire, visitors joined local people in a joyful tribal dance.",
+          "example_vi": "Quanh đống lửa trại, du khách đã hòa mình cùng người dân địa phương trong điệu múa bộ tộc rộn ràng.",
+          "collocations": [
+            "perform a tribal dance",
+            "traditional tribal dance"
+          ],
+          "tip": "Tính từ 'tribal' (/ˈtraɪbl/) xuất phát từ danh từ 'tribe' (bộ tộc)."
+        },
+        {
+          "id": "vg9-u5-24",
+          "word": "unpleasant",
+          "phonetic": "/ʌnˈpleznt/",
+          "part_of_speech": "adj",
+          "meaning_vi": "không thoải mái, khó chịu",
+          "example_en": "Getting food poisoning on the first day of the trip was an unpleasant experience.",
+          "example_vi": "Bị ngộ độc thực phẩm ngay ngày đầu chuyến đi là một trải nghiệm thật khó chịu.",
+          "collocations": [
+            "unpleasant experience",
+            "unpleasant smell",
+            "pleasant (trái nghĩa)"
+          ],
+          "tip": "Trái nghĩa là 'pleasant' (dễ chịu); chữ 'ea' phát âm là /e/ (/ʌnˈpleznt/)."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-u6-vietnamese-lifestyle",
+      "title": "Unit 6: Vietnamese Lifestyle: Now and Then (Lối sống Việt Nam: Xưa và Nay)",
+      "topic": "Vietnamese Lifestyle: Now and Then",
+      "level": "thcs",
+      "description": "Từ vựng trọng tâm Unit 6 Tiếng Anh 9 Global Success về sự thay đổi lối sống, gia đình Việt Nam xưa và nay cùng các giá trị truyền thống.",
+      "is_free_preview": false,
+      "order_index": 6,
+      "cards": [
+        {
+          "id": "vg9-u6-01",
+          "word": "democratic",
+          "phonetic": "/ˌdeməˈkrætɪk/",
+          "part_of_speech": "adj",
+          "meaning_vi": "thuộc dân chủ, bình đẳng, tôn trọng ý kiến mọi người",
+          "example_en": "Modern Vietnamese families are more democratic, so children can share their opinions.",
+          "example_vi": "Các gia đình Việt Nam hiện đại dân chủ hơn, nên con cái có thể chia sẻ ý kiến của mình.",
+          "collocations": [
+            "democratic family",
+            "democratic society",
+            "democracy (n)"
+          ],
+          "tip": "Đuôi '-ic' kéo trọng âm rơi vào âm tiết thứ 3 (/ˌdem.əˈkræt.ɪk/); danh từ là 'democracy'."
+        },
+        {
+          "id": "vg9-u6-02",
+          "word": "dependent",
+          "phonetic": "/dɪˈpendənt/",
+          "part_of_speech": "adj",
+          "meaning_vi": "phụ thuộc, lệ thuộc vào",
+          "example_en": "Young people today are less financially dependent on their parents than before.",
+          "example_vi": "Giới trẻ ngày nay ít phụ thuộc tài chính vào cha mẹ hơn trước đây.",
+          "collocations": [
+            "dependent on sth/sb",
+            "independent of (trái nghĩa)",
+            "dependence (n)"
+          ],
+          "tip": "NHỚ GIỚI TỪ: 'dependent ON' >< 'independent OF'; rất hay bẫy trong câu trắc nghiệm!"
+        },
+        {
+          "id": "vg9-u6-03",
+          "word": "dye",
+          "phonetic": "/daɪ/",
+          "part_of_speech": "v",
+          "meaning_vi": "nhuộm (vải, tóc)",
+          "example_en": "Ethnic minorities use natural leaves and roots to dye their cloth.",
+          "example_vi": "Đồng bào dân tộc thiểu số dùng lá và rễ cây tự nhiên để nhuộm vải.",
+          "collocations": [
+            "dye cloth",
+            "dye hair",
+            "natural dye (n)"
+          ],
+          "tip": "Đồng âm với 'die' (/daɪ/), nhưng thêm '-ing' là 'dyeing' (khác với 'dying' của 'die')!"
+        },
+        {
+          "id": "vg9-u6-04",
+          "word": "extended",
+          "phonetic": "/ɪkˈstendɪd/",
+          "part_of_speech": "adj",
+          "meaning_vi": "nhiều thế hệ (trong gia đình), mở rộng",
+          "example_en": "In the past, it was common to live in an extended family with grandparents and uncles.",
+          "example_vi": "Trước đây, sống trong một đại gia đình nhiều thế hệ cùng ông bà và chú bác là điều phổ biến.",
+          "collocations": [
+            "extended family",
+            "extended stay"
+          ],
+          "tip": "Cặp từ cốt lõi Unit 6: 'extended family' (gia đình nhiều thế hệ) >< 'nuclear family' (gia đình hạt nhân)."
+        },
+        {
+          "id": "vg9-u6-05",
+          "word": "family-oriented",
+          "phonetic": "/ˌfæməli ˈɔːrientɪd/",
+          "part_of_speech": "adj",
+          "meaning_vi": "hướng về gia đình, coi trọng giá trị gia đình",
+          "example_en": "Vietnamese people are traditionally very family-oriented and value reunions.",
+          "example_vi": "Người Việt Nam theo truyền thống rất hướng về gia đình và coi trọng những dịp sum họp.",
+          "collocations": [
+            "family-oriented culture",
+            "family-oriented person"
+          ],
+          "tip": "Tính từ ghép mô tả lối sống gắn bó, đặt gia đình lên hàng đầu."
+        },
+        {
+          "id": "vg9-u6-06",
+          "word": "gap",
+          "phonetic": "/ɡæp/",
+          "part_of_speech": "n",
+          "meaning_vi": "khoảng cách, sự chênh lệch",
+          "example_en": "Open dialogue helps bridge the gap between parents and teenagers.",
+          "example_vi": "Đối thoại cởi mở giúp thu hẹp khoảng cách giữa cha mẹ và thanh thiếu niên.",
+          "collocations": [
+            "bridge the gap",
+            "generation gap",
+            "narrow the gap"
+          ],
+          "tip": "Hay đi với động từ 'bridge' hoặc 'narrow' (thu hẹp khoảng cách)."
+        },
+        {
+          "id": "vg9-u6-07",
+          "word": "generation gap",
+          "phonetic": "/ˌdʒenəˈreɪʃn ɡæp/",
+          "part_of_speech": "np",
+          "meaning_vi": "khoảng cách thế hệ",
+          "example_en": "Different views on fashion and technology often cause a generation gap at home.",
+          "example_vi": "Quan điểm khác nhau về thời trang và công nghệ thường gây ra khoảng cách thế hệ trong nhà.",
+          "collocations": [
+            "bridge the generation gap",
+            "widen the generation gap"
+          ],
+          "tip": "Cụm danh từ trọng tâm Unit 6; từ 'generation' có nghĩa là 'thế hệ'."
+        },
+        {
+          "id": "vg9-u6-08",
+          "word": "household",
+          "phonetic": "/ˈhaʊshəʊld/",
+          "part_of_speech": "n",
+          "meaning_vi": "hộ gia đình",
+          "example_en": "Almost every household in the town now owns a washing machine and a fridge.",
+          "example_vi": "Hầu như mọi hộ gia đình trong thị trấn nay đều có máy giặt và tủ lạnh.",
+          "collocations": [
+            "household chores",
+            "household appliances",
+            "average household"
+          ],
+          "tip": "Dùng rất nhiều trong cụm 'household chores' (việc nhà) và 'household appliances' (thiết bị gia dụng)."
+        },
+        {
+          "id": "vg9-u6-09",
+          "word": "lifestyle",
+          "phonetic": "/ˈlaɪfstaɪl/",
+          "part_of_speech": "n",
+          "meaning_vi": "lối sống, phong cách sống",
+          "example_en": "Vietnamese lifestyle has changed dramatically over the past forty years.",
+          "example_vi": "Lối sống của người Việt Nam đã thay đổi mạnh mẽ trong suốt bốn mươi năm qua.",
+          "collocations": [
+            "healthy lifestyle",
+            "modern lifestyle",
+            "traditional lifestyle"
+          ],
+          "tip": "Từ khóa tiêu đề Unit 6; nhấn trọng âm âm tiết thứ 1 (/ˈlaɪfstaɪl/)."
+        },
+        {
+          "id": "vg9-u6-10",
+          "word": "memorise",
+          "phonetic": "/ˈmeməraɪz/",
+          "part_of_speech": "v",
+          "meaning_vi": "ghi nhớ, học thuộc lòng",
+          "example_en": "Using flashcards makes it much easier to memorise new English words.",
+          "example_vi": "Dùng thẻ flashcard giúp việc ghi nhớ từ vựng tiếng Anh mới dễ dàng hơn nhiều.",
+          "collocations": [
+            "memorise vocabulary",
+            "memorise a poem",
+            "memory (n)"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 1 (/ˈmeməraɪz/); Anh-Mỹ viết 'memorize'."
+        },
+        {
+          "id": "vg9-u6-11",
+          "word": "monk",
+          "phonetic": "/mʌŋk/",
+          "part_of_speech": "n",
+          "meaning_vi": "nhà sư, tu sĩ",
+          "example_en": "The elderly monk kindly explained the history of the ancient pagoda to us.",
+          "example_vi": "Vị sư thầy lớn tuổi ân cần giải thích lịch sử của ngôi chùa cổ cho chúng tôi.",
+          "collocations": [
+            "Buddhist monk",
+            "elderly monk"
+          ],
+          "tip": "Chú ý chữ 'o' đọc là /ʌ/ (/mʌŋk/), giống 'monkey' và 'month' — hay ra câu phát âm!"
+        },
+        {
+          "id": "vg9-u6-12",
+          "word": "nuclear",
+          "phonetic": "/ˈnjuːkliə/",
+          "part_of_speech": "adj",
+          "meaning_vi": "hai thế hệ (gia đình hạt nhân gồm bố mẹ và con cái); thuộc hạt nhân",
+          "example_en": "Nowadays, many young couples choose to live in a nuclear family in the city.",
+          "example_vi": "Ngày nay, nhiều cặp vợ chồng trẻ chọn sống trong gia đình hạt nhân ở thành phố.",
+          "collocations": [
+            "nuclear family",
+            "nuclear energy"
+          ],
+          "tip": "Đối lập với 'extended family' trong Unit 6; chú ý đọc đúng /ˈnjuːkliə/."
+        },
+        {
+          "id": "vg9-u6-13",
+          "word": "opportunity",
+          "phonetic": "/ˌɒpəˈtjuːnəti/",
+          "part_of_speech": "n",
+          "meaning_vi": "cơ hội, dịp may",
+          "example_en": "Students today have more opportunities to study abroad than their grandparents did.",
+          "example_vi": "Học sinh ngày nay có nhiều cơ hội đi du học hơn thế hệ ông bà trước đây.",
+          "collocations": [
+            "have an opportunity to do sth",
+            "equal opportunities",
+            "seize an opportunity"
+          ],
+          "tip": "Đồng nghĩa với 'chance'; trọng âm chính rơi vào âm tiết thứ 3 (/ˌɒp.əˈtjuː.nə.ti/)."
+        },
+        {
+          "id": "vg9-u6-14",
+          "word": "popularity",
+          "phonetic": "/ˌpɒpjuˈlærəti/",
+          "part_of_speech": "n",
+          "meaning_vi": "sự phổ biến, tính đại chúng, sự được ưa chuộng",
+          "example_en": "Online shopping has gained huge popularity among busy urban families.",
+          "example_vi": "Mua sắm trực tuyến đã trở nên cực kỳ phổ biến đối với các gia đình thành thị bận rộn.",
+          "collocations": [
+            "gain popularity",
+            "grow in popularity",
+            "popular (adj)"
+          ],
+          "tip": "Đuôi '-ity' kéo trọng âm rơi vào âm tiết ngay trước nó (/ˌpɒp.juˈlær.ə.ti/)."
+        },
+        {
+          "id": "vg9-u6-15",
+          "word": "privacy",
+          "phonetic": "/ˈprɪvəsi/",
+          "part_of_speech": "n",
+          "meaning_vi": "sự riêng tư",
+          "example_en": "Teenagers often want their own bedroom to have more privacy.",
+          "example_vi": "Thanh thiếu niên thường muốn có phòng ngủ riêng để có thêm sự riêng tư.",
+          "collocations": [
+            "respect someone's privacy",
+            "personal privacy",
+            "private (adj)"
+          ],
+          "tip": "Anh-Anh đọc /ˈprɪvəsi/, Anh-Mỹ đọc /ˈpraɪvəsi/; tính từ gốc là 'private'."
+        },
+        {
+          "id": "vg9-u6-16",
+          "word": "promise",
+          "phonetic": "/ˈprɒmɪs/",
+          "part_of_speech": "n/v",
+          "meaning_vi": "lời hứa; hứa hẹn",
+          "example_en": "My brother promised to help me review English grammar this weekend.",
+          "example_vi": "Anh trai tôi đã hứa sẽ giúp tôi ôn tập ngữ pháp tiếng Anh vào cuối tuần này.",
+          "collocations": [
+            "promise to do sth",
+            "keep a promise",
+            "break a promise"
+          ],
+          "tip": "Cấu trúc ngữ pháp trọng tâm Unit 6: 'promise + to-V' (hứa làm gì)."
+        },
+        {
+          "id": "vg9-u6-17",
+          "word": "pursue",
+          "phonetic": "/pəˈsjuː/",
+          "part_of_speech": "v",
+          "meaning_vi": "theo đuổi (ước mơ, đam mê, sự nghiệp)",
+          "example_en": "Parents today encourage their children to pursue their own passions.",
+          "example_vi": "Cha mẹ ngày nay khuyến khích con cái theo đuổi đam mê của riêng mình.",
+          "collocations": [
+            "pursue a dream",
+            "pursue a career",
+            "pursue higher education"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 2 (/pəˈsjuː/); rất hay gặp trong bài đọc về định hướng tương lai."
+        },
+        {
+          "id": "vg9-u6-18",
+          "word": "replace",
+          "phonetic": "/rɪˈpleɪs/",
+          "part_of_speech": "v",
+          "meaning_vi": "thay thế",
+          "example_en": "Smartphones have largely replaced traditional cameras in everyday life.",
+          "example_vi": "Điện thoại thông minh phần lớn đã thay thế máy ảnh truyền thống trong đời sống hằng ngày.",
+          "collocations": [
+            "replace A with B",
+            "replacement (n)"
+          ],
+          "tip": "Nhớ cấu trúc 'replace A with B' (thay thế A bằng B); nhấn âm tiết thứ 2."
+        },
+        {
+          "id": "vg9-u6-19",
+          "word": "take notes",
+          "phonetic": "/teɪk nəʊts/",
+          "part_of_speech": "phr",
+          "meaning_vi": "ghi chép",
+          "example_en": "Good learners always take notes carefully during lectures.",
+          "example_vi": "Những người học giỏi luôn ghi chép cẩn thận trong suốt giờ giảng.",
+          "collocations": [
+            "take notes in class",
+            "take detailed notes"
+          ],
+          "tip": "Luôn đi với động từ 'take' (không dùng 'do notes'); có thể dùng 'make notes'."
+        },
+        {
+          "id": "vg9-u6-20",
+          "word": "trend",
+          "phonetic": "/trend/",
+          "part_of_speech": "n",
+          "meaning_vi": "xu hướng, trào lưu",
+          "example_en": "Eating organic food has become a growing trend in big cities.",
+          "example_vi": "Ăn thực phẩm hữu cơ đã trở thành một xu hướng ngày càng phát triển ở các thành phố lớn.",
+          "collocations": [
+            "growing trend",
+            "follow a trend",
+            "set a trend"
+          ],
+          "tip": "Tính từ là 'trendy' (hợp thời trang, bắt kịp xu hướng)."
+        },
+        {
+          "id": "vg9-u6-21",
+          "word": "western",
+          "phonetic": "/ˈwestən/",
+          "part_of_speech": "adj",
+          "meaning_vi": "thuộc phương Tây, phía Tây",
+          "example_en": "Young people today blend traditional Vietnamese values with western influences.",
+          "example_vi": "Giới trẻ ngày nay kết hợp hài hòa giá trị truyền thống Việt Nam với những ảnh hưởng phương Tây.",
+          "collocations": [
+            "western culture",
+            "western lifestyle",
+            "western countries"
+          ],
+          "tip": "Trái nghĩa là 'eastern' (phương Đông); nhấn âm tiết thứ 1 (/ˈwestən/)."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-phrasal-verbs",
+      "title": "Chuyên đề: 50 Phrasal Verbs trọng tâm thi vào 10",
+      "topic": "Phrasal Verbs",
+      "level": "thcs",
+      "description": "Tổng hợp 50 cụm động từ tần suất cao nhất trong đề thi tuyển sinh vào lớp 10 kèm đồng nghĩa, trái nghĩa và lưu ý bẫy ngữ pháp.",
+      "is_free_preview": false,
+      "order_index": 13,
+      "cards": [
+        {
+          "id": "vg9-pv-01",
+          "word": "account for",
+          "phonetic": "/əˈkaʊnt fɔː/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "giải thích cho; chiếm (tỉ lệ bao nhiêu phần trăm)",
+          "example_en": "Tourism accounts for nearly ten percent of the region's total income.",
+          "example_vi": "Du lịch chiếm gần mười phần trăm tổng thu nhập của khu vực.",
+          "collocations": [
+            "account for 20%",
+            "account for the delay"
+          ],
+          "tip": "Mang 2 nghĩa thi phổ biến: 'chiếm %' (biểu đồ/đọc hiểu) và 'giải thích' (= explain)."
+        },
+        {
+          "id": "vg9-pv-02",
+          "word": "break down",
+          "phonetic": "/breɪk daʊn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "hỏng hóc (máy móc, xe cộ); suy sụp tinh thần",
+          "example_en": "Our school bus broke down on the way to the museum, so we arrived late.",
+          "example_vi": "Xe buýt của trường bị hỏng trên đường tới bảo tàng nên chúng tôi đến muộn.",
+          "collocations": [
+            "the car broke down",
+            "break down in tears"
+          ],
+          "tip": "Cực hay gặp trong câu kể chuyện quá khứ với 'broke down' (xe/máy hỏng)."
+        },
+        {
+          "id": "vg9-pv-03",
+          "word": "break into",
+          "phonetic": "/breɪk ˈɪntuː/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "đột nhập vào (nhà, cửa hàng)",
+          "example_en": "Thieves broke into the jewellery shop late last night.",
+          "example_vi": "Bọn trộm đã đột nhập vào tiệm trang sức vào đêm khuya hôm qua.",
+          "collocations": [
+            "break into a house",
+            "break into a system"
+          ],
+          "tip": "Không tách tân ngữ; phân biệt với 'break up' (chia tay) và 'break down' (hỏng)."
+        },
+        {
+          "id": "vg9-pv-04",
+          "word": "break up",
+          "phonetic": "/breɪk ʌp/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "chia tay; tan rã; kết thúc học kỳ (nghỉ lễ)",
+          "example_en": "Our school breaks up for the summer holiday at the end of May.",
+          "example_vi": "Trường chúng tôi kết thúc năm học để nghỉ hè vào cuối tháng Năm.",
+          "collocations": [
+            "break up with sb",
+            "break up for holiday"
+          ],
+          "tip": "Đi với 'with sb' khi nghĩa là chia tay ai."
+        },
+        {
+          "id": "vg9-pv-05",
+          "word": "bring back",
+          "phonetic": "/brɪŋ bæk/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "mang trả lại; gợi nhớ lại (kỷ niệm)",
+          "example_en": "Seeing these old family photos brings back so many childhood memories.",
+          "example_vi": "Nhìn những bức ảnh gia đình cũ này gợi nhớ lại biết bao kỷ niệm tuổi thơ.",
+          "collocations": [
+            "bring back memories",
+            "bring back a borrowed book"
+          ],
+          "tip": "Nghĩa 'gợi nhớ kỷ niệm' rất hay xuất hiện trong chủ đề Remembering the Past."
+        },
+        {
+          "id": "vg9-pv-06",
+          "word": "call off",
+          "phonetic": "/kɔːl ɒf/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "hủy bỏ, đình lại",
+          "example_en": "They had to call off the outdoor concert because of the heavy storm.",
+          "example_vi": "Họ buộc phải hủy buổi hòa nhạc ngoài trời vì cơn bão lớn.",
+          "collocations": [
+            "call off a match",
+            "call off a meeting"
+          ],
+          "tip": "Đồng nghĩa với 'cancel'; PHÂN BIỆT với 'put off' (= postpone / delay: trì hoãn)."
+        },
+        {
+          "id": "vg9-pv-07",
+          "word": "carry on",
+          "phonetic": "/ˈkæri ɒn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "tiếp tục",
+          "example_en": "Despite the noise outside, the students carried on with their discussion.",
+          "example_vi": "Mặc dù bên ngoài ồn ào, các học sinh vẫn tiếp tục cuộc thảo luận của mình.",
+          "collocations": [
+            "carry on working",
+            "carry on with sth"
+          ],
+          "tip": "Đồng nghĩa với 'go on / keep on / continue'; đi với V-ing hoặc 'with + N'."
+        },
+        {
+          "id": "vg9-pv-08",
+          "word": "carry out",
+          "phonetic": "/ˈkæri aʊt/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "tiến hành, thực hiện (nghiên cứu, thí nghiệm, kế hoạch)",
+          "example_en": "Scientists are carrying out research on renewable energy sources.",
+          "example_vi": "Các nhà khoa học đang tiến hành nghiên cứu về các nguồn năng lượng tái tạo.",
+          "collocations": [
+            "carry out a survey",
+            "carry out an experiment"
+          ],
+          "tip": "Đồng nghĩa với 'conduct / perform'; một trong các cụm động từ hay ra thi nhất."
+        },
+        {
+          "id": "vg9-pv-09",
+          "word": "catch up with",
+          "phonetic": "/kætʃ ʌp wɪð/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "đuổi kịp, bắt kịp ai hoặc tiến độ công việc",
+          "example_en": "After missing a week of school, Mai studied hard to catch up with her classmates.",
+          "example_vi": "Sau khi nghỉ học một tuần, Mai học chăm chỉ để bắt kịp các bạn cùng lớp.",
+          "collocations": [
+            "catch up with classmates",
+            "catch up with homework"
+          ],
+          "tip": "Đồng nghĩa với 'keep up with'; quá khứ là 'caught up with'."
+        },
+        {
+          "id": "vg9-pv-10",
+          "word": "come across",
+          "phonetic": "/kʌm əˈkrɒs/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "tình cờ gặp, tình cờ tìm thấy",
+          "example_en": "I came across an old diary while I was tidying the attic.",
+          "example_vi": "Tôi tình cờ tìm thấy một cuốn nhật ký cũ khi đang dọn dẹp gác mái.",
+          "collocations": [
+            "come across an old friend",
+            "come across a new word"
+          ],
+          "tip": "Đồng nghĩa với 'run into' hoặc 'find by chance' — bẫy rất hay gặp trong câu đồng nghĩa."
+        },
+        {
+          "id": "vg9-pv-11",
+          "word": "come up with",
+          "phonetic": "/kʌm ʌp wɪð/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "nảy ra, nghĩ ra (ý tưởng, giải pháp)",
+          "example_en": "Our team came up with a creative idea to recycle plastic bottles.",
+          "example_vi": "Nhóm chúng tôi đã nghĩ ra một ý tưởng sáng tạo để tái chế chai nhựa.",
+          "collocations": [
+            "come up with an idea",
+            "come up with a solution"
+          ],
+          "tip": "Đồng nghĩa với 'think of'; phân biệt rõ với 'come down with' (mắc bệnh)."
+        },
+        {
+          "id": "vg9-pv-12",
+          "word": "cut down on",
+          "phonetic": "/kʌt daʊn ɒn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "cắt giảm (tiêu thụ đồ ăn, năng lượng, chi tiêu...)",
+          "example_en": "Doctors advise teens to cut down on sugary drinks.",
+          "example_vi": "Bác sĩ khuyên thanh thiếu niên nên cắt giảm đồ uống có nhiều đường.",
+          "collocations": [
+            "cut down on fast food",
+            "cut down on screen time"
+          ],
+          "tip": "Đồng nghĩa với 'reduce'; nếu bỏ 'on' ('cut down') thường mang nghĩa 'chặt cây'."
+        },
+        {
+          "id": "vg9-pv-13",
+          "word": "cut off",
+          "phonetic": "/kʌt ɒf/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "cắt, ngắt (điện, nước, liên lạc); cô lập",
+          "example_en": "The heavy flood cut off electricity to several remote villages.",
+          "example_vi": "Trận lũ lớn đã làm mất điện ở một số ngôi làng vùng sâu vùng xa.",
+          "collocations": [
+            "cut off electricity",
+            "cut off the water supply"
+          ],
+          "tip": "Thường xuất hiện ở thể bị động: 'be cut off' (bị cắt điện/bị cô lập)."
+        },
+        {
+          "id": "vg9-pv-14",
+          "word": "die out",
+          "phonetic": "/daɪ aʊt/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "tuyệt chủng, biến mất dần (loài vật, phong tục)",
+          "example_en": "Many rare languages and traditional crafts are in danger of dying out.",
+          "example_vi": "Nhiều ngôn ngữ hiếm và nghề thủ công truyền thống đang có nguy cơ biến mất.",
+          "collocations": [
+            "in danger of dying out",
+            "completely die out"
+          ],
+          "tip": "Đồng nghĩa với 'become extinct'; phân biệt với 'die of' (chết vì bệnh gì)."
+        },
+        {
+          "id": "vg9-pv-15",
+          "word": "do away with",
+          "phonetic": "/duː əˈweɪ wɪð/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "bãi bỏ, xóa bỏ, chấm dứt",
+          "example_en": "Many countries have decided to do away with single-use plastic straws.",
+          "example_vi": "Nhiều quốc gia đã quyết định bãi bỏ ống hút nhựa dùng một lần.",
+          "collocations": [
+            "do away with old rules",
+            "do away with plastic"
+          ],
+          "tip": "Đồng nghĩa với 'abolish / get rid of'; cụm động từ nâng cao rất hay gặp trong đề phân loại."
+        },
+        {
+          "id": "vg9-pv-16",
+          "word": "drop out",
+          "phonetic": "/drɒp aʊt/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "bỏ học, bỏ cuộc giữa chừng",
+          "example_en": "With scholarships from the charity, fewer poor children drop out of school.",
+          "example_vi": "Nhờ học bổng từ tổ chức từ thiện, ngày càng ít trẻ em nghèo phải bỏ học.",
+          "collocations": [
+            "drop out of school",
+            "drop out of a race"
+          ],
+          "tip": "Khi có danh từ theo sau dùng giới từ 'of': 'drop out of school'."
+        },
+        {
+          "id": "vg9-pv-17",
+          "word": "fall behind",
+          "phonetic": "/fɔːl bɪˈhaɪnd/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "tụt lại phía sau, chậm tiến độ",
+          "example_en": "If you don't revise regularly, you may fall behind with your studies.",
+          "example_vi": "Nếu bạn không ôn tập thường xuyên, bạn có thể bị tụt lại trong việc học.",
+          "collocations": [
+            "fall behind with schoolwork",
+            "fall behind schedule"
+          ],
+          "tip": "Trái nghĩa với 'catch up with / keep up with'."
+        },
+        {
+          "id": "vg9-pv-18",
+          "word": "fill in",
+          "phonetic": "/fɪl ɪn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "điền thông tin (vào đơn, biểu mẫu)",
+          "example_en": "Please fill in this application form in capital letters.",
+          "example_vi": "Vui lòng điền vào mẫu đơn đăng ký này bằng chữ in hoa.",
+          "collocations": [
+            "fill in a form",
+            "fill in the blanks"
+          ],
+          "tip": "Anh-Anh hay dùng 'fill in a form', Anh-Mỹ hay dùng 'fill out a form'."
+        },
+        {
+          "id": "vg9-pv-19",
+          "word": "get on with",
+          "phonetic": "/ɡet ɒn wɪð/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "hòa thuận, có mối quan hệ tốt với ai",
+          "example_en": "She gets on very well with her new classmates.",
+          "example_vi": "Bạn ấy rất hòa thuận với những người bạn cùng lớp mới.",
+          "collocations": [
+            "get on well with sb",
+            "get along with sb"
+          ],
+          "tip": "Đồng nghĩa với 'get along with / have a good relationship with'."
+        },
+        {
+          "id": "vg9-pv-20",
+          "word": "get over",
+          "phonetic": "/ɡet ˈəʊvə/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "vượt qua, bình phục (sau bệnh tật, khó khăn, cú sốc)",
+          "example_en": "It took Minh a whole week to get over his bad cold.",
+          "example_vi": "Minh mất cả một tuần để khỏi hẳn trận cảm lạnh nặng.",
+          "collocations": [
+            "get over an illness",
+            "get over a shock",
+            "get over difficulties"
+          ],
+          "tip": "Đồng nghĩa với 'recover from' hoặc 'overcome' — cực hay thi vào 10!"
+        },
+        {
+          "id": "vg9-pv-21",
+          "word": "give away",
+          "phonetic": "/ɡɪv əˈweɪ/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "cho đi, tặng miễn phí; vô tình tiết lộ (bí mật)",
+          "example_en": "We collected old clothes and books to give away to children in need.",
+          "example_vi": "Chúng tôi quyên góp quần áo và sách cũ để tặng cho trẻ em có hoàn cảnh khó khăn.",
+          "collocations": [
+            "give away old clothes",
+            "give away a secret"
+          ],
+          "tip": "Chú ý hai nghĩa: tặng miễn phí (donate) và làm lộ bí mật (reveal)."
+        },
+        {
+          "id": "vg9-pv-22",
+          "word": "give up",
+          "phonetic": "/ɡɪv ʌp/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "từ bỏ (thói quen, nỗ lực)",
+          "example_en": "My uncle decided to give up smoking to protect his health.",
+          "example_vi": "Chú tôi đã quyết định bỏ thuốc lá để bảo vệ sức khỏe.",
+          "collocations": [
+            "give up smoking",
+            "never give up",
+            "give up trying"
+          ],
+          "tip": "Sau 'give up' dùng V-ing hoặc danh từ; đồng nghĩa với 'stop / quit'."
+        },
+        {
+          "id": "vg9-pv-23",
+          "word": "go off",
+          "phonetic": "/ɡəʊ ɒf/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "đổ chuông (đồng hồ báo thức); nổ tung; bị ôi thiu (thức ăn)",
+          "example_en": "My alarm clock didn't go off this morning, so I almost missed the bus.",
+          "example_vi": "Sáng nay đồng hồ báo thức của tôi không kêu nên tôi suýt nữa lỡ xe buýt.",
+          "collocations": [
+            "the alarm went off",
+            "milk goes off",
+            "a bomb goes off"
+          ],
+          "tip": "Bẫy kinh điển nhiều nghĩa: báo thức kêu (ring), thức ăn hỏng (spoil/rot), bom nổ (explode)!"
+        },
+        {
+          "id": "vg9-pv-24",
+          "word": "hang out",
+          "phonetic": "/hæŋ aʊt/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "đi chơi, tụ tập (cùng bạn bè)",
+          "example_en": "Teenagers often hang out at the shopping mall on Sunday afternoons.",
+          "example_vi": "Thanh thiếu niên thường đi chơi tụ tập ở trung tâm thương mại vào các chiều Chủ nhật.",
+          "collocations": [
+            "hang out with friends",
+            "a favourite hangout"
+          ],
+          "tip": "Quá khứ là 'hung out'; dùng thêm 'with' nếu có tên người theo sau."
+        },
+        {
+          "id": "vg9-pv-25",
+          "word": "keep up with",
+          "phonetic": "/kiːp ʌp wɪð/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "theo kịp, bắt kịp (ai đó, tin tức, công nghệ)",
+          "example_en": "It is challenging to keep up with the rapid changes in technology.",
+          "example_vi": "Thật khó để theo kịp những thay đổi nhanh chóng của công nghệ.",
+          "collocations": [
+            "keep up with the news",
+            "keep up with classmates"
+          ],
+          "tip": "Đồng nghĩa với 'catch up with / stay equal with'."
+        },
+        {
+          "id": "vg9-pv-26",
+          "word": "lay off",
+          "phonetic": "/leɪ ɒf/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "cho nghỉ việc, sa thải (do công ty cắt giảm nhân sự)",
+          "example_en": "The factory had to lay off fifty workers during the economic downturn.",
+          "example_vi": "Nhà máy buộc phải cho năm mươi công nhân nghỉ việc trong đợt suy thoái kinh tế.",
+          "collocations": [
+            "lay off workers",
+            "be laid off"
+          ],
+          "tip": "Quá khứ/phân từ hai là 'laid off'; gần nghĩa với 'dismiss / fire' (sa thải)."
+        },
+        {
+          "id": "vg9-pv-27",
+          "word": "let down",
+          "phonetic": "/let daʊn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "làm ai thất vọng",
+          "example_en": "I promised to study hard because I don't want to let my parents down.",
+          "example_vi": "Tôi hứa sẽ học tập chăm chỉ vì không muốn làm bố mẹ thất vọng.",
+          "collocations": [
+            "let sb down",
+            "let the team down"
+          ],
+          "tip": "Đồng nghĩa với 'disappoint'; tân ngữ đại từ luôn đặt ở giữa ('let me down')."
+        },
+        {
+          "id": "vg9-pv-28",
+          "word": "look after",
+          "phonetic": "/lʊk ˈɑːftə/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "chăm sóc, trông nom",
+          "example_en": "When my parents work late, I stay home to look after my little brother.",
+          "example_vi": "Khi bố mẹ làm việc muộn, tôi ở nhà trông em trai nhỏ.",
+          "collocations": [
+            "look after children",
+            "look after pets",
+            "look after one's health"
+          ],
+          "tip": "Đồng nghĩa tuyệt đối với 'take care of' — cực hay ra trong câu viết lại câu!"
+        },
+        {
+          "id": "vg9-pv-29",
+          "word": "look down on",
+          "phonetic": "/lʊk daʊn ɒn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "coi thường, khinh thường ai",
+          "example_en": "We should never look down on people just because they do manual jobs.",
+          "example_vi": "Chúng ta không bao giờ nên coi thường người khác chỉ vì họ làm công việc chân tay.",
+          "collocations": [
+            "look down on sb",
+            "look up to (trái nghĩa)"
+          ],
+          "tip": "Trái nghĩa hoàn toàn với 'look up to' (kính trọng)."
+        },
+        {
+          "id": "vg9-pv-30",
+          "word": "look forward to",
+          "phonetic": "/lʊk ˈfɔːwəd tuː/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "mong đợi, háo hức chờ đợi",
+          "example_en": "I am really looking forward to visiting Da Nang with my family this summer.",
+          "example_vi": "Tôi thực sự rất mong chờ chuyến đi Đà Nẵng cùng gia đình vào mùa hè này.",
+          "collocations": [
+            "look forward to + V-ing",
+            "look forward to hearing from you"
+          ],
+          "tip": "CẤU TRÚC KINH ĐIỂN: 'to' ở đây là giới từ nên PHẢI cộng V-ing hoặc danh từ!"
+        },
+        {
+          "id": "vg9-pv-31",
+          "word": "look up",
+          "phonetic": "/lʊk ʌp/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "tra cứu (từ điển, thông tin trên mạng)",
+          "example_en": "Whenever you encounter an unfamiliar word, look it up in a dictionary.",
+          "example_vi": "Bất cứ khi nào gặp từ lạ, hãy tra nó trong từ điển.",
+          "collocations": [
+            "look up a word",
+            "look up information online"
+          ],
+          "tip": "Nếu dùng đại từ 'it/them' phải đặt ở giữa: 'look it up' (KHÔNG viết 'look up it')."
+        },
+        {
+          "id": "vg9-pv-32",
+          "word": "look up to",
+          "phonetic": "/lʊk ʌp tuː/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "kính trọng, ngưỡng mộ ai",
+          "example_en": "All the students look up to Mr Nam for his patience and kindness.",
+          "example_vi": "Tất cả học sinh đều kính trọng thầy Nam vì sự kiên nhẫn và lòng tốt của thầy.",
+          "collocations": [
+            "look up to a role model",
+            "look down on (trái nghĩa)"
+          ],
+          "tip": "Đồng nghĩa với 'respect / admire'; trái nghĩa với 'look down on'."
+        },
+        {
+          "id": "vg9-pv-33",
+          "word": "make up",
+          "phonetic": "/meɪk ʌp/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "bịa đặt (câu chuyện); trang điểm; làm hòa; chiếm (tỉ lệ)",
+          "example_en": "Don't make up excuses for being late; just tell the teacher the truth.",
+          "example_vi": "Đừng bịa ra lý do cho việc đi muộn nữa; cứ nói sự thật với giáo viên đi.",
+          "collocations": [
+            "make up a story",
+            "make up an excuse",
+            "make up with sb"
+          ],
+          "tip": "Cụm đa nghĩa cực phổ biến: bịa chuyện (invent), làm hòa (reconcile), trang điểm."
+        },
+        {
+          "id": "vg9-pv-34",
+          "word": "pass away",
+          "phonetic": "/pɑːs əˈweɪ/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "qua đời, mất (cách nói trang trọng, giảm nhẹ)",
+          "example_en": "Her great-grandfather passed away peacefully at the age of ninety-five.",
+          "example_vi": "Cụ cố của cô ấy đã qua đời thanh thản ở tuổi chín mươi lăm.",
+          "collocations": [
+            "pass away peacefully"
+          ],
+          "tip": "Cách nói lịch sự đồng nghĩa với 'die'; phân biệt với 'pass down' (truyền lại)."
+        },
+        {
+          "id": "vg9-pv-35",
+          "word": "pick up",
+          "phonetic": "/pɪk ʌp/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "đón (ai bằng xe); nhặt lên; học lỏm được (ngôn ngữ)",
+          "example_en": "My father will pick me up at the school gate at 5 p.m.",
+          "example_vi": "Bố tôi sẽ đón tôi ở cổng trường lúc 5 giờ chiều.",
+          "collocations": [
+            "pick sb up",
+            "pick up rubbish",
+            "pick up a language"
+          ],
+          "tip": "Nhớ vị trí đại từ: 'pick me up', 'pick it up'; trái nghĩa với 'đón' là 'drop off' (thả xuống)."
+        },
+        {
+          "id": "vg9-pv-36",
+          "word": "put off",
+          "phonetic": "/pʊt ɒf/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "trì hoãn, hoãn lại",
+          "example_en": "Because of the heavy rain, they put off the football match until Sunday.",
+          "example_vi": "Vì trời mưa lớn, họ đã hoãn trận đấu bóng đá sang Chủ nhật.",
+          "collocations": [
+            "put off a meeting",
+            "put off doing sth"
+          ],
+          "tip": "Đồng nghĩa với 'delay / postpone' (+ V-ing); khác với 'call off' (hủy hẳn)."
+        },
+        {
+          "id": "vg9-pv-37",
+          "word": "put on",
+          "phonetic": "/pʊt ɒn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "mặc (quần áo), đội (mũ), mang (giày); tăng cân",
+          "example_en": "Put on a warm coat before going out because it is freezing tonight.",
+          "example_vi": "Hãy mặc áo khoác ấm trước khi ra ngoài vì tối nay trời lạnh cóng.",
+          "collocations": [
+            "put on a coat",
+            "put on shoes",
+            "put on weight"
+          ],
+          "tip": "Trái nghĩa là 'take off' (cởi ra); cụm 'put on weight' nghĩa là tăng cân."
+        },
+        {
+          "id": "vg9-pv-38",
+          "word": "put out",
+          "phonetic": "/pʊt aʊt/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "dập tắt (ngọn lửa, đám cháy, điếu thuốc)",
+          "example_en": "Campers must make sure to put out the campfire before leaving the forest.",
+          "example_vi": "Người cắm trại phải đảm bảo dập tắt lửa trại trước khi rời khỏi khu rừng.",
+          "collocations": [
+            "put out a fire",
+            "put out a candle"
+          ],
+          "tip": "Đồng nghĩa với 'extinguish'; rất hay đi cùng 'firefighter' và 'campfire'."
+        },
+        {
+          "id": "vg9-pv-39",
+          "word": "put up with",
+          "phonetic": "/pʊt ʌp wɪð/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "chịu đựng (ai hoặc điều gì khó chịu)",
+          "example_en": "I don't know how residents can put up with the constant noise from the highway.",
+          "example_vi": "Tôi không hiểu cư dân làm sao có thể chịu đựng được tiếng ồn liên tục từ đường cao tốc.",
+          "collocations": [
+            "put up with noise",
+            "put up with bad behaviour"
+          ],
+          "tip": "Đồng nghĩa với 'tolerate' (KHÔNG có giới từ sau 'tolerate', chỉ 'tolerate sth/sb'!)."
+        },
+        {
+          "id": "vg9-pv-40",
+          "word": "run out of",
+          "phonetic": "/rʌn aʊt əv/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "hết sạch, cạn kiệt (thời gian, tiền bạc, nhiên liệu...)",
+          "example_en": "We need to hurry up or we will run out of time to finish the test.",
+          "example_vi": "Chúng ta cần nhanh lên nếu không sẽ hết thời gian làm bài kiểm tra.",
+          "collocations": [
+            "run out of time",
+            "run out of petrol",
+            "run out of ideas"
+          ],
+          "tip": "Rất hay thi chuyển đổi câu với 'there is no ... left'."
+        },
+        {
+          "id": "vg9-pv-41",
+          "word": "see off",
+          "phonetic": "/siː ɒf/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "tiễn ai (ra sân bay, nhà ga, bến xe)",
+          "example_en": "The whole family went to Noi Bai Airport to see my sister off.",
+          "example_vi": "Cả gia đình đã ra sân bay Nội Bài để tiễn chị gái tôi.",
+          "collocations": [
+            "see sb off at the airport",
+            "see sb off at the station"
+          ],
+          "tip": "Tân ngữ chỉ người thường đặt ở giữa: 'see someone off'."
+        },
+        {
+          "id": "vg9-pv-42",
+          "word": "set off",
+          "phonetic": "/set ɒf/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "khởi hành, lên đường",
+          "example_en": "We set off at 6 a.m. to reach Ha Long Bay before noon.",
+          "example_vi": "Chúng tôi khởi hành lúc 6 giờ sáng để tới vịnh Hạ Long trước buổi trưa.",
+          "collocations": [
+            "set off early",
+            "set off for a trip",
+            "set out"
+          ],
+          "tip": "Đồng nghĩa với 'set out / start a journey / depart'; quá khứ vẫn là 'set off'."
+        },
+        {
+          "id": "vg9-pv-43",
+          "word": "set up",
+          "phonetic": "/set ʌp/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "thành lập (công ty, câu lạc bộ); thiết lập, dựng lên",
+          "example_en": "Our school set up an English speaking club to help students practise.",
+          "example_vi": "Trường chúng tôi đã thành lập một câu lạc bộ nói tiếng Anh để giúp học sinh luyện tập.",
+          "collocations": [
+            "set up a business",
+            "set up a club",
+            "set up a tent"
+          ],
+          "tip": "Đồng nghĩa với 'establish / found' khi nói về tổ chức, doanh nghiệp."
+        },
+        {
+          "id": "vg9-pv-44",
+          "word": "stand for",
+          "phonetic": "/stænd fɔː/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "viết tắt cho, đại diện cho, tượng trưng cho",
+          "example_en": "Do you know what the letters 'UNESCO' stand for?",
+          "example_vi": "Bạn có biết các chữ cái 'UNESCO' viết tắt cho cụm từ gì không?",
+          "collocations": [
+            "stand for an organisation",
+            "stand for freedom"
+          ],
+          "tip": "Đồng nghĩa với 'represent'; không dùng ở thì tiếp diễn khi mang nghĩa viết tắt."
+        },
+        {
+          "id": "vg9-pv-45",
+          "word": "take after",
+          "phonetic": "/teɪk ˈɑːftə/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "giống ai (về ngoại hình hoặc tính cách, thường là người thân)",
+          "example_en": "Everyone says I take after my mother because we share the same smile.",
+          "example_vi": "Ai cũng nói tôi giống mẹ vì hai mẹ con có cùng nụ cười.",
+          "collocations": [
+            "take after one's father",
+            "take after one's mother"
+          ],
+          "tip": "Đồng nghĩa với 'resemble / look like' — cực kỳ hay gặp trong câu đồng nghĩa!"
+        },
+        {
+          "id": "vg9-pv-46",
+          "word": "take off",
+          "phonetic": "/teɪk ɒf/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "cất cánh (máy bay); cởi (quần áo, giày dép); thành công nhanh chóng",
+          "example_en": "Please fasten your seatbelts as the plane is about to take off.",
+          "example_vi": "Vui lòng thắt dây an toàn vì máy bay sắp cất cánh.",
+          "collocations": [
+            "the plane takes off",
+            "take off your shoes",
+            "take off a coat"
+          ],
+          "tip": "Trái nghĩa của 'cởi đồ' là 'put on'; trái nghĩa của 'cất cánh' là 'land' (hạ cánh)."
+        },
+        {
+          "id": "vg9-pv-47",
+          "word": "turn down",
+          "phonetic": "/tɜːn daʊn/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "từ chối (lời mời, đề nghị); vặn nhỏ (âm lượng, nhiệt độ)",
+          "example_en": "She had to turn down the invitation to the party because she was ill.",
+          "example_vi": "Cô ấy buộc phải từ chối lời mời dự tiệc vì bị ốm.",
+          "collocations": [
+            "turn down an offer",
+            "turn down the volume"
+          ],
+          "tip": "Nghĩa 'từ chối' đồng nghĩa với 'refuse / reject' — rất hay xuất hiện trong đề vào 10!"
+        },
+        {
+          "id": "vg9-pv-48",
+          "word": "turn up",
+          "phonetic": "/tɜːn ʌp/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "xuất hiện, đến; vặn to (âm lượng)",
+          "example_en": "Over two hundred students turned up for the school charity fair.",
+          "example_vi": "Hơn hai trăm học sinh đã đến tham dự hội chợ từ thiện của trường.",
+          "collocations": [
+            "turn up late",
+            "turn up at the party",
+            "turn up the radio"
+          ],
+          "tip": "Nghĩa 'xuất hiện' đồng nghĩa với 'arrive / show up / appear'."
+        },
+        {
+          "id": "vg9-pv-49",
+          "word": "watch out",
+          "phonetic": "/wɒtʃ aʊt/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "coi chừng, cẩn thận, đề phòng",
+          "example_en": "Watch out! There is a motorbike coming very fast around the corner.",
+          "example_vi": "Coi chừng! Có một chiếc xe máy đang lao tới rất nhanh ở khúc cua.",
+          "collocations": [
+            "watch out for cars",
+            "watch out for pickpockets"
+          ],
+          "tip": "Đồng nghĩa với 'look out / be careful'; đi với giới từ 'for' nếu có tân ngữ phía sau."
+        },
+        {
+          "id": "vg9-pv-50",
+          "word": "wear out",
+          "phonetic": "/weə aʊt/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "làm mòn, làm rách; làm kiệt sức, mệt lử",
+          "example_en": "Walking around the mountain all day completely wore me out.",
+          "example_vi": "Đi bộ quanh núi cả ngày khiến tôi hoàn toàn kiệt sức.",
+          "collocations": [
+            "wear out a pair of shoes",
+            "feel worn out"
+          ],
+          "tip": "Phân từ hai 'worn out' dùng như tính từ mang nghĩa 'mòn rách' hoặc 'kiệt sức' (= exhausted)."
+        }
+      ]
+    }
+  ]
+}

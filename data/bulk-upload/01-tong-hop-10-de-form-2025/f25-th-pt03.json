@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TH03",
+  "exam_title": "Đề Form 2025 (Tổng hợp) — Practice Test 3",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TONG_HOP_PRACTICE_TESTS_1-20.docx",
+  "groups": [
+    {
+      "id": "f25-th03-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "c<u>a</u>sual",
+            "B": "b<u>a</u>ggy",
+            "C": "l<u>a</u>bel",
+            "D": "<u>a</u>ccess"
+          },
+          "correct_answer": "C",
+          "explanation": "Chữ 'a' trong 'label' /ˈleɪbəl/ phát âm là /eɪ/, còn trong 'casual', 'baggy', 'access' phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "heal<u>th</u>y",
+            "B": "ga<u>th</u>er",
+            "C": "lea<u>th</u>er",
+            "D": "al<u>th</u>ough"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần 'th' trong 'healthy' /ˈhelθi/ phát âm là âm vô thanh /θ/, còn trong 'gather', 'leather', 'although' phát âm là âm hữu thanh /ð/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "solar",
+            "B": "humour",
+            "C": "erupt",
+            "D": "capture"
+          },
+          "correct_answer": "C",
+          "explanation": "'erupt' /ɪˈrʌpt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (solar, humour, capture) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "interactive",
+            "B": "entertainment",
+            "C": "innovation",
+            "D": "infrastructure"
+          },
+          "correct_answer": "D",
+          "explanation": "'infrastructure' /ˈɪnfrəstrʌktʃə(r)/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (interactive, entertainment, innovation) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Thomas: \"Dad, do you mind if I turn on the TV?\"\nDad: \"______\"",
+          "options": {
+            "A": "No problem, go ahead.",
+            "B": "Yes, definitely.",
+            "C": "No, I'm not.",
+            "D": "That's alright."
+          },
+          "correct_answer": "A",
+          "explanation": "Đáp lại câu xin phép 'Do you mind if I...?' khi đồng ý dùng 'No problem, go ahead.' (Không vấn đề gì, con cứ bật đi).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Getting to the doctor can be ______ in some rural areas. People have to drive a long way to the closest hospital.",
+          "options": {
+            "A": "comfortable",
+            "B": "inconvenient",
+            "C": "unhealthy",
+            "D": "efficient"
+          },
+          "correct_answer": "B",
+          "explanation": "Người dân phải lái xe rất xa mới tới bệnh viện gần nhất → việc đi khám bác sĩ rất bất tiện ('inconvenient').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Every summer, I look ______ to spending some time with my grandparents on their farm.",
+          "options": {
+            "A": "forward",
+            "B": "up",
+            "C": "after",
+            "D": "on"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'look forward to + V-ing' (mong chờ làm gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "You should ______ eating too much fast food as it can lead to obesity.",
+          "options": {
+            "A": "prevent",
+            "B": "deny",
+            "C": "avoid",
+            "D": "insist"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'avoid + V-ing' (tránh làm gì): bạn nên tránh ăn quá nhiều thức ăn nhanh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Life in the countryside is ______ more peaceful but also cheaper than in the city.",
+          "options": {
+            "A": "not only",
+            "B": "both",
+            "C": "either",
+            "D": "as"
+          },
+          "correct_answer": "A",
+          "explanation": "Cặp liên từ tương quan 'not only ... but also ...' (không những... mà còn...).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The city is replacing all of the old water pipes in the neighbourhood because they are full of ______.",
+          "options": {
+            "A": "breaks",
+            "B": "snaps",
+            "C": "cracks",
+            "D": "gaps"
+          },
+          "correct_answer": "C",
+          "explanation": "'cracks' (vết nứt): thành phố thay các đường ống nước cũ vì chúng đầy các vết nứt rò rỉ nước.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "By learning English, you can get ______ to wider educational and career opportunities.",
+          "options": {
+            "A": "information",
+            "B": "access",
+            "C": "knowledge",
+            "D": "aspect"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'get access to sth' (tiếp cận được với cái gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "In the past, some volcano ______ had the power to destroy whole cities and change global climate.",
+          "options": {
+            "A": "movements",
+            "B": "eruptions",
+            "C": "appearances",
+            "D": "actions"
+          },
+          "correct_answer": "B",
+          "explanation": "'volcano eruptions' (các vụ phun trào núi lửa) có sức tàn phá cả thành phố và làm biến đổi khí hậu toàn cầu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Do you like computers? Are you {{1}} programming? Then come to our computer club!</p><p>We meet every Monday in the computer lab after school from 3:30. We do {{2}}, we learn to use software and we play games online too. It's {{3}} great fun! Don't wait! Come to join our club, or {{4}} our website for more information.</p>",
+      "passage_title": "COMPUTER CLUB",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "interested in",
+            "B": "bored with",
+            "C": "fed up with",
+            "D": "annoyed with"
+          },
+          "correct_answer": "A",
+          "explanation": "'be interested in sth' (hứng thú với lập trình) phù hợp với lời mời tham gia câu lạc bộ tin học.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "programme",
+            "B": "programming",
+            "C": "to programme",
+            "D": "programmed"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau động từ 'do' chỉ hoạt động cần danh động từ 'programming' ('do programming' – thực hành lập trình).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "an",
+            "B": "a",
+            "C": "the",
+            "D": "no article"
+          },
+          "correct_answer": "D",
+          "explanation": "'fun' là danh từ không đếm được nên không dùng mạo từ trước 'great fun' → 'It's great fun!'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "visit",
+            "B": "look",
+            "C": "go",
+            "D": "watch"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'visit a website' (truy cập trang web để biết thêm thông tin).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>We had planned a relaxing weekend in the countryside. However, things didn't go as smoothly as we had hoped. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> On the way there, our car suddenly broke down in the middle of the road.</p><p><b>b.</b> We were so excited to leave the city and enjoy some peace.</p><p><b>c.</b> After waiting for an hour, a kind driver stopped to help us.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b - a - c",
+            "B": "a - c - b",
+            "C": "c - b - a",
+            "D": "b - c - a"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự thời gian: (b) Háo hức rời thành phố → (a) Trên đường đi xe đột ngột hỏng → (c) Sau một tiếng chờ đợi, có tài xế tốt bụng dừng lại giúp đỡ.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Finally, we managed to reach our destination, but it was already dark.",
+            "B": "The countryside was beautiful, and we had a great time exploring it.",
+            "C": "The car broke down, so we had to return home without enjoying the weekend.",
+            "D": "We quickly found a mechanic, and the car was fixed in no time."
+          },
+          "correct_answer": "A",
+          "explanation": "Sau khi chờ một tiếng và được người lái xe giúp đỡ, câu A ('Cuối cùng chúng tôi cũng đến nơi nhưng trời đã tối') khớp logic cả với việc gặp trục trặc lẫn dòng thời gian.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>There are numerous reasons {{1}} students should wear uniforms to school. Firstly, school uniforms create a sense of equality among students. {{2}} there weren't school uniforms, some children might wear expensive clothes with brand names, while others might not be able to afford them. When all students wear the same outfit, there's less pressure to buy expensive clothes to {{3}} with peers.</p><p>Secondly, wearing uniforms helps students focus more on studying instead of what they look like. If students are required to wear uniforms, they do not need to spend time {{4}} about what they should wear tomorrow. They do not need to pay {{5}} to the latest trend since they do not compare themselves with other students.</p><p>Lastly, uniforms can help students feel more connected {{6}} their school. When students wear uniforms with their school's colours or logo, it can help create school pride and a sense of community, leading to increased school spirit and loyalty.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "what",
+            "B": "which",
+            "C": "why",
+            "D": "how"
+          },
+          "correct_answer": "C",
+          "explanation": "Trạng từ quan hệ chỉ lý do đứng sau 'reasons' là 'why' ('reasons why students should wear uniforms').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Despite",
+            "B": "Unless",
+            "C": "Although",
+            "D": "If"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 2 giả định trái thực tế ('If there weren't..., some children might wear...') → dùng 'If'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "fit in",
+            "B": "look like",
+            "C": "take on",
+            "D": "go on"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'fit in with sb' (hòa nhập với bạn bè đồng trang lứa).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "to think",
+            "B": "thinking",
+            "C": "to thinking",
+            "D": "thought"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'spend time + V-ing' → 'spend time thinking'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "interest",
+            "B": "compliment",
+            "C": "respect",
+            "D": "attention"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'pay attention to sth' (chú ý đến xu hướng mới nhất).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "to",
+            "B": "for",
+            "C": "at",
+            "D": "by"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'connected to sth' (gắn bó, kết nối với ngôi trường của mình).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Crisps are not as healthy as fresh fruits and vegetables.",
+          "options": {
+            "A": "Crisps are healthier than fresh fruits and vegetables.",
+            "B": "Crisps and fresh fruits are equally healthy.",
+            "C": "Fresh fruits and vegetables are less healthy than crisps.",
+            "D": "Fresh fruits and vegetables are healthier than crisps."
+          },
+          "correct_answer": "D",
+          "explanation": "'Khoai tây chiên không tốt cho sức khỏe bằng trái cây và rau củ tươi' tương đương với 'Trái cây và rau củ tươi tốt cho sức khỏe hơn khoai tây chiên' (D).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "His good exam result gave us no surprise.",
+          "options": {
+            "A": "He did well in the exam, which made us surprised.",
+            "B": "We were not surprised at his good exam result.",
+            "C": "We were surprised at his good exam result.",
+            "D": "We thought he had got better exam result."
+          },
+          "correct_answer": "B",
+          "explanation": "'gave us no surprise' (không làm chúng tôi bất ngờ) đồng nghĩa với 'We were not surprised at his good exam result' (B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "My son / crazy / play / computer / games.",
+          "options": {
+            "A": "My son is crazy to play computer games.",
+            "B": "My son is crazy about playing computer games.",
+            "C": "My son crazy plays computer games.",
+            "D": "My son is crazy in playing computer games."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'be crazy about + V-ing/N' (rất say mê, phát cuồng về việc gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I / decided / cut down / fast food / and / start / cook / my own meals.",
+          "options": {
+            "A": "I decided to cut down on fast food and start cooking my own meals.",
+            "B": "I decided cutting down on fast food and starting to cook my own meals.",
+            "C": "I decided cut down fast food and start to cook my own meals.",
+            "D": "I decided to cut down fast food and start cooking my own meals."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'decide to V', cụm động từ 'cut down on sth' (cắt giảm cái gì), và 'start + V-ing' → chọn A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": "/exam-media/f25-th-img03.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Waste is not available in this place.",
+            "B": "You don't need to litter in this place.",
+            "C": "You mustn't throw trash on the ground.",
+            "D": "Littering is not good for the environment."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo cấm màu đỏ gạch chéo hình người vứt rác mang nghĩa nghiêm cấm xả rác bừa bãi ('You mustn't throw trash on the ground').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": "/exam-media/f25-th-img04.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "Students who do not sign up before Friday lunchtime ______.",
+          "options": {
+            "A": "won't be able to choose their afternoon activities next week.",
+            "B": "will not be able to do afternoon activities next week.",
+            "C": "will have to work in the afternoons next week.",
+            "D": "will do any afternoon activity they want."
+          },
+          "correct_answer": "A",
+          "explanation": "Bảng thông báo ghi: 'If you don't do this, we will select activities for you' → nếu không đăng ký trước giờ ăn trưa thứ Sáu, học sinh sẽ không được tự chọn hoạt động buổi chiều tuần tới (A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>On 11th March 2011, northeastern Japan experienced the strongest earthquake in its recorded history. It measured 9.0 on the Richter scale and strong shaking could be felt several hundred kilometers away. Soon after that, the coastline was hit by a devastating tsunami, which produced waves up to 40 meters high. It destroyed dozens of towns close to the sea and also carried boats, cars and even planes many miles inland.</p><p>The earthquake also damaged a nuclear power plant. <b><u>Toxic</u></b> radioactive materials were released into the environment and thousands of people were forced to leave their homes. At least 18,000 people died in the disaster and more than 450,000 were left with no home after the tsunami.</p><p>As soon as the disaster happened, donations and assistance were sent to Japan from around the world. Today, the region has made incredible progress not just in returning to its pre-quake status, but in going beyond, looking to the future and outward to the world.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th03-reading-q1",
+          "order_in_group": 1,
+          "prompt": "The passage is mainly about ______.",
+          "options": {
+            "A": "how a tsunami can happen in Japan",
+            "B": "a terrible disaster in Japan in 2011",
+            "C": "the number of deaths in natural disasters in Japan",
+            "D": "how Japan has improved since 2011"
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc thuật lại thảm họa động đất - sóng thần - sự cố hạt nhân khủng khiếp tại Nhật Bản năm 2011 cùng sự phục hồi sau đó.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The earthquake ______.",
+          "options": {
+            "A": "came after a huge tsunami",
+            "B": "forced thousands of people to leave Japan",
+            "C": "caused a nuclear accident",
+            "D": "caused loss of life and property throughout Japan"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 nêu: 'The earthquake also damaged a nuclear power plant. Toxic radioactive materials were released...' → gây ra sự cố hạt nhân (C).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What happened to the nuclear power plant?",
+          "options": {
+            "A": "It was evacuated.",
+            "B": "It was unaffected.",
+            "C": "It was damaged.",
+            "D": "It was completely destroyed."
+          },
+          "correct_answer": "C",
+          "explanation": "Bài đọc ghi rõ: 'The earthquake also damaged a nuclear power plant' → nhà máy điện hạt nhân đã bị hư hại (C).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What was the global reaction to the disaster?",
+          "options": {
+            "A": "No response",
+            "B": "People celebrated",
+            "C": "Countries closed their borders",
+            "D": "Donations and assistance were sent"
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 3 nêu: 'As soon as the disaster happened, donations and assistance were sent to Japan from around the world.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What was a significant long-term effect of the disaster on the population?",
+          "options": {
+            "A": "Increased job opportunities",
+            "B": "Thousands were displaced from their homes",
+            "C": "A rise in tourism",
+            "D": "A decrease in international aid"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 nêu: 'thousands of people were forced to leave their homes' và 'more than 450,000 were left with no home' → hàng nghìn người phải rời bỏ nhà cửa (B).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the CLOSEST meaning of <u>toxic</u> as used in the passage?",
+          "options": {
+            "A": "safe",
+            "B": "poisonous",
+            "C": "beneficial",
+            "D": "natural"
+          },
+          "correct_answer": "B",
+          "explanation": "'toxic' (độc hại) đồng nghĩa với 'poisonous' (có độc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th03-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>There are many ways to help protect the environment. One simple action is to reduce the use of plastic bags, which {{1}}. Instead, people can use cloth bags that can be reused many times. Another way is to save electricity. {{2}}. This not only helps the environment but also saves money on electricity bills.</p><p>Planting more trees is another important action. {{3}}. Trees absorb carbon dioxide and release oxygen, which is essential for life. Finally, supporting recycling programs is key. {{4}}. Recycling helps reduce waste and conserves natural resources.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "Using less electricity by turning off lights when not needed is a good habit",
+        "B": "can take hundreds of years to decompose",
+        "C": "It helps to keep our environment clean and reduces the need for new materials",
+        "D": "Trees play a critical role in cleaning the air we breathe"
+      },
+      "questions": [
+        {
+          "id": "f25-th03-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau đại từ quan hệ 'which' thay cho 'plastic bags' cần cụm động từ → B ('can take hundreds of years to decompose').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Tiếp nối ý tiết kiệm điện ('save electricity') → A ('Using less electricity by turning off lights when not needed is a good habit').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Nối tiếp ý trồng thêm cây xanh ('Planting more trees') → D ('Trees play a critical role in cleaning the air we breathe').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th03-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Giải thích lợi ích của chương trình tái chế ('supporting recycling programs') → C ('It helps to keep our environment clean and reduces the need for new materials').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

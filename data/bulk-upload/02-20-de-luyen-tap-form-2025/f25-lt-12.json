@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT12",
+  "exam_title": "Đề luyện tập Form 2025 — Test 12",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt12-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>e</u>lectric",
+            "B": "proc<u>e</u>ss",
+            "C": "d<u>e</u>liver",
+            "D": "<u>e</u>xplore"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 'e' trong 'process' /ˈprəʊses/ phát âm là /e/, còn các từ khác (electric, deliver, explore) phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "mo<u>n</u>k",
+            "B": "a<u>nn</u>ual",
+            "C": "desti<u>n</u>ation",
+            "D": "mea<u>n</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'monk' /mʌŋk/ phát âm là /ŋ/, còn các từ khác (annual, destination, mean) phát âm là /n/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "locate",
+            "B": "fauna",
+            "C": "explore",
+            "D": "pursue"
+          },
+          "correct_answer": "B",
+          "explanation": "'fauna' /ˈfɔːnə/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (locate, explore, pursue) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "immigrant",
+            "B": "agency",
+            "C": "essential",
+            "D": "bartender"
+          },
+          "correct_answer": "C",
+          "explanation": "'essential' /ɪˈsenʃl/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (immigrant, agency, bartender) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "If you don't eat a big breakfast, you ______ not be able to finish the race.",
+          "options": {
+            "A": "must",
+            "B": "might",
+            "C": "should",
+            "D": "can"
+          },
+          "correct_answer": "B",
+          "explanation": "Trong câu điều kiện loại 1 diễn tả khả năng có thể xảy ra ở mệnh đề chính, dùng động từ khuyết thiếu 'might' ('might not be able to': có thể sẽ không đủ sức).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Young people nowadays wish for freedom to ______ about their life path.",
+          "options": {
+            "A": "find out",
+            "B": "make up their mind",
+            "C": "get on well",
+            "D": "make up"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ 'make up one's mind about sth' có nghĩa là đưa ra quyết định về việc gì đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "You should not learn ______ if you want to answer the open questions in the test.",
+          "options": {
+            "A": "with head",
+            "B": "in mind",
+            "C": "by rote",
+            "D": "by heart"
+          },
+          "correct_answer": "C",
+          "explanation": "'learn by rote' có nghĩa là học vẹt (ghi nhớ máy móc không hiểu bản chất), không giúp ích cho việc trả lời các câu hỏi mở.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Jack and Lam are talking after receiving the awards for winning a sports competition.\nJack: \"Why don't we donate some money to the children's hospital charity?\"\nLam: \"______\"",
+          "options": {
+            "A": "I don't know how.",
+            "B": "Alright, let's help those kids.",
+            "C": "Are you kidding me?",
+            "D": "It's the end of the month."
+          },
+          "correct_answer": "B",
+          "explanation": "Jack đưa ra lời gợi ý ('Why don't we...?') quyên góp tiền từ thiện → Lam đồng tình một cách tự nhiên, lịch sự: 'Alright, let's help those kids.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "The ______ you solve the problems, the ______ problems you have to deal with.",
+          "options": {
+            "A": "faster / more",
+            "B": "fastest / more",
+            "C": "faster / most",
+            "D": "fastest / most"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc so sánh kép (càng... càng...): 'The + so sánh hơn + S + V, the + so sánh hơn + S + V' → 'faster / more'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "We had a five-day trip to some ______ places in Ninh Binh which we learned about in History class.",
+          "options": {
+            "A": "aged",
+            "B": "historic",
+            "C": "old",
+            "D": "historical"
+          },
+          "correct_answer": "B",
+          "explanation": "'historic places' dùng để chỉ những địa danh nổi tiếng, có giá trị quan trọng trong lịch sử (được nhắc đến trong giờ học Lịch sử).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Da Lat is a ______ city with quiet pine forests and foggy streets in the early morning.",
+          "options": {
+            "A": "crowded",
+            "B": "busy",
+            "C": "tranquil",
+            "D": "bustling"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'quiet pine forests' (rừng thông yên tĩnh) gợi tả thành phố yên bình → dùng tính từ 'tranquil' (thanh bình, yên ả).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "We only had two weeks before the school year; ______, we went on the last trip of summer.",
+          "options": {
+            "A": "therefore",
+            "B": "however",
+            "C": "though",
+            "D": "moreover"
+          },
+          "correct_answer": "A",
+          "explanation": "Hai vế có quan hệ nguyên nhân – kết quả: chỉ còn 2 tuần nữa là vào năm học mới, vì vậy ('therefore') chúng tôi tranh thủ đi chuyến du lịch cuối hè.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "advice",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ul class='list-disc pl-5 space-y-1.5'><li>Understand the local risks, especially for women, LGBTI individuals, and specific ethnic groups.</li><li>Research and book accommodations {{1}} advance, checking reviews for safety concerns.</li><li>Avoid {{2}} rooms with strangers.</li><li>Arrive during the day for safety; arrange airport transfers {{3}}.</li><li>Investigate local public transport safety; refer to travel advice and forums.</li><li>Share your travel plans and detailed itinerary with {{4}} trusted person.</li><li>Plan regular check-ins and inform them about periods of potential unavailability.</li></ul>",
+      "passage_title": "SOLO TRAVEL TIPS",
+      "passage_genre": "advice",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "in",
+            "B": "about",
+            "C": "for",
+            "D": "of"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'in advance' (đặt trước, làm trước).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "share",
+            "B": "to share",
+            "C": "sharing",
+            "D": "shares"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'avoid + V-ing' (tránh làm gì) → dùng 'sharing'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "firsthand",
+            "B": "second-hand",
+            "C": "beforehand",
+            "D": "barehand"
+          },
+          "correct_answer": "C",
+          "explanation": "'beforehand' (trước, sẵn từ trước) phù hợp với ngữ cảnh sắp xếp xe đưa đón sân bay trước khi đến.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "an",
+            "B": "the",
+            "C": "Ø",
+            "D": "a"
+          },
+          "correct_answer": "D",
+          "explanation": "Trước cụm danh từ đếm được số ít chưa xác định bắt đầu bằng phụ âm 'trusted person' → dùng 'a'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Amira was a dedicated student, but life had thrown her a series of challenges. Juggling schoolwork with part-time jobs to support her family left her exhausted. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Despite the long nights and moments of doubt, she refused to give up on her dreams of becoming a doctor.</p><p><b>b.</b> Each morning, she rose early to study before class; her determination was brighter than her tiredness.</p><p><b>c.</b> When exam day arrived, she walked into the hall with a mix of nerves and confidence, ready to prove herself.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "c-a-b",
+            "B": "b-a-c",
+            "C": "a-b-c",
+            "D": "c-b-a"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự hợp lý: Nối tiếp nỗi mệt mỏi → (a) dù vất vả vẫn không từ bỏ ước mơ làm bác sĩ → (b) minh họa quyết tâm bằng thói quen dậy sớm học bài mỗi sáng → (c) đến ngày thi tự tin bước vào phòng thi.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "However, life was never fair to poor girls.",
+            "B": "To her surprise, the professor was really impressed with her work.",
+            "C": "As she received her acceptance letter to medical school, she was in tears of joy.",
+            "D": "She was not one of the top students and she had to study a lot to catch up with others."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu C ('Khi nhận được giấy báo trúng tuyển trường y, cô bật khóc vì hạnh phúc') kết thúc trọn vẹn mạch truyện về ước mơ làm bác sĩ và ngày thi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Most Vietnam rural areas are well-known for their images of friendly farmers in conical hats, {{1}} paddies, and bamboo-hedged villages. Vietnamese people's lifestyle in these regions is {{2}} rooted in tradition, where villagers earn a living by working together in various jobs such as farming, raising livestock, making handicrafts, etc. The people {{3}} in rural areas are modest, patient, and hard-working, especially in Central Vietnam {{4}} they have to suffer {{5}} many seasonal natural disasters and harsh weather conditions. Rural Vietnam life is always cheaper {{6}} city life; however, because of the hard working conditions in the fields, many young people decide to work in industrial zones or pursue higher education in bigger cities.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "green stunning rice",
+            "B": "stunning green rice",
+            "C": "rice green stunning",
+            "D": "green rice stunning"
+          },
+          "correct_answer": "B",
+          "explanation": "Trật tự tính từ OSASCOMP: Quan điểm ('stunning') → Màu sắc ('green') → Danh từ bổ nghĩa ('rice') → 'stunning green rice paddies'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "deeply",
+            "B": "strongly",
+            "C": "quickly",
+            "D": "slowly"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'be deeply rooted in tradition' (bắt nguồn sâu xa / gắn bó sâu sắc với truyền thống).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "live",
+            "B": "living",
+            "C": "to live",
+            "D": "lived"
+          },
+          "correct_answer": "B",
+          "explanation": "Rút gọn mệnh đề quan hệ mang nghĩa chủ động: 'The people (who live) in rural areas' → 'The people living in rural areas'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "which",
+            "B": "why",
+            "C": "whose",
+            "D": "where"
+          },
+          "correct_answer": "D",
+          "explanation": "Trạng từ quan hệ chỉ nơi chốn thay cho 'in Central Vietnam' → dùng 'where'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "for",
+            "B": "of",
+            "C": "from",
+            "D": "in"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ: 'suffer from sth' (chịu đựng thiên tai, bệnh tật, khó khăn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "less",
+            "B": "to",
+            "C": "than",
+            "D": "then"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc so sánh hơn với tính từ ngắn: 'cheaper than' (rẻ hơn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "A black bear slowly walked into our yard. At that time we were cooking.",
+          "options": {
+            "A": "Before a black bear slowly walked into our yard, we were cooking.",
+            "B": "When a black bear slowly walked into our yard, we were cooking.",
+            "C": "A black bear slowly walked into our yard when we cooked.",
+            "D": "When a black bear slowly walked into our yard, we were cook."
+          },
+          "correct_answer": "B",
+          "explanation": "Hành động xen vào ('walked') chia Quá khứ đơn sau 'When', hành động đang diễn ra tại thời điểm đó ('were cooking') chia Quá khứ tiếp diễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "The last time I talked to my best friend was one month ago.",
+          "options": {
+            "A": "My best friend and I haven't talked for a month.",
+            "B": "I have talk to my best friend for a month at least.",
+            "C": "I talked to my best friend a month ago at last.",
+            "D": "I talked to my best friend after a month."
+          },
+          "correct_answer": "A",
+          "explanation": "'The last time + S + V2 + was + khoảng thời gian + ago' = 'S + haven't/hasn't + V3 + for + khoảng thời gian'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "doctor / advise / eat / more / vegetables.",
+          "options": {
+            "A": "My doctor advised me to eat more vegetables.",
+            "B": "My doctor advised me eating more vegetables.",
+            "C": "My doctor usually advises me eat more vegetables.",
+            "D": "My doctor advises me eating more vegetables."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'advise sb + to-V' (khuyên ai làm gì) → 'My doctor advised me to eat more vegetables.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I / know / Dalat / well / because / I / spend / childhood.",
+          "options": {
+            "A": "I know Dalat well because I spend my childhood there.",
+            "B": "I knew Dalat well as I have spent my childhood there.",
+            "C": "I have known Dalat for well because I spend my childhood.",
+            "D": "I know Dalat very well because I spent my childhood there."
+          },
+          "correct_answer": "D",
+          "explanation": "Hiện tại biết rõ về Đà Lạt (Hiện tại đơn 'know') vì đã trải qua tuổi thơ ở đó trong quá khứ (Quá khứ đơn 'spent').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": "/exam-media/f25-lt-img21.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the note say?",
+          "options": {
+            "A": "Can you lend me your notes?",
+            "B": "You must write down the information for me.",
+            "C": "What do we have to do for the next class?",
+            "D": "I didn't take notes in class."
+          },
+          "correct_answer": "C",
+          "explanation": "Ghi chú viết 'Help! Did you write down what we have to do for the next class? I've lost my notes.' — người viết làm mất vở ghi nên muốn hỏi bài tập/việc cần làm cho buổi học tới.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": "/exam-media/f25-lt-img22.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Go to the 3rd floor if you want toys at full price.",
+            "B": "The 3rd floor is closed for a private toy party.",
+            "C": "Parents can go to the 3rd floor for children's clothes.",
+            "D": "There haven't been any clothes stores on the 3rd floor until now."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi 'TODAY ON 3RD FLOOR: A new clothes shop for children / Toys: 30% off' → phụ huynh có thể lên tầng 3 để mua quần áo trẻ em (đáp án C đúng; đồ chơi đang giảm 30% chứ không bán nguyên giá).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Tourists and locals in the capital city of Hanoi will have an opportunity to enjoy a feast of dazzling light and traditional music and a taste of Vietnamese educational history while engaging in the night tour to the Van Mieu Quoc Tu Giam (Temple of Literature) in the heart of Hanoi. The service, which was officially launched on October 29, is the fourth tour of this kind in Hanoi, following those at the Hoa Lo Prison Relic, the Thang Long Imperial Citadel, and the Vietnam Museum of Literature. The Temple of Literature's night tour offers tourists an entirely <b><u>different</u></b> experience as compared to the daytime visit since it uses technology and lighting, rather than the theatrical format applied to other tours. Visitors are taken to different areas in the Temple of Literature, from the gate to various key places inside the complex. A <b><u>centerpiece</u></b> of the tour is in the Thai Hoc Hall, which is transformed on the theme of \"Tinh hoa dao hoc\" (Essence of Education) by the sparkling lighting system and 3D-mapping technology, telling the stories about the history of the first Vietnamese imperial university. Meanwhile, Khue Van Cac (Constellation of Literature Pavilion) serves as a venue for stellar traditional music performances; Vuon Bia Tien Si (Laureate Stelae Garden) gives visitors a better insight into the list of scholar figures with support of the mapping presentation; and Dai Thanh spotlights images of examination hall through the virtual reality technology.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt12-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "The Temple of Literature in Hanoi is under repair.",
+            "B": "The night tour at the Temple of Literature provides a unique experience for visitors.",
+            "C": "Hanoi is becoming a popular destination for international tourists because of the night tours.",
+            "D": "The Vietnamese government is investing in cultural tourism experiences."
+          },
+          "correct_answer": "B",
+          "explanation": "Toàn bài giới thiệu tour đêm Văn Miếu – Quốc Tử Giám với ánh sáng, âm nhạc, công nghệ 3D mapping và thực tế ảo mang đến trải nghiệm hoàn toàn khác biệt, độc đáo cho du khách.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-reading-q2",
+          "order_in_group": 2,
+          "prompt": "What is the main purpose of the night tour to the Van Mieu Quoc Tu Giam (Temple of Literature) in Hanoi?",
+          "options": {
+            "A": "To showcase the architectural design of the temple",
+            "B": "To offer a dazzling light and traditional music experience",
+            "C": "To teach visitors about Vietnamese educational history",
+            "D": "To advertise the traditional music of Vietnam"
+          },
+          "correct_answer": "C",
+          "explanation": "Mục đích cốt lõi của tour đêm với chủ đề 'Tinh hoa đạo học' qua nhà Thái Học, Vườn Bia Tiến Sĩ và sân Đại Thành là giúp du khách tìm hiểu về lịch sử giáo dục Việt Nam.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>different</u> is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "various",
+            "B": "similar",
+            "C": "diverse",
+            "D": "noticeable"
+          },
+          "correct_answer": "B",
+          "explanation": "'different' (khác biệt) trái nghĩa với 'similar' (tương tự, giống nhau).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What is the key difference between the daytime and night tour experiences at the Temple of Literature?",
+          "options": {
+            "A": "The night tour uses technology and lighting, while the day tour uses a theatrical format.",
+            "B": "The night tour focuses on traditional music performances, while the day tour focuses on historical facts.",
+            "C": "The night tour is more expensive than the daytime tour.",
+            "D": "The night tour is only available on weekends, while the daytime tour is available every day."
+          },
+          "correct_answer": "A",
+          "explanation": "Bài đọc nêu điểm khác biệt của tour đêm là sử dụng công nghệ và ánh sáng thay cho hình thức sân khấu hóa ('uses technology and lighting, rather than the theatrical format').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What type of technology is used to enhance the visitor experience in the Laureate Stelae Garden during the night tour?",
+          "options": {
+            "A": "3D-mapping technology",
+            "B": "Virtual reality technology",
+            "C": "Sparkling lighting system",
+            "D": "Mapping presentation"
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc nêu rõ: 'Vuon Bia Tien Si (Laureate Stelae Garden) gives visitors a better insight into the list of scholar figures with support of the mapping presentation'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word <u>centerpiece</u> is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "a decorative piece",
+            "B": "the focus of attention",
+            "C": "a part of something",
+            "D": "a middle point"
+          },
+          "correct_answer": "B",
+          "explanation": "'centerpiece' trong ngữ cảnh này có nghĩa là điểm nhấn, tâm điểm thu hút sự chú ý nhất của tour ('the focus of attention').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt12-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 12",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Dreams can sometimes feel like time travel — pulling on memories to help people revisit individuals and places from the past. {{1}} in which the dreamer lived while growing up. But what exactly is the meaning of dreaming about your childhood home?</p><p>{{2}} After all, everybody has different histories and feelings about where they grew up, and the dream may draw upon those personal experiences. As a result, dreaming of your childhood home may bring up many emotions, {{3}} for a long period of time.</p><p>There are a few things to consider that may help you decipher the message that your dreams are trying to convey. How did you feel in that home? Were you alone in your dream? Were you grown, or were you small again? {{4}}, may provide insight into the dream's meaning.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "The answer will change depending on the dreamer.",
+        "B": "especially if you haven't revisited or thought about this location",
+        "C": "In fact, one extremely common setting for dreams is inside a childhood home or another location",
+        "D": "All these details, as well as your feelings about them"
+      },
+      "questions": [
+        {
+          "id": "f25-lt12-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Cụm 'another location' ở cuối câu C nối liền mạch với mệnh đề quan hệ 'in which the dreamer lived while growing up'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Ngay sau câu hỏi 'But what exactly is the meaning...?' cần câu trả lời mở đầu đoạn 2 → A ('The answer will change depending on the dreamer.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau dấu phẩy nối tiếp ý về cảm xúc và kết hợp với 'for a long period of time' → B ('especially if you haven't revisited or thought about this location').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt12-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Cần cụm danh từ làm chủ ngữ cho động từ 'may provide' tổng hợp các câu hỏi vừa nêu → D ('All these details, as well as your feelings about them').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

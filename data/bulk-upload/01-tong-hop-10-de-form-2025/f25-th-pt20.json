@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TH20",
+  "exam_title": "Đề Form 2025 (Tổng hợp) — Practice Test 20",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TONG_HOP_PRACTICE_TESTS_1-20.docx",
+  "groups": [
+    {
+      "id": "f25-th20-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "monkey<u>s</u>",
+            "B": "reptile<u>s</u>",
+            "C": "spider<u>s</u>",
+            "D": "parrot<u>s</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-s' trong 'parrots' /ˈpærəts/ (sau âm vô thanh /t/) phát âm là /s/; các từ còn lại ('monkeys', 'reptiles', 'spiders') phát âm là /z/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "adm<u>i</u>re",
+            "B": "des<u>i</u>gn",
+            "C": "benef<u>i</u>t",
+            "D": "dynam<u>i</u>te"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'benefit' /ˈbenɪfɪt/ phát âm là /ɪ/; các từ còn lại ('admire', 'design', 'dynamite') phát âm là /aɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "garbage",
+            "B": "purpose",
+            "C": "bureau",
+            "D": "bamboo"
+          },
+          "correct_answer": "D",
+          "explanation": "'bamboo' /ˌbæmˈbuː/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('garbage', 'purpose', 'bureau') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "mineral",
+            "B": "conclusive",
+            "C": "volcanic",
+            "D": "distinguish"
+          },
+          "correct_answer": "A",
+          "explanation": "'mineral' /ˈmɪnərəl/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('conclusive', 'volcanic', 'distinguish') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Daniel: \"What did you think of the film?\"\nNancy: \"______\"",
+          "options": {
+            "A": "I thought a lot about it.",
+            "B": "It had such a wonderful story.",
+            "C": "I'd love to come with you.",
+            "D": "We could see another film."
+          },
+          "correct_answer": "B",
+          "explanation": "Daniel hỏi cảm nhận về bộ phim ('What did you think of the film?') → câu nhận xét phù hợp là 'It had such a wonderful story.' (Bộ phim có cốt truyện thật tuyệt vời).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Many countries must try to control the growth of the ______.",
+          "options": {
+            "A": "environment",
+            "B": "population",
+            "C": "disaster",
+            "D": "destruction"
+          },
+          "correct_answer": "B",
+          "explanation": "'control the growth of the population' (kiểm soát sự gia tăng dân số) phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Chess is a great game to play, but sometimes it ______ too much time.",
+          "options": {
+            "A": "spends",
+            "B": "has",
+            "C": "requests",
+            "D": "takes"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'It takes + thời gian' (tốn bao nhiêu thời gian); còn 'spend' cần chủ ngữ chỉ người.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Always ______ the tap when you are not using it.",
+          "options": {
+            "A": "look after",
+            "B": "switch on",
+            "C": "turn off",
+            "D": "go off"
+          },
+          "correct_answer": "C",
+          "explanation": "'turn off the tap' (khóa/tắt vòi nước) khi không sử dụng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Deforestation can lead to more frequent and serious ______ by removing trees that help to keep water.",
+          "options": {
+            "A": "floods",
+            "B": "earthquakes",
+            "C": "storms",
+            "D": "droughts"
+          },
+          "correct_answer": "A",
+          "explanation": "Phá rừng làm mất cây giữ nước nên dễ dẫn tới lũ lụt ('floods') thường xuyên và nghiêm trọng hơn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Running is now very popular with teenagers in many countries ______ as a sport and as a way of keeping fit.",
+          "options": {
+            "A": "either",
+            "B": "neither",
+            "C": "both",
+            "D": "not only"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc liên từ tương quan: 'both ... and ...' (vừa ... vừa ...).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "As a child, I ______ my weekends playing with my friends in the park.",
+          "options": {
+            "A": "was spending",
+            "B": "used to spend",
+            "C": "have spent",
+            "D": "would be spending"
+          },
+          "correct_answer": "B",
+          "explanation": "Diễn tả thói quen lặp đi lặp lại thời thơ ấu ('As a child') → dùng 'used to spend'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "The UFOs ______ were seen flying over the city were a mystery to everyone.",
+          "options": {
+            "A": "what",
+            "B": "who",
+            "C": "whose",
+            "D": "that"
+          },
+          "correct_answer": "D",
+          "explanation": "Đại từ quan hệ thay thế cho vật ('The UFOs') làm chủ ngữ trong mệnh đề quan hệ xác định → dùng 'that'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>To stay healthy while working, try these easy tips:</p><ul class='list-disc pl-5 space-y-1.5'><li>Take breaks to stand up and {{1}} around.</li><li>Drink {{2}} water all day to stay healthy.</li><li>{{3}} your desk clean and tidy to feel better.</li><li>If you feel tired, {{4}} some deep breaths to feel relaxed.</li></ul>",
+      "passage_title": "Staying Healthy at Work",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "move",
+            "B": "come",
+            "C": "leave",
+            "D": "look"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'move around' (đi lại, vận động xung quanh) sau khi ngồi làm việc lâu.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "many",
+            "B": "enough",
+            "C": "little",
+            "D": "more"
+          },
+          "correct_answer": "B",
+          "explanation": "'Drink enough water' (uống đủ nước cả ngày để giữ sức khỏe); 'water' là danh từ không đếm được nên loại 'many'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Forget",
+            "B": "Open",
+            "C": "Keep",
+            "D": "Hide"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'keep sth + adj' → 'Keep your desk clean and tidy' (giữ bàn làm việc sạch sẽ gọn gàng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "take",
+            "B": "stop",
+            "C": "wait",
+            "D": "run"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'take some deep breaths' (hít thở sâu vài hơi để thư giãn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Basketball is a well-liked game played everywhere. Here's some basic info about it. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> The game is played with two teams of five players each, who try to get points by throwing the ball into the other team's basket.</p><p><b>b.</b> Basketball was created in the late 1800s and has since become a big sport around the world.</p><p><b>c.</b> It needs skills like bouncing the ball, passing, and shooting, and is famous for its fast speed and many points scored.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-a-c",
+            "B": "a-b-c",
+            "C": "c-a-b",
+            "D": "b-c-a"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự hợp lý: (b) Nguồn gốc ra đời và sự phổ biến của bóng rổ → (a) Luật chơi cơ bản (2 đội, mỗi đội 5 người ghi điểm vào rổ) → (c) Các kỹ năng cần thiết và đặc trưng tốc độ cao.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Many top players and teams play in famous leagues around the world.",
+            "B": "Basketball is often played in schools and local centres.",
+            "C": "The game is also liked in many countries outside the United States.",
+            "D": "Teams often train for many hours a day to get better."
+          },
+          "correct_answer": "D",
+          "explanation": "Nối tiếp câu (c) nói về các kỹ năng khó và tốc độ nhanh của môn bóng rổ, câu D ('Các đội thường tập luyện nhiều giờ mỗi ngày để tiến bộ hơn') khép lại đoạn văn hợp lý.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Imagine a kitchen without electricity. There is no fridge, no washing machine and no microwave. What difference have {{1}} things made to everyday life?</p><p>Let's start with the fridge. It keeps things cool, and this means that fresh items stay good to eat and drink for longer. Before fridges began to appear in homes in the 1940s, people {{2}} to buy fresh food like meat and milk every day. The bad thing about this was daily shopping. Most people didn't have a car at this time so they could only buy what they could {{3}}. The good thing, perhaps, was that people didn't throw away as much food.</p><p>In the UK, people started to buy washing machines in the 1950s and 60s. Before then, all washing was done by hand, and this took {{4}} of time. In some countries, one day a week was used just for washing clothes and sheets. How much time do your parents spend washing clothes?</p><p>The invention of the microwave oven in the 1960s changed the {{5}} people prepared meals. Food scientists have said it has also reduced the amount of home-cooked food {{6}} people eat. How many of your meals come from the microwave?</p>",
+      "passage_title": "Life Without Electricity",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "this",
+            "B": "these",
+            "C": "that",
+            "D": "those"
+          },
+          "correct_answer": "B",
+          "explanation": "'things' là danh từ số nhiều vừa được nhắc ngay câu trước (tủ lạnh, máy giặt, lò vi sóng) → dùng 'these'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "had",
+            "B": "have",
+            "C": "has",
+            "D": "having"
+          },
+          "correct_answer": "A",
+          "explanation": "Ngữ cảnh quá khứ ('Before fridges began to appear in homes in the 1940s') → dùng quá khứ đơn 'had to buy' (đã phải mua).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "carry",
+            "B": "fetch",
+            "C": "bring",
+            "D": "take"
+          },
+          "correct_answer": "A",
+          "explanation": "Không có ô tô nên mọi người chỉ có thể mua lượng đồ mà họ mang/xách về được ('what they could carry').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "lot",
+            "B": "lots",
+            "C": "many",
+            "D": "much"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định 'lots of + danh từ không đếm được' → 'took lots of time' (tốn rất nhiều thời gian); 'lot' phải có 'a' đứng trước.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "action",
+            "B": "plan",
+            "C": "how",
+            "D": "way"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ 'the way + S + V' → 'changed the way people prepared meals' (thay đổi cách mọi người chuẩn bị bữa ăn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "where",
+            "B": "who",
+            "C": "which",
+            "D": "what"
+          },
+          "correct_answer": "C",
+          "explanation": "Đại từ quan hệ thay cho danh từ chỉ vật ('home-cooked food') làm tân ngữ cho 'eat' → dùng 'which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "I cannot run a marathon if I don't train very hard.",
+          "options": {
+            "A": "I cannot run a marathon although I train very hard.",
+            "B": "I train very hard, and I can run a marathon now.",
+            "C": "Unless I train very hard, I cannot run a marathon.",
+            "D": "I will train very hard unless I can run a marathon."
+          },
+          "correct_answer": "C",
+          "explanation": "'if I don't train very hard' = 'Unless I train very hard' (Trừ khi tôi tập luyện rất chăm chỉ, tôi không thể chạy ma-ra-tông).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "Mike used to pass these skills down to his son.",
+          "options": {
+            "A": "Mike used to be taught these skills by his son.",
+            "B": "Mike used to teach these skills to his son.",
+            "C": "These skills used to be taught by his son.",
+            "D": "These skills were passed through generations."
+          },
+          "correct_answer": "B",
+          "explanation": "'pass skills down to someone' (truyền lại kỹ năng cho ai) đồng nghĩa với 'teach these skills to his son'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "more / developed / a city / be / more / food / people / throw away.",
+          "options": {
+            "A": "The more developed a city is, the more food people throw away.",
+            "B": "More developed a city is, more food people will throw away.",
+            "C": "The more developed a city is, more food people throw away.",
+            "D": "More developed a city is, the more food people throw away."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc so sánh kép 'The + so sánh hơn + S + V, the + so sánh hơn + S + V' (Thành phố càng phát triển, người dân càng vứt bỏ nhiều thức ăn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "We all / wish / people / live / in peace / have / happy life.",
+          "options": {
+            "A": "We all wish the people can live in peace and have a happy life.",
+            "B": "We all wish people are living in peace and having a happy life.",
+            "C": "We all wish people could live in peace and have a happy life.",
+            "D": "We all wish people lived in peace and have a happy life."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu ước với 'wish' cần lùi thì → 'could live ... and have ...' (câu D sai vì 'lived' và 'have' không đồng thì; A và B không lùi thì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": "/exam-media/f25-th-img17.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Dogs cannot be taken into this place as it is a children's play area.",
+            "B": "Dogs are not allowed to play with children in this area.",
+            "C": "Don't let your children play here because of the dogs.",
+            "D": "Dogs are not safe for children in this play area."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo ghi 'CHILDREN'S PLAY AREA – NO DOGS ALLOWED' kèm vòng tròn đỏ gạch chéo hình con chó → không được đưa chó vào khu vui chơi trẻ em này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": "/exam-media/f25-th-img18.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "There are no more than 5 adults on this ride.",
+            "B": "Children in groups of 5 must have an adult with them.",
+            "C": "Children less than 5 years old cannot go on this ride alone.",
+            "D": "Adults are not allowed on this ride."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi 'CHILDREN UNDER 5 MUST HAVE AN ADULT WITH THEM ON THIS RIDE.' → trẻ dưới 5 tuổi không được đi trò chơi này một mình mà phải có người lớn đi cùng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>It was Tammy's birthday, but she was annoyed. She normally enjoyed her birthday because her family always made it a very special day. She usually got the big present which she wanted, because she made sure everyone knew what that was many months before the actual day. Tammy expected her birthday party this evening to be just as good as always. Her family had understood all her comments about having a better bicycle, hadn't they?</p><p>Tammy was annoyed, because today was not only the day of her birthday. It was also the day of the chemistry examination which would decide whether she would get into medical school. She had to get an A+ to go with her other excellent results. It was her favourite subject, but she was still not happy. Why couldn't she just enjoy her birthday and have the examination a few days later?</p><p>As Tammy went into the exam room, her main feeling moved from anger to worry. She sat down and opened the question paper. Question 1 … easy. 2 … easy! As she turned each page, she knew all the answers. She had studied hard, but this was incredible!</p><p>Tammy arrived home feeling wonderful. She knew she would get the result she needed in chemistry and her new bicycle, too!</p><p>As she climbed into bed that night, with her new video games box beside her, she smiled. There would be other birthdays, but she would only take that exam once.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th20-reading-q1",
+          "order_in_group": 1,
+          "prompt": "Tammy wished that ______.",
+          "options": {
+            "A": "she didn't have to take the chemistry exam",
+            "B": "she had revised more for the chemistry exam",
+            "C": "the chemistry exam was on another day",
+            "D": "the medical school did not require a good pass in chemistry"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 nêu suy nghĩ của Tammy: 'Why couldn't she just enjoy her birthday and have the examination a few days later?' → cô ước kỳ thi Hóa diễn ra vào ngày khác.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-reading-q2",
+          "order_in_group": 2,
+          "prompt": "A good title for this story would be:",
+          "options": {
+            "A": "Don't expect too much.",
+            "B": "You win some, you lose some.",
+            "C": "Win the important things.",
+            "D": "Don't worry, be happy."
+          },
+          "correct_answer": "C",
+          "explanation": "Dù không nhận được chiếc xe đạp như mong đợi (mà nhận hộp trò chơi điện tử), Tammy vẫn mỉm cười vì 'còn nhiều sinh nhật khác nhưng kỳ thi đó chỉ có một lần' → tiêu đề phù hợp nhất là 'Win the important things.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-reading-q3",
+          "order_in_group": 3,
+          "prompt": "Which statement is TRUE according to the passage?",
+          "options": {
+            "A": "Tammy's big birthday present from her parents was always a surprise present.",
+            "B": "Tammy wanted a bicycle for her big present this year.",
+            "C": "Tammy had never had a bicycle before.",
+            "D": "Tammy's exam was the first of many important exams."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 1 cho biết Tammy đã gợi ý về việc có một chiếc xe đạp tốt hơn ('having a better bicycle') cho món quà sinh nhật năm nay → B đúng (C sai vì 'a better bicycle' chứng tỏ cô đã có xe đạp rồi).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What did Tammy want for her birthday this year?",
+          "options": {
+            "A": "a new video game",
+            "B": "a better bicycle",
+            "C": "a surprise party",
+            "D": "a trip to the beach"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 1 nêu rõ cô muốn 'a better bicycle' (một chiếc xe đạp tốt hơn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What was Tammy's main concern regarding the chemistry exam?",
+          "options": {
+            "A": "She needed an A+ to get into medical school.",
+            "B": "She didn't study enough.",
+            "C": "She forgot her textbooks.",
+            "D": "She was afraid of the exam format."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 nêu: 'the chemistry examination which would decide whether she would get into medical school. She had to get an A+...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-reading-q6",
+          "order_in_group": 6,
+          "prompt": "How did Tammy feel after finishing the exam?",
+          "options": {
+            "A": "Disappointed",
+            "B": "Indifferent",
+            "C": "Confident and happy",
+            "D": "Frustrated"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 4 nêu rõ: 'Tammy arrived home feeling wonderful. She knew she would get the result she needed in chemistry...' → cô cảm thấy tự tin và vui vẻ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th20-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Playing team sports like football, basketball, or volleyball is not only fun but also helps build teamwork skills. When people play in a team, they learn how to communicate and work together. {{1}}. This is important for both children and adults. Team sports also help improve physical fitness and overall health. It encourages {{2}}. It teaches people how to win and lose with respect. People often feel a sense of belonging when they are part of a team. {{3}}. For many, playing sports is also a way to make friends and build confidence. Whether in school or at a community centre, {{4}}.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "team sports can bring people together",
+        "B": "This helps them in daily life and work",
+        "C": "discipline and fair play",
+        "D": "It's a good way to stay active"
+      },
+      "questions": [
+        {
+          "id": "f25-th20-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "'This' thay cho kỹ năng giao tiếp và làm việc nhóm vừa nêu ở câu trước → B ('This helps them in daily life and work').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Sau động từ 'It encourages' cần cụm danh từ làm tân ngữ → C ('discipline and fair play').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Cần câu hoàn chỉnh viết hoa đầu câu tiếp nối lợi ích của việc tham gia thể thao đồng đội → D ('It's a good way to stay active').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th20-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau mệnh đề trạng ngữ 'Whether in school or at a community centre,' cần mệnh đề chính viết thường khép lại đoạn văn → A ('team sports can bring people together').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT19",
+  "exam_title": "Đề luyện tập Form 2025 — Test 19",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt19-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>h</u>omework",
+            "B": "r<u>h</u>ythm",
+            "C": "per<u>h</u>aps",
+            "D": "<u>h</u>unt"
+          },
+          "correct_answer": "B",
+          "explanation": "Âm 'h' trong 'rhythm' /ˈrɪðəm/ là âm câm, còn trong 'homework', 'perhaps', 'hunt' được phát âm là /h/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "scheme<u>s</u>",
+            "B": "receive<u>s</u>",
+            "C": "begin<u>s</u>",
+            "D": "laugh<u>s</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-s' trong 'laughs' /lɑːfs/ phát âm là /s/ (sau phụ âm vô thanh /f/), còn trong 'schemes', 'receives', 'begins' phát âm là /z/ (sau các âm hữu thanh /m/, /v/, /n/).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "ecological",
+            "B": "opportunity",
+            "C": "itinerary",
+            "D": "anniversary"
+          },
+          "correct_answer": "C",
+          "explanation": "'itinerary' /aɪˈtɪnərəri/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (ecological, opportunity, anniversary) nhấn vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "leftover",
+            "B": "artisan",
+            "C": "handicraft",
+            "D": "pottery"
+          },
+          "correct_answer": "B",
+          "explanation": "Theo chuẩn Anh-Anh (SGK Global Success 9), 'artisan' /ˌɑːtɪˈzæn/ có trọng âm chính rơi vào âm tiết thứ 3; các từ còn lại (leftover, handicraft, pottery) nhấn vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "My mother told me to go shopping since we were ______ milk and Coke.",
+          "options": {
+            "A": "using out",
+            "B": "running out of",
+            "C": "looking for",
+            "D": "taking care of"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'run out of something' nghĩa là hết / cạn kiệt thứ gì đó (sắp hết sữa và nước ngọt nên mẹ bảo đi mua).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "What ______ tourists often spend time ______ in Hanoi?",
+          "options": {
+            "A": "does - do",
+            "B": "do - do",
+            "C": "do - doing",
+            "D": "do - does"
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ ngữ số nhiều 'tourists' dùng trợ động từ 'do', kết hợp cấu trúc 'spend time + V-ing' → 'do - doing'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "This year, the city council has invested more in protecting and improving ______ public amenities such as parks and children's playgrounds.",
+          "options": {
+            "A": "the",
+            "B": "an",
+            "C": "Ø (no article)",
+            "D": "a"
+          },
+          "correct_answer": "C",
+          "explanation": "'public amenities' là danh từ đếm được số nhiều mang nghĩa chung chung → không dùng mạo từ (Ø).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "The ______ she tried to explain, the ______ they wanted to listen, as she was not an honest person.",
+          "options": {
+            "A": "more - more",
+            "B": "less - more",
+            "C": "worse - better",
+            "D": "more - less"
+          },
+          "correct_answer": "D",
+          "explanation": "Vì cô ấy không trung thực nên cô càng cố giải thích nhiều ('The more'), họ lại càng ít muốn nghe ('the less').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Mi is talking to John about the good news she has just received.\n- Mi: \"I have been awarded a full scholarship into Harvard.\"\n- John: \"______\"",
+          "options": {
+            "A": "Congratulations!",
+            "B": "How come?",
+            "C": "It was impossible.",
+            "D": "Thank you so much."
+          },
+          "correct_answer": "A",
+          "explanation": "Mi báo tin vui nhận được học bổng toàn phần Harvard → đáp lại lịch sự và phù hợp nhất là chúc mừng: 'Congratulations!'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "A police officer makes people ______ the law and solves crimes.",
+          "options": {
+            "A": "obey",
+            "B": "protect",
+            "C": "keep",
+            "D": "prevent"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'obey the law' (tuân thủ pháp luật).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Samsung called ______ the project to develop a new electronic product that can replace smartphones and smartwatches.",
+          "options": {
+            "A": "off",
+            "B": "on",
+            "C": "for",
+            "D": "with"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'call off' nghĩa là hủy bỏ (dự án). 'call on' là ghé thăm/kêu gọi ai, 'call for' là đòi hỏi/kêu gọi điều gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "The bus is often late, ______ it often updates the bus stops on an app, ______ I can plan my own trip in advance.",
+          "options": {
+            "A": "so - but",
+            "B": "or - so",
+            "C": "but - so",
+            "D": "so - or"
+          },
+          "correct_answer": "C",
+          "explanation": "Vế 1 và vế 2 tương phản (hay đến muộn NHƯNG có cập nhật trên ứng dụng → 'but'); vế 3 chỉ kết quả (NÊN tôi có thể lên kế hoạch trước → 'so').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ul class='list-disc pl-5 space-y-1.5'><li><b>Travel in Groups:</b> Whenever possible, hike or explore {{1}} a companion or group.</li><li><b>Inform Someone:</b> Always let someone {{2}} your plans and expected return time.</li><li><b>Be Aware of Weather Changes:</b> Mountain weather can change rapidly. Be prepared to turn back if {{3}} conditions worsen.</li><li><b>Carry a First Aid Kit:</b> Be equipped to handle minor injuries or emergencies.</li><li><b>Know Emergency Contacts:</b> Familiarize yourself with local emergency services and have a plan {{4}} an emergency.</li></ul>",
+      "passage_title": "Safety Tips for Mountain Climbers",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "at",
+            "D": "with"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng giới từ 'with' (cùng với): đi bộ đường dài hoặc khám phá cùng người đồng hành hay một nhóm.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "knows",
+            "B": "know",
+            "C": "to know",
+            "D": "knowing"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'let somebody + V-inf (nguyên mẫu không to)' → 'let someone know'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "the",
+            "B": "Ø (no article)",
+            "C": "a",
+            "D": "an"
+          },
+          "correct_answer": "B",
+          "explanation": "Danh từ số nhiều 'conditions' dùng theo nghĩa chung (điều kiện thời tiết/đường sá nói chung) → không dùng mạo từ (Ø): 'if conditions worsen'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "unless",
+            "B": "despite",
+            "C": "in case of",
+            "D": "if"
+          },
+          "correct_answer": "C",
+          "explanation": "Trước cụm danh từ 'an emergency' cần cụm giới từ 'in case of' (phòng trường hợp khẩn cấp); 'if' và 'unless' đi với mệnh đề.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Once upon a time, a young lady named Mia decided to transform her life after feeling exhausted from carrying extra weight. She started by incorporating healthy meals into her diet, swapping sugary snacks for vibrant fruits and vegetables. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Gradually, friends and family began to compliment her radiant smile and energy, inspiring her even further.</p><p><b>b.</b> Each morning, she laced up her sneakers and took long walks in the nearby park, where she found peace in nature.</p><p><b>c.</b> As the weeks passed, Mia noticed not only the change in her body but also a newfound confidence blooming within her.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-a-c",
+            "B": "c-b-a",
+            "C": "a-c-b",
+            "D": "a-b-c"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự hợp lý: sau thay đổi chế độ ăn ở câu mở đầu → (b) kết hợp thói quen đi bộ mỗi sáng → (a) dần dần bạn bè và gia đình khen ngợi năng lượng tích cực của cô → (c) qua nhiều tuần, Mia nhận ra cả sự thay đổi ngoại hình lẫn sự tự tin mới.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Finally, Mia decided to apply for a scholarship to study abroad for two years after she had lost enough weight.",
+            "B": "Although she was thinner than before, she loved to wear oversized clothes everywhere.",
+            "C": "In the end, Mia's family was very proud of her journey.",
+            "D": "In the end, Mia realized that the journey was about more than just losing weight; it was about embracing a healthier, happier version of herself."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu D tổng kết sâu sắc và trọn vẹn nhất thông điệp về hành trình thay đổi lối sống khỏe mạnh và tự tin của Mia.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Artificial intelligence (AI) image generators are new and creative tools that use artificial intelligence and machine learning to create or edit images in various ways. These tools empower users to manipulate images. With them, you can change an image's style, color, and content or improve the overall quality of an image. You can even create an entirely new image just by {{1}} a prompt.</p><p>{{2}}, you could give a prompt of a penguin as James Bond and {{3}} an image showing a penguin wearing a James Bond outfit. Many generators come with prompt capabilities. Several also allow you to choose the style in {{4}} you want your piece to copy. You could choose between anime or cartoon, realism, Sci-Fi, and more. These AI image-generation tools have opened {{5}} to new creative endeavors for {{6}} graphic designers and artists alike. These tools help creatives produce stunning visuals and digital assets easier than doing everything by hand.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "enter",
+            "B": "entering",
+            "C": "to enter",
+            "D": "entered"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'by' động từ phải ở dạng V-ing → 'by entering a prompt' (bằng cách nhập một câu lệnh).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "For example",
+            "B": "However",
+            "C": "Although",
+            "D": "In addition"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu này đưa ra ví dụ minh họa cụ thể (nhập prompt chim cánh cụt mặc đồ James Bond) cho ý vừa nêu ở đoạn trước → dùng 'For example'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "end up to",
+            "B": "end with",
+            "C": "end up with",
+            "D": "end at"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'end up with something' nghĩa là cuối cùng nhận được kết quả là thứ gì đó.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "where",
+            "B": "who",
+            "C": "which",
+            "D": "that"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau giới từ 'in' thay thế cho danh từ chỉ vật 'the style' chỉ dùng đại từ quan hệ 'which' ('in which'), không dùng 'that' hay 'where'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "windows",
+            "B": "ways",
+            "C": "boxes",
+            "D": "doors"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ cố định: 'open doors to something' (mở ra cánh cửa / cơ hội đến với điều gì mới).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "both",
+            "B": "such",
+            "C": "so",
+            "D": "all"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc liên từ tương quan: 'both A and B' ('both graphic designers and artists alike').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "You spend time more properly. You have more time to rest.",
+          "options": {
+            "A": "The more properly you spend your time, the less time you have to rest.",
+            "B": "The more properly you spent your time, the more time you had to rest.",
+            "C": "The more properly you spend your time, the more time you have to rest.",
+            "D": "The properlier you spend your time, the less time you have to rest."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc so sánh kép ở thì Hiện tại đơn: 'The more properly you spend your time, the more time you have to rest.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "The girl next door asked: \"Would you like to watch a movie tomorrow?\"",
+          "options": {
+            "A": "The girl next door asked if I liked to watch a movie tomorrow.",
+            "B": "The girl next door asked if I would like to watch a movie the following day.",
+            "C": "The girl next door told me to watch a movie the following day.",
+            "D": "The girl next door invited me to watch a movie the following day."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu mời lịch sự 'Would you like to + V...?' khi chuyển sang câu tường thuật dùng cấu trúc 'invite somebody to do something', và 'tomorrow' đổi thành 'the following day'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "I / want / spend / that money / educate / my children.",
+          "options": {
+            "A": "I want to spend that money to educate my children.",
+            "B": "I want to spend that money on educating my children.",
+            "C": "I want spending that money educating my children.",
+            "D": "I want to spend that money educate my children."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'want to V' và 'spend money on + V-ing' (chi tiền vào việc gì) → chọn B.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "My father / suggested / I / buy / a smart watch / so that / I / call / navigate / same time.",
+          "options": {
+            "A": "My father suggested I buy a smart watch so that I can call and navigate at the same time.",
+            "B": "My father suggested I bought a smart watch so that I call and navigate at the same time.",
+            "C": "My father suggested I buy a smart watch so that I could call and navigate at the same time.",
+            "D": "My father suggested I buy a smart watch so that I called and navigated at the same time."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc giả định 'suggest (that) S + (should) + V-inf' ('I buy') kết hợp mệnh đề chỉ mục đích 'so that + S + could + V' hòa hợp thì quá khứ với 'suggested'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": "/exam-media/f25-lt-img35.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "No parking",
+            "B": "Do not enter",
+            "C": "Danger ahead",
+            "D": "There's nothing ahead"
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo hình tam giác có dấu chấm than (!) bên trong là biển cảnh báo nguy hiểm phía trước ('Danger ahead').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": "/exam-media/f25-lt-img36.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "The swimming course for children under 9 is at 10 a.m. Saturday.",
+            "B": "Children under 9 have a swimming class after 10 a.m. Saturday.",
+            "C": "A 10-year-old boy can join the swimming course at 10 a.m. Saturday.",
+            "D": "Children older than 9 join the swimming course before 10 a.m. Saturday."
+          },
+          "correct_answer": "A",
+          "explanation": "Thông báo ghi 'UNDER 9'S SWIMMING COURSE / SATURDAY 10 A.M.' nghĩa là khóa học bơi cho trẻ dưới 9 tuổi diễn ra lúc 10 giờ sáng thứ Bảy → chọn A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>If you are planning a trip to Shangri-La, it probably means you have visited Lijiang already. You are now looking for something else to do in the area. Thanks to the recent infrastructures like a new highway and the high-speed railway, it's now quite convenient to visit this little Tibetan city. Technically, you can even do it on a day trip, but I recommend staying a few nights.</p><p>Until December 17, 2001, Shangri-La was called Zhongdian, but the name was changed to match the mystical place James Hilton talked about in his novel \"Lost Horizon\". It was a marketing move to get more tourists. In the novel, Shangri-La is an ancient and secret city of wise men, gathered from all over the world, of different sexes, cultures, religions, and temperaments, who live extremely long lives and are truly happy.</p><p>The city lies at an elevation of about 3,100 meters, so it's pretty cold in winter. It can rain often in summer so it's better to visit in spring or autumn. Regardless of when you decide to go, try to avoid all the national holidays and the month of August when students and teachers are on holiday. August is <b><u>exceptionally</u></b> crowded because most Chinese are trying to escape from the heat of the rest of the country. Remember that Shangri-La is at an altitude of 3,160 meters, so you might suffer from altitude sickness, especially if you fly from a much lower elevation.</p><p>Right next to the city is a small airport and a newly built high-speed train station. So you can either fly or get there by train. The other option is to get there by bus from Lijiang. There are buses every 20 minutes or so, and thanks to a new highway, it only takes 2.5 hours. If you <b><u>opt for</u></b> the bus, remember that foreigners cannot book the tickets in advance using an app, so you'll have to physically go to the bus station (bring your passport). I recommend doing so if you want to leave at a specific time because the tickets are quickly sold out. You cannot buy the return ticket from Shangri-La to Lijiang while you are in Lijiang. So I suggest booking the return ticket when you arrive in Shangri-La.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt19-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main purpose of the reading passage?",
+          "options": {
+            "A": "to promote Shangri-La as an attractive tourist destination",
+            "B": "to provide practical travel tips and advice for visiting Shangri-La",
+            "C": "to educate readers about the history and culture of Shangri-La",
+            "D": "to compare the real Shangri-La with the fictional city in the novel by James Hilton"
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc chủ yếu cung cấp các lời khuyên thực tế khi đi du lịch Shangri-La: thời gian lưu trú, mùa đẹp nhất, tránh tháng 8, lưu ý say độ cao, cách đi và đặt vé xe buýt → chọn B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-reading-q2",
+          "order_in_group": 2,
+          "prompt": "What was the previous name of Shangri-La?",
+          "options": {
+            "A": "Zhongdian",
+            "B": "Lijiang",
+            "C": "Tibetan City",
+            "D": "Lost Horizon"
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 nêu rõ: 'Until December 17, 2001, Shangri-La was called Zhongdian'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word \"<u>exceptionally</u>\" is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "shockingly",
+            "B": "especially",
+            "C": "completely",
+            "D": "hardly"
+          },
+          "correct_answer": "D",
+          "explanation": "'exceptionally' (đặc biệt, cực kỳ) trái nghĩa với 'hardly' (hầu như không).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What may be the disadvantage of visiting Shangri-La in the summer months?",
+          "options": {
+            "A": "The city may be less crowded.",
+            "B": "Rainfall can be higher.",
+            "C": "Temperatures are more comfortable.",
+            "D": "The airport and train station may be less busy."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu rõ: 'It can rain often in summer so it's better to visit in spring or autumn.' (mùa hè hay mưa nhiều → lượng mưa cao hơn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-reading-q5",
+          "order_in_group": 5,
+          "prompt": "Which of the following statements is NOT the reason why foreign tourists book the return ticket from Shangri-La to Lijiang when arriving in Shangri-La?",
+          "options": {
+            "A": "Tickets sell out quickly.",
+            "B": "Prices are lower when purchased locally.",
+            "C": "Foreigners cannot book tickets in advance using an app.",
+            "D": "The bus schedule is more reliable when purchased on-site."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 4 đề cập đến việc người nước ngoài không đặt được qua app (C), vé bán hết nhanh (A) và cần đi đúng giờ cụ thể, hoàn toàn không nhắc đến giá vé rẻ hơn khi mua tại chỗ → chọn B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The phrase \"<u>opt for</u>\" is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "pay for",
+            "B": "choose",
+            "C": "leave",
+            "D": "avoid"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'opt for' đồng nghĩa với 'choose' (lựa chọn phương án nào đó).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt19-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Matcha, a finely ground powder made from green tea leaves, is increasingly recognized for its benefits in weight management. This vibrant green tea is packed with antioxidants, which are known to enhance metabolism and promote fat loss. {{1}} Additionally, matcha contains a moderate amount of caffeine, which can provide a gentle energy boost and improve exercise performance, making workouts more effective. One of the key advantages of matcha is its ability to help people feel fuller for longer and reduce unhealthy snacking. By incorporating matcha into daily routines — {{2}} — people can enjoy its unique flavor while reaping its health benefits. Moreover, matcha's L-theanine content helps to reduce stress and anxiety, {{3}} For those looking to lose weight, matcha can serve as a delicious and beneficial addition to a balanced diet, supporting overall health and wellness while contributing to sustainable weight loss efforts. {{4}} seeking to enhance their weight loss journey naturally.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "whether in smoothies, lattes, or baked goods",
+        "B": "Studies suggest that the EGCG in matcha can help increase the body's calorie-burning rate, even during rest.",
+        "C": "which are often linked to emotional eating.",
+        "D": "Ultimately, matcha is a versatile option for anyone"
+      },
+      "questions": [
+        {
+          "id": "f25-lt19-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Nối tiếp câu nói về chất chống oxy hóa hỗ trợ trao đổi chất và đốt mỡ → B giải thích cụ thể về hợp chất EGCG trong matcha giúp tăng tốc độ đốt calo.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Cụm giải thích xen giữa hai dấu gạch ngang cho 'incorporating matcha into daily routines' → A ('dù là trong sinh tố, latte hay các món bánh nướng').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ không xác định sau dấu phẩy bổ nghĩa cho 'stress and anxiety' (số nhiều → 'which are') → chọn C.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt19-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Mở đầu câu kết trước cụm phân từ 'seeking to enhance...' → D ('Cuối cùng, matcha là một lựa chọn linh hoạt cho bất kỳ ai...').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

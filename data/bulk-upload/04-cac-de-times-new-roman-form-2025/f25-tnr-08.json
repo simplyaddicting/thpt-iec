@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TNR08",
+  "exam_title": "Đề Form 2025 (Times New Roman) — Đề số 8",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "Cac_de_Times_New_Roman.docx",
+  "groups": [
+    {
+      "id": "f25-tnr08-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>s</u>norkelling",
+            "B": "mea<u>s</u>ure",
+            "C": "land<u>s</u>cape",
+            "D": "lime<u>s</u>tone"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 's' trong 'measure' /ˈmeʒə(r)/ phát âm là /ʒ/; các từ còn lại ('snorkelling', 'landscape', 'limestone') phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "p<u>a</u>ckage",
+            "B": "tr<u>a</u>ffic",
+            "C": "h<u>a</u>ndicraft",
+            "D": "st<u>a</u>rfish"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 'a' trong 'starfish' /ˈstɑːfɪʃ/ phát âm là /ɑː/; còn trong 'package', 'traffic' và 'handicraft' phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "cavern",
+            "B": "fortress",
+            "C": "limestone",
+            "D": "preserve"
+          },
+          "correct_answer": "D",
+          "explanation": "'preserve' /prɪˈzɜːv/ (động từ 2 âm tiết) có trọng âm rơi vào âm tiết thứ 2; các danh từ còn lại ('cavern', 'fortress', 'limestone') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "traditional",
+            "B": "priority",
+            "C": "optimistic",
+            "D": "facility"
+          },
+          "correct_answer": "C",
+          "explanation": "'optimistic' /ˌɒptɪˈmɪstɪk/ có trọng âm rơi vào âm tiết thứ 3 (trước đuôi -ic); các từ còn lại ('traditional', 'priority', 'facility') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Many students find it hard to ______ the high cost of living in the city centre.",
+          "options": {
+            "A": "put up with",
+            "B": "keep up with",
+            "C": "get on with",
+            "D": "come down with"
+          },
+          "correct_answer": "B",
+          "explanation": "'keep up with the high cost of living' nghĩa là theo kịp / xoay xở theo mức sinh hoạt phí đắt đỏ ở trung tâm thành phố.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "My grandmother told me that in the past, families ______ sit around the fire and listen to folktales.",
+          "options": {
+            "A": "are used to",
+            "B": "use to",
+            "C": "get used to",
+            "D": "used to"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'used to + V-nguyên thể' diễn tả thói quen đã từng xảy ra thường xuyên trong quá khứ ('in the past').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "______ pollution is a growing problem in urban areas, disrupting sleep patterns and wildlife.",
+          "options": {
+            "A": "Thermal",
+            "B": "Noise",
+            "C": "Visual",
+            "D": "Light"
+          },
+          "correct_answer": "D",
+          "explanation": "'Light pollution' (ô nhiễm ánh sáng) tại các đô thị gây rối loạn nhịp sinh học/giấc ngủ ('sleep patterns') và ảnh hưởng đến động vật hoang dã ('wildlife').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "The more ______ the tourist destination becomes, the more ______ the local authorities are about environmental pollution.",
+          "options": {
+            "A": "most popular - concerned",
+            "B": "more popular - concerning",
+            "C": "popularly - concern",
+            "D": "popular - concerned"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc so sánh kép 'The more + adj + S + V, the more + adj + S + V'; tính từ 'concerned about' mang nghĩa lo ngại về điều gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Mark is talking to Dave about his recent trip.\nMark: \"I was really impressed by the breathtaking scenery of the rice terraces.\"\nDave: \"______\"",
+          "options": {
+            "A": "It's a piece of cake.",
+            "B": "You're welcome.",
+            "C": "I couldn't agree more.",
+            "D": "Good luck with that."
+          },
+          "correct_answer": "C",
+          "explanation": "Đáp lại nhận xét khen ngợi cảnh đẹp ruộng bậc thang → 'I couldn't agree more.' (Tôi hoàn toàn đồng ý).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "While we ______ the caves in Phong Nha, the power suddenly went out.",
+          "options": {
+            "A": "were exploring",
+            "B": "explore",
+            "C": "explored",
+            "D": "are exploring"
+          },
+          "correct_answer": "A",
+          "explanation": "Hành động đang diễn ra trong quá khứ ('were exploring') thì có hành động khác bất ngờ xen vào ('went out') → dùng thì Quá khứ tiếp diễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "I asked the heavy-metal fan ______ the noise pollution in his city.",
+          "options": {
+            "A": "whether he minded",
+            "B": "whether he mind",
+            "C": "if he minds",
+            "D": "if did he mind"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu tường thuật dạng Yes/No với động từ 'asked' ở quá khứ → dùng 'whether/if + S + V (lùi thì)': 'whether he minded'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "It is essential that the young generation ______ the responsibility for preserving traditional crafts.",
+          "options": {
+            "A": "pass down",
+            "B": "take over",
+            "C": "face up to",
+            "D": "look after"
+          },
+          "correct_answer": "B",
+          "explanation": "'take over the responsibility for...' nghĩa là tiếp quản, đảm nhận trách nhiệm gìn giữ các nghề thủ công truyền thống.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>To help students understand more about our traditions, the Youth Union is organizing a \"Cultural Heritage Week\".</p><p class='font-semibold mt-2'>Activities:</p><ul class='list-disc pl-5 space-y-1'><li>Meet famous {{1}} from Bat Trang village and learn how to make pottery.</li><li>Participate in traditional games like tug of war and bamboo dancing.</li><li>Visit the \"Then and Now\" photo exhibition regarding changes in our city.</li></ul><p class='font-semibold mt-2'>Details:</p><ul class='list-disc pl-5 space-y-1'><li><b>Time:</b> The event will take place {{2}} 8:00 a.m. and 5:00 p.m. next Sunday.</li><li><b>Volunteers:</b> We need {{3}} students to help guide visitors. Please sign up at the school office.</li><li><b>Goal:</b> Let's join hands to preserve and promote our {{4}} values for future generations.</li></ul>",
+      "passage_title": "PRESERVING OUR ROOTS – CULTURAL HERITAGE WEEK",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "electricians",
+            "B": "mechanics",
+            "C": "firefighters",
+            "D": "artisans"
+          },
+          "correct_answer": "D",
+          "explanation": "'artisans from Bat Trang village' (các nghệ nhân từ làng gốm Bát Tràng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "in",
+            "B": "at",
+            "C": "between",
+            "D": "on"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'between ... and ...' (từ 8 giờ sáng đến 5 giờ chiều).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "much",
+            "B": "a few",
+            "C": "another",
+            "D": "a little"
+          },
+          "correct_answer": "B",
+          "explanation": "'students' là danh từ đếm được số nhiều → dùng lượng từ 'a few' (một vài).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "natural",
+            "B": "physical",
+            "C": "cultural",
+            "D": "noisy"
+          },
+          "correct_answer": "C",
+          "explanation": "'cultural values' (các giá trị văn hóa) phù hợp với chủ đề Tuần lễ Di sản Văn hóa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>(1) ______ These skills include time management, problem-solving, and communication. (2) ______ Therefore, schools should focus on equipping students with these necessary soft skills alongside academic knowledge.</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> For example, knowing how to prioritize tasks helps teens reduce anxiety.</p><p><b>b.</b> In addition, good communication allows them to build better relationships with friends and teachers.</p><p><b>c.</b> When students master these skills, they can balance their study and life more effectively.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the TOPIC SENTENCE that can BEGIN the text most appropriately.",
+          "options": {
+            "A": "Soft skills are becoming increasingly important for teenagers today.",
+            "B": "Communication is the most difficult skill to learn.",
+            "C": "Academic knowledge is the only thing that matters for future success.",
+            "D": "Teenagers often suffer from stress due to school pressure."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu liền sau bắt đầu bằng 'These skills include...' và câu kết nhắc lại 'these necessary soft skills' → câu mở đầu phải giới thiệu tầm quan trọng của 'Soft skills' (A).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "a-c-b",
+            "C": "c-a-b",
+            "D": "a-b-c"
+          },
+          "correct_answer": "D",
+          "explanation": "Trình tự hợp lý: (a) 'For example...' minh họa cho kỹ năng quản lý thời gian → (b) 'In addition...' bổ sung minh họa cho kỹ năng giao tiếp → (c) Tổng kết lợi ích khi làm chủ các kỹ năng này trước câu kết luận 'Therefore...'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In the past, children's lives were very different from today. They didn't have smartphones or computers. {{1}} for fun? They spent most of their free time outdoors, playing traditional games like tug of war or hide-and-seek. These activities helped them develop social skills and physical strength. They used to {{2}} their own toys from natural materials like bamboo or wood. This required a lot of creativity and patience.</p><p>{{3}}, things have changed. Nowadays, children prefer sitting in front of screens. They rarely communicate face-to-face with friends. This sedentary lifestyle can make them feel lonely. We suggest that parents {{4}} their kids to participate in outdoor activities. Preserving these traditions is a way to protect our {{5}} values. We hope the young generation will not let these beautiful customs {{6}}.</p>",
+      "passage_title": "CHILDHOOD PASTIMES: THEN AND NOW",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "How did they do",
+            "B": "Did they do what",
+            "C": "What did they do",
+            "D": "What they did do"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu hỏi có từ để hỏi ở thì Quá khứ đơn: 'What + did + S + V-nguyên thể?' → 'What did they do for fun?' (Họ đã làm gì để giải trí?).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "get",
+            "B": "do",
+            "C": "make",
+            "D": "take"
+          },
+          "correct_answer": "C",
+          "explanation": "'make their own toys from natural materials' (tự làm đồ chơi từ vật liệu tự nhiên).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Moreover",
+            "B": "However",
+            "C": "Although",
+            "D": "Therefore"
+          },
+          "correct_answer": "B",
+          "explanation": "Chuyển ý tương phản từ quá khứ sang hiện tại ('things have changed') và đứng trước dấu phẩy → dùng trạng từ liên kết 'However'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "to encourage",
+            "B": "encouraged",
+            "C": "encourage",
+            "D": "encouraging"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc giả định 'suggest + that + S + (should) + V-nguyên thể' → 'encourage'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "cultural",
+            "B": "emotional",
+            "C": "recreational",
+            "D": "physical"
+          },
+          "correct_answer": "A",
+          "explanation": "Gìn giữ các truyền thống là cách bảo vệ các giá trị văn hóa ('cultural values').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "set up",
+            "B": "die out",
+            "C": "see off",
+            "D": "turn up"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'die out' nghĩa là mai một, biến mất hoàn toàn (không để những phong tục đẹp đẽ này mai một).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"Are you interested in joining the clean-up campaign this weekend?\" Lan asked Minh.",
+          "options": {
+            "A": "Lan asked Minh whether he was interested in joining the clean-up campaign this weekend.",
+            "B": "Lan asked Minh if he was interested in joining the clean-up campaign that weekend.",
+            "C": "Lan asked Minh was he interested in joining the clean-up campaign that weekend.",
+            "D": "Lan asked Minh if he is interested in joining the clean-up campaign that weekend."
+          },
+          "correct_answer": "B",
+          "explanation": "Chuyển câu hỏi Yes/No sang gián tiếp: dùng 'if/whether + S + V', lùi thì 'Are' → 'was', đổi 'this weekend' → 'that weekend'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "It's a pity that I don't know how to make Bat Trang pottery.",
+          "options": {
+            "A": "If only I have known how to make Bat Trang pottery.",
+            "B": "I wish I knew how to make Bat Trang pottery.",
+            "C": "I wish I could know how to make Bat Trang pottery.",
+            "D": "I wish I know how to make Bat Trang pottery."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước trái với thực tế ở hiện tại: 'S + wish + S + V-ed/V2' → 'I wish I knew how to make Bat Trang pottery.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "The / modern / city / become / the / bad / traffic / get.",
+          "options": {
+            "A": "The most modern the city becomes, the worst the traffic gets.",
+            "B": "The more modern the city becomes, the worse the traffic gets.",
+            "C": "The modern the city becomes, the worse the traffic gets.",
+            "D": "The more modern the city becomes, the badder the traffic gets."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc so sánh kép 'The + so sánh hơn + S + V, the + so sánh hơn + S + V'; dạng so sánh hơn của 'modern' là 'more modern' và của 'bad' là 'worse'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I / wish / I / have / chance / visit / Son Doong Cave / next summer.",
+          "options": {
+            "A": "I wish I have a chance to visit Son Doong Cave next summer.",
+            "B": "I wish I had a chance to visit Son Doong Cave next summer.",
+            "C": "I wish I have had a chance to visit Son Doong Cave next summer.",
+            "D": "I wish I had a chance visiting Son Doong Cave next summer."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước dùng 'wish + S + V2/V-ed' ('had') và cụm 'a chance to V' ('a chance to visit').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": "/exam-media/tnr-013.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "This area is safe for children to play.",
+            "B": "You should climb the fence to see the view.",
+            "C": "You must wear protective gear when climbing.",
+            "D": "Climbing is not allowed in this area."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo hình tròn có gạch chéo lên hình người trèo hàng rào mang nghĩa cấm trèo ('Climbing is not allowed in this area.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": "/exam-media/tnr-014.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "Read the message from Tom to Mi. What is Tom doing?",
+          "options": {
+            "A": "Describing his itinerary in Da Lat.",
+            "B": "Inviting Mi to an eco-tour.",
+            "C": "Apologizing for not buying a gift.",
+            "D": "Complaining about his trip."
+          },
+          "correct_answer": "C",
+          "explanation": "Tom viết: 'I forgot to buy the speciality coffee for your dad. I'm so sorry.' → Tom đang xin lỗi vì quên mua quà ('Apologizing for not buying a gift.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Ha Long Bay, located in Quang Ninh Province, Vietnam, is one of the most <b><u>magnificent</u></b> natural wonders in the world. It was recognized as a UNESCO World Heritage Site in 1994 and 2000. The bay is famous for its thousands of limestone karsts and isles in various shapes and sizes. The name \"Ha Long\" translates to \"descending dragon\". According to local legend, gods sent a family of dragons to help the Vietnamese people defend their land. The dragons spit out jewels and jade, which turned into the islands and islets we see today, forming a great wall against invaders.</p><p>Visitors to Ha Long Bay can enjoy many activities. They can take a cruise boat to admire the breathtaking scenery, explore huge caves like Sung Sot Cave, or go kayaking through the calm waters. The bay is also home to floating fishing villages where fishermen have lived for generations. However, the increasing number of tourists has raised concerns about environmental preservation. Plastic waste and water pollution are becoming problems. The local government and many organizations are working hard to protect this natural masterpiece. <b><u>They</u></b> encourage tourists to practice responsible travel, such as not littering and respecting the local ecosystem.</p>",
+      "passage_title": "NATURAL WONDERS: HA LONG BAY",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr08-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the passage mainly about?",
+          "options": {
+            "A": "A famous natural wonder in Vietnam.",
+            "B": "The floating fishing villages.",
+            "C": "The legend of dragons in Vietnam.",
+            "D": "Environmental problems in Quang Ninh."
+          },
+          "correct_answer": "A",
+          "explanation": "Toàn bài giới thiệu tổng quan về Vịnh Hạ Long — một kỳ quan thiên nhiên nổi tiếng của Việt Nam (truyền thuyết, hoạt động du lịch và vấn đề bảo tồn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-reading-q2",
+          "order_in_group": 2,
+          "prompt": "According to the legend, what did the dragons create?",
+          "options": {
+            "A": "The local fishing villages.",
+            "B": "The huge caves.",
+            "C": "The limestone karsts and islands.",
+            "D": "The cruise boats."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 1 nêu: 'The dragons spit out jewels and jade, which turned into the islands and islets we see today...' → rồng đã tạo ra các đảo và núi đá vôi.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>magnificent</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "simple",
+            "B": "impressive",
+            "C": "small",
+            "D": "ordinary"
+          },
+          "correct_answer": "B",
+          "explanation": "'magnificent' (tráng lệ, hùng vĩ) gần nghĩa nhất với 'impressive' (ấn tượng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Visitors can do all of the following in Ha Long Bay EXCEPT ______.",
+          "options": {
+            "A": "visiting caves",
+            "B": "going kayaking",
+            "C": "climbing skyscrapers",
+            "D": "taking a cruise"
+          },
+          "correct_answer": "C",
+          "explanation": "Bài đọc nhắc đến đi du thuyền ('take a cruise boat'), thăm hang động ('explore huge caves') và chèo kayak ('go kayaking'), không đề cập đến việc leo nhà chọc trời ('climbing skyscrapers').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>They</u> in the last paragraph refers to ______.",
+          "options": {
+            "A": "jewels and jade",
+            "B": "tourists",
+            "C": "local government and organizations",
+            "D": "fishermen"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu trước đó nêu chủ ngữ 'The local government and many organizations', nên 'They' ở câu sau thay thế cho 'local government and organizations'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is a current concern mentioned in the passage?",
+          "options": {
+            "A": "Environmental pollution due to tourism.",
+            "B": "The islands are disappearing.",
+            "C": "The dragons are returning.",
+            "D": "There are not enough boats."
+          },
+          "correct_answer": "A",
+          "explanation": "Bài đọc chỉ ra mối lo ngại hiện nay là lượng du khách tăng gây ra rác thải nhựa và ô nhiễm nguồn nước ('Environmental pollution due to tourism.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr08-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Summer is a great time for students to learn new things outside the classroom. {{1}}. These trips help them explore the world and learn skills that books cannot teach. One popular activity is going to the countryside. Here, students can learn how to {{2}}. They might have to water the vegetables or feed the animals. Through these activities, they learn to appreciate the value of hard work. {{3}}. They realize that food does not just come from supermarkets. At the end of the trip, students often feel tired but happy. {{4}}.</p>",
+      "passage_title": "LEARNING THROUGH EXPERIENCES",
+      "passage_genre": null,
+      "shared_options": {
+        "A": "plant trees and take care of farm animals",
+        "B": "Many schools organize field trips for their students",
+        "C": "These experiences remain in their memories for a long time",
+        "D": "Moreover, they understand where their food comes from"
+      },
+      "questions": [
+        {
+          "id": "f25-tnr08-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Câu liền sau bắt đầu bằng 'These trips...' liên kết trực tiếp với B ('Many schools organize field trips for their students').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau 'learn how to' cần động từ nguyên thể miêu tả hoạt động ở nông thôn → A ('plant trees and take care of farm animals').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Câu sau nói 'They realize that food does not just come from supermarkets' làm rõ cho D ('Moreover, they understand where their food comes from').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr08-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu kết khép lại cảm xúc sau chuyến đi thực tế → C ('These experiences remain in their memories for a long time').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

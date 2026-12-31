@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TNR01",
+  "exam_title": "Đề Form 2025 (Times New Roman) — Đề số 1",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "Cac_de_Times_New_Roman.docx",
+  "groups": [
+    {
+      "id": "f25-tnr01-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>o</u>fficial",
+            "B": "c<u>o</u>ncern",
+            "C": "c<u>o</u>ncentric",
+            "D": "prop<u>o</u>se"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân 'o' trong 'propose' /prəˈpəʊz/ phát âm là /əʊ/, còn trong 'official' /əˈfɪʃl/, 'concern' /kənˈsɜːn/ và 'concentric' /kənˈsentrɪk/ phát âm là /ə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "env<u>i</u>ronmentalist",
+            "B": "m<u>i</u>nimum",
+            "C": "dec<u>i</u>sive",
+            "D": "l<u>i</u>ghthouse"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 'i' trong 'minimum' /ˈmɪnɪməm/ phát âm là /ɪ/, còn trong 'environmentalist' /ɪnˌvaɪrənˈmentəlɪst/, 'decisive' /dɪˈsaɪsɪv/ và 'lighthouse' /ˈlaɪthaʊs/ phát âm là /aɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "reserve",
+            "B": "essential",
+            "C": "habitat",
+            "D": "career"
+          },
+          "correct_answer": "C",
+          "explanation": "'habitat' /ˈhæbɪtæt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('reserve' /rɪˈzɜːv/, 'essential' /ɪˈsenʃl/, 'career' /kəˈrɪə(r)/) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "ecological",
+            "B": "vocabulary",
+            "C": "destination",
+            "D": "speciality"
+          },
+          "correct_answer": "B",
+          "explanation": "'vocabulary' /vəˈkæbjələri/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('ecological', 'destination', 'speciality') rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "The Solar System, ______ has the sun and eight planets, is still mysterious.",
+          "options": {
+            "A": "whom",
+            "B": "where",
+            "C": "that",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ không xác định (có dấu phẩy) thay thế cho danh từ chỉ vật ('The Solar System') làm chủ ngữ → dùng 'which' (không dùng 'that').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "We should all ______ to preserve natural habitats.",
+          "options": {
+            "A": "go through",
+            "B": "break down",
+            "C": "put up",
+            "D": "help out"
+          },
+          "correct_answer": "D",
+          "explanation": "'help out' nghĩa là chung tay giúp đỡ, phù hợp với ngữ cảnh bảo vệ môi trường sống tự nhiên.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "- Lan: \"Have you ever watched the film 'Star Wars'? Why don't you give it a go?\"\n- David: \"______\"",
+          "options": {
+            "A": "I hope so, too.",
+            "B": "OK, I'll think about that.",
+            "C": "You are welcome.",
+            "D": "Don't mention it."
+          },
+          "correct_answer": "B",
+          "explanation": "Lan gợi ý David xem thử bộ phim ('Why don't you give it a go?') → lời đáp tự nhiên nhất là 'OK, I'll think about that.' (Được rồi, mình sẽ cân nhắc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "When they were in Ha Noi, they considered ______ a tour around the city.",
+          "options": {
+            "A": "to taking",
+            "B": "taken",
+            "C": "taking",
+            "D": "to take"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'consider + V-ing' (cân nhắc làm gì) → dùng 'taking'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Oceans, rivers or lakes are called different types of ______ on Earth.",
+          "options": {
+            "A": "landforms",
+            "B": "water bodies",
+            "C": "nature reserves",
+            "D": "food chain"
+          },
+          "correct_answer": "B",
+          "explanation": "Đại dương, sông, hồ được gọi chung là các dạng 'water bodies' (thủy vực / khối nước) trên Trái Đất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "______ refers to animals in a particular region.",
+          "options": {
+            "A": "Habitat",
+            "B": "Fauna",
+            "C": "Rainforest",
+            "D": "Flora"
+          },
+          "correct_answer": "B",
+          "explanation": "'Fauna' (hệ động vật) chỉ toàn bộ các loài động vật ở một vùng nhất định (còn 'Flora' là hệ thực vật).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "I want to become a ______ because I can travel everywhere and show tourists around.",
+          "options": {
+            "A": "explorer",
+            "B": "holiday maker",
+            "C": "tour guide",
+            "D": "garment worker"
+          },
+          "correct_answer": "C",
+          "explanation": "Người đi du lịch khắp nơi và dẫn du khách tham quan ('show tourists around') là 'tour guide' (hướng dẫn viên du lịch).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "They decided to postpone their journey till the end of the month ______ the storm.",
+          "options": {
+            "A": "due to",
+            "B": "thanks to",
+            "C": "therefore",
+            "D": "despite"
+          },
+          "correct_answer": "A",
+          "explanation": "'due to + N' (do, bởi vì) diễn tả nguyên nhân tiêu cực (cơn bão) khiến họ phải hoãn chuyến đi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>Let's explore what we can do in our daily lives to help protect the environment.</p><p class='font-semibold mb-1'>What You Can Do:</p><ol class='list-decimal pl-5 space-y-1.5'><li><b>Eat {{1}}:</b> Choose a plant-based diet when possible. Reducing meat and dairy consumption not only cuts down {{2}} greenhouse gas emissions but also helps prevent deforestation for animal feed crops.</li><li><b>Reduce Waste:</b> {{3}} single-use plastics. Use reusable bags, containers, and water bottles. Every time you reuse, you prevent more plastic waste from ending up in landfills or oceans.</li><li><b>Travel Responsibly:</b> Whenever possible, walk {{4}} bike short distances. If traveling longer distances, use public transport or trains instead of flights to save a large amount of carbon emissions.</li></ol>",
+      "passage_title": "Save the Earth, One Step at a Time!",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "sustainable",
+            "B": "sustained",
+            "C": "sustain",
+            "D": "sustainably"
+          },
+          "correct_answer": "D",
+          "explanation": "Cần trạng từ bổ nghĩa cho động từ 'Eat' → 'Eat sustainably' (ăn uống một cách bền vững).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "on",
+            "B": "with",
+            "C": "up",
+            "D": "in"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ cố định 'cut down on something' (cắt giảm thứ gì đó).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Buy",
+            "B": "Continue",
+            "C": "Avoid",
+            "D": "Maintain"
+          },
+          "correct_answer": "C",
+          "explanation": "Để giảm rác thải ('Reduce Waste'), cần tránh ('Avoid') đồ nhựa dùng một lần.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "but",
+            "B": "or",
+            "C": "for",
+            "D": "however"
+          },
+          "correct_answer": "B",
+          "explanation": "Liên từ 'or' nối hai lựa chọn tương đương: 'walk or bike short distances' (đi bộ hoặc đạp xe quãng đường ngắn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='font-semibold mb-2'>A Rainy Morning Walk to Class</p><p class='mb-3'>First, An woke up when he heard the sound of heavy rain on the roof, and he watched the water running down the window outside his room. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> After that, An put his books in his backpack, wore his raincoat, and took an umbrella before leaving the house.</p><p><b>b.</b> Then he had breakfast with his mother, and she reminded him to be careful because the streets would be very slippery.</p><p><b>c.</b> On the way to school, the rain was still falling, and An walked slowly along the sidewalk to avoid the big puddles on the road.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "c-a-b",
+            "C": "a-c-b",
+            "D": "b-a-c"
+          },
+          "correct_answer": "D",
+          "explanation": "Trình tự thời gian hợp lý sau 'First, An woke up...': (b) 'Then' ăn sáng với mẹ → (a) 'After that' chuẩn bị cặp sách, áo mưa, ô trước khi rời nhà → (c) 'On the way to school' đi bộ tới trường.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Unfortunately, he decided to come back home without some hesitation.",
+            "B": "When he arrived at school, he felt proud of himself because he still came on time.",
+            "C": "While walking slowly, he remembered to return home.",
+            "D": "Luckily, his mother wanted him to walk slowly and carefully."
+          },
+          "correct_answer": "B",
+          "explanation": "Tiếp nối cảnh An cẩn thận đi bộ tới trường dưới mưa, câu B ('Khi đến trường, An tự hào vì vẫn đến đúng giờ') khép lại câu chuyện trọn vẹn và hợp logic nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Looking to enhance your travel experience with {{1}} local perspective? Join the Global Greeter Network, a service designed {{2}} travelers with friendly locals eager to show you around. Whether you're {{3}} in a guided tour, a scenic walk, or simply being dropped off at a spot of interest, this program offering flexible options {{4}} you to explore new destinations without the hassle of finding transportation. Perfect {{5}} solo female travelers wanting to meet locals and like-minded explorers, the Global Greeter Network provides access to exclusive travel groups. Share experiences, make friends, and discover hidden gems. This service is designed for those eager to experience {{6}} in a safe and comfortable way.</p>",
+      "passage_title": "Solo Female Travelers Club — Global Greeter Network",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "a",
+            "B": "the",
+            "C": "an",
+            "D": "no article"
+          },
+          "correct_answer": "A",
+          "explanation": "'perspective' là danh từ đếm được số ít, chưa xác định và đứng sau tính từ 'local' bắt đầu bằng phụ âm /l/ → dùng mạo từ 'a'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "to connecting",
+            "B": "connected",
+            "C": "that connected",
+            "D": "to connect"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'be designed to + V' (được thiết kế để làm gì) → 'designed to connect'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "interested",
+            "B": "interestingly",
+            "C": "interesting",
+            "D": "interest"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'be interested in something' (quan tâm, hứng thú với điều gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "makes",
+            "B": "allows",
+            "C": "prevents",
+            "D": "lets"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'allow somebody to + V' (cho phép ai làm gì); 'make/let' đi với động từ nguyên thể không 'to'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "off",
+            "B": "to",
+            "C": "for",
+            "D": "on"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm tính từ 'perfect for somebody' (lý tưởng, hoàn hảo dành cho ai).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "authentic culture local",
+            "B": "authentic local culture",
+            "C": "culture authentic local",
+            "D": "local authentic culture"
+          },
+          "correct_answer": "B",
+          "explanation": "Trật tự tính từ: quan điểm ('authentic') + nguồn gốc/phạm vi ('local') + danh từ ('culture') → 'authentic local culture'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "I spoke English slowly and clearly because I wanted the foreigners to understand me.",
+          "options": {
+            "A": "I spoke English slowly and clearly so that the foreigners could understand me.",
+            "B": "I spoke English not only slowly but also clearly and the foreigners understood me.",
+            "C": "I spoke English such slowly and clearly that I wanted the foreigners to understand me.",
+            "D": "The foreigners could understand me easily as I spoke English slowly and clearly."
+          },
+          "correct_answer": "A",
+          "explanation": "'because I wanted ... to understand' diễn tả mục đích ở quá khứ → tương đương mệnh đề mục đích 'so that the foreigners could understand me'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "My mother last went abroad three years ago.",
+          "options": {
+            "A": "My mother has three years to go abroad.",
+            "B": "My mother has gone abroad for three years.",
+            "C": "My mother didn't go abroad three years ago.",
+            "D": "My mother hasn't gone abroad for three years."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc chuyển đổi: 'S + last + V-ed + thời gian + ago' = 'S + haven't/hasn't + V3/ed + for + thời gian' → 'My mother hasn't gone abroad for three years.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "The tourists / enjoyable / taste / local specialties / while / visit / Sapa.",
+          "options": {
+            "A": "The tourists were very enjoyable to tasting local specialties while visit Sapa.",
+            "B": "The tourists were very enjoyable to taste local specialties while to visit Sapa.",
+            "C": "The tourists were very enjoyable to taste local specialties while visiting Sapa.",
+            "D": "The tourists was very enjoyable to taste local specialties while visit Sapa."
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ ngữ số nhiều 'The tourists' đi với 'were', sau tính từ dùng 'to + V' ('to taste'), và sau 'while' rút gọn đồng chủ ngữ dùng V-ing ('while visiting Sapa').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Mr. Minh / take part in / business competition / a biologist.",
+          "options": {
+            "A": "Mr. Minh, whom takes part in the business competition, is a biologist.",
+            "B": "Mr. Minh, who takes part in the business competition, is a biologist.",
+            "C": "Mr. Minh who takes part in the business competition is a biologist.",
+            "D": "Mr. Minh that takes part in the business competition, is a biologist."
+          },
+          "correct_answer": "B",
+          "explanation": "Sau tên riêng 'Mr. Minh' phải dùng mệnh đề quan hệ không xác định (có dấu phẩy), đại từ quan hệ chỉ người làm chủ ngữ là 'who' (không dùng 'whom' hay 'that').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": "/exam-media/tnr-001.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Wet floor makes you cautious.",
+            "B": "Be careful as the floor is wet.",
+            "C": "Don't step on the wet floor.",
+            "D": "Don't make the floor wet."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo có biểu tượng người trượt ngã cùng dòng chữ 'Caution — Wet floor' nhắc nhở hãy cẩn thận vì sàn nhà đang ướt ('Be careful as the floor is wet').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": "/exam-media/tnr-002.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "You only need to clean after finishing the task.",
+            "B": "Your job responsibility includes keeping the area clean.",
+            "C": "Cleaning is different from your assignment.",
+            "D": "Cleaning is optional unless mentioned."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo ghi 'KEEPING YOUR WORK AREA CLEAN IS PART OF YOUR JOB ASSIGNMENT' nghĩa là trách nhiệm công việc bao gồm việc giữ khu vực làm việc sạch sẽ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In the modern world, English is used in many countries for studying, working, and communicating, and this has led to the development of what we call \"World Englishes.\" Although English originally came from Britain, <b><u>it</u></b> has spread to different parts of the world through history, trade, and globalization. As a result, English has changed and grown into many varieties, such as American English, British English, Australian English, Indian English, and Singaporean English. Each variety has its own pronunciation, spelling, and vocabulary. For instance, people in the United Kingdom say \"flat,\" while people in the United States say \"apartment.\" Similarly, \"color\" in American English is spelled \"colour\" in British English.</p><p>Moreover, World Englishes <b><u>reflect</u></b> the cultures and identities of the people who use them. In some countries, English is used as a second language in schools and government, while in others it is mainly used for international communication. Even though these varieties may sound different, they all play an important role in connecting people across cultures. Instead of thinking that only one form of English is correct, many linguists believe that all varieties of English are <b><u>valuable</u></b>.</p><p>Therefore, students should understand that English today belongs to a global community of speakers. As long as people can communicate clearly and respectfully, different accents and styles of English should be appreciated. In this way, World Englishes remind us that language is constantly changing, and it grows stronger when it is shared by people around the world.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr01-reading-q1",
+          "order_in_group": 1,
+          "prompt": "The word <u>it</u> in paragraph 1 refers to ______.",
+          "options": {
+            "A": "Britain",
+            "B": "modern world",
+            "C": "development",
+            "D": "English"
+          },
+          "correct_answer": "D",
+          "explanation": "Trong câu 'Although English originally came from Britain, it has spread to different parts of the world...', đại từ 'it' thay thế cho 'English'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>valuable</u> in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "luxurious",
+            "B": "necessary",
+            "C": "pricey",
+            "D": "worthless"
+          },
+          "correct_answer": "D",
+          "explanation": "'valuable' (có giá trị) trái nghĩa với 'worthless' (vô giá trị).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>reflect</u> in paragraph 2 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "estimate",
+            "B": "spread",
+            "C": "express",
+            "D": "improve"
+          },
+          "correct_answer": "C",
+          "explanation": "'reflect' (phản ánh, thể hiện) trong ngữ cảnh văn hóa và bản sắc gần nghĩa nhất với 'express' (thể hiện, biểu đạt).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which of the following is NOT TRUE?",
+          "options": {
+            "A": "Different varieties of English may have different vocabulary and spelling.",
+            "B": "English helps people from different countries communicate with one another.",
+            "C": "Only one form of English is considered correct in the modern world.",
+            "D": "World Englishes are influenced by the cultures of the people who use them."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 khẳng định thay vì nghĩ chỉ một dạng tiếng Anh là đúng, nhiều nhà ngôn ngữ tin rằng mọi biến thể đều có giá trị → C sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What is the main idea of the text?",
+          "options": {
+            "A": "British English is the most important and correct form of English.",
+            "B": "Students should only focus on learning American English.",
+            "C": "English is difficult to learn because it has many different spellings.",
+            "D": "World Englishes show that English has many varieties that reflect different cultures."
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc trình bày về sự phát triển của 'World Englishes' với nhiều biến thể đa dạng phản ánh các nền văn hóa khác nhau và cần được trân trọng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-reading-q6",
+          "order_in_group": 6,
+          "prompt": "According to the passage, in which situations is English commonly used in many countries?",
+          "options": {
+            "A": "Only in daily conversations at home.",
+            "B": "For studying, working, and international communication.",
+            "C": "Only by tourists when travelling abroad.",
+            "D": "Mainly for entertainment programs on television."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 1 và đoạn 2 nêu rõ tiếng Anh được sử dụng rộng rãi cho việc học tập, làm việc và giao tiếp quốc tế ('studying, working, and communicating' / 'international communication').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr01-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Planet Earth is our only home and is very important to all living things. {{1}} Earth is also home to many plants and animals, creating a balanced ecosystem. However, human activities {{2}} to the planet. {{3}} If people continue to harm the environment, life on Earth will become more difficult in the future. Therefore, protecting Planet Earth is the responsibility of everyone. By saving energy, reducing waste, and caring for nature, we can help {{4}} for future generations. Small actions today can make a big difference tomorrow.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "keep our planet clean and safe",
+        "B": "These problems can lead to extreme weather and the loss of natural habitats.",
+        "C": "such as pollution, deforestation, and climate change are causing serious damage",
+        "D": "It provides us with air, water, land, and natural resources that we need for daily life."
+      },
+      "questions": [
+        {
+          "id": "f25-tnr01-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Câu trước nói Trái Đất rất quan trọng với mọi sinh vật → D giải thích lý do ('It provides us with air, water, land, and natural resources...').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Sau chủ ngữ 'human activities' cần cụm liệt kê kèm động từ 'are causing serious damage' đi với giới từ 'to the planet' → C.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "'These problems' trong B nhắc lại các vấn đề ở câu trước (pollution, deforestation, climate change) và nêu hậu quả (thời tiết cực đoan, mất môi trường sống).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr01-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau 'we can help' cần động từ nguyên thể → A ('keep our planet clean and safe').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

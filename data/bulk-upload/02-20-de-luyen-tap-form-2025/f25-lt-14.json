@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT14",
+  "exam_title": "Đề luyện tập Form 2025 — Test 14",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt14-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>h</u>ealthy",
+            "B": "<u>h</u>ygiene",
+            "C": "<u>h</u>onest",
+            "D": "<u>h</u>ousehold"
+          },
+          "correct_answer": "C",
+          "explanation": "Chữ 'h' trong 'honest' /ˈɒnɪst/ là âm câm, còn các từ khác (healthy, hygiene, household) phát âm là /h/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "h<u>a</u>ndicraft",
+            "B": "speci<u>a</u>lity",
+            "C": "fr<u>a</u>grance",
+            "D": "attr<u>a</u>ction"
+          },
+          "correct_answer": "C",
+          "explanation": "Chữ 'a' trong 'fragrance' /ˈfreɪɡrəns/ phát âm là /eɪ/, còn các từ khác (handicraft, speciality, attraction) phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "community",
+            "B": "additional",
+            "C": "religious",
+            "D": "generation"
+          },
+          "correct_answer": "D",
+          "explanation": "'generation' /ˌdʒenəˈreɪʃn/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (community, additional, religious) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "plastic",
+            "B": "function",
+            "C": "fabric",
+            "D": "delay"
+          },
+          "correct_answer": "D",
+          "explanation": "'delay' /dɪˈleɪ/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (plastic, function, fabric) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "I've made an appointment. I ______ the dentist on Friday.",
+          "options": {
+            "A": "would see",
+            "B": "will see",
+            "C": "have seen",
+            "D": "see"
+          },
+          "correct_answer": "B",
+          "explanation": "Hành động sẽ diễn ra trong tương lai ('on Friday') → trong 4 phương án chỉ có 'will see' diễn tả thì tương lai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "She wanted to know ______ I started working as a zookeeper.",
+          "options": {
+            "A": "who",
+            "B": "which",
+            "C": "when",
+            "D": "whose"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu hỏi gián tiếp hỏi về thời điểm bắt đầu công việc → dùng từ để hỏi 'when'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "I was surprised when an old friend of ______ turned up at the door.",
+          "options": {
+            "A": "me",
+            "B": "mine",
+            "C": "my",
+            "D": "I"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc sở hữu kép: 'a/an + N + of + đại từ sở hữu' → 'an old friend of mine' (một người bạn cũ của tôi).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "______ University of Cambridge was founded in 1209 and has served nearly 20,000 students of all cultures.",
+          "options": {
+            "A": "The",
+            "B": "An",
+            "C": "Ø",
+            "D": "A"
+          },
+          "correct_answer": "A",
+          "explanation": "Tên trường đại học có dạng 'University of + địa danh' luôn dùng mạo từ 'The' ('The University of Cambridge').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "- \"Do you want me to help you with those suitcases?\"\n- \"______\"",
+          "options": {
+            "A": "Of course, not for me.",
+            "B": "No, I can't help you now.",
+            "C": "No, those aren't mine.",
+            "D": "No, I can manage them myself."
+          },
+          "correct_answer": "D",
+          "explanation": "Đáp lại lời đề nghị giúp đỡ mang hành lý một cách lịch sự khi không cần giúp: 'No, I can manage them myself.' (Không cần đâu, tôi tự xoay xở được).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "A ______ is an underground electric railway system in some cities.",
+          "options": {
+            "A": "carriage",
+            "B": "cab",
+            "C": "metro",
+            "D": "coach"
+          },
+          "correct_answer": "C",
+          "explanation": "'metro' nghĩa là hệ thống tàu điện ngầm ('underground electric railway system').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "______ you are on time for your interview, you will not be accepted for the job.",
+          "options": {
+            "A": "If",
+            "B": "Because",
+            "C": "Though",
+            "D": "Unless"
+          },
+          "correct_answer": "D",
+          "explanation": "'Unless' (= If ... not: Trừ khi): Trừ khi bạn đến phỏng vấn đúng giờ, bạn sẽ không được nhận vào làm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "My mum is very worried about my sister because there's so ______ traffic on her way to and from school.",
+          "options": {
+            "A": "many",
+            "B": "much",
+            "C": "little",
+            "D": "few"
+          },
+          "correct_answer": "B",
+          "explanation": "'traffic' là danh từ không đếm được và ngữ cảnh mẹ rất lo lắng vì xe cộ quá đông → dùng 'much' ('so much traffic').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Immediately check yourself, passengers, and others involved {{1}} injuries. If anyone is hurt, call emergency services and avoid moving anyone unless necessary for safety.</li><li>If the vehicles are still operational, move them to {{2}} safe area, such as the side of the road, to prevent further accidents. Turn on hazard lights.</li><li>Report the accident to the police, regardless of its {{3}}. This ensures that an official report is filed, which may be necessary for insurance purposes.</li><li>Safely exchange names, contact details, and license plate numbers with the other driver(s). Take pictures of the accident scene, vehicle damage, and any {{4}} road signs to document the situation for later reference.</li></ol>",
+      "passage_title": "WHAT TO DO IN A ROAD CRASH",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "about",
+            "B": "of",
+            "C": "for",
+            "D": "with"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'check sb for sth' nghĩa là kiểm tra xem ai có bị thương tích hay vấn đề gì không → 'check ... for injuries'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Ø",
+            "B": "a",
+            "C": "an",
+            "D": "the"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước cụm danh từ đếm được số ít chưa xác định bắt đầu bằng phụ âm 'safe area' → dùng 'a'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "importance",
+            "B": "seriousness",
+            "C": "strength",
+            "D": "severity"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ chuyên dụng cho tai nạn/chấn thương: 'regardless of its severity' (bất kể mức độ nghiêm trọng của vụ tai nạn như thế nào).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "relevance",
+            "B": "relevant",
+            "C": "irrelevant",
+            "D": "relevantly"
+          },
+          "correct_answer": "B",
+          "explanation": "Cần tính từ bổ nghĩa cho 'road signs' mang nghĩa các biển báo giao thông có liên quan → chọn 'relevant'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>The island didn't look far away, and I felt confident I could reach it. A man was fishing in a boat between the beach and the island, so I thought he could help if needed. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> However, the sea began pulling me to the side, away from both the beach and the island.</p><p><b>b.</b> I put on my swimming costume and started swimming toward the island, feeling sure of myself.</p><p><b>c.</b> I panicked and tried to swim back, but it was impossible.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "B",
+          "explanation": "Trình tự hợp lý: Tự tin có thể bơi tới đảo → (b) mặc đồ bơi và bắt đầu bơi về phía đảo → (a) tuy nhiên dòng nước cuốn dạt sang một bên → (c) hoảng loạn cố bơi ngược lại nhưng không thể.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Luckily, the man in the boat came to the rescue and I was saved.",
+            "B": "Luckily, the man in the boat warned me about the danger.",
+            "C": "I learned the lesson that I shouldn't have ignored warning signs.",
+            "D": "Finally, I got back home safely with an important lesson."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu mở đầu đã nhắc tới người đàn ông đi thuyền đánh cá có thể giúp nếu cần → câu A ('May mắn thay, người đàn ông trên thuyền đã tới cứu và tôi được an toàn') nối kết trọn vẹn câu chuyện.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Rice is {{1}} by Vietnamese people every day. It often {{2}} in tropical countries such as Vietnam, Thailand or Malaysia. The Chinese have also been growing rice for {{3}} years. The seeds are planted in special beds to grow into young rice plants. Then they are taken to fields covered {{4}} muddy water called paddies. The fields of rice look very {{5}}. After 3 or 5 months, the rice is ready to be picked. People often drain away water before collecting rice. Eating rice is a special action in the world. They don't use spoons or forks to enjoy bowls of rice. {{6}}, they use two short sticks known as chopsticks to put rice into their mouths. China and Vietnam are the two countries where people use chopsticks very well.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "produced",
+            "B": "taken",
+            "C": "eaten",
+            "D": "boiled"
+          },
+          "correct_answer": "C",
+          "explanation": "'Rice is eaten by Vietnamese people every day' (Cơm được người Việt Nam ăn mỗi ngày) phù hợp với ngữ cảnh bài viết về lúa gạo và cách ăn cơm.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "grows",
+            "B": "keeps",
+            "C": "plants",
+            "D": "stays"
+          },
+          "correct_answer": "A",
+          "explanation": "Nội động từ 'grow' mang nghĩa mọc, sinh trưởng ('It often grows in tropical countries').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "thousands",
+            "B": "thousands of",
+            "C": "thousand of",
+            "D": "thousand"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc chỉ số lượng ước chừng lớn: 'thousands of + danh từ số nhiều' (hàng nghìn năm).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "in",
+            "B": "by",
+            "C": "with",
+            "D": "of"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc cố định: 'be covered with sth' (được bao phủ bởi lớp nước bùn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "beauty",
+            "B": "beautiful",
+            "C": "beautifully",
+            "D": "the beauty"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau động từ nối 'look' (trông có vẻ) cần tính từ → 'look very beautiful'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "However",
+            "B": "Moreover",
+            "C": "Besides",
+            "D": "Instead"
+          },
+          "correct_answer": "D",
+          "explanation": "Họ không dùng thìa hay dĩa để ăn cơm; thay vào đó ('Instead'), họ dùng đũa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"Will pollution endanger the wildlife here?\" said Tom.",
+          "options": {
+            "A": "Tom wanted to know if pollution would endanger the wildlife there.",
+            "B": "Tom questions me if pollution will endanger the wildlife here.",
+            "C": "Tom told me that pollution would endanger the wildlife here.",
+            "D": "Tom said to me that pollution will endanger the wildlife there."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu tường thuật dạng Yes/No: dùng 'wanted to know if', lùi thì 'will' → 'would', đổi 'here' → 'there'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "A hop-on hop-off bus runs every hour. It is the fastest way to visit the city.",
+          "options": {
+            "A": "A hop-on hop-off bus runs every hour, is the fastest way to visit the city.",
+            "B": "A hop-on hop-off bus which runs every hour is the fastest way to visit the city.",
+            "C": "A hop-on hop-off bus is the fastest way to visit the city which runs every hour.",
+            "D": "The fastest way to visit the city is a hop-on hop-off bus runs every hour."
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề quan hệ 'which runs every hour' phải đứng ngay sau danh từ mà nó bổ nghĩa ('A hop-on hop-off bus').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Internet / provide / us / various online sources / allow / us / pursue / own interests",
+          "options": {
+            "A": "Internet provides us on various online sources to allow us to pursue our own interests.",
+            "B": "Internet provides us with various online sources allowing us to pursue our own interests.",
+            "C": "Internet provides us with various online sources and allows us to pursue our own interests.",
+            "D": "Internet provides us on various online sources and allows us pursuing our own interests."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'provide sb with sth', 'allow sb to V', dùng liên từ 'and' nối hai vị ngữ song song của chủ ngữ 'Internet' ('provides ... and allows ...').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "You / have / manage your time / plan / schedule / give / priority / your work.",
+          "options": {
+            "A": "You have to manage your time by planning your schedule and giving priority to your work.",
+            "B": "You have to manage your time on planning your schedule and giving priority on your work.",
+            "C": "You have to manage your time to plan your schedule and to give priority to your work.",
+            "D": "You have to manage your time by planning on your schedule and giving priority on your work."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'by + V-ing and V-ing' chỉ phương thức và cụm 'give priority to sth' (ưu tiên cho việc gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": "/exam-media/f25-lt-img25.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Use the button to call hotel staff if you cannot get in.",
+            "B": "If you cannot lock the door, please contact hotel reception.",
+            "C": "Press this button to unlock the entrance door.",
+            "D": "Please contact hotel staff to press the door button."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển ghi 'If the entrance door is locked, please press button to contact hotel reception' → nhấn nút để gọi nhân viên lễ tân nếu cửa bị khóa (không thể vào được).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": "/exam-media/f25-lt-img26.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "You should return your books to the assistant in the correct order.",
+            "B": "The books are easy to find because they are all arranged by level.",
+            "C": "The books are put in alphabetical order by everyone.",
+            "D": "You should return books in the order that you found them."
+          },
+          "correct_answer": "D",
+          "explanation": "Thông báo 'All books are arranged in A-Z order. Please put them back correctly' yêu cầu bạn đặt sách về đúng thứ tự A-Z như lúc lấy ra ('return books in the order that you found them').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Teenagers have different nutritional needs than adults. From puberty through early adulthood, the body is in a stage of rapid growth. To support proper growth and development, teens need a steady supply of calories and nutrients on a daily basis.</p><p>A diet high in nutritious foods can benefit their overall health, but a diet that lacks essential nutrients or provides inadequate calorie intake can directly affect school performance, mood and metabolic health. Plus, less healthy dietary patterns established during adolescence can increase the risk of health problems later in life.</p><p>However, following a nutritious diet can be challenging for teens for many reasons, including food preferences and availability as well as social and parental influences. Plus, teens can be heavily influenced by mass media, including social media, <b><u>which</u></b> may have negative effects on body image, dietary intake, and more.</p><p>Considering these factors, it's easy to understand why many teens — as well as their parents and caregivers — are unsure what <b><u>constitutes</u></b> a healthy diet and which foods they should regularly eat.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt14-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the best title for the passage?",
+          "options": {
+            "A": "Different Nutritional Needs for Teenagers",
+            "B": "Healthy Eating Habits for Teenagers",
+            "C": "Teens' Problems Following Healthy Diets",
+            "D": "Parents' Roles in Teens' Eating Habits"
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc bao quát nhu cầu dinh dưỡng, lợi ích và tác hại của chế độ ăn, các yếu tố thách thức và sự bối rối về chế độ ăn lành mạnh ở tuổi vị thành niên → tiêu đề B bao quát nhất.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-reading-q2",
+          "order_in_group": 2,
+          "prompt": "According to the passage, what is one possible effect of teenagers having poor diets?",
+          "options": {
+            "A": "They can easily get angry or depressed.",
+            "B": "They cannot sleep well at night.",
+            "C": "They can lose weight and keep fit.",
+            "D": "They are more prone to feel insecure."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 nêu chế độ ăn thiếu dinh dưỡng hoặc thiếu calo có thể ảnh hưởng trực tiếp tới kết quả học tập, tâm trạng ('mood' → dễ cáu gắt hoặc chán nản) và sức khỏe chuyển hóa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-reading-q3",
+          "order_in_group": 3,
+          "prompt": "According to the passage, what is one of the reasons why it might be difficult for teenagers to follow a nutritious diet?",
+          "options": {
+            "A": "They have too little time to plan their meals.",
+            "B": "They often have limited availability of nutritious foods.",
+            "C": "They are not interested in social media.",
+            "D": "They always have a steady supply of calories and nutrients."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 liệt kê các rào cản gồm sở thích ăn uống và mức độ sẵn có của thực phẩm ('food preferences and availability').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>which</u> in paragraph 3 refers to ______.",
+          "options": {
+            "A": "teens",
+            "B": "social media",
+            "C": "mass media",
+            "D": "influences"
+          },
+          "correct_answer": "C",
+          "explanation": "Trong cụm 'by mass media, including social media, which may have negative effects...', phần ', including social media,' là cụm bổ sung nằm giữa hai dấu phẩy, nên 'which' thay thế cho danh từ chính 'mass media'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>constitutes</u> in paragraph 4 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "develops",
+            "B": "comprises",
+            "C": "prevents",
+            "D": "makes"
+          },
+          "correct_answer": "B",
+          "explanation": "'constitutes' (cấu thành, tạo nên một chế độ ăn lành mạnh) gần nghĩa nhất với 'comprises' (bao gồm, cấu thành).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following is NOT mentioned in the passage?",
+          "options": {
+            "A": "Teenagers often prefer convenient food to nutritious food.",
+            "B": "Facebook can affect teenagers' choice of eating habits.",
+            "C": "Some parents feel confused about types of foods for a healthy diet.",
+            "D": "Teens' poor eating habits can pose a health risk during their adulthood."
+          },
+          "correct_answer": "A",
+          "explanation": "Bài đọc chỉ nhắc chung đến 'food preferences' chứ không đề cập thanh thiếu niên thích đồ ăn tiện lợi ('convenient food') hơn thực phẩm bổ dưỡng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt14-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Recent studies show that getting enough sleep is crucial for overall health. Research from the National Sleep Foundation indicates that adults need 7 to 9 hours of sleep per night to function at their best. Lack of sleep can lead to various health problems, {{1}}, and increased risk of chronic conditions like heart disease and diabetes. To improve sleep quality, experts recommend establishing a regular sleep schedule, {{2}}. Additionally, maintaining a comfortable sleep environment like a cool, dark room can help enhance restfulness. {{3}}. {{4}}.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "creating a relaxing bedtime routine, and limiting screen time before bed",
+        "B": "such as weakened immune function, higher stress levels",
+        "C": "Taking these steps can have a significant positive impact on overall well-being",
+        "D": "By prioritizing sleep, individuals can boost their health, improve mood, and increase productivity throughout the day"
+      },
+      "questions": [
+        {
+          "id": "f25-lt14-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Liệt kê ví dụ cho 'various health problems' trước cụm ', and increased risk...' → B ('such as weakened immune function, higher stress levels').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Song song với cụm V-ing 'establishing a regular sleep schedule,' sau 'recommend' → A ('creating a relaxing bedtime routine, and limiting screen time before bed').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Ngay sau các bước cải thiện giấc ngủ, cụm 'these steps' nối tiếp trực tiếp → C ('Taking these steps can have a significant positive impact on overall well-being').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt14-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Câu kết đoạn tóm lược lợi ích toàn diện của việc ưu tiên giấc ngủ → D ('By prioritizing sleep, individuals can boost their health, improve mood, and increase productivity throughout the day').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

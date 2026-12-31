@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TNR06",
+  "exam_title": "Đề Form 2025 (Times New Roman) — Đề số 6",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "Cac_de_Times_New_Roman.docx",
+  "groups": [
+    {
+      "id": "f25-tnr06-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>c</u>enter",
+            "B": "agen<u>c</u>y",
+            "C": "con<u>c</u>entric",
+            "D": "profi<u>c</u>ient"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 'c' gạch chân trong 'proficient' /prəˈfɪʃnt/ phát âm là /ʃ/; các từ còn lại ('center', 'agency', 'concentric') phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "plou<u>gh</u>",
+            "B": "althou<u>gh</u>",
+            "C": "dau<u>gh</u>ter",
+            "D": "tou<u>gh</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần 'gh' trong 'tough' /tʌf/ phát âm là /f/; còn trong 'plough', 'although' và 'daughter' là âm câm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "fluent",
+            "B": "palace",
+            "C": "translate",
+            "D": "contest"
+          },
+          "correct_answer": "C",
+          "explanation": "'translate' /trænzˈleɪt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('fluent' /ˈfluːənt/, 'palace' /ˈpæləs/, 'contest' (n) /ˈkɒntest/) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "hesitate",
+            "B": "majestic",
+            "C": "clarity",
+            "D": "ruinous"
+          },
+          "correct_answer": "B",
+          "explanation": "'majestic' /məˈdʒestɪk/ có trọng âm rơi vào âm tiết thứ 2 (trước đuôi -ic); các từ còn lại ('hesitate', 'clarity', 'ruinous') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Before booking your hotel, it's important to ______ the total cost, including taxes.",
+          "options": {
+            "A": "add",
+            "B": "enter",
+            "C": "estimate",
+            "D": "solve"
+          },
+          "correct_answer": "C",
+          "explanation": "'estimate the total cost' (ước tính tổng chi phí) là cụm từ phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "The English word \"kindergarten\" is a borrowed word, ______ comes from German.",
+          "options": {
+            "A": "whose",
+            "B": "that",
+            "C": "who",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ không xác định (có dấu phẩy) chỉ vật → dùng đại từ quan hệ 'which' (không dùng 'that').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Student: \"I've heard that you are going to the UK to pursue higher education. ______\"\nTeacher: \"Thank you! I'll miss all of you.\"",
+          "options": {
+            "A": "You will think about that.",
+            "B": "I hope you won't go.",
+            "C": "I wish you all the best of luck.",
+            "D": "I wish you were here."
+          },
+          "correct_answer": "C",
+          "explanation": "Học sinh chúc giáo viên may mắn trước khi đi du học → 'I wish you all the best of luck.' (Chúc thầy/cô mọi điều may mắn nhất), phù hợp với lời cảm ơn của giáo viên.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "UNESCO promotes ______ tourism to protect natural wonders for future generations.",
+          "options": {
+            "A": "majestic",
+            "B": "sustainable",
+            "C": "admiring",
+            "D": "annual"
+          },
+          "correct_answer": "B",
+          "explanation": "'sustainable tourism' (du lịch bền vững) phù hợp với mục tiêu bảo vệ kỳ quan thiên nhiên cho các thế hệ tương lai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "The students ______ English skills are good can have better job opportunities in the future.",
+          "options": {
+            "A": "whose",
+            "B": "who",
+            "C": "of which",
+            "D": "which"
+          },
+          "correct_answer": "A",
+          "explanation": "Trước danh từ 'English skills' chỉ sự sở hữu của 'The students' → dùng đại từ quan hệ 'whose'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The visitor asked ______ the Taj Mahal at night.",
+          "options": {
+            "A": "if it was possible to see",
+            "B": "if it is possible to see",
+            "C": "whether is possible to see",
+            "D": "whether was it possible to see"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu hỏi gián tiếp dạng Yes/No với động từ tường thuật 'asked' (quá khứ) → dùng 'if/whether + S + V (lùi thì)': 'if it was possible to see'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "The teacher asked the students to ______ their essays before submitting them.",
+          "options": {
+            "A": "pick up",
+            "B": "go over",
+            "C": "look up",
+            "D": "copy to"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'go over' nghĩa là xem lại, kiểm tra kỹ lại bài viết trước khi nộp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "The hotel price was ______, so we couldn't negotiate.",
+          "options": {
+            "A": "cheap",
+            "B": "affordable",
+            "C": "fixed",
+            "D": "smooth"
+          },
+          "correct_answer": "C",
+          "explanation": "'fixed' (cố định, niêm yết) phù hợp với vế sau 'so we couldn't negotiate' (nên chúng tôi không thể mặc cả).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "advertisement",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The Pyramids of Giza are one of the Seven Wonders of the Ancient World. Located {{1}} Egypt, these incredible pyramids have stood for thousands of years and are a symbol of ancient engineering.</p><p class='font-semibold mt-2'>What you'll see:</p><ul class='list-disc pl-5 space-y-1'><li><b>The Great Pyramid:</b> The largest of the pyramids, built as a tomb for a pharaoh.</li><li><b>The Ancient Sphinx:</b> A giant statue with the body of {{2}} lion and the head of a king.</li><li><b>Desert scenery:</b> Experience the beautiful desert landscape around the pyramids.</li></ul><p class='mt-2'>Visit the Pyramids of Giza and step back in time to {{3}} one of the world's {{4}} ancient wonders!</p>",
+      "passage_title": "DISCOVER THE PYRAMIDS OF GIZA!",
+      "passage_genre": "advertisement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "over",
+            "D": "at"
+          },
+          "correct_answer": "A",
+          "explanation": "Trước tên quốc gia ('Egypt') dùng giới từ 'in' ('Located in Egypt').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "an",
+            "B": "a",
+            "C": "Ø",
+            "D": "the"
+          },
+          "correct_answer": "B",
+          "explanation": "Danh từ đếm được số ít 'lion' bắt đầu bằng phụ âm và nhắc tới lần đầu → dùng mạo từ 'a' (song song với 'the head of a king').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "recognize",
+            "B": "attend",
+            "C": "examine",
+            "D": "explore"
+          },
+          "correct_answer": "D",
+          "explanation": "'explore one of the world's ... ancient wonders' (khám phá một trong những kỳ quan cổ đại của thế giới).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "greatest",
+            "B": "great",
+            "C": "greater",
+            "D": "most great"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'one of the world's + so sánh nhất + danh từ số nhiều' → tính từ ngắn 'great' chuyển thành 'greatest'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Last year, I volunteered at a local shelter for homeless animals and helped care for a dog named Max. He was very shy and scared at first. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> A few weeks later, Max was adopted by a loving family, and I was so happy to have been part of his journey.</p><p><b>b.</b> Slowly, Max began to trust me, and I saw him wag his tail for the first time.</p><p><b>c.</b> One day, I spent extra time with him, walking him around the yard and talking to him softly.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-a-c",
+            "B": "b-c-a",
+            "C": "a-b-c",
+            "D": "c-b-a"
+          },
+          "correct_answer": "D",
+          "explanation": "Trình tự thời gian hợp lý: (c) Một ngày nọ, tôi dành thêm thời gian đi dạo và nói chuyện nhẹ nhàng với Max → (b) Dần dần, Max bắt đầu tin tưởng tôi và vẫy đuôi → (a) Vài tuần sau, Max được một gia đình yêu thương nhận nuôi.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "This experience taught me how even small acts of kindness can make a big difference.",
+            "B": "Finally, I decided to bring Max to my apartment and provide him with the care he needed.",
+            "C": "This volunteer work is amazing because I can help many miserable people.",
+            "D": "After that, I went home with disappointment and bought a new dog."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu A rút ra bài học ý nghĩa từ trải nghiệm tình nguyện chăm sóc chó hoang ('những hành động tử tế nhỏ bé cũng có thể tạo ra sự khác biệt lớn'); các câu B, C, D đều mâu thuẫn với nội dung đoạn văn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Vietnam's seabed is home to stunning coral reefs, {{1}} are a beautiful natural treasure. The coral reefs in Vietnam are vibrant and colourful, showcasing a variety of marine life. These reefs are located in areas {{2}} Nha Trang, Phu Quoc, and Con Dao. The reefs are a {{3}} for many species of fish, sea turtles, and other marine creatures. The clear blue waters around these reefs allow for excellent visibility, making them popular spots for diving and snorkelling. Tourists from around the world come to see the beauty of Vietnam's underwater world.</p><p>The coral reefs not only attract visitors but also {{4}} an important role in the environment. They help protect the coastline from erosion and support fishing communities by providing a rich source of seafood. Efforts are being made to protect and preserve these coral reefs {{5}} threats such as pollution and overfishing. Conservation programs are in place to ensure that these natural wonders remain for future generations to enjoy. Visiting Vietnam's coral reefs is a breathtaking experience that highlights the country's {{6}} natural beauty.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "whose",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ không xác định (sau dấu phẩy) thay thế cho danh từ chỉ vật 'stunning coral reefs' → dùng 'which'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "such as",
+            "B": "also",
+            "C": "not only",
+            "D": "in spite of"
+          },
+          "correct_answer": "A",
+          "explanation": "Liệt kê ví dụ các địa danh ('Nha Trang, Phu Quoc, and Con Dao') → dùng 'such as' (như là).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "feature",
+            "B": "paradise",
+            "C": "ecosystem",
+            "D": "biodiversity"
+          },
+          "correct_answer": "B",
+          "explanation": "'a paradise for many species...' (thiên đường cho nhiều loài sinh vật biển); ngoài ra mạo từ 'a' không đi với 'ecosystem'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "take",
+            "B": "make",
+            "C": "give",
+            "D": "play"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'play an important role in...' (đóng một vai trò quan trọng trong...).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "at",
+            "B": "from",
+            "C": "for",
+            "D": "to"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'protect / preserve sth from sth' (bảo vệ cái gì khỏi mối đe dọa nào đó).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "diverse and rich",
+            "B": "diversity and richness",
+            "C": "diversely and richly",
+            "D": "diversify and rich"
+          },
+          "correct_answer": "A",
+          "explanation": "Trước cụm danh từ 'natural beauty' cần tính từ bổ nghĩa → 'diverse and rich' (đa dạng và phong phú).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Chau can speak both English and Japanese perfectly.",
+          "options": {
+            "A": "Chau practices speaking English and Japanese regularly.",
+            "B": "Chau can use perfectly English and Japanese.",
+            "C": "Chau is good at learning both English and Japanese.",
+            "D": "Chau is bilingual in English and Japanese."
+          },
+          "correct_answer": "D",
+          "explanation": "'speak both English and Japanese perfectly' tương đương với 'be bilingual in English and Japanese' (nói thành thạo song ngữ tiếng Anh và tiếng Nhật).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "\"Do you remember the trip to Jeju Island last summer?\" Tung asked me.",
+          "options": {
+            "A": "Tung asked me if I remembered the trip to Jeju Island the previous summer.",
+            "B": "Tung asked me if I remember the trip to Jeju Island last summer.",
+            "C": "Tung told me he remembered the trip to Jeju Island last summer.",
+            "D": "Tung asked me if I remembered the trip to Jeju Island next summer."
+          },
+          "correct_answer": "A",
+          "explanation": "Chuyển câu hỏi Yes/No sang gián tiếp: đổi 'you' → 'I', lùi thì 'remember' → 'remembered', đổi 'last summer' → 'the previous summer'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "One day / I / visit / Mount Fuji / which / Japan's most iconic natural wonder.",
+          "options": {
+            "A": "One day, I will visit Mount Fuji, which of Japan's most iconic natural wonder.",
+            "B": "One day, I will visit Mount Fuji which is Japan's most iconic natural wonder.",
+            "C": "One day, I will visit Mount Fuji, which is Japan's most iconic natural wonder.",
+            "D": "One day, I will visit Mount Fuji which of Japan's most iconic natural wonder."
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ không xác định bổ nghĩa cho danh từ riêng 'Mount Fuji' cần có dấu phẩy và động từ 'is' → 'Mount Fuji, which is Japan's most iconic natural wonder.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "She / advise / him / practice / listen / speak / English every day.",
+          "options": {
+            "A": "She advised him practice listening and speaking English every day.",
+            "B": "She advised to him to practice listening and speaking English every day.",
+            "C": "She advised him to practice listening and speaking English every day.",
+            "D": "She advised him to practice listen and speak English every day."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'advise sb to V' và 'practice + V-ing' → 'advised him to practice listening and speaking'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": "/exam-media/tnr-009.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Go boating is banned here.",
+            "B": "Both diving and fishing are permitted.",
+            "C": "Go boating is allowed here.",
+            "D": "No diving is required here."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo hình tròn có gạch chéo lên hình người chèo thuyền mang nghĩa cấm chèo thuyền ở khu vực này ('Go boating is banned here.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": "/exam-media/tnr-010.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "It is impossible to have a hot shower this morning.",
+            "B": "Alex can't take a shower until tomorrow.",
+            "C": "The plumber will repair the shower tomorrow.",
+            "D": "Alex prefers taking a cold shower today."
+          },
+          "correct_answer": "A",
+          "explanation": "Tin nhắn của Natasha nói vòi sen đang hỏng, chỉ tắm được nước lạnh và chiều nay thợ sửa ống nước mới đến sửa → sáng nay không thể tắm nước nóng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>English is no longer just the language of England. Today, it's spoken and understood by billions of people around the world. This widespread use can be attributed to several historical and ongoing factors. The British Empire, which once spanned the globe, played a significant role in <b><u>establishing</u></b> English in many countries. English became the language of administration, trade, and education in these colonies. Even after gaining independence, many former colonies retained English as an official language or a language of business and education.</p><p>The rise of the United States as a global superpower further solidified English's dominance. American movies, music, and technology are popular worldwide, exposing people to the language and making it relevant for various purposes. Additionally, the growth of international business has made English the preferred language of communication for companies operating across borders.</p><p>Looking ahead, the internet and social media continue to fuel the <b><u>spread</u></b> of English. Online platforms connect people from different countries, and English often serves as the bridge language for communication. As technology continues to advance and the world becomes more interconnected, English is likely to maintain its position as a leading global language.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr06-reading-q1",
+          "order_in_group": 1,
+          "prompt": "How did the British Empire contribute to the spread of English?",
+          "options": {
+            "A": "English was taught in all British schools.",
+            "B": "The British Empire had a strong military presence worldwide.",
+            "C": "English became popular due to British literature.",
+            "D": "English became the language of administration in many colonies."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 1 nêu rõ: 'English became the language of administration, trade, and education in these colonies.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-reading-q2",
+          "order_in_group": 2,
+          "prompt": "Why is English the preferred language for international business?",
+          "options": {
+            "A": "Many countries require businesses to use English.",
+            "B": "English is the official language of the United Nations.",
+            "C": "English is the easiest language to learn.",
+            "D": "English allows companies from different countries to communicate effectively."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 cho biết sự phát triển của kinh doanh quốc tế khiến tiếng Anh trở thành ngôn ngữ giao tiếp được ưa chuộng cho các công ty hoạt động xuyên biên giới.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What is the author's prediction about the future of English?",
+          "options": {
+            "A": "English will eventually be replaced by another language.",
+            "B": "English will likely remain a leading global language.",
+            "C": "English will become the only language spoken worldwide.",
+            "D": "The future of English is uncertain."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu cuối đoạn 3 khẳng định: 'English is likely to maintain its position as a leading global language.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>spread</u> in the passage is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "stretching",
+            "B": "transmission",
+            "C": "reduction",
+            "D": "increase"
+          },
+          "correct_answer": "C",
+          "explanation": "'spread' (sự lan rộng, mở rộng) trái nghĩa với 'reduction' (sự thu hẹp, suy giảm).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>establishing</u> in the passage is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "setting up",
+            "B": "hanging out",
+            "C": "looking up",
+            "D": "pulling down"
+          },
+          "correct_answer": "A",
+          "explanation": "'establishing' (thiết lập, xây dựng) đồng nghĩa với 'setting up'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "English is the official language of the United States.",
+            "B": "English is a difficult language to learn.",
+            "C": "The internet will eventually replace English as the global language.",
+            "D": "English is spoken by many people worldwide due to historical and ongoing factors."
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc trình bày lý do tiếng Anh trở nên phổ biến toàn cầu nhờ các yếu tố lịch sử (Đế quốc Anh) và yếu tố hiện tại (Mỹ, kinh doanh quốc tế, internet).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr06-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Tourism is the fastest-growing industry in the world. Although tourism brings money and jobs to an area, {{1}}. If tourism is not managed carefully, it can cause problems for local people {{2}}. For example, when Phuket in Thailand became popular with tourists, people couldn't manage the amount of rubbish created by 2 million visitors each year. In Goa, India, many new hotels used too much water, and local people had to walk far to get enough. {{3}}. Tourists throw away rubbish, making the beautiful deserts look messy. {{4}}</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "Luckily, now tourists can join tours to help clean up.",
+        "B": "it can also damage the things tourists came to see",
+        "C": "In Egypt, deserts are being spoiled by tourists' rubbish",
+        "D": "who might not benefit from tourism"
+      },
+      "questions": [
+        {
+          "id": "f25-tnr06-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau mệnh đề nhượng bộ 'Although tourism brings money and jobs to an area,' cần mệnh đề chính chỉ mặt trái → B ('it can also damage the things tourists came to see').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ bổ nghĩa cho 'local people' → D ('who might not benefit from tourism').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu liền sau nói 'Tourists throw away rubbish, making the beautiful deserts look messy' liên kết trực tiếp với C ('In Egypt, deserts are being spoiled by tourists' rubbish').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr06-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Câu kết đưa ra giải pháp tích cực cho vấn đề rác thải vừa nêu → A ('Luckily, now tourists can join tours to help clean up.').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

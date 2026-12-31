@@ -1,0 +1,881 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TH02",
+  "exam_title": "Đề Form 2025 (Tổng hợp) — Practice Test 2",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TONG_HOP_PRACTICE_TESTS_1-20.docx",
+  "groups": [
+    {
+      "id": "f25-th02-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>i</u>mpress",
+            "B": "<u>i</u>nspire",
+            "C": "<u>i</u>ncome",
+            "D": "<u>i</u>dentify"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'identify' /aɪˈdentɪfaɪ/ phát âm là /aɪ/, còn trong 'impress', 'inspire', 'income' phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "crea<u>t</u>ure",
+            "B": "no<u>t</u>ice",
+            "C": "sta<u>t</u>ue",
+            "D": "ac<u>t</u>ual"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 't' trong 'notice' /ˈnəʊtɪs/ phát âm là /t/, còn trong 'creature', 'statue', 'actual' phát âm là /tʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "parade",
+            "B": "freedom",
+            "C": "household",
+            "D": "forecast"
+          },
+          "correct_answer": "A",
+          "explanation": "'parade' /pəˈreɪd/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (freedom, household, forecast) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "tropical",
+            "B": "scenery",
+            "C": "embroider",
+            "D": "pesticide"
+          },
+          "correct_answer": "C",
+          "explanation": "'embroider' /ɪmˈbrɔɪdə(r)/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (tropical, scenery, pesticide) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Mark: \"It's so hot today. Why don't we go to the swimming pool?\"\nPeter: \"______\"",
+          "options": {
+            "A": "I hate the weather, too.",
+            "B": "I'm good at swimming.",
+            "C": "That's a great idea.",
+            "D": "Thank you for inviting me."
+          },
+          "correct_answer": "C",
+          "explanation": "'Why don't we...?' là lời đề nghị/rủ rê → đáp lại đồng ý tự nhiên nhất là 'That's a great idea.' (Ý kiến hay đấy).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Passover is a major Jewish ______ that occurs in spring.",
+          "options": {
+            "A": "celebratory",
+            "B": "celebrated",
+            "C": "celebrate",
+            "D": "celebration"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau mạo từ và tính từ ('a major Jewish') cần một danh từ → 'celebration' (lễ kỷ niệm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "The ______ of living in big cities is usually higher than that in rural regions.",
+          "options": {
+            "A": "price",
+            "B": "standard",
+            "C": "level",
+            "D": "value"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'standard of living' (mức sống).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Vietnamese Independence Day, which is celebrated annually ______ September 2nd, holds great significance for all Vietnamese people.",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "at",
+            "D": "from"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng giới từ 'on' trước ngày tháng cụ thể → 'on September 2nd'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Not ______ another language might be the biggest mistake you ever make.",
+          "options": {
+            "A": "learning",
+            "B": "to be learnt",
+            "C": "learn",
+            "D": "being learnt"
+          },
+          "correct_answer": "A",
+          "explanation": "Danh động từ dạng phủ định ('Not + V-ing') làm chủ ngữ chủ động: 'Not learning another language' (Không học thêm một ngôn ngữ khác).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "______ light bulbs can help you save money on your energy bills and reduce your carbon footprint.",
+          "options": {
+            "A": "Energy-consuming",
+            "B": "Energy-effective",
+            "C": "Energy-costing",
+            "D": "Energy-saving"
+          },
+          "correct_answer": "D",
+          "explanation": "'Energy-saving light bulbs' (bóng đèn tiết kiệm năng lượng) giúp tiết kiệm hóa đơn tiền điện và giảm lượng khí thải carbon.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "We can help the environment by ______ the lights when we leave a room.",
+          "options": {
+            "A": "turning on",
+            "B": "turning off",
+            "C": "to turn on",
+            "D": "to turn off"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'by' dùng V-ing và hợp nghĩa bảo vệ môi trường khi rời khỏi phòng → 'turning off' (tắt đèn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Heavy fines may ______ people from littering in public areas.",
+          "options": {
+            "A": "refuse",
+            "B": "prevent",
+            "C": "persuade",
+            "D": "punish"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'prevent sb from V-ing' (ngăn chặn ai làm gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p><b>Attention, students!</b></p><p>This is a reminder that the English exam will {{1}} on Monday, March 5th, at 9:00 AM in the main auditorium. Please ensure you arrive at least 15 minutes {{2}} to find your seats and settle in.</p><p>You are allowed to bring a pen, pencil, and an eraser. Please do not bring any {{3}} devices or notes.</p><p>Good luck with your preparations, and we look forward {{4}} you on exam day! Thank you.</p>",
+      "passage_title": "English Exam Reminder",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "take part in",
+            "B": "take place",
+            "C": "take off",
+            "D": "take up"
+          },
+          "correct_answer": "B",
+          "explanation": "'take place' nghĩa là diễn ra (kỳ thi tiếng Anh sẽ diễn ra vào thứ Hai, ngày 5/3).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "late",
+            "B": "in time",
+            "C": "early",
+            "D": "fast"
+          },
+          "correct_answer": "C",
+          "explanation": "'arrive at least 15 minutes early' (đến sớm ít nhất 15 phút để tìm chỗ ngồi và ổn định).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "electronic",
+            "B": "electricity",
+            "C": "electric",
+            "D": "electrical"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'electronic devices' (các thiết bị điện tử).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "seeing",
+            "B": "see",
+            "C": "to see",
+            "D": "to seeing"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'look forward to + V-ing' (mong đợi điều gì) → 'look forward to seeing you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Apple, cherry and apricot seeds are not considered to be edible. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> It comes from a substance called amygdalin.</p><p><b>b.</b> This bitter taste is a defensive feature which the part produces to keep animals like us from destroying it.</p><p><b>c.</b> They are hard, bitter, and unpleasant.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b - a - c",
+            "B": "c - b - a",
+            "C": "a - c - b",
+            "D": "b - c - a"
+          },
+          "correct_answer": "B",
+          "explanation": "Trình tự hợp lý: (c) 'They' thay cho các loại hạt, miêu tả chúng cứng và đắng → (b) 'This bitter taste' giải thích công dụng của vị đắng → (a) 'It comes from a substance called amygdalin' nêu nguồn gốc của vị đắng đó.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "This chemical turns into cyanide when it comes into contact with acids in the human digestive system.",
+            "B": "However, some people enjoy using these seeds in cooking.",
+            "C": "Many fruits are actually safe to eat, unlike these seeds.",
+            "D": "Eating a few seeds occasionally is not harmful."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu (a) vừa nhắc tới chất 'amygdalin' nên câu A ('This chemical turns into cyanide...') nối tiếp trực tiếp và giải thích rõ vì sao hạt không ăn được.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Mother's Day is a special day to show our love and {{1}} for our mothers. Although the dates and traditions may vary in different parts of the world, it is always a time to honour all the wonderful things mothers do for us. In the United States and Canada, Mother's Day is celebrated on the second Sunday in May.</p><p>There are many ways {{2}} Mother's Day. Some people like to make breakfast in bed, or take their mothers out for brunch or lunch. {{3}} like to give their mothers flowers, cards, or other gifts. Children often make handmade cards and crafts for their mothers at school. In Japan, it is traditional to give mothers red carnations, {{4}} are a symbol of love and gratitude.</p><p>{{5}} biological mothers, Mother's Day is also a day to honour mother figures, such as grandmothers, aunts and other women who have played a significant role in one's life. No matter how you celebrate Mother's Day, make sure to {{6}} your mother know how much you love her.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "thanks",
+            "B": "appreciation",
+            "C": "attention",
+            "D": "regard"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'show love and appreciation for sb' (bày tỏ tình yêu thương và lòng biết ơn đối với ai).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "to celebrate",
+            "B": "celebrate",
+            "C": "celebrating",
+            "D": "celebrated"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'ways to V' (những cách để làm gì) → 'many ways to celebrate Mother's Day'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Another",
+            "B": "The other",
+            "C": "Others",
+            "D": "The others"
+          },
+          "correct_answer": "C",
+          "explanation": "Cặp đối chiếu không xác định 'Some people... Others...' (Một số người thích... Những người khác lại thích...).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "who",
+            "B": "that",
+            "C": "which",
+            "D": "when"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ không xác định sau dấu phẩy thay cho 'red carnations' (vật) → dùng 'which'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "Additional",
+            "B": "Besides",
+            "C": "Despite",
+            "D": "Moreover"
+          },
+          "correct_answer": "B",
+          "explanation": "Giới từ 'Besides + N' mang nghĩa 'Bên cạnh/Ngoài những người mẹ ruột ra...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "persuade",
+            "B": "let",
+            "C": "allow",
+            "D": "insist"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'let sb know' (cho ai biết) — theo sau bởi động từ nguyên thể không 'to'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Dr. Jane Goodall started to study wild chimpanzees when she was 26 years old.",
+          "options": {
+            "A": "At the age of 26, Dr. Jane Goodall has began her research on wild chimpanzees.",
+            "B": "Dr. Jane Goodall has studied wild chimpanzees since she was 26.",
+            "C": "When Dr. Jane Goodall was 26, she stopped studying wild chimpanzees.",
+            "D": "Dr. Jane Goodall studied wild chimpanzees for many years after she turned 26."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc chuyển đổi từ 'started to V when...' sang thì Hiện tại hoàn thành với 'since': 'has studied ... since she was 26'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "You had better not use mobile phones during the workshop.",
+          "options": {
+            "A": "You must use mobile phones during the workshop.",
+            "B": "You can use mobile phones if you want during the workshop.",
+            "C": "You shouldn't use mobile phones while in the workshop.",
+            "D": "You should feel free to use mobile phones while in the workshop."
+          },
+          "correct_answer": "C",
+          "explanation": "'had better not + V' (tốt hơn là không nên làm gì) đồng nghĩa với 'shouldn't + V' (C).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "It / inconsiderate / talk / loudly / your phone / a public space / like a library / a cinema.",
+          "options": {
+            "A": "It is inconsiderate to talk loudly on your phone in a public space like a library or a cinema.",
+            "B": "Talk loudly on your phone in a public space like a library or a cinema is inconsiderate.",
+            "C": "In a public space like a library or a cinema, it is inconsiderate to talk loudly on your phone.",
+            "D": "It is inconsiderate to use your phone loudly in a public space like a library or a cinema."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'It is + adj + to V' giữ đúng trật tự từ gợi ý và dùng đúng động từ 'talk loudly on your phone in a public space'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Thu / wish / have / new bike.",
+          "options": {
+            "A": "Thu wishes to have a new bike.",
+            "B": "Thu wish to have a new bike.",
+            "C": "Thu wishes have a new bike.",
+            "D": "Thu wish having a new bike."
+          },
+          "correct_answer": "A",
+          "explanation": "Chủ ngữ ngôi thứ ba số ít 'Thu' chia động từ 'wishes', theo sau là cấu trúc 'wish to V' → 'Thu wishes to have a new bike.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": "/exam-media/f25-th-img02.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You mustn't use the horn in this area.",
+            "B": "There aren't any horns in this area.",
+            "C": "You should use the horn only in an emergency.",
+            "D": "You don't have to use the horn in this area."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo hình tròn viền đỏ gạch chéo chiếc còi mang nghĩa cấm bóp còi ('You mustn't use the horn in this area').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": {
+        "title": "NOTICE",
+        "body": "The private rooms are open from 10 a.m. to 2 p.m. to people with membership cards."
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "You can get your membership cards from the Private Rooms between 10 a.m and 2 p.m.",
+            "B": "Only members can visit the Private Rooms from 10 a.m to 2 p.m.",
+            "C": "Anyone can visit the private rooms from 10 a.m to 2 p.m.",
+            "D": "Membership cards are not required to use the private rooms."
+          },
+          "correct_answer": "B",
+          "explanation": "Phòng riêng mở cửa từ 10 giờ sáng đến 2 giờ chiều cho người có thẻ thành viên → chỉ hội viên mới được vào trong khung giờ này (B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The Amazon River, which begins in the Andes Mountains in Peru, is the source of twenty percent of all water that enters the oceans worldwide. At 6,400 kilometres in length, it is the second longest river in the world. During the rainy season, parts of the river are 190 kilometres wide. The Amazon River passes through the world's largest tropical rainforest.</p><p>The Amazon rainforest is home to the highest number of plant and animal species on Earth, many of which are found nowhere else. There are 2.5 million kinds of insects, at least 3,000 kinds of fish, and one-fifth of all bird species in the world. The Amazon rainforest is considered one of the world's most important natural resources, as it plays a crucial role in controlling the Earth's climate and weather patterns.</p><p>Unfortunately, the Amazon rainforest is under <b><u>threat</u></b> from human activities. The clearing of land for agriculture, logging, and the construction of roads and infrastructure has led to the destruction of 20 percent of the Amazon rainforest over the last 40 years, and an additional 20 percent is at risk of being destroyed. As deforestation continues and the effects of climate change increase, we run the risk of losing this spectacular ecosystem for future generations.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th02-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main focus of the passage?",
+          "options": {
+            "A": "The length of the Amazon River",
+            "B": "The geographical features of Peru",
+            "C": "The number of species in the Amazon",
+            "D": "The importance and threats to the Amazon rainforest"
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc trình bày cả tầm quan trọng to lớn về sinh thái/khí hậu lẫn những mối đe dọa do con người gây ra đối với rừng mưa Amazon.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>threat</u> in the passage is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "risk",
+            "B": "benefit",
+            "C": "support",
+            "D": "challenge"
+          },
+          "correct_answer": "A",
+          "explanation": "'threat' (mối đe dọa, nguy cơ) gần nghĩa nhất với 'risk' (rủi ro, nguy cơ).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-reading-q3",
+          "order_in_group": 3,
+          "prompt": "How long is the Amazon River?",
+          "options": {
+            "A": "190 kilometres",
+            "B": "3,000 kilometres",
+            "C": "6,400 kilometres",
+            "D": "2.5 million kilometres"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 1 nêu rõ: 'At 6,400 kilometres in length, it is the second longest river in the world.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-reading-q4",
+          "order_in_group": 4,
+          "prompt": "How much of the Amazon rainforest has been destroyed in the last 40 years?",
+          "options": {
+            "A": "10 percent",
+            "B": "20 percent",
+            "C": "30 percent",
+            "D": "40 percent"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu rõ: '...has led to the destruction of 20 percent of the Amazon rainforest over the last 40 years'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What human activities threaten the Amazon rainforest?",
+          "options": {
+            "A": "Tourism and fishing",
+            "B": "Agriculture, logging, and road construction",
+            "C": "Conservation and reforestation",
+            "D": "Education and research"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 liệt kê các nguyên nhân phá hủy rừng: 'The clearing of land for agriculture, logging, and the construction of roads and infrastructure'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The Amazon rainforest ______.",
+          "options": {
+            "A": "plays an important part in the climate change",
+            "B": "is home to 20 percent of species in the world",
+            "C": "has been damaged because of human activities",
+            "D": "has lost its spectacular ecosystem"
+          },
+          "correct_answer": "C",
+          "explanation": "Bài đọc nêu 20% rừng Amazon đã bị tàn phá trong 40 năm qua do các hoạt động của con người (nông nghiệp, khai thác gỗ, làm đường) → chọn C.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th02-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Environmental pollution is a growing problem around the world. One major cause of pollution is plastic waste, which {{1}}. To reduce plastic waste, people should use reusable bags and bottles. Another important action is reducing air pollution. {{2}}. This can be done by using public transportation, walking, or biking instead of driving.</p><p>Protecting wildlife is also essential for the environment. {{3}}. Animals play an important role in maintaining the balance of nature. Lastly, conserving water is crucial. {{4}}. Simple actions like turning off the tap while brushing your teeth can make a big difference.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "Conserving water helps ensure that there is enough for everyone",
+        "B": "is harmful to oceans and marine life",
+        "C": "We need to protect animals from losing their habitats",
+        "D": "Reducing air pollution improves the quality of the air we breathe"
+      },
+      "questions": [
+        {
+          "id": "f25-th02-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau đại từ quan hệ 'which' thay cho 'plastic waste' cần một cụm động từ → B ('is harmful to oceans and marine life').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Nối tiếp câu về giảm ô nhiễm không khí ('reducing air pollution') → D ('Reducing air pollution improves the quality of the air we breathe').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Nằm giữa hai câu về bảo vệ động vật hoang dã ('Protecting wildlife... Animals...') → C ('We need to protect animals from losing their habitats').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th02-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Nối tiếp ý tiết kiệm nước ('conserving water is crucial') → A ('Conserving water helps ensure that there is enough for everyone').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

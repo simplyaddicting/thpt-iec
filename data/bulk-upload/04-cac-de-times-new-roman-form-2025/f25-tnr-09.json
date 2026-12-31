@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TNR09",
+  "exam_title": "Đề Form 2025 (Times New Roman) — Đề số 9",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "Cac_de_Times_New_Roman.docx",
+  "groups": [
+    {
+      "id": "f25-tnr09-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "dest<u>i</u>nation",
+            "B": "it<u>i</u>nerary",
+            "C": "off<u>i</u>cial",
+            "D": "parad<u>i</u>se"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 'i' trong 'paradise' /ˈpærədaɪs/ phát âm là /aɪ/; còn trong 'destination', 'itinerary' và 'official' phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "i<u>r</u>on",
+            "B": "memo<u>r</u>ize",
+            "C": "b<u>r</u>ochure",
+            "D": "p<u>r</u>opose"
+          },
+          "correct_answer": "A",
+          "explanation": "Chữ 'r' trong 'iron' /ˈaɪən/ (Anh-Anh) là âm câm; còn trong 'memorize', 'brochure' và 'propose' phát âm là /r/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "concentric",
+            "B": "bilingual",
+            "C": "religious",
+            "D": "immigrant"
+          },
+          "correct_answer": "D",
+          "explanation": "'immigrant' /ˈɪmɪɡrənt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('concentric', 'bilingual', 'religious') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "standard",
+            "B": "homestay",
+            "C": "differ",
+            "D": "translate"
+          },
+          "correct_answer": "D",
+          "explanation": "'translate' /trænzˈleɪt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('standard', 'homestay', 'differ') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Her room was filled with the pleasant ______ of fresh flowers.",
+          "options": {
+            "A": "fragrance",
+            "B": "preservation",
+            "C": "specialty",
+            "D": "decoration"
+          },
+          "correct_answer": "A",
+          "explanation": "'fragrance' (hương thơm dễ chịu của hoa tươi) phù hợp nhất với ngữ cảnh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "A father is talking to his son before he starts a new job.\nFather: \"Son, good luck with your new job.\"\nSon: \"______\"",
+          "options": {
+            "A": "Thanks, Dad. I'll make you proud.",
+            "B": "Yes, I'm doing a new job.",
+            "C": "Thanks for sharing with me.",
+            "D": "No, I couldn't do it."
+          },
+          "correct_answer": "A",
+          "explanation": "Đáp lại lời chúc may mắn của bố trước khi bắt đầu công việc mới → 'Thanks, Dad. I'll make you proud.' (Cảm ơn bố, con sẽ làm bố tự hào).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "These are some of the words ______ stress falls on the second syllable.",
+          "options": {
+            "A": "what",
+            "B": "which",
+            "C": "who",
+            "D": "whose"
+          },
+          "correct_answer": "D",
+          "explanation": "Trước danh từ 'stress' chỉ sự sở hữu của 'the words' (trọng âm của các từ đó) → dùng đại từ quan hệ 'whose'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "He didn't take any English classes, but he still spoke English well. He ______ up the language from other workers.",
+          "options": {
+            "A": "went",
+            "B": "picked",
+            "C": "copied",
+            "D": "looked"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'pick up a language' nghĩa là tự học, tiếp thu ngôn ngữ một cách tự nhiên qua giao tiếp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "The national park offers visitors the chance to ______ its beautiful landscapes.",
+          "options": {
+            "A": "explored",
+            "B": "explore",
+            "C": "explorer",
+            "D": "exploration"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'the chance to + V-nguyên thể' → 'to explore'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "If they had the correct map, they ______ lost in the forest.",
+          "options": {
+            "A": "would get",
+            "B": "will get",
+            "C": "would not get",
+            "D": "will not get"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 2 ('If + S + V-ed, S + would (not) + V') và hợp nghĩa 'nếu có bản đồ đúng thì họ sẽ không bị lạc' → 'would not get'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Your brother didn't have much time to read books, ______?",
+          "options": {
+            "A": "does he",
+            "B": "doesn't he",
+            "C": "did he",
+            "D": "didn't he"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu hỏi đuôi: mệnh đề chính ở thể phủ định thì Quá khứ đơn ('didn't have') → phần đuôi ở thể khẳng định 'did he'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Peter is ______ good at playing basketball ______ excellent at swimming.",
+          "options": {
+            "A": "both / as well",
+            "B": "both / but",
+            "C": "as well / but also",
+            "D": "not only / but also"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc liên từ tương quan 'not only ... but also ...' (không những ... mà còn ...).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ul class='list-disc pl-5 space-y-1.5'><li>Understand the local risks, especially for women, LGBTI individuals, and specific ethnic groups.</li><li>Research and book accommodations {{1}} advance, checking reviews for safety concerns.</li><li>Avoid {{2}} rooms with strangers.</li><li>Arrive during the day for {{3}}; arrange airport transfers beforehand.</li><li>Investigate local public transport safety; refer to travel advice and forums.</li><li>Share your travel plans and detailed itinerary with {{4}} trusted person.</li><li>Plan regular check-ins and inform them about periods of potential unavailability.</li></ul>",
+      "passage_title": "SOLO TRAVEL TIPS",
+      "passage_genre": "notice",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "about",
+            "B": "of",
+            "C": "for",
+            "D": "in"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'in advance' (trước, đặt phòng trước).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "to share",
+            "B": "shares",
+            "C": "sharing",
+            "D": "share"
+          },
+          "correct_answer": "C",
+          "explanation": "Động từ 'avoid' theo sau bởi V-ing → 'Avoid sharing rooms with strangers.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "unsafe",
+            "B": "safety",
+            "C": "safe",
+            "D": "safely"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'for' cần danh từ → 'for safety' (để đảm bảo an toàn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "the",
+            "B": "Ø",
+            "C": "an",
+            "D": "a"
+          },
+          "correct_answer": "D",
+          "explanation": "Danh từ đếm được số ít 'trusted person' bắt đầu bằng phụ âm và chưa xác định → dùng mạo từ 'a'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>(1) ______ Citizens can start by changing small daily habits. (2) ______ Finally, the government can impose fines on those who violate the laws.</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> They should begin to sort the waste at home into recyclable and non-recyclable materials and remind their family members to save electricity and water.</p><p><b>b.</b> In addition, they can also reduce paper use by reusing blank sheets in old notebooks.</p><p><b>c.</b> Students can encourage their classmates to join a school campaign to plant more trees and clean the playground every weekend.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the TOPIC SENTENCE that can BEGIN the text most appropriately.",
+          "options": {
+            "A": "Nowadays, many people are not aware of how serious environmental pollution is.",
+            "B": "The whole society should take responsibility for protecting the environment.",
+            "C": "When I was in grade 9, I decided to take action to protect the environment.",
+            "D": "Environmental protection is a difficult job for scientists and governments."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn văn lần lượt nêu trách nhiệm của người dân (Citizens), học sinh (Students) và chính phủ (government) → câu chủ đề B ('Toàn xã hội nên có trách nhiệm bảo vệ môi trường') bao quát nhất.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "a-b-c",
+            "C": "b-a-c",
+            "D": "a-c-b"
+          },
+          "correct_answer": "D",
+          "explanation": "Trình tự hợp lý: (a) 'They' nối tiếp 'Citizens' ở câu trước về thói quen tại nhà → (c) Chuyển sang vai trò của 'Students' ở trường → (b) 'In addition, they can also...' mở rộng thêm việc học sinh tái sử dụng giấy trắng trong vở cũ, trước khi kết bằng 'Finally, the government...'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Often called \"a love poem in stone,\" the Taj Mahal is one of {{1}} ever made. It is also perhaps the most beautiful {{2}} of love in the world. The emperor Shah Jahan built the Taj Mahal for his empress, Mumtaz Mahal. They lived happily together for 18 years. Then, in 1631, Mumtaz died during the birth of their fourteenth child. Before she died, the emperor made her a promise. {{3}}, he would build the most beautiful building in the world.</p><p>Building the Taj Mahal was a huge task. It is said that it took more than 20,000 people and 1,000 elephants. They worked for over 20 years to build the {{4}} and its central dome. In 1658, five years after the building was finished, Shah Jahan's son became emperor. He put Shah Jahan in prison. Shah Jahan stayed there until his death in 1666. His body was then put in the Taj Mahal with the woman he loved. The love story between Shah Jahan and his wife ended sadly. {{5}}, the symbol of their love still stands today. {{6}} visit every year. They come to see the marble change color in the light of the rising sun or a full moon.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "the most beautiful buildings",
+            "B": "the beautiful building",
+            "C": "the best beautiful buildings",
+            "D": "the most beautiful building"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'one of + the + so sánh nhất + danh từ số nhiều' → 'one of the most beautiful buildings'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "expressive",
+            "B": "expressed",
+            "C": "express",
+            "D": "expression"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau tính từ 'most beautiful' cần danh từ → 'expression of love' (biểu hiện/biểu tượng của tình yêu).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "To remember her",
+            "B": "To remembering to her",
+            "C": "Remembering to her",
+            "D": "Remember her"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ nguyên mẫu có 'to' chỉ mục đích → 'To remember her' (Để tưởng nhớ bà).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "fortress",
+            "B": "pagoda",
+            "C": "ruin",
+            "D": "monument"
+          },
+          "correct_answer": "D",
+          "explanation": "Taj Mahal là công trình tưởng niệm / lăng mộ ('monument').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "Therefore",
+            "B": "As a result",
+            "C": "However",
+            "D": "Although"
+          },
+          "correct_answer": "C",
+          "explanation": "Hai câu mang nghĩa tương phản (câu chuyện kết thúc buồn — biểu tượng tình yêu vẫn trường tồn) → dùng 'However'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "Million of tourists",
+            "B": "Millions of tourists",
+            "C": "Millions tourists",
+            "D": "Million tourists"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm chỉ số lượng ước chừng hàng triệu: 'Millions of + danh từ số nhiều' → 'Millions of tourists'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "English is now the most popular language. A lot of people learn it.",
+          "options": {
+            "A": "English is now the most popular language which a lot of people learn.",
+            "B": "English is now the most popular language a lot of people learn it.",
+            "C": "English is now the most popular language which a lot of people learn it.",
+            "D": "English is now the most popular language a lot of people learn."
+          },
+          "correct_answer": "D",
+          "explanation": "Sau so sánh nhất ('the most popular language') dùng 'that' (không dùng 'which'), và vì đại từ quan hệ đóng vai trò tân ngữ của 'learn' nên có thể lược bỏ hoàn toàn (bỏ 'it' thừa) → D.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "\"Have you ever heard of this story, Garfield?\" asked Vanessa.",
+          "options": {
+            "A": "Vanessa asks Garfield whether or not he has heard of that story.",
+            "B": "Vanessa asked Garfield if he has ever heard of that story.",
+            "C": "Vanessa asked Garfield if he had ever heard of that story.",
+            "D": "Vanessa asked Garfield if he had ever heard of this story."
+          },
+          "correct_answer": "C",
+          "explanation": "Đổi câu hỏi Yes/No sang gián tiếp với 'asked' (quá khứ): lùi Hiện tại hoàn thành ('Have you ever heard') → Quá khứ hoàn thành ('he had ever heard') và đổi 'this' → 'that'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "My father / suggested / buy / a smart watch / I / call / navigate / same time.",
+          "options": {
+            "A": "My father suggested I buy a smart watch so that I could call and navigate at the same time.",
+            "B": "My father suggested I bought a smart watch so that I call and navigate at the same time.",
+            "C": "My father suggested I buy a smart watch so that I called and navigate at the same time.",
+            "D": "My father suggested I buy a smart watch so that I can call and navigate at the same time."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc giả định 'suggested (that) + S + V-nguyên thể' ('I buy') kết hợp mệnh đề chỉ mục đích 'so that + S + could + V' (hòa hợp thì quá khứ với 'suggested').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "My sister / wish / she / have / more time / explore / the city.",
+          "options": {
+            "A": "My sister wishes she will have more time to explore the city.",
+            "B": "My sister wishes she had more time to explore the city.",
+            "C": "My sister wishes she has had more time to explore the city.",
+            "D": "My sister wishes she has more time to explore the city."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước ở hiện tại: 'S + wish(es) + S + V-ed/V2' → 'My sister wishes she had more time to explore the city.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": "/exam-media/tnr-015.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "The elevator only works for groups of five people traveling together at once.",
+            "B": "The elevator can carry up to five passengers and people should keep a safe distance.",
+            "C": "The elevator is under maintenance, so passengers should use the stairs instead.",
+            "D": "The elevator is reserved for people who can stand two arm-lengths apart."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'ELEVATOR ADVISORY' ghi 'MAXIMUM PASSENGERS 5' (tối đa 5 hành khách) và yêu cầu đứng cách nhau hai sải tay để giữ giãn cách an toàn → B.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": "/exam-media/tnr-016.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Everyone must walk across the bridge in November.",
+            "B": "Repair work on this bridge will finish in November.",
+            "C": "The bridge cannot be used until the end of November.",
+            "D": "Bridge repairs may make your journey longer from the end of November."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển cảnh báo ghi 'Repairs to bridge start on 30/11/06. Delays likely for four weeks' → việc sửa cầu bắt đầu từ cuối tháng 11 và có thể gây chậm trễ, làm hành trình kéo dài hơn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>English is often considered to be the international language of science. The spread of English never stops going hand in hand with many world-changing discoveries and inventions. English has stood the test of time and has become an <b><u>effective</u></b> tool in communication, the documentation and sharing of discoveries and inventions.</p><p>In communication, the use of English helps to promote international cooperation and aims to encourage significant scientific advancements. English enables scientists, engineers, explorers, and inventors worldwide to think of new ideas and to share their findings.</p><p>For ease of information storage and sharing, scientists employ English to document and share the knowledge of inventions and discoveries, creating easy access to the development of various fields. The reaches of human thought are widened thanks to scientific publications (original or translated versions) on, for example, Isaac Newton's law of gravitation, Thomas Edison's key inventions, including the light bulb and recorded sound, Christopher Columbus's and James Cook's explorations of new lands, etc. Therefore, translating a wide <b><u>variety</u></b> of books written by non-English-speaking scientists into English allows the books to reach the masses.</p><p>It is hard to imagine life without the English language. If it were not for the English language, would there be another language to play the same role? Or do you wish you could invent a more effective alternative?</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr09-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "The disadvantages of using English in scientific communication.",
+            "B": "The importance of English as the international language of science.",
+            "C": "The diversity of the English language worldwide.",
+            "D": "The history of English and how it became the most spoken language."
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc xoay quanh tầm quan trọng của tiếng Anh với tư cách là ngôn ngữ quốc tế của khoa học trong giao tiếp, lưu trữ và chia sẻ phát minh.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>variety</u> in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "difference",
+            "B": "similarity",
+            "C": "diversity",
+            "D": "abundance"
+          },
+          "correct_answer": "B",
+          "explanation": "'variety' (sự đa dạng, phong phú) trái nghĩa với 'similarity' (sự giống nhau, tương đồng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-reading-q3",
+          "order_in_group": 3,
+          "prompt": "Why does the author mention scientists, engineers, explorers, and inventors in paragraph 2?",
+          "options": {
+            "A": "To explain why English is difficult for professionals working in science and technology.",
+            "B": "To describe different professions that require technical skills and problem-solving abilities.",
+            "C": "To suggest that scientists should only publish research in their native languages instead of English.",
+            "D": "To provide examples of people who use English to generate new ideas and share their findings."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 nêu: 'English enables scientists, engineers, explorers, and inventors worldwide to think of new ideas and to share their findings.' → nêu ví dụ những người dùng tiếng Anh để nảy ra ý tưởng mới và chia sẻ phát hiện.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What is the first comment the author makes about the English language in paragraph 4?",
+          "options": {
+            "A": "The use of English helps to encourage international cooperation.",
+            "B": "It is difficult to think about life without the English language.",
+            "C": "English will soon be replaced by a better language for science and communication.",
+            "D": "English is only helpful for talking, not for writing or sharing knowledge."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu đầu đoạn 4 viết: 'It is hard to imagine life without the English language.' đồng nghĩa với B ('It is difficult to think about life without the English language.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-reading-q5",
+          "order_in_group": 5,
+          "prompt": "Which of the following is NOT mentioned as an example of scientific publications in paragraph 3?",
+          "options": {
+            "A": "Thomas Edison's invention of the light bulb and the recording of sound.",
+            "B": "Alexander Graham Bell's invention of the telephone.",
+            "C": "Christopher Columbus's and James Cook's explorations of new lands.",
+            "D": "Isaac Newton's law of gravitation."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nhắc tới Isaac Newton, Thomas Edison, Christopher Columbus và James Cook; không đề cập tới phát minh điện thoại của Alexander Graham Bell (B).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word <u>effective</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "usual",
+            "B": "simple",
+            "C": "complex",
+            "D": "useful"
+          },
+          "correct_answer": "D",
+          "explanation": "'effective' (hiệu quả) gần nghĩa nhất với 'useful' (hữu ích) trong ngữ cảnh 'an effective tool'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr09-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The World Health Organisation (WHO) believes that junk food adverts are responsible for a lot of obesity in children. It is very worried about this problem. American children {{1}}. The average teenager watches sixteen every day! But now the food companies are also making computer games with junk food adverts. These games are very popular with children. {{2}}, for example burgers, biscuits, sweets and fizzy drinks. Most children are very keen on these foods, but of course they are bad for you. And after they watch the adverts, the children eat on average 45% more junk food. The food industry says that this is not a problem. {{3}} because obesity in children is increasing every year. The WHO wants to {{4}}. In Quebec, Sweden and Norway, they are already banned. What do you think?</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "The WHO is disappointed with this attitude",
+        "B": "The adverts are usually for food that is full of fat and sugar",
+        "C": "ban junk food advertising for children in all countries",
+        "D": "are used to food and drink adverts on TV"
+      },
+      "questions": [
+        {
+          "id": "f25-tnr09-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Sau chủ ngữ 'American children' cần cụm vị ngữ liên kết với câu sau 'watches sixteen every day' → D ('are used to food and drink adverts on TV').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Trước cụm liệt kê ', for example burgers, biscuits, sweets and fizzy drinks' cần câu miêu tả đồ ăn nhiều chất béo và đường → B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "'this attitude' đề cập tới thái độ phủ nhận của ngành công nghiệp thực phẩm ở câu trước, nối với 'because obesity in children is increasing every year' → A.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr09-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Sau 'The WHO wants to' cần động từ nguyên thể liên kết với câu tiếp theo 'they are already banned' → C ('ban junk food advertising for children in all countries').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

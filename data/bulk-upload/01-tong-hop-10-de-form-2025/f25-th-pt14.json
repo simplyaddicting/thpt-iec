@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TH14",
+  "exam_title": "Đề Form 2025 (Tổng hợp) — Practice Test 14",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TONG_HOP_PRACTICE_TESTS_1-20.docx",
+  "groups": [
+    {
+      "id": "f25-th14-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "cr<u>u</u>el",
+            "B": "p<u>u</u>zzle",
+            "C": "m<u>u</u>scle",
+            "D": "<u>u</u>nload"
+          },
+          "correct_answer": "A",
+          "explanation": "Chữ 'u' trong 'cruel' /ˈkruːəl/ phát âm là /uː/, còn trong 'puzzle', 'muscle', 'unload' phát âm là /ʌ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "j<u>oi</u>n",
+            "B": "n<u>oi</u>sy",
+            "C": "p<u>oi</u>nt",
+            "D": "tort<u>oi</u>se"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần 'oi' trong 'tortoise' /ˈtɔːtəs/ phát âm là /ə/, còn trong 'join', 'noisy', 'point' phát âm là /ɔɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "career",
+            "B": "cashier",
+            "C": "fabric",
+            "D": "decide"
+          },
+          "correct_answer": "C",
+          "explanation": "'fabric' /ˈfæbrɪk/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (career, cashier, decide) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "vocational",
+            "B": "repetitive",
+            "C": "academic",
+            "D": "theoretical"
+          },
+          "correct_answer": "C",
+          "explanation": "Theo chuẩn Anh-Anh: 'academic' /ˌækəˈdemɪk/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại gồm 'vocational' /vəʊˈkeɪʃənl/, 'repetitive' /rɪˈpetətɪv/ và 'theoretical' /ˌθɪəˈretɪkl/ rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Travis: \"I'm really sorry I forgot your birthday.\"\nRachel: \"______\"",
+          "options": {
+            "A": "I'm not worried about it.",
+            "B": "I don't think so.",
+            "C": "It's okay. I know you are busy.",
+            "D": "I appreciate it."
+          },
+          "correct_answer": "C",
+          "explanation": "Đáp lại lời xin lỗi vì quên sinh nhật một cách lịch sự và thông cảm → 'It's okay. I know you are busy.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Jenny has to ______ of her younger brother after school.",
+          "options": {
+            "A": "look after",
+            "B": "take care",
+            "C": "look for",
+            "D": "protect"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau chỗ trống có giới từ 'of' → dùng cụm 'take care of' (chăm sóc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "______ disasters, such as floods, storms, and droughts, are a serious threat to the livelihoods and lives of millions of Vietnamese people every year.",
+          "options": {
+            "A": "National",
+            "B": "Occasional",
+            "C": "Natural",
+            "D": "Global"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'natural disasters' (thiên tai, như lũ lụt, bão, hạn hán).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "As a mental exercise, origami can help increase ______.",
+          "options": {
+            "A": "health",
+            "B": "stress",
+            "C": "creativity",
+            "D": "balance"
+          },
+          "correct_answer": "C",
+          "explanation": "Nghệ thuật gấp giấy origami là một bài tập trí não giúp tăng khả năng sáng tạo ('creativity').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Alice likes playing chess because she thinks it can help her ______ better.",
+          "options": {
+            "A": "connect",
+            "B": "show off",
+            "C": "concentrate",
+            "D": "keep fit"
+          },
+          "correct_answer": "C",
+          "explanation": "Chơi cờ vua giúp rèn luyện khả năng tập trung tốt hơn → 'concentrate' (tập trung).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "During Tet holiday, many Vietnamese families visit pagodas ______ than on other occasions.",
+          "options": {
+            "A": "more frequent",
+            "B": "more frequently",
+            "C": "frequenter",
+            "D": "as frequently"
+          },
+          "correct_answer": "B",
+          "explanation": "Cần trạng từ ở dạng so sánh hơn (có 'than') để bổ nghĩa cho động từ 'visit' → 'more frequently'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "What ______ at 9 p.m. last night?",
+          "options": {
+            "A": "are you doing",
+            "B": "were you doing",
+            "C": "was you doing",
+            "D": "did you do"
+          },
+          "correct_answer": "B",
+          "explanation": "Thời điểm xác định trong quá khứ ('at 9 p.m. last night') dùng thì Quá khứ tiếp diễn với chủ ngữ 'you' → 'were you doing'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Her instructions are not clear enough. Do you understand ______ to do?",
+          "options": {
+            "A": "how",
+            "B": "what",
+            "C": "who",
+            "D": "where"
+          },
+          "correct_answer": "B",
+          "explanation": "Động từ 'do' thiếu tân ngữ nên dùng từ để hỏi 'what' trong cấu trúc 'Wh-word + to V' → 'what to do' (phải làm gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>To keep your home safe, follow these easy tips:</p><ul class='list-disc pl-5 space-y-1.5'><li>{{1}} the doors and windows before going to bed.</li><li>Do not {{2}} keys under the doormat or in obvious places.</li><li>Install smoke detectors {{3}} every room to be alerted in case of a fire.</li><li>If something looks suspicious, {{4}} the police immediately.</li></ul>",
+      "passage_title": "HOME SAFETY TIPS",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "Lock",
+            "B": "Open",
+            "C": "Break",
+            "D": "Wash"
+          },
+          "correct_answer": "A",
+          "explanation": "'Lock the doors and windows' (Khóa cửa ra vào và cửa sổ trước khi đi ngủ).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "hide",
+            "B": "find",
+            "C": "keep",
+            "D": "throw"
+          },
+          "correct_answer": "A",
+          "explanation": "'Do not hide keys under the doormat' (Đừng giấu chìa khóa dưới thảm chùi chân hay những nơi dễ thấy).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "on",
+            "B": "at",
+            "C": "in",
+            "D": "with"
+          },
+          "correct_answer": "C",
+          "explanation": "Lắp thiết bị báo khói trong mỗi phòng → dùng giới từ 'in every room'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "run",
+            "B": "call",
+            "C": "see",
+            "D": "drive"
+          },
+          "correct_answer": "B",
+          "explanation": "'call the police immediately' (gọi cảnh sát ngay lập tức nếu thấy điều gì khả nghi).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Regular exercise is essential for maintaining good health. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> It can help improve your mental health and mood.</p><p><b>b.</b> Additionally, staying active can help you manage your weight.</p><p><b>c.</b> Exercise strengthens your heart and lungs, reducing the risk of many diseases.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a - b - c",
+            "B": "c - b - a",
+            "C": "b - a - c",
+            "D": "c - a - b"
+          },
+          "correct_answer": "B",
+          "explanation": "Trình tự mạch lạc: (c) Nêu lợi ích thể chất đầu tiên (tim, phổi) → (b) 'Additionally' bổ sung lợi ích thể chất thứ hai (kiểm soát cân nặng) → (a) Mở rộng sang sức khỏe tinh thần và tâm trạng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "To sum up, exercise is not only good for your body but also for your mind.",
+            "B": "It's also a great way to make new friends if you join a class or a sports team.",
+            "C": "You should consult a doctor before starting any new exercise routine.",
+            "D": "Therefore, everyone should try to exercise at least 30 minutes a day."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu A dùng 'To sum up' tóm gọn trọn vẹn cả hai khía cạnh vừa trình bày: tốt cho cơ thể (c, b) lẫn tinh thần (a).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Do you like building blocks? Are you curious about how solar panels turn sunlight into electricity? Have you wondered how planes stay {{1}} the air? Do you like to design and create new things? If you do, a career in mechanical engineering {{2}} be right for you!</p><p>A mechanical engineer is responsible for coming up with and designing mechanical systems. Mechanical systems can {{3}} machine design, heating and cooling equipment, power generation, and product design. Products like the latest cell phone begin with an engineer coming up with the idea.</p><p>Mechanical engineers are a popular job right now. {{4}} means that there are a lot of jobs available for mechanical engineers, but there aren't enough people to fill those jobs. Because there is a high need for engineers, and the work requires specialised {{5}}, engineers often get higher salaries than some other careers.</p><p>To be a mechanical engineer, you need to graduate from college with a bachelor's degree. During your years in college, you will learn problem-solving and critical thinking {{6}} that will help you to succeed as an engineer.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "on",
+            "B": "through",
+            "C": "in",
+            "D": "with"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'in the air' (ở trên không trung).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "can",
+            "B": "should",
+            "C": "must",
+            "D": "might"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng động từ khuyết thiếu 'might' để diễn tả khả năng/gợi ý nhẹ nhàng ('might be right for you' – có thể sẽ phù hợp với bạn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "have",
+            "B": "include",
+            "C": "form",
+            "D": "engage"
+          },
+          "correct_answer": "B",
+          "explanation": "'include' (bao gồm) dùng để liệt kê các lĩnh vực thuộc hệ thống cơ khí.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "What",
+            "B": "That",
+            "C": "Which",
+            "D": "They"
+          },
+          "correct_answer": "B",
+          "explanation": "Đại từ chỉ định 'That' đứng đầu câu mới thay cho cả mệnh đề trước đó ('That means that...' – Điều đó có nghĩa là...).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "lesson",
+            "B": "background",
+            "C": "knowledge",
+            "D": "awareness"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'specialised knowledge' (kiến thức chuyên môn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "tricks",
+            "B": "strategies",
+            "C": "techniques",
+            "D": "skills"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'problem-solving and critical thinking skills' (kỹ năng giải quyết vấn đề và tư duy phản biện).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "The city council will cut down on electricity used for public lighting.",
+          "options": {
+            "A": "According to the city council, there will soon be no public lighting in the city.",
+            "B": "The city council intends to reduce energy used to light public places.",
+            "C": "The city council will cut down on investment in public amenities.",
+            "D": "Public lights use up much electricity so the city council will remove them."
+          },
+          "correct_answer": "B",
+          "explanation": "'cut down on' = 'reduce' (cắt giảm); 'electricity used for public lighting' = 'energy used to light public places' (B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "They should reduce the amount of fatty foods in their daily meals.",
+          "options": {
+            "A": "They should cut down on the amount of fatty foods in their daily meals.",
+            "B": "They should eat more fatty foods in their daily meals.",
+            "C": "They shouldn't cook fatty foods every day.",
+            "D": "The more fatty foods they eat, the healthier they become."
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'cut down on' đồng nghĩa với 'reduce' (cắt giảm lượng thức ăn nhiều chất béo).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "The floodwaters / rise / rapidly / when / first / rescue boat / arrive.",
+          "options": {
+            "A": "The floodwaters rose rapidly when the first rescue boat was arriving.",
+            "B": "The floodwaters rose rapidly when the first rescue boat arrived.",
+            "C": "The floodwaters were rising rapidly when the first rescue boat arrived.",
+            "D": "The floodwaters rose rapidly when first rescue boat arrived."
+          },
+          "correct_answer": "C",
+          "explanation": "Diễn tả hành động đang diễn ra trong quá khứ (nước lũ đang dâng nhanh: 'were rising') thì hành động khác xen vào (thuyền cứu hộ đầu tiên tới: 'arrived') → Quá khứ tiếp diễn + when + Quá khứ đơn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Let / stay / home / today / since / it / so cold / windy / outside.",
+          "options": {
+            "A": "Let's stay home today since it so cold and windy outside.",
+            "B": "Let's stay home today since it is so cold and windy outside.",
+            "C": "Let stay home today since it is so cold and windy outside.",
+            "D": "Let stay home today since it is so cold windy outside."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc rủ rê 'Let's + V' và mệnh đề đầy đủ động từ to be 'since it is so cold and windy outside' → chọn B.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": "/exam-media/f25-th-img05.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Do not lean against the wall.",
+            "B": "Leaning against the wall is possible.",
+            "C": "Don't stand near the wall because it's leaning.",
+            "D": "This is not a leaning wall."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển cảnh báo có vòng tròn đỏ gạch chéo hình người tựa vào tường cùng dòng chữ 'No leaning against' → không được dựa vào tường (A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": "/exam-media/f25-th-img06.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "You can buy cheaper apples after 6 p.m.",
+            "B": "You can only buy apples today.",
+            "C": "Today you can buy apples at a cheaper price before 6 p.m.",
+            "D": "You can't buy any apples before 6 p.m."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi 'SPECIAL SUPERMARKET OFFER TODAY ONLY! 5 APPLES FOR $2 ONLY — OFFER ENDS AT 6P.M.' → hôm nay bạn có thể mua táo giá ưu đãi trước 6 giờ tối (C).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>With approximately 2.96 billion users as of 2022, Facebook is undoubtedly one of the favoured social networking sites in the globe. As for students, they use Facebook for different purposes, including entertainment and academic learning.</p><p>First, <b><u>it</u></b> is a relaxing channel where students comfortably tend to vent their negative thoughts on their school life via a status, share unforgettable memories, or watch multiple funny clips to relieve stress. Additionally, they can easily connect with those who have the same interests through various Facebook pages, where they can enjoy reading top comments or discussing hot topics with each other.</p><p>Second, Facebook, regarded as the biggest knowledge platform, enables learners to get access to an array of free learning materials and even ask for specialised knowledge from other friendly users. Besides, it's very convenient for students to create a Facebook group chat on Facebook Messenger to upload and share lectures, prepare for class presentations as well as do assignments together. In short, Facebook can contribute to students' academic achievements if they take full advantage of it in an appropriate way.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th14-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the passage mainly about?",
+          "options": {
+            "A": "The drawbacks of Facebook in students' learning.",
+            "B": "The benefits of Facebook in students' learning.",
+            "C": "The history of Facebook.",
+            "D": "The development of Facebook in students' learning."
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc trình bày các lợi ích của Facebook đối với đời sống và việc học tập của học sinh (giải tỏa căng thẳng, tiếp cận tài liệu miễn phí, lập nhóm học tập).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-reading-q2",
+          "order_in_group": 2,
+          "prompt": "What does the word <u>it</u> in the passage refer to?",
+          "options": {
+            "A": "Facebook",
+            "B": "entertainment",
+            "C": "school life",
+            "D": "purpose"
+          },
+          "correct_answer": "A",
+          "explanation": "'First, it is a relaxing channel...' — đại từ 'it' thay thế cho mạng xã hội 'Facebook' được nhắc ở câu trước.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-reading-q3",
+          "order_in_group": 3,
+          "prompt": "According to the passage, where can students find like-minded ones?",
+          "options": {
+            "A": "Facebook Messenger",
+            "B": "Facebook comments",
+            "C": "Facebook pages",
+            "D": "Facebook videos"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 nêu rõ: 'they can easily connect with those who have the same interests through various Facebook pages'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Why is Facebook called the biggest knowledge platform?",
+          "options": {
+            "A": "Because students can gain a large number of free learning materials.",
+            "B": "Because students can enjoy a large number of English videos.",
+            "C": "Because students can talk to a large number of knowledgeable users there.",
+            "D": "Because students can join groups related to their academic interests."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 3 nêu rõ: 'Facebook, regarded as the biggest knowledge platform, enables learners to get access to an array of free learning materials'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-reading-q5",
+          "order_in_group": 5,
+          "prompt": "Which of the following is NOT the main purpose when students form a learning group chat?",
+          "options": {
+            "A": "Preparing for class presentations.",
+            "B": "Uploading and sharing lectures.",
+            "C": "Doing assignments together.",
+            "D": "Venting their negative thoughts on their school life."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 3 nêu nhóm chat dùng để tải/chia sẻ bài giảng (B), chuẩn bị thuyết trình (A) và làm bài tập nhóm (C). Còn việc trút nỗi niềm tiêu cực (D) được thực hiện qua đăng trạng thái (status).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the author's perspective on the use of Facebook for students?",
+          "options": {
+            "A": "It is mostly harmful and should be avoided.",
+            "B": "It can be beneficial if used appropriately for academic purposes.",
+            "C": "It has no impact on students' lives.",
+            "D": "It is only useful for social interactions."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu kết nêu quan điểm tác giả: 'Facebook can contribute to students' academic achievements if they take full advantage of it in an appropriate way' (B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th14-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 14",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Many countries around the world have their own special holidays. In the United States, people celebrate Thanksgiving in November, {{1}}. Families and friends gather to enjoy a big meal, often including turkey and pumpkin pie. In China, the Lunar New Year is one of the most important holidays, marked by fireworks, family reunions, and special foods. {{2}}.</p><p>In India, Diwali is known as the Festival of Lights, and people celebrate it by lighting oil lamps, exchanging gifts, and enjoying sweets. {{3}}. Another widely celebrated holiday is Christmas, which is observed in many countries. It is a time for giving gifts, decorating trees, and spending time with loved ones. {{4}}. These holidays bring people together and allow them to share joy and traditions.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "Celebrations often include dragon dances and red envelopes",
+        "B": "which is a time to give thanks for the harvest",
+        "C": "Many people also attend church services",
+        "D": "celebrated with great enthusiasm and joy"
+      },
+      "questions": [
+        {
+          "id": "f25-th14-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau dấu phẩy giải thích ý nghĩa lễ Tạ ơn (Thanksgiving) → B ('which is a time to give thanks for the harvest').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Nối tiếp phần giới thiệu Tết Nguyên đán ở Trung Quốc → A ('Celebrations often include dragon dances and red envelopes' – múa rồng và lì xì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Bổ sung không khí đón lễ hội ánh sáng Diwali ở Ấn Độ → D ('celebrated with great enthusiasm and joy').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th14-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Nối tiếp các hoạt động dịp Giáng sinh (Christmas) → C ('Many people also attend church services' – đi lễ nhà thờ).",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

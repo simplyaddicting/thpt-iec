@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TNR05",
+  "exam_title": "Đề Form 2025 (Times New Roman) — Đề số 5",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "Cac_de_Times_New_Roman.docx",
+  "groups": [
+    {
+      "id": "f25-tnr05-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>b</u>orrow",
+            "B": "<u>b</u>rochure",
+            "C": "dou<u>b</u>tful",
+            "D": "ru<u>b</u>ber"
+          },
+          "correct_answer": "C",
+          "explanation": "Chữ 'b' trong 'doubtful' /ˈdaʊtfl/ là âm câm; còn trong 'borrow', 'brochure' và 'rubber' phát âm là /b/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "r<u>o</u>botic",
+            "B": "h<u>o</u>liday",
+            "C": "buffal<u>o</u>",
+            "D": "l<u>o</u>cation"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 'o' trong 'holiday' /ˈhɒlədeɪ/ phát âm là /ɒ/, còn trong 'robotic' /rəʊˈbɒtɪk/, 'buffalo' /ˈbʌfələʊ/ và 'location' /ləʊˈkeɪʃn/ phát âm là /əʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "portable",
+            "B": "paradise",
+            "C": "variety",
+            "D": "habitat"
+          },
+          "correct_answer": "C",
+          "explanation": "'variety' /vəˈraɪəti/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('portable', 'paradise', 'habitat') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "exchange",
+            "B": "permit",
+            "C": "stylish",
+            "D": "preserve"
+          },
+          "correct_answer": "C",
+          "explanation": "'stylish' /ˈstaɪlɪʃ/ có trọng âm rơi vào âm tiết thứ 1; các động từ 2 âm tiết còn lại ('exchange', 'permit', 'preserve') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "If I ______ more confidence in my English speaking skills, I would join the school's international debate competition this semester.",
+          "options": {
+            "A": "has",
+            "B": "have",
+            "C": "had",
+            "D": "will have"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 2 diễn tả giả định không có thật ở hiện tại ('would join') → mệnh đề 'If' chia quá khứ đơn ('had').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "He hopes to get into ______ university that offers strong science programs in the UK.",
+          "options": {
+            "A": "Ø",
+            "B": "the",
+            "C": "a",
+            "D": "an"
+          },
+          "correct_answer": "C",
+          "explanation": "'university' /ˌjuːnɪˈvɜːsəti/ là danh từ số ít chưa xác định cụ thể trường nào và bắt đầu bằng phụ âm /j/ → dùng mạo từ 'a'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "She wore a ______ dress to the party.",
+          "options": {
+            "A": "red beautiful long silk",
+            "B": "beautiful long red silk",
+            "C": "long red beautiful silk",
+            "D": "silk beautiful long red"
+          },
+          "correct_answer": "B",
+          "explanation": "Trật tự tính từ OSASCOMP: Quan điểm ('beautiful') → Kích cỡ ('long') → Màu sắc ('red') → Chất liệu ('silk') → 'beautiful long red silk'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "By the time we reached the theater, the movie ______ and the lights were already dimmed.",
+          "options": {
+            "A": "has started",
+            "B": "was starting",
+            "C": "had started",
+            "D": "started"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'By the time + S + V-ed, S + had + V3/ed' diễn tả hành động đã xảy ra trước một mốc thời gian trong quá khứ → dùng 'had started'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Sophia always sets aside time to volunteer at the clinic although she doesn't have ______ free time during the week.",
+          "options": {
+            "A": "many",
+            "B": "much",
+            "C": "a few",
+            "D": "plenty"
+          },
+          "correct_answer": "B",
+          "explanation": "'free time' là danh từ không đếm được và câu ở thể phủ định ('doesn't have') → dùng 'much' ('plenty' cần 'of').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The teacher was impressed by Lan's ______ in the debate competition.",
+          "options": {
+            "A": "performance",
+            "B": "performer",
+            "C": "performative act",
+            "D": "performed"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau sở hữu cách 'Lan's' cần danh từ chỉ màn thể hiện → 'performance' (phần thể hiện / màn trình bày).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Emma looks upset when she talks to Lucy after getting to school.\n- Emma: \"I lost my phone on the bus this morning.\"\n- Lucy: \"______\"",
+          "options": {
+            "A": "What a shame! Did you report it?",
+            "B": "That's none of my business.",
+            "C": "That's great to hear.",
+            "D": "You're welcome."
+          },
+          "correct_answer": "A",
+          "explanation": "Khi bạn chia sẻ tin buồn (mất điện thoại), cần bày tỏ sự cảm thông và quan tâm → 'What a shame! Did you report it?' (Thật đáng tiếc! Cậu đã báo chưa?).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "She said she ______ the documents to my email address by the next morning.",
+          "options": {
+            "A": "sends",
+            "B": "would send",
+            "C": "has sent",
+            "D": "will send"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu tường thuật có động từ giới thiệu ở quá khứ ('She said') và trạng ngữ 'by the next morning' → lùi thì 'will send' thành 'would send'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>The final exam will be held {{1}} the main hall next Friday. Here are some notices that students need to pay attention to:</p><ul class='list-disc pl-5 space-y-1.5'><li>Come early. Bring your student ID card.</li><li>Before entering, {{2}} your phone. Put it in your bag.</li><li>Review your notes. Focus on key {{3}}.</li><li>Practice past papers.</li><li>Prepare {{4}} for the best results.</li></ul>",
+      "passage_title": "Notice to All Students",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "on",
+            "B": "in",
+            "C": "to",
+            "D": "at"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng giới từ 'in' cho không gian kín/bên trong phòng ('in the main hall' — trong hội trường chính).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "switch on",
+            "B": "get through",
+            "C": "turn off",
+            "D": "break off"
+          },
+          "correct_answer": "C",
+          "explanation": "Trước khi vào phòng thi cần tắt điện thoại ('turn off your phone') và cất vào cặp.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "sources",
+            "B": "results",
+            "C": "news",
+            "D": "concepts"
+          },
+          "correct_answer": "D",
+          "explanation": "Khi ôn thi, học sinh cần tập trung vào các khái niệm/kiến thức trọng tâm ('key concepts').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "in time",
+            "B": "on purpose",
+            "C": "with ease",
+            "D": "with care"
+          },
+          "correct_answer": "D",
+          "explanation": "'Prepare with care' (chuẩn bị cẩn thận, kỹ lưỡng) để đạt kết quả tốt nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>We went to the beach last weekend. The weather was nice, but there were many people there. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> After that, we had lunch at a small restaurant near the beach with the new friends.</p><p><b>b.</b> First, we swam in the ocean for about an hour.</p><p><b>c.</b> Then, we played volleyball with some friends we met there.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "c-a-b",
+            "C": "a-b-c",
+            "D": "c-b-a"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự theo từ nối thời gian: (b) 'First' bơi ngoài biển → (c) 'Then' chơi bóng chuyền với mấy người bạn mới quen → (a) 'After that' đi ăn trưa cùng những người bạn mới đó ('the new friends').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "The beach is usually crowded during summer months.",
+            "B": "Overall, we still had a wonderful time and plan to return next month.",
+            "C": "My sister forgot to bring her sunscreen.",
+            "D": "Therefore, you should always arrive early to find a good spot."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu B tổng kết trọn vẹn chuyến đi cuối tuần ('Nhìn chung, chúng tôi vẫn có khoảng thời gian tuyệt vời và dự định quay lại vào tháng tới').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>My sister and I are planning a birthday party for our little brother. We've already bought some decorations and prepared invitations. The party will take place at {{1}} house next Saturday afternoon.</p><p>{{2}}, we're thinking of organizing a surprise game to make it more fun for the guests. We also decided {{3}} a big chocolate cake, since that's his favorite.</p><p>Everyone in the family {{4}} working hard to make the event special. We want it to be even {{5}} the party we had last year.</p><p>If everything goes as planned, {{6}} a day to remember!</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "ours",
+            "B": "our",
+            "C": "us",
+            "D": "we"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước danh từ 'house' cần tính từ sở hữu → 'our house' (nhà của chúng tôi).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Finally",
+            "B": "In addition",
+            "C": "Although",
+            "D": "However"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng 'In addition' (Ngoài ra / Thêm vào đó) để bổ sung thêm ý tưởng tổ chức trò chơi bất ngờ cho bữa tiệc.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "make",
+            "B": "making",
+            "C": "made",
+            "D": "to make"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'decide + to + V' (quyết định làm gì) → 'decided to make'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "are",
+            "B": "is",
+            "C": "was",
+            "D": "be"
+          },
+          "correct_answer": "B",
+          "explanation": "Đại từ bất định 'Everyone' đi với động từ số ít, và đoạn văn ở thời hiện tại → 'is working'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "best than",
+            "B": "good as",
+            "C": "better than",
+            "D": "more better than"
+          },
+          "correct_answer": "C",
+          "explanation": "Dạng so sánh hơn của 'good' là 'better than' → 'even better than the party we had last year'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "it will be",
+            "B": "it would be",
+            "C": "it was",
+            "D": "it is"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1: 'If + hiện tại đơn (goes), S + will + V' → 'it will be'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Nam said that he didn't understand the homework instructions.",
+          "options": {
+            "A": "Nam said, \"I didn't understood the homework instructions.\"",
+            "B": "Nam said, \"I didn't understand the homework instructions.\"",
+            "C": "Nam said, \"He doesn't understand the homework instructions.\"",
+            "D": "Nam said, \"I don't understand the homework instructions.\""
+          },
+          "correct_answer": "D",
+          "explanation": "Chuyển từ câu gián tiếp về trực tiếp: lùi ngược quá khứ đơn ('didn't understand') về hiện tại đơn ('don't understand') và đổi đại từ 'he' về 'I'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "I don't have a bicycle to ride to school.",
+          "options": {
+            "A": "I wish I have a bicycle to ride to school.",
+            "B": "I wish I had a bicycle to ride to school.",
+            "C": "I wish I had had a bicycle to ride to school.",
+            "D": "I wish I will have a bicycle to ride to school."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước trái với hiện tại ('don't have'): 'S + wish + S + V2/ed' → 'I wish I had a bicycle to ride to school.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "We / used to / have / picnic / every weekend / when / be / children",
+          "options": {
+            "A": "We used to have a picnic every weekend when we were children.",
+            "B": "We used to having a picnic every weekend when be children.",
+            "C": "We were used to have picnic every weekend when we were children.",
+            "D": "We used to having picnic every weekend when we were children."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc thói quen quá khứ 'used to + V' ('used to have a picnic') kết hợp mệnh đề thời gian quá khứ 'when we were children'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Hoi An / be located / central Vietnam / attract / many tourists.",
+          "options": {
+            "A": "Hoi An, where is located in central Vietnam attracts many tourists.",
+            "B": "Hoi An which is located in central Vietnam attracts many tourists.",
+            "C": "Hoi An, which is located in central Vietnam, attracts many tourists.",
+            "D": "Hoi An, where is located in central Vietnam, attracts many tourists."
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ không xác định sau tên riêng 'Hoi An' cần hai dấu phẩy và đại từ quan hệ làm chủ ngữ 'which' (không dùng 'where' làm chủ ngữ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": "/exam-media/tnr-008.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You must fasten your seat belt.",
+            "B": "You must turn off your engine.",
+            "C": "You can take care of the baby.",
+            "D": "You should take your seat."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo hiển thị chữ 'SEAT BELT' cùng biểu tượng cài khóa dây an toàn → nhắc nhở bạn phải thắt dây an toàn ('You must fasten your seat belt').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": "/exam-media/tnr-007.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "They can listen to jazz but cannot buy food there.",
+            "B": "They can listen to pop music and eat free food.",
+            "C": "They can watch live shows and receive free gifts.",
+            "D": "They can enjoy jazz music and buy affordable food."
+          },
+          "correct_answer": "D",
+          "explanation": "Thông báo 'ARE YOU A FAN OF JAZZ?' nêu chủ đề nhạc Jazz và 'Food and drinks: Available at a reasonable price' (giá hợp lý = 'affordable') → D đúng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Volunteering is an excellent way to contribute to the community while gaining valuable experiences. People who volunteer often report feeling more connected to others and more satisfied with their lives. Whether it's helping at a local shelter or participating in an environmental cleanup, volunteering allows individuals to make a positive <b><u>impact</u></b>. In addition to benefiting the community, it also helps volunteers develop soft skills such as teamwork, communication, and problem-solving.</p><p>Many young people volunteer to gain experience for future careers. Through volunteering, <b><u>they</u></b> can explore different fields, discover their interests, and build a strong network. Although volunteers are not paid for their work, the personal growth they experience is truly <b><u>rewarding</u></b>. It can increase their confidence and open doors to new opportunities. Moreover, studies have shown that people who volunteer regularly tend to be healthier and happier than those who are not involved in voluntary work. In short, volunteering is not only a generous act but also a beneficial one for the volunteers themselves. It enriches lives, strengthens communities, and fosters a spirit of empathy and cooperation.</p>",
+      "passage_title": "The Benefits of Volunteering",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr05-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "Volunteering is required by many schools and educational programs.",
+            "B": "Volunteering is mainly a way to earn money and gain income.",
+            "C": "Volunteering should only be done by young people in society.",
+            "D": "Volunteering benefits both the community and volunteers."
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc nhấn mạnh công việc tình nguyện vừa đóng góp tích cực cho cộng đồng vừa mang lại nhiều lợi ích cho bản thân tình nguyện viên (kỹ năng mềm, trải nghiệm, sức khỏe, hạnh phúc).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>impact</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "success",
+            "B": "purpose",
+            "C": "result",
+            "D": "influence"
+          },
+          "correct_answer": "D",
+          "explanation": "'impact' (tác động, ảnh hưởng) đồng nghĩa với 'influence'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>they</u> in paragraph 2 refers to ______.",
+          "options": {
+            "A": "careers",
+            "B": "young people",
+            "C": "experiences",
+            "D": "fields"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu trước viết 'Many young people volunteer to gain experience...' nên 'they' ở câu sau thay thế cho 'young people'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-reading-q4",
+          "order_in_group": 4,
+          "prompt": "According to the passage, what are some soft skills gained through volunteering?",
+          "options": {
+            "A": "Driving and writing",
+            "B": "Communication and teamwork",
+            "C": "Singing and acting",
+            "D": "Cleaning and shopping"
+          },
+          "correct_answer": "B",
+          "explanation": "Cuối đoạn 1 nêu rõ: 'it also helps volunteers develop soft skills such as teamwork, communication, and problem-solving.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>rewarding</u> in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "difficult",
+            "B": "unhelpful",
+            "C": "boring",
+            "D": "stressful"
+          },
+          "correct_answer": "B",
+          "explanation": "'rewarding' (bổ ích, xứng đáng, mang lại giá trị tốt đẹp) trái nghĩa với 'unhelpful' (vô ích, không có ích).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following is NOT true according to the passage?",
+          "options": {
+            "A": "Some people volunteer at shelters.",
+            "B": "Volunteering can lead to better health.",
+            "C": "Volunteers receive regular salaries.",
+            "D": "Volunteering helps develop soft skills."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 khẳng định 'volunteers are not paid for their work' (tình nguyện viên không được trả lương) → C sai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr05-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 5",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In recent years, social media has become one of the most powerful tools for communication, entertainment, and self-expression. Platforms like TikTok, Instagram, and YouTube are constantly filled with new trends {{1}}.</p><p>One popular trend is the use of short-form videos to share creative content, such as dance challenges, cooking recipes, or educational tips. {{2}} Another trend is the rise of influencers—individuals who gain large followings and often promote products or ideas through their personal pages.</p><p>{{3}} On one hand, they can help spread awareness about important issues and bring people together. On the other hand, some trends promote unrealistic beauty standards or dangerous behavior, especially among teenagers.</p><p>As social media continues to evolve, it is important for users to think critically about the content they consume and share. {{4}}, it is essential to stay true to yourself and avoid blindly copying everything you see online.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "While following trends can be fun",
+        "B": "Social media trends can have both positive and negative effects.",
+        "C": "that quickly go viral and influence millions of users around the world",
+        "D": "These videos are easy to watch and often encourage people to try the trend themselves."
+      },
+      "questions": [
+        {
+          "id": "f25-tnr05-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Sau danh từ 'new trends' cần mệnh đề quan hệ bổ nghĩa → C ('that quickly go viral and influence millions of users around the world').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Câu trước giới thiệu 'short-form videos' → D ('These videos are easy to watch...') nối tiếp trực tiếp chủ đề đó.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Hai câu sau trình bày 'On one hand...' (mặt tích cực) và 'On the other hand...' (mặt tiêu cực) → câu chủ đề của đoạn là B ('Social media trends can have both positive and negative effects.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr05-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Trước dấu phẩy của mệnh đề chính ', it is essential to stay true to yourself...' cần mệnh đề phụ nhượng bộ → A ('While following trends can be fun').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

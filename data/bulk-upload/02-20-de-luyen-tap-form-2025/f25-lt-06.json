@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT06",
+  "exam_title": "Đề luyện tập Form 2025 — Test 6",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt06-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "hat<u>s</u>",
+            "B": "talk<u>s</u>",
+            "C": "laugh<u>s</u>",
+            "D": "cring<u>es</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-es' trong 'cringes' /ˈkrɪndʒɪz/ phát âm là /ɪz/ (sau âm /dʒ/); đuôi '-s' trong 'hats', 'talks', 'laughs' đứng sau âm vô thanh (/t/, /k/, /f/) nên phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "c<u>ou</u>nty",
+            "B": "p<u>ou</u>ltry",
+            "C": "m<u>ou</u>ld",
+            "D": "s<u>ou</u>l"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân 'ou' trong 'county' /ˈkaʊnti/ phát âm là /aʊ/, còn trong 'poultry', 'mould', 'soul' phát âm là /əʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "education",
+            "B": "pigmentation",
+            "C": "television",
+            "D": "comprehension"
+          },
+          "correct_answer": "C",
+          "explanation": "'television' /ˈtelɪvɪʒn/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('education', 'pigmentation', 'comprehension') đều có trọng âm rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "spacious",
+            "B": "dangerous",
+            "C": "famous",
+            "D": "adventurous"
+          },
+          "correct_answer": "D",
+          "explanation": "'adventurous' /ədˈventʃərəs/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('spacious', 'dangerous', 'famous') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "If you had planned your time efficiently, you ______ to submit the application in time.",
+          "options": {
+            "A": "wouldn't fail",
+            "B": "wouldn't have failed",
+            "C": "wouldn't be failing",
+            "D": "wouldn't having"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu điều kiện loại 3 diễn tả giả thiết trái với quá khứ: If + S + had + V3/ed, S + would(n't) + have + V3/ed → 'wouldn't have failed'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "______ our culture is considered to be very important.",
+          "options": {
+            "A": "Observing",
+            "B": "Preserving",
+            "C": "Updating",
+            "D": "Traversing"
+          },
+          "correct_answer": "B",
+          "explanation": "'Preserving our culture' (bảo tồn văn hóa của chúng ta) phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Tom ______ his laundry when the lights in his apartment ______ out.",
+          "options": {
+            "A": "did / went",
+            "B": "had done / went",
+            "C": "was doing / went",
+            "D": "has gone / had gone"
+          },
+          "correct_answer": "C",
+          "explanation": "Hành động đang diễn ra trong quá khứ (was doing) thì có hành động khác bất ngờ xen vào (went out) → dùng Quá khứ tiếp diễn kết hợp Quá khứ đơn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "I will be at the station in a few moments. You should stay ______ you are.",
+          "options": {
+            "A": "what",
+            "B": "who",
+            "C": "where",
+            "D": "which"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'stay where you are' mang nghĩa ở nguyên tại vị trí bạn đang đứng → dùng 'where' chỉ nơi chốn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "- \"I'm afraid we're out of coffee. Would tea be fine?\"\n- \"______\"",
+          "options": {
+            "A": "No, I won't.",
+            "B": "Yes, please, that would be great.",
+            "C": "I don't know about that.",
+            "D": "It's not my favorite."
+          },
+          "correct_answer": "B",
+          "explanation": "Đáp lại lời mời/đề xuất thay thế đồ uống một cách lịch sự → 'Yes, please, that would be great.' (Vâng, làm ơn, thế thì tuyệt quá).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The darker it gets, the more dangerous the road ______.",
+          "options": {
+            "A": "became",
+            "B": "will become",
+            "C": "has become",
+            "D": "becomes"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc so sánh kép diễn tả quy luật/sự thật hiển nhiên ở hiện tại: 'The darker it gets (hiện tại đơn), the more dangerous the road becomes (hiện tại đơn).'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "The government's latest ______ has significantly impacted the economy, according to experts.",
+          "options": {
+            "A": "decided",
+            "B": "decision",
+            "C": "deciding",
+            "D": "decisiveness"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau sở hữu cách và tính từ ('The government's latest') cần một danh từ chỉ quyết định → 'decision' (không dùng 'decisiveness' mang nghĩa tính quyết đoán).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Despite his efforts, he made ______ progress in solving the complex mathematical problem.",
+          "options": {
+            "A": "many",
+            "B": "a few",
+            "C": "little",
+            "D": "several"
+          },
+          "correct_answer": "C",
+          "explanation": "'progress' là danh từ không đếm được và vế đầu có 'Despite his efforts' (mặc dù đã nỗ lực) mang nghĩa tương phản tiêu cực → dùng 'little' (rất ít tiến bộ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>If you suspect {{1}} danger, evacuate immediately. Inform affected neighbors if you can, and contact your public works, fire, or police department.</li><li>Listen for unusual sounds that might {{2}} moving debris, such as trees cracking or boulders knocking together.</li><li>If you are near {{3}} stream or channel, be alert for any sudden increase or decrease in water flow and notice whether the water changes from clear to muddy. Such changes may mean there is debris flow activity upstream, so be prepared to move quickly.</li><li>Be especially alert when driving; watch {{4}} collapsed pavement, mud, fallen rocks, and other indications of possible debris flow.</li></ol>",
+      "passage_title": "What to Do in a Landslide",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "prominent",
+            "B": "imminent",
+            "C": "opponent",
+            "D": "permanent"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'imminent danger' có nghĩa là mối nguy hiểm cận kề / sắp xảy ra ngay lập tức.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "indicating",
+            "B": "indicates",
+            "C": "indicator",
+            "D": "indicate"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau động từ khuyết thiếu 'might' cần động từ nguyên thể không 'to' → 'indicate' (báo hiệu).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Ø",
+            "B": "an",
+            "C": "a",
+            "D": "the"
+          },
+          "correct_answer": "C",
+          "explanation": "'stream' là danh từ đếm được số ít bắt đầu bằng phụ âm /s/, nhắc đến chung chung lần đầu → dùng mạo từ 'a'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "at",
+            "B": "over",
+            "C": "for",
+            "D": "out"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'watch for sth' nghĩa là để ý, cảnh giác, đề phòng thứ gì (không chọn 'out' vì 'watch out' cần thêm 'for' mới đi được với tân ngữ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>On Thursday night, the UK saw a stunning display of the northern lights. The aurora borealis was brightest in Scotland, Northern Ireland, and Northern England. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Even Kent caught a faint glimpse of the colors.</p><p><b>b.</b> They advised people to look north and use a camera for the best view.</p><p><b>c.</b> Meteorologists suggested a weaker show might occur on Friday.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự hợp lý: (a) Mở rộng phạm vi nhìn thấy cực quang tận hạt Kent ở phía nam → (c) Các nhà khí tượng học dự báo màn trình diễn yếu hơn có thể xuất hiện vào thứ Sáu → (b) 'They' thay cho 'Meteorologists' khuyên mọi người cách quan sát tốt nhất.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "The weather is expected to be cloudy, which may obstruct the view.",
+            "B": "Many people were excited to witness this breathtaking natural phenomenon.",
+            "C": "This natural phenomenon typically occurs only in polar regions.",
+            "D": "The aurora borealis is caused by solar activity interacting with Earth's atmosphere."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu B ('Nhiều người rất phấn khích khi được chứng kiến hiện tượng thiên nhiên ngoạn mục này') tổng kết cảm xúc và khép lại bản tin một cách tự nhiên, đồng bộ thì quá khứ với toàn đoạn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Not long ago, open-air markets played an important {{1}} in the lives of the Vietnamese. Wherever there was open space, the local people could start their own market. There, you could find almost everything from local {{2}} and home-grown products to those {{3}} the sellers bought wholesale from somewhere and {{4}} them for a profit. {{5}} the locals went there nearly every day, they knew one another, and the sellers even remembered the customers' {{6}}.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "game",
+            "B": "place",
+            "C": "part",
+            "D": "act"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'play an important part in sth' (đóng một vai trò quan trọng trong cái gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "home-bought",
+            "B": "home-collected",
+            "C": "home-made",
+            "D": "home-removed"
+          },
+          "correct_answer": "C",
+          "explanation": "'home-made and home-grown products' (các sản phẩm tự làm và tự trồng tại nhà).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "that",
+            "B": "where",
+            "C": "what",
+            "D": "who"
+          },
+          "correct_answer": "A",
+          "explanation": "Đại từ quan hệ 'that' thay thế cho 'those' (= products) làm tân ngữ cho động từ 'bought'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "resell",
+            "B": "would resell",
+            "C": "resold",
+            "D": "are reselling"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc song song với động từ quá khứ đơn 'bought' nối bằng 'and' → dùng quá khứ đơn 'resold' (bán lại).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "Since",
+            "B": "However",
+            "C": "Although",
+            "D": "Therefore"
+          },
+          "correct_answer": "A",
+          "explanation": "Quan hệ nguyên nhân – kết quả: 'Since' (= Because: Bởi vì người dân địa phương đi chợ gần như mỗi ngày nên họ biết nhau).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "friends",
+            "B": "preferences",
+            "C": "hobbies",
+            "D": "address"
+          },
+          "correct_answer": "B",
+          "explanation": "'remembered the customers' preferences' nghĩa là người bán thậm chí còn nhớ cả sở thích mua sắm của khách hàng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "It is reported that the police were searching for the criminal.",
+          "options": {
+            "A": "The criminal is reported to be searching for the police.",
+            "B": "The criminal is being reported by the police.",
+            "C": "The criminal is being searched by the police.",
+            "D": "The criminal is reported to have been searched for by the police."
+          },
+          "correct_answer": "D",
+          "explanation": "Chuyển bị động kép với động từ tường thuật ở hiện tại ('is reported') và hành động trong mệnh đề 'that' ở quá khứ ('were searching for') → 'S + is reported + to have been + V3/ed (+ by O)' → 'The criminal is reported to have been searched for by the police.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "You won't become successful unless you have self-discipline.",
+          "options": {
+            "A": "If you don't discipline others, you won't become successful.",
+            "B": "If you are self-disciplined, you will succeed in life.",
+            "C": "If you should have self-discipline, you will become successful.",
+            "D": "If you discipline yourself, you won't have success."
+          },
+          "correct_answer": "B",
+          "explanation": "'Bạn sẽ không thành công trừ khi có tính tự giác' đồng nghĩa gần nhất với câu điều kiện loại 1 ở B ('Nếu bạn có tính tự giác, bạn sẽ thành công trong cuộc sống').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "If / Lan / want / focus / her homework / should / turn off / TV.",
+          "options": {
+            "A": "If Lan wants to focus on her homework, she should turns off the TV.",
+            "B": "If Lan wanted to focus on her homework, she should be turning off the TV.",
+            "C": "If Lan wants to focus on her homework, she should turn off the TV.",
+            "D": "If Lan would want to focus on her homework, she should turn off the TV."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 1 với động từ khuyết thiếu 'should': If + S + V(s/es), S + should + V-inf ('focus on', 'should turn off').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "My dad / meet / my mum / when / he / visit / Hoi An Ancient Town.",
+          "options": {
+            "A": "My dad was meeting my mum when he was visiting Hoi An Ancient Town.",
+            "B": "My dad meets my mum when he visited Hoi An Ancient Town.",
+            "C": "My dad would have met my mum when he had visited Hoi An Ancient Town.",
+            "D": "My dad met my mum when he was visiting Hoi An Ancient Town."
+          },
+          "correct_answer": "D",
+          "explanation": "Hành động xen vào (met - Quá khứ đơn) xảy ra trong lúc một hành động khác đang diễn ra trong quá khứ (was visiting - Quá khứ tiếp diễn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": "/exam-media/f25-lt-img11.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "The product can last five days after opening.",
+            "B": "The product should be stored in a refrigerator immediately.",
+            "C": "The product doesn't have to be kept cool.",
+            "D": "Don't leave the product outside for more than five days."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển hướng dẫn ghi 'Once opened, keep in the coldest part of refrigerator and use within five days' → sau khi mở nắp, sản phẩm có thể để được và dùng trong vòng 5 ngày (chọn A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": "/exam-media/f25-lt-img12.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "We prefer you to pay with a credit card or in cash.",
+            "B": "You must have a credit card and a cheque as well as cash.",
+            "C": "You may pay with a credit card, cheque or cash.",
+            "D": "You can only use a credit card to pay."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi 'We accept cash, cheques, and all major credit cards!' nghĩa là khách hàng có thể thanh toán bằng thẻ tín dụng, séc hoặc tiền mặt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>People in cities around the world walk 10% more quickly than they did twenty years ago. Singapore, a world business centre, is top of the list for fast walkers.</p><p>In the USA there is a book called <i>One-Minute Bedtime Stories</i> for children. These are shorter versions of traditional stories, especially written for busy parents who need to save time.</p><p>People aren't as patient as they were in the past. If the lift takes more than 15 seconds to arrive, people get very impatient because <b><u>they</u></b> think they're wasting time. It's exactly the same when an internet page does not open immediately.</p><p>Written communication on the internet is getting shorter and shorter and using more and more <b><u>abbreviations</u></b>, like BFN (bye for now) or NP (no problem). Twitter only allows you to use 140 characters, and now a new social networking site has a limit of just ten words.</p><p>Even in our free time we do things in a hurry. Twenty years ago when people went to art galleries they spent ten seconds looking at each picture. Today they spend much less time — just three seconds!</p><p>Our cars are faster, but the traffic is worse, so we drive more slowly. The average speed of cars in New York City is 15 km/h. We spend more time than ever sitting in our cars, feeling stressed because we aren't going to arrive on time.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt06-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "How we walk now compared to the past",
+            "B": "How technology has changed our lives for the better",
+            "C": "How our current society differs from the past",
+            "D": "How we used to lead better lives in past times"
+          },
+          "correct_answer": "C",
+          "explanation": "Toàn bài so sánh nhịp sống hiện đại (đi bộ nhanh hơn, kém kiên nhẫn hơn, giao tiếp ngắn gọn hơn, xem tranh vội vàng hơn, kẹt xe nhiều hơn) khác biệt với quá khứ như thế nào → chọn C.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-reading-q2",
+          "order_in_group": 2,
+          "prompt": "Which of the following is NOT mentioned in the text?",
+          "options": {
+            "A": "People in Singapore walk faster than in other cities.",
+            "B": "The speed at which people view art in galleries has decreased.",
+            "C": "The average speed of cars in New York City has increased.",
+            "D": "Written communication on the internet has become more abbreviated."
+          },
+          "correct_answer": "C",
+          "explanation": "Bài đọc nói giao thông tệ hơn nên chúng ta lái xe chậm hơn và tốc độ trung bình ở New York là 15 km/h, không hề đề cập rằng tốc độ trung bình đã tăng lên → chọn C.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-reading-q3",
+          "order_in_group": 3,
+          "prompt": "Who is \"One-Minute Bedtime Stories\" written for?",
+          "options": {
+            "A": "the elderly",
+            "B": "teenagers",
+            "C": "people who can't sleep",
+            "D": "busy parents"
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 nêu rõ: 'especially written for busy parents who need to save time' (viết riêng cho các bậc phụ huynh bận rộn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>they</u> in paragraph 3 refers to ______.",
+          "options": {
+            "A": "lifts",
+            "B": "internet pages",
+            "C": "seconds to arrive",
+            "D": "people"
+          },
+          "correct_answer": "D",
+          "explanation": "Trong câu 'people get very impatient because they think they're wasting time', đại từ 'they' thay cho 'people'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>abbreviations</u> in paragraph 4 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "shortened words",
+            "B": "informal words",
+            "C": "technical words",
+            "D": "advanced words"
+          },
+          "correct_answer": "A",
+          "explanation": "'abbreviations' (từ viết tắt, như BFN, NP) đồng nghĩa với 'shortened words' (từ được rút gọn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following statements is NOT TRUE according to the passage?",
+          "options": {
+            "A": "Our cars are faster, but our driving speed has decreased.",
+            "B": "People like to take their time when they do things nowadays.",
+            "C": "People had more patience in the past than they do now.",
+            "D": "We become stressed when we worry about being on time."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 5 nói 'Even in our free time we do things in a hurry' (Ngay cả lúc rảnh chúng ta cũng làm mọi thứ vội vàng), nên câu B (mọi người thích thong thả làm việc ngày nay) là SAI.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt06-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 6",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Jungle, evolving from a two-man project to an acclaimed eight-piece band, {{1}}. Their fourth album, <i>Volcano</i>, {{2}}, and they are currently touring arenas with a diverse setlist featuring hits from their career. {{3}}, Jungle's visual elements have played a crucial role in their identity, but their current live performances have shifted focus to the music. {{4}} Jungle's commitment to showcasing lesser-known rappers and their creative videography is evident in their recordings, but live shows have missed some of these elements, resulting in a solid yet less ambitious performance compared to their innovative studio work.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "Known for their fluid, one-take videos with a consistent dance troupe",
+        "B": "embraced live performance and guest vocalists while maintaining a low-key public image",
+        "C": "The absence of their dance troupe and guest vocalists during concerts has been noted.",
+        "D": "helped them win the Brit Award for Best British Group"
+      },
+      "questions": [
+        {
+          "id": "f25-lt06-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Chủ ngữ 'Jungle, evolving from... band,' cần động từ chính làm vị ngữ mô tả quá trình phát triển của nhóm → chọn B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Chủ ngữ 'Their fourth album, Volcano,' cần vị ngữ nói về thành tựu của album này → chọn D ('helped them win the Brit Award...').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Đầu câu trước dấu phẩy cần cụm phân từ bổ nghĩa cho danh tiếng về hình ảnh của Jungle → chọn A ('Known for their fluid, one-take videos...').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt06-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Cần một câu hoàn chỉnh nối tiếp ý các buổi biểu diễn trực tiếp chuyển trọng tâm sang âm nhạc và dẫn sang câu sau nói về việc thiếu vắng một số yếu tố trên sân khấu → chọn C.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

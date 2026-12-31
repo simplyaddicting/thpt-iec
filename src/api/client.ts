@@ -912,14 +912,22 @@ export const api = {
             }))
           )
         );
-        const { error: gErr } = await supabase
-          .from('question_groups')
-          .upsert(groupRows, { onConflict: 'id' });
-        if (gErr) throw new Error(gErr.message);
-        const { error: qErr } = await supabase
-          .from('questions')
-          .upsert(questionRows, { onConflict: 'id' });
-        if (qErr) throw new Error(qErr.message);
+        // Chunk upserts (200 rows/request) so large bulk uploads (20-60+ files) never hit PostgREST limits
+        const CHUNK_SIZE = 200;
+        for (let i = 0; i < groupRows.length; i += CHUNK_SIZE) {
+          const slice = groupRows.slice(i, i + CHUNK_SIZE);
+          const { error: gErr } = await supabase
+            .from('question_groups')
+            .upsert(slice, { onConflict: 'id' });
+          if (gErr) throw new Error(gErr.message);
+        }
+        for (let i = 0; i < questionRows.length; i += CHUNK_SIZE) {
+          const slice = questionRows.slice(i, i + CHUNK_SIZE);
+          const { error: qErr } = await supabase
+            .from('questions')
+            .upsert(slice, { onConflict: 'id' });
+          if (qErr) throw new Error(qErr.message);
+        }
         return {
           importedCount: groupRows.length,
           updatedCount: 0,

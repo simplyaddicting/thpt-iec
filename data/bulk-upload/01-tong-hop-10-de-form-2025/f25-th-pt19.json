@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TH19",
+  "exam_title": "Đề Form 2025 (Tổng hợp) — Practice Test 19",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TONG_HOP_PRACTICE_TESTS_1-20.docx",
+  "groups": [
+    {
+      "id": "f25-th19-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "ca<u>s</u>ual",
+            "B": "occa<u>s</u>ion",
+            "C": "re<u>s</u>ource",
+            "D": "vi<u>s</u>ual"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'resource' /rɪˈsɔːs/ phát âm là /s/; các từ còn lại ('casual', 'occasion', 'visual') phát âm là /ʒ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "c<u>o</u>ntrol",
+            "B": "c<u>o</u>stly",
+            "C": "p<u>o</u>llute",
+            "D": "c<u>o</u>mpose"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'costly' /ˈkɒstli/ phát âm là /ɒ/; các từ còn lại ('control', 'pollute', 'compose') có âm tiết không nhấn phát âm là /ə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "parade",
+            "B": "fashion",
+            "C": "Easter",
+            "D": "humour"
+          },
+          "correct_answer": "A",
+          "explanation": "'parade' /pəˈreɪd/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('fashion', 'Easter', 'humour') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "tropical",
+            "B": "grocery",
+            "C": "logical",
+            "D": "extensive"
+          },
+          "correct_answer": "D",
+          "explanation": "'extensive' /ɪkˈstensɪv/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('tropical', 'grocery', 'logical') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Mike: \"Why not try that new restaurant? I've heard good things about it.\"\nKate: \"______\"",
+          "options": {
+            "A": "Yes, we won't.",
+            "B": "Sounds good to me.",
+            "C": "What do you feel like?",
+            "D": "Will you join us?"
+          },
+          "correct_answer": "B",
+          "explanation": "Đáp lại lời gợi ý ('Why not try...?'), cách đồng tình tự nhiên là 'Sounds good to me.' (Nghe hay đấy).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Kyle has been training for months ______ to keep fit.",
+          "options": {
+            "A": "in order",
+            "B": "so",
+            "C": "due",
+            "D": "because"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc chỉ mục đích: 'in order to + V nguyên thể' (để giữ dáng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Tessa has so ______ homework that she can't go out with us.",
+          "options": {
+            "A": "many",
+            "B": "plenty",
+            "C": "little",
+            "D": "much"
+          },
+          "correct_answer": "D",
+          "explanation": "'homework' là danh từ không đếm được, kết hợp với 'so ... that' mang nghĩa quá nhiều → 'so much homework'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "No one can ______ the impact of the Internet on our lives. It has changed the way we communicate, learn, work, and entertain ourselves.",
+          "options": {
+            "A": "deny",
+            "B": "refuse",
+            "C": "avoid",
+            "D": "prevent"
+          },
+          "correct_answer": "A",
+          "explanation": "'deny the impact' (phủ nhận tác động) là cụm từ chính xác về nghĩa trong câu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Have you ever met anyone ______ can speak five languages?",
+          "options": {
+            "A": "where",
+            "B": "who",
+            "C": "when",
+            "D": "whom"
+          },
+          "correct_answer": "B",
+          "explanation": "Đại từ quan hệ thay cho người ('anyone') và làm chủ ngữ cho động từ 'can speak' → dùng 'who'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The little girl ______ her interest in learning how to play the guitar.",
+          "options": {
+            "A": "spoke",
+            "B": "created",
+            "C": "expressed",
+            "D": "brought"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'express one's interest in something' (bày tỏ sự hứng thú với việc gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Many of the gases which are produced by factories are ______ to our health.",
+          "options": {
+            "A": "harmful",
+            "B": "destructive",
+            "C": "disastrous",
+            "D": "unreliable"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'be harmful to something' (có hại cho sức khỏe).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "I'd like to complain ______ the rude customer service I received at your store yesterday.",
+          "options": {
+            "A": "at",
+            "B": "to",
+            "C": "about",
+            "D": "for"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'complain about something' (phàn nàn về điều gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>To grow a healthy garden, follow these simple tips:</p><ul class='list-disc pl-5 space-y-1.5'><li>Choose a sunny spot {{1}} your plants can get enough light.</li><li>{{2}} the soil well before planting the seeds.</li><li>Water the plants {{3}} few days, depending on the weather.</li><li>Make sure to remove any weeds {{4}} can harm your plants.</li></ul>",
+      "passage_title": "Gardening Tips",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "where",
+            "B": "when",
+            "C": "if",
+            "D": "with"
+          },
+          "correct_answer": "A",
+          "explanation": "Trạng từ quan hệ chỉ nơi chốn bổ nghĩa cho 'a sunny spot' → dùng 'where'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Take",
+            "B": "Get",
+            "C": "Prepare",
+            "D": "Put"
+          },
+          "correct_answer": "C",
+          "explanation": "'Prepare the soil well' (chuẩn bị đất thật kỹ trước khi gieo hạt).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "each",
+            "B": "every",
+            "C": "none",
+            "D": "once"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ chỉ tần suất chuẩn trong tiếng Anh: 'every few days' (cứ vài ngày một lần).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "which",
+            "B": "where",
+            "C": "what",
+            "D": "who"
+          },
+          "correct_answer": "A",
+          "explanation": "Đại từ quan hệ thay cho danh từ chỉ vật ('any weeds') và làm chủ ngữ cho động từ 'can harm' → dùng 'which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Board games are a great way to have fun with friends and family. Here's what you should know about them. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Many board games require strategy and teamwork, making them enjoyable for people of all ages.</p><p><b>b.</b> They come in different types, such as quiz games, strategy games, and word games.</p><p><b>c.</b> Playing board games can help improve communication skills and provide screen-free entertainment.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-a-c",
+            "B": "a-c-b",
+            "C": "c-b-a",
+            "D": "a-b-c"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự mạch lạc: (b) 'They' nối trực tiếp với 'them' (board games) để giới thiệu các thể loại (gồm cả strategy games) → (a) Triển khai ý đòi hỏi chiến thuật (strategy) và làm việc nhóm → (c) Nêu lợi ích về kỹ năng giao tiếp và giải trí không màn hình.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Board games are often played during family gatherings or social events.",
+            "B": "You can find board games in most toy stores or online.",
+            "C": "Some games are designed for large groups, while others are better for smaller gatherings.",
+            "D": "New board games are continually being developed to keep the experience fresh."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu A gắn kết trực tiếp với câu mở đầu ('have fun with friends and family') và câu (c) về giao tiếp, khẳng định board games thường được chơi trong các buổi sum họp gia đình hoặc giao lưu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The Palio is a national festival in Italy. It happens in a square in Siena, a city in the centre of Italy. It is a horse race which started in 1482. Since 1701, the race {{1}} happened twice a year, in July and August.</p><p>Siena has 17 areas. Each area has {{2}} own flag. Before the event, people put up their flags on the houses, shops and restaurants in their area. In the days before the race, people walk around the city in costumes {{3}} are from the earliest days of the race.</p><p>On the day of the race, the square is full of local people and tourists. The horse riders, who are wearing the colours of their area, {{4}} onto their horses. The race starts, and the horses run very fast around the square. The race is very exciting, but it is all over {{5}} 90 seconds.</p><p>There is one strange thing about the Palio. In 2019, a horse called Remorex won the August race. His rider fell off halfway through the race, {{6}} Remorex could run faster than the other horses. But a horse can win the Palio without a rider!</p>",
+      "passage_title": "A Strange Horse Race",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "has",
+            "B": "had",
+            "C": "have",
+            "D": "was"
+          },
+          "correct_answer": "A",
+          "explanation": "Có 'Since 1701' và chủ ngữ số ít 'the race' → dùng thì Hiện tại hoàn thành 'has happened'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "it",
+            "B": "their",
+            "C": "its",
+            "D": "theirs"
+          },
+          "correct_answer": "C",
+          "explanation": "Tính từ sở hữu số ít tương ứng với 'Each area' → 'its own flag'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "who",
+            "B": "what",
+            "C": "they",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Đại từ quan hệ thay cho danh từ chỉ vật ('costumes') làm chủ ngữ → dùng 'which'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "go",
+            "B": "ride",
+            "C": "are",
+            "D": "get"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'get onto a horse' (trèo lên lưng ngựa).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "in",
+            "B": "for",
+            "C": "by",
+            "D": "with"
+          },
+          "correct_answer": "A",
+          "explanation": "'all over in 90 seconds' (kết thúc hoàn toàn chỉ trong vòng 90 giây).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "because",
+            "B": "so",
+            "C": "when",
+            "D": "if"
+          },
+          "correct_answer": "B",
+          "explanation": "Chỉ kết quả: người cưỡi bị ngã giữa chặng, vì thế ('so') con ngựa Remorex chạy nhanh hơn các con ngựa khác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "It's difficult to get around the city at rush hours due to congested roads.",
+          "options": {
+            "A": "Moving to the city at rush hours is not a good idea.",
+            "B": "It's not easy at rush hours because the downtown is congested.",
+            "C": "Traffic congestion makes it difficult to travel in the city at rush hours.",
+            "D": "Don't get around the city because all roads are congested."
+          },
+          "correct_answer": "C",
+          "explanation": "'get around the city' = 'travel in the city', 'due to congested roads' = 'Traffic congestion makes it difficult...' → câu C đồng nghĩa chính xác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "Jack caught a cold after walking home in the rain.",
+          "options": {
+            "A": "Jack felt cold because he had to walk home in the rain.",
+            "B": "The rain was cold, so Jack tried to walk home as quickly as possible.",
+            "C": "The heavier the rain, the more quickly Jack walked to his home.",
+            "D": "Jack came down with a cold because he walked home in rainy weather."
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'come down with a cold' đồng nghĩa với 'catch a cold' (bị cảm lạnh).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Scientist / can predict / many / the disasters / ahead / time.",
+          "options": {
+            "A": "Scientists can predict many of the disasters ahead of time.",
+            "B": "Scientist can predict many the disasters ahead of time.",
+            "C": "Scientists can predict many of the disasters ahead time.",
+            "D": "Scientist can predict many of the disasters ahead of time."
+          },
+          "correct_answer": "A",
+          "explanation": "Danh từ đếm được số nhiều không có mạo từ đứng làm chủ ngữ ('Scientists'), kết hợp 'many of the disasters' và cụm cố định 'ahead of time' (trước thời hạn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I / often / read / books / soft music / home.",
+          "options": {
+            "A": "I often read books with soft music at home.",
+            "B": "I often read books and soft music at home.",
+            "C": "I often read books soft music at home.",
+            "D": "I often read books to soft music home."
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng giới từ 'with' (cùng với nhạc nhẹ) và 'at home' (ở nhà) → 'I often read books with soft music at home.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": "/exam-media/f25-th-img15.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You mustn't cross the fence.",
+            "B": "The fence is dangerous.",
+            "C": "It is dangerous to stay behind the fence.",
+            "D": "You shouldn't stand close to the fence."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo cảnh báo 'DANGER – STAY BEHIND FENCE' (Nguy hiểm – đứng sau hàng rào) nghĩa là bạn không được phép vượt qua hàng rào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": "/exam-media/f25-th-img16.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Only 15-17 people can enter the place from 8 p.m. to 10 p.m.",
+            "B": "The venue is open to all teenagers under the age of 17.",
+            "C": "Teenagers aged 15-17 can visit the venue from 8 p.m. to 10 p.m.",
+            "D": "Only teenagers who are over 15 are allowed to enter this place."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi 'OPEN FROM 8 P.M. – 10 P.M. EVERYONE AGED 15 – 17 WELCOME.' → thanh thiếu niên từ 15 đến 17 tuổi có thể đến địa điểm này từ 8 giờ đến 10 giờ tối.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Imagine you are introduced to a <b><u>stranger</u></b> at a party. You know he is British, but that is all you know about him. You want to respect the customs and habits of his culture, so what is acceptable for you to talk about?</p><p>British people normally expect the conversation to start with a comment about the weather. If it has been wet, you could say, 'What terrible weather we're having!' to which he would probably reply, 'Awful! I wonder if it will ever stop raining.' If it has been hot, you might begin with, 'How long do you think this weather's going to last?' with a probable answer, 'It can't go on much longer, surely?'</p><p>So you have now dealt with the weather. What next? It is perfectly usual in British culture to ask about a person's job and give details of yours, and then the conversation should flow quite easily. However, people do not usually talk about salaries. Another possibility is a question about where the person lives.</p><p>People often used to ask other people about family life, but they are a bit more careful now in asking about relationships. If a British person asks you the question, you can reply, of course.</p><p>There is a general rule in British customs that you do not ask a stranger about politics or religion. Most people do not have any problems with differences in political or religious views. Friendship is quite possible between people with very different views, but with strangers, it is the custom not to raise the subject.</p>",
+      "passage_title": "What Can I Say?",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th19-reading-q1",
+          "order_in_group": 1,
+          "prompt": "This text is about ______.",
+          "options": {
+            "A": "possible topics of conversation with a stranger",
+            "B": "why some topics are not acceptable",
+            "C": "how to develop a conversation with a stranger",
+            "D": "the topics to avoid with a stranger"
+          },
+          "correct_answer": "A",
+          "explanation": "Toàn bài giới thiệu những chủ đề có thể nói (thời tiết, nghề nghiệp, nơi ở) và nên tránh (lương, chính trị, tôn giáo) khi trò chuyện với người Anh mới quen.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-reading-q2",
+          "order_in_group": 2,
+          "prompt": "What is a common way to start a conversation with a British person?",
+          "options": {
+            "A": "Asking about their favorite food",
+            "B": "Commenting on the weather",
+            "C": "Discussing politics",
+            "D": "Talking about travel"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 nêu rõ: 'British people normally expect the conversation to start with a comment about the weather.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-reading-q3",
+          "order_in_group": 3,
+          "prompt": "If the weather has been rainy, what might you say?",
+          "options": {
+            "A": "\"What a beautiful day!\"",
+            "B": "\"What terrible weather we're having!\"",
+            "C": "\"Isn't it too hot?\"",
+            "D": "\"Have you seen the news?\""
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 viết: 'If it has been wet, you could say, \"What terrible weather we're having!\"'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which statement is NOT true according to the passage?",
+          "options": {
+            "A": "The writer suggests that culture affects conversation topics with a stranger.",
+            "B": "It seems that weather is a common topic in Britain.",
+            "C": "From the information in the text, 'What do you do?' is an acceptable question to a stranger.",
+            "D": "You can ask if a British stranger is a Muslim, according to the writer."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn cuối khẳng định theo phong tục Anh không được hỏi người lạ về chính trị hay tôn giáo ('you do not ask a stranger about politics or religion') → D sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What do we learn about topics of conversation in Britain?",
+          "options": {
+            "A": "People never talk about politics.",
+            "B": "People never talk about religion.",
+            "C": "Acceptable topics with strangers have changed.",
+            "D": "You can discuss anything connected with your job with a stranger."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 4 nêu trước đây mọi người thường hỏi về đời sống gia đình, nhưng nay họ thận trọng hơn khi hỏi về các mối quan hệ → các chủ đề được chấp nhận với người lạ đã thay đổi.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the OPPOSITE meaning of \"<u>stranger</u>\" in the context?",
+          "options": {
+            "A": "acquaintance",
+            "B": "visitor",
+            "C": "friend",
+            "D": "neighbour"
+          },
+          "correct_answer": "A",
+          "explanation": "'stranger' (người lạ, chưa hề quen biết) trái nghĩa trực tiếp nhất với 'acquaintance' (người quen).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th19-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 19",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Running is one of the simplest and most effective exercises for staying healthy and fit. It doesn't require any special equipment, just a good pair of running shoes. {{1}}. Many people run in the morning to start their day with energy. Running helps improve heart health, build strong muscles, and reduce stress. {{2}}. It's also a great way to clear the mind and think. Some people join running groups to stay motivated and meet new friends. This {{3}}. Even a short run can have many benefits, so it's a good idea to start slowly. To avoid injury, {{4}}.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "they should warm up before running",
+        "B": "helps them enjoy running more",
+        "C": "It's a good exercise for everyone",
+        "D": "Running can make you feel happy and relaxed"
+      },
+      "questions": [
+        {
+          "id": "f25-th19-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Nối tiếp ý chạy bộ đơn giản, không cần dụng cụ đặc biệt → C ('It's a good exercise for everyone').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Sau lợi ích giảm căng thẳng và trước ý 'cũng là cách tuyệt vời để đầu óc thư thái' → D ('Running can make you feel happy and relaxed').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau chủ ngữ 'This' cần vị ngữ chia số ít nói về tác dụng của việc tham gia nhóm chạy bộ → B ('helps them enjoy running more').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th19-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau cụm chỉ mục đích 'To avoid injury,' cần mệnh đề chính khuyên khởi động trước khi chạy → A ('they should warm up before running').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

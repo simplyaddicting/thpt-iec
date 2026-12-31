@@ -1,0 +1,2182 @@
+{
+  "schema_version": "1.0",
+  "content_type": "vocab",
+  "decks": [
+    {
+      "id": "vocab-g9-u7-natural-wonders",
+      "title": "Unit 7: Natural Wonders of the World (Kỳ quan thiên nhiên thế giới)",
+      "topic": "Natural Wonders of the World",
+      "level": "thcs",
+      "description": "Bộ từ vựng trọng tâm Unit 7 Tiếng Anh 9 (Global Success) chủ đề Kỳ quan thiên nhiên thế giới, thường gặp trong bài thi vào lớp 10.",
+      "is_free_preview": false,
+      "order_index": 7,
+      "cards": [
+        {
+          "id": "vg9-u7-01",
+          "word": "access",
+          "phonetic": "/ˈækses/",
+          "part_of_speech": "n",
+          "meaning_vi": "sự tiếp cận, lối vào, quyền tiếp cận",
+          "example_en": "Visitors have limited access to the protected area of Son Doong Cave.",
+          "example_vi": "Du khách bị hạn chế quyền tiếp cận khu vực được bảo vệ của hang Sơn Đoòng.",
+          "collocations": [
+            "have access to sth",
+            "easy access",
+            "gain access to"
+          ],
+          "tip": "Luôn đi với giới từ 'to' (access to sth); tránh nhầm với 'assess' (đánh giá)."
+        },
+        {
+          "id": "vg9-u7-02",
+          "word": "annual",
+          "phonetic": "/ˈænjuəl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "(xảy ra) hằng năm",
+          "example_en": "The town holds an annual festival to celebrate its natural heritage.",
+          "example_vi": "Thị trấn tổ chức một lễ hội hằng năm để tôn vinh di sản thiên nhiên của mình.",
+          "collocations": [
+            "annual festival",
+            "annual event",
+            "annual rainfall"
+          ],
+          "tip": "Hay xuất hiện trong câu đồng nghĩa: annual = yearly / happening once a year."
+        },
+        {
+          "id": "vg9-u7-03",
+          "word": "biodiversity",
+          "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+          "part_of_speech": "n",
+          "meaning_vi": "sự đa dạng sinh học",
+          "example_en": "Cuc Phuong National Park is famous for its rich biodiversity.",
+          "example_vi": "Vườn quốc gia Cúc Phương nổi tiếng với sự đa dạng sinh học phong phú.",
+          "collocations": [
+            "rich biodiversity",
+            "protect biodiversity",
+            "loss of biodiversity"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 4 (trước hậu tố -ity): /ˌbaɪəʊdaɪˈvɜːsəti/."
+        },
+        {
+          "id": "vg9-u7-04",
+          "word": "coral",
+          "phonetic": "/ˈkɒrəl/",
+          "part_of_speech": "n, adj",
+          "meaning_vi": "san hô, thuộc về san hô",
+          "example_en": "The Great Barrier Reef is the largest coral reef system in the world.",
+          "example_vi": "Rạn san hô Great Barrier là hệ thống rạn san hô lớn nhất thế giới.",
+          "collocations": [
+            "coral reef",
+            "coral island",
+            "protect coral reefs"
+          ],
+          "tip": "Thường đi trong cụm danh từ 'coral reef' (rạn san hô); trọng âm rơi vào âm tiết 1."
+        },
+        {
+          "id": "vg9-u7-05",
+          "word": "crazy",
+          "phonetic": "/ˈkreɪzi/",
+          "part_of_speech": "adj",
+          "meaning_vi": "thích mê, say mê (thường dùng: crazy about sth)",
+          "example_en": "My sister is crazy about exploring national parks and waterfalls.",
+          "example_vi": "Chị gái tôi thích mê việc khám phá các vườn quốc gia và thác nước.",
+          "collocations": [
+            "be crazy about sth",
+            "go crazy for sth"
+          ],
+          "tip": "Cấu trúc hay thi: be crazy about + N/V-ing = be keen on / be fond of."
+        },
+        {
+          "id": "vg9-u7-06",
+          "word": "destination",
+          "phonetic": "/ˌdestɪˈneɪʃn/",
+          "part_of_speech": "n",
+          "meaning_vi": "điểm đến",
+          "example_en": "Ha Long Bay is a popular destination for both local and foreign tourists.",
+          "example_vi": "Vịnh Hạ Long là một điểm đến nổi tiếng đối với cả du khách trong nước và nước ngoài.",
+          "collocations": [
+            "popular destination",
+            "tourist destination",
+            "final destination"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 3 (trước đuôi -tion): /ˌdestɪˈneɪʃn/."
+        },
+        {
+          "id": "vg9-u7-07",
+          "word": "ecosystem",
+          "phonetic": "/ˈiːkəʊsɪstəm/",
+          "part_of_speech": "n",
+          "meaning_vi": "hệ sinh thái",
+          "example_en": "Plastic pollution seriously damages the marine ecosystem.",
+          "example_vi": "Ô nhiễm rác thải nhựa làm tổn hại nghiêm trọng đến hệ sinh thái biển.",
+          "collocations": [
+            "marine ecosystem",
+            "fragile ecosystem",
+            "protect the ecosystem"
+          ],
+          "tip": "Trọng âm chính rơi vào âm tiết đầu /ˈiː-/; hay đi cùng 'biodiversity' và 'habitat'."
+        },
+        {
+          "id": "vg9-u7-08",
+          "word": "feature",
+          "phonetic": "/ˈfiːtʃə/",
+          "part_of_speech": "n",
+          "meaning_vi": "đặc điểm, nét đặc trưng",
+          "example_en": "Limestone mountains are the most striking natural feature of Ninh Binh.",
+          "example_vi": "Núi đá vôi là đặc điểm thiên nhiên nổi bật nhất của Ninh Bình.",
+          "collocations": [
+            "natural feature",
+            "geographical feature",
+            "main feature"
+          ],
+          "tip": "Đọc là /ˈfiːtʃə/ với nguyên âm dài /iː/; đồng nghĩa thường gặp: characteristic."
+        },
+        {
+          "id": "vg9-u7-09",
+          "word": "locate",
+          "phonetic": "/ləʊˈkeɪt/",
+          "part_of_speech": "v",
+          "meaning_vi": "định vị, đặt ở, tọa lạc",
+          "example_en": "Can you locate Mount Everest on this world map?",
+          "example_vi": "Bạn có thể định vị đỉnh Everest trên bản đồ thế giới này không?",
+          "collocations": [
+            "be located in",
+            "locate sth on a map"
+          ],
+          "tip": "Dạng bị động 'be located in/on' (= be situated in/on) rất hay ra trong bài đọc hiểu."
+        },
+        {
+          "id": "vg9-u7-10",
+          "word": "location",
+          "phonetic": "/ləʊˈkeɪʃn/",
+          "part_of_speech": "n",
+          "meaning_vi": "địa điểm, vị trí, nơi chốn",
+          "example_en": "The island's remote location has helped keep its beaches unspoilt.",
+          "example_vi": "Vị trí hẻo lánh của hòn đảo đã giúp giữ cho các bãi biển nơi đây còn nguyên sơ.",
+          "collocations": [
+            "remote location",
+            "ideal location",
+            "exact location"
+          ],
+          "tip": "Danh từ của 'locate'; trọng âm rơi vào âm tiết thứ 2 (trước đuôi -tion)."
+        },
+        {
+          "id": "vg9-u7-11",
+          "word": "majestic",
+          "phonetic": "/məˈdʒestɪk/",
+          "part_of_speech": "adj",
+          "meaning_vi": "uy nghi, tráng lệ, hùng vĩ",
+          "example_en": "We stood in awe looking at the majestic peaks of the Himalayas.",
+          "example_vi": "Chúng tôi đứng sững sờ ngắm nhìn những đỉnh núi hùng vĩ của dãy Himalaya.",
+          "collocations": [
+            "majestic scenery",
+            "majestic mountain",
+            "majestic view"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 2 (trước đuôi -ic); đồng nghĩa: magnificent / grand."
+        },
+        {
+          "id": "vg9-u7-12",
+          "word": "occur",
+          "phonetic": "/əˈkɜː/",
+          "part_of_speech": "v",
+          "meaning_vi": "xảy ra, diễn ra",
+          "example_en": "Landslides often occur in mountainous areas after heavy rain.",
+          "example_vi": "Sạt lở đất thường xảy ra ở các vùng núi sau những trận mưa lớn.",
+          "collocations": [
+            "occur naturally",
+            "occur frequently",
+            "occur to sb"
+          ],
+          "tip": "Gấp đôi phụ âm 'r' khi thêm -ed/-ing: occurred, occurring; đồng nghĩa: happen / take place."
+        },
+        {
+          "id": "vg9-u7-13",
+          "word": "paradise",
+          "phonetic": "/ˈpærədaɪs/",
+          "part_of_speech": "n",
+          "meaning_vi": "thiên đường, nơi đẹp tuyệt trần",
+          "example_en": "Phu Quoc Island is often described as a tropical paradise.",
+          "example_vi": "Đảo Phú Quốc thường được ví như một thiên đường nhiệt đới.",
+          "collocations": [
+            "tropical paradise",
+            "tourist paradise",
+            "a paradise for nature lovers"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 1 (/ˈpæ-/); chú ý âm cuối /daɪs/."
+        },
+        {
+          "id": "vg9-u7-14",
+          "word": "peak",
+          "phonetic": "/piːk/",
+          "part_of_speech": "n",
+          "meaning_vi": "đỉnh, đỉnh núi",
+          "example_en": "Fansipan is the highest mountain peak in Viet Nam.",
+          "example_vi": "Phan Xi Păng là đỉnh núi cao nhất ở Việt Nam.",
+          "collocations": [
+            "mountain peak",
+            "snow-capped peak",
+            "reach the peak"
+          ],
+          "tip": "Đồng âm với 'peek' (nhìn trộm); đồng nghĩa trong ngữ cảnh leo núi: summit / top."
+        },
+        {
+          "id": "vg9-u7-15",
+          "word": "permission",
+          "phonetic": "/pəˈmɪʃn/",
+          "part_of_speech": "n",
+          "meaning_vi": "sự cho phép",
+          "example_en": "You need official permission before entering this nature reserve.",
+          "example_vi": "Bạn cần có sự cho phép chính thức trước khi vào khu bảo tồn thiên nhiên này.",
+          "collocations": [
+            "ask for permission",
+            "get permission",
+            "without permission"
+          ],
+          "tip": "Danh từ không đếm được (không dùng 'a permission'); đi với động từ ask for / get / give."
+        },
+        {
+          "id": "vg9-u7-16",
+          "word": "permit",
+          "phonetic": "/pəˈmɪt/",
+          "part_of_speech": "v",
+          "meaning_vi": "cho phép",
+          "example_en": "Park rangers do not permit visitors to camp near the waterfall.",
+          "example_vi": "Kiểm lâm không cho phép du khách cắm trại gần thác nước.",
+          "collocations": [
+            "permit sb to do sth",
+            "permit doing sth"
+          ],
+          "tip": "Động từ nhấn âm 2 (/pəˈmɪt/), danh từ 'giấy phép' nhấn âm 1 (/ˈpɜːmɪt/); permit + V-ing / permit sb + to V."
+        },
+        {
+          "id": "vg9-u7-17",
+          "word": "possess",
+          "phonetic": "/pəˈzes/",
+          "part_of_speech": "v",
+          "meaning_vi": "có, sở hữu",
+          "example_en": "Viet Nam possesses many breathtaking caves and coastal landscapes.",
+          "example_vi": "Việt Nam sở hữu nhiều hang động ngoạn mục và cảnh quan ven biển tuyệt đẹp.",
+          "collocations": [
+            "possess natural beauty",
+            "possess a skill",
+            "possession (n)"
+          ],
+          "tip": "Đồng nghĩa với 'own' hoặc 'have'; chữ 'ss' đầu đọc là /z/, chữ 'ss' cuối đọc là /s/."
+        },
+        {
+          "id": "vg9-u7-18",
+          "word": "support",
+          "phonetic": "/səˈpɔːt/",
+          "part_of_speech": "v",
+          "meaning_vi": "ủng hộ, hỗ trợ, giúp đỡ",
+          "example_en": "Local residents strongly support the plan to ban single-use plastic on the island.",
+          "example_vi": "Người dân địa phương ủng hộ mạnh mẽ kế hoạch cấm nhựa dùng một lần trên đảo.",
+          "collocations": [
+            "support a project",
+            "strongly support",
+            "supportive (adj)"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 2 ở cả dạng động từ lẫn danh từ."
+        },
+        {
+          "id": "vg9-u7-19",
+          "word": "sustainable",
+          "phonetic": "/səˈsteɪnəbl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "bền vững",
+          "example_en": "Developing sustainable tourism helps protect both nature and local jobs.",
+          "example_vi": "Phát triển du lịch bền vững giúp bảo vệ cả thiên nhiên lẫn việc làm cho người dân địa phương.",
+          "collocations": [
+            "sustainable tourism",
+            "sustainable development",
+            "environmentally sustainable"
+          ],
+          "tip": "Từ khóa cực hay xuất hiện trong bài đọc chủ đề môi trường; danh từ: sustainability."
+        },
+        {
+          "id": "vg9-u7-20",
+          "word": "travel destination",
+          "phonetic": "/ˈtrævl ˌdestɪˈneɪʃn/",
+          "part_of_speech": "np",
+          "meaning_vi": "điểm đến du lịch",
+          "example_en": "Da Nang has become a top travel destination in Southeast Asia.",
+          "example_vi": "Đà Nẵng đã trở thành một điểm đến du lịch hàng đầu ở Đông Nam Á.",
+          "collocations": [
+            "top travel destination",
+            "dream travel destination",
+            "eco-friendly travel destination"
+          ],
+          "tip": "Cụm danh từ thường gặp trong bài viết đoạn văn và bài đọc về du lịch."
+        },
+        {
+          "id": "vg9-u7-21",
+          "word": "urgent",
+          "phonetic": "/ˈɜːdʒənt/",
+          "part_of_speech": "adj",
+          "meaning_vi": "gấp, cấp bách, khẩn cấp",
+          "example_en": "We need urgent action to save endangered coral reefs from bleaching.",
+          "example_vi": "Chúng ta cần hành động khẩn cấp để cứu các rạn san hô có nguy cơ tuyệt chủng khỏi bị tẩy trắng.",
+          "collocations": [
+            "urgent action",
+            "urgent need",
+            "urgently (adv)"
+          ],
+          "tip": "Trọng âm âm tiết 1 (/ˈɜː-/); danh từ là 'urgency' (tính cấp bách)."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-u8-tourism",
+      "title": "Unit 8: Tourism (Du lịch)",
+      "topic": "Tourism",
+      "level": "thcs",
+      "description": "Bộ từ vựng trọng tâm Unit 8 Tiếng Anh 9 (Global Success) chủ đề Du lịch, hỗ trợ ôn luyện trắc nghiệm và đọc hiểu thi vào lớp 10.",
+      "is_free_preview": false,
+      "order_index": 8,
+      "cards": [
+        {
+          "id": "vg9-u8-01",
+          "word": "agency",
+          "phonetic": "/ˈeɪdʒənsi/",
+          "part_of_speech": "n",
+          "meaning_vi": "hãng (du lịch), công ty đại lý",
+          "example_en": "My parents booked our Da Lat tour through a reliable travel agency.",
+          "example_vi": "Bố mẹ tôi đã đặt chuyến du lịch Đà Lạt qua một công ty lữ hành uy tín.",
+          "collocations": [
+            "travel agency",
+            "booking agency",
+            "news agency"
+          ],
+          "tip": "Phân biệt: 'agency' là công ty/hãng, còn 'agent' là nhân viên làm việc cho hãng."
+        },
+        {
+          "id": "vg9-u8-02",
+          "word": "agent",
+          "phonetic": "/ˈeɪdʒənt/",
+          "part_of_speech": "n",
+          "meaning_vi": "nhân viên hãng, người đại diện",
+          "example_en": "The travel agent suggested a three-day cruise around Ha Long Bay.",
+          "example_vi": "Nhân viên du lịch đã gợi ý một chuyến du thuyền ba ngày quanh vịnh Hạ Long.",
+          "collocations": [
+            "travel agent",
+            "booking agent",
+            "estate agent"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết 1 (/ˈeɪ-/); chỉ người làm môi giới hoặc tư vấn tour."
+        },
+        {
+          "id": "vg9-u8-03",
+          "word": "brochure",
+          "phonetic": "/ˈbrəʊʃə/",
+          "part_of_speech": "n",
+          "meaning_vi": "quyển quảng cáo (du lịch), tờ gấp giới thiệu",
+          "example_en": "She picked up several glossy brochures about Hoi An at the hotel lobby.",
+          "example_vi": "Cô ấy lấy vài quyển quảng cáo in bóng về Hội An ở sảnh khách sạn.",
+          "collocations": [
+            "travel brochure",
+            "holiday brochure",
+            "information brochure"
+          ],
+          "tip": "Lưu ý phát âm: 'ch' trong brochure đọc là /ʃ/ (/ˈbrəʊʃə/), rất hay thi câu phát âm!"
+        },
+        {
+          "id": "vg9-u8-04",
+          "word": "domestic tourism",
+          "phonetic": "/dəˈmestɪk ˈtʊərɪzəm/",
+          "part_of_speech": "np",
+          "meaning_vi": "du lịch trong nước, du lịch nội địa",
+          "example_en": "Domestic tourism grew rapidly after airlines offered cheaper local flights.",
+          "example_vi": "Du lịch nội địa tăng trưởng nhanh chóng sau khi các hãng hàng không cung cấp vé bay trong nước rẻ hơn.",
+          "collocations": [
+            "promote domestic tourism",
+            "domestic tourist",
+            "domestic flight"
+          ],
+          "tip": "Trái nghĩa với 'international tourism' (du lịch quốc tế); 'domestic' nhấn âm 2."
+        },
+        {
+          "id": "vg9-u8-05",
+          "word": "estimate",
+          "phonetic": "/ˈestɪmeɪt/",
+          "part_of_speech": "v",
+          "meaning_vi": "ước tính, ước lượng",
+          "example_en": "Experts estimate that over ten million visitors will come to the city this year.",
+          "example_vi": "Các chuyên gia ước tính rằng hơn mười triệu du khách sẽ đến thành phố trong năm nay.",
+          "collocations": [
+            "estimate the cost",
+            "roughly estimate",
+            "it is estimated that"
+          ],
+          "tip": "Động từ đọc đuôi /-meɪt/, danh từ 'sự ước tính' đọc đuôi /-mət/ (/ˈestɪmət/)."
+        },
+        {
+          "id": "vg9-u8-06",
+          "word": "fixed",
+          "phonetic": "/fɪkst/",
+          "part_of_speech": "adj",
+          "meaning_vi": "cố định",
+          "example_en": "A package tour usually follows a fixed itinerary with little free time.",
+          "example_vi": "Một chuyến du lịch trọn gói thường đi theo lịch trình cố định và có ít thời gian tự do.",
+          "collocations": [
+            "fixed itinerary",
+            "fixed price",
+            "fixed schedule"
+          ],
+          "tip": "Đuôi '-ed' sau âm /s/ (trong fix /fɪks/) phát âm là /t/ (/fɪkst/); trái nghĩa: flexible."
+        },
+        {
+          "id": "vg9-u8-07",
+          "word": "food tourism",
+          "phonetic": "/fuːd ˈtʊərɪzəm/",
+          "part_of_speech": "np",
+          "meaning_vi": "du lịch ẩm thực",
+          "example_en": "Hue is an ideal place for food tourism thanks to its diverse street dishes.",
+          "example_vi": "Huế là điểm đến lý tưởng cho du lịch ẩm thực nhờ các món ăn đường phố đa dạng.",
+          "collocations": [
+            "develop food tourism",
+            "local cuisine",
+            "street food tour"
+          ],
+          "tip": "Cụm danh từ quen thuộc trong bài đọc phân loại các hình thức du lịch (Unit 8)."
+        },
+        {
+          "id": "vg9-u8-08",
+          "word": "graveyard",
+          "phonetic": "/ˈɡreɪvjɑːd/",
+          "part_of_speech": "n",
+          "meaning_vi": "nghĩa địa, nghĩa trang",
+          "example_en": "The old church stands next to a quiet historic graveyard.",
+          "example_vi": "Ngôi nhà thờ cổ nằm cạnh một nghĩa trang lịch sử yên tĩnh.",
+          "collocations": [
+            "old graveyard",
+            "church graveyard"
+          ],
+          "tip": "Danh từ ghép từ 'grave' + 'yard', trọng âm chính rơi vào âm tiết đầu; đồng nghĩa: cemetery."
+        },
+        {
+          "id": "vg9-u8-09",
+          "word": "holidaymaker",
+          "phonetic": "/ˈhɒlədeɪmeɪkə/",
+          "part_of_speech": "n",
+          "meaning_vi": "người đi nghỉ mát, du khách đi nghỉ",
+          "example_en": "In July, thousands of holidaymakers flock to Nha Trang's sandy beaches.",
+          "example_vi": "Vào tháng Bảy, hàng nghìn người đi nghỉ mát đổ về những bãi biển cát mịn của Nha Trang.",
+          "collocations": [
+            "foreign holidaymaker",
+            "summer holidaymakers"
+          ],
+          "tip": "Từ Anh-Anh, đồng nghĩa với 'vacationer' (Anh-Mỹ) hoặc 'tourist'."
+        },
+        {
+          "id": "vg9-u8-10",
+          "word": "homestay",
+          "phonetic": "/ˈhəʊmsteɪ/",
+          "part_of_speech": "n",
+          "meaning_vi": "nhà trọ, hình thức lưu trú tại nhà dân",
+          "example_en": "Staying at a homestay in Sa Pa lets you experience local ethnic culture.",
+          "example_vi": "Ở homestay tại Sa Pa giúp bạn trải nghiệm văn hóa dân tộc địa phương.",
+          "collocations": [
+            "stay at a homestay",
+            "local homestay",
+            "book a homestay"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết 1 (/ˈhəʊm-/); viết liền thành một từ."
+        },
+        {
+          "id": "vg9-u8-11",
+          "word": "hop-on hop-off",
+          "phonetic": "/hɒp ɒn hɒp ɒf/",
+          "part_of_speech": "n",
+          "meaning_vi": "(tour) xe buýt có thể lên, xuống tại nhiều điểm",
+          "example_en": "We took a hop-on hop-off bus to see all the major landmarks in Ha Noi.",
+          "example_vi": "Chúng tôi đi xe buýt hop-on hop-off để tham quan tất cả các địa danh lớn ở Hà Nội.",
+          "collocations": [
+            "hop-on hop-off bus",
+            "hop-on hop-off tour"
+          ],
+          "tip": "Dùng như danh từ hoặc tính từ ghép trước 'bus/tour' để chỉ loại hình xe buýt du lịch linh hoạt."
+        },
+        {
+          "id": "vg9-u8-12",
+          "word": "hunt",
+          "phonetic": "/hʌnt/",
+          "part_of_speech": "v",
+          "meaning_vi": "săn tìm, tìm kiếm",
+          "example_en": "Many young travellers hunt for cheap flight tickets months in advance.",
+          "example_vi": "Nhiều du khách trẻ săn tìm vé máy bay giá rẻ trước nhiều tháng.",
+          "collocations": [
+            "hunt for bargains",
+            "hunt for cheap tickets",
+            "bargain hunting"
+          ],
+          "tip": "Trong chủ đề du lịch, 'hunt for sth' mang nghĩa 'săn tìm (vé rẻ, đồ giảm giá, điểm check-in)'."
+        },
+        {
+          "id": "vg9-u8-13",
+          "word": "itinerary",
+          "phonetic": "/aɪˈtɪnərəri/",
+          "part_of_speech": "n",
+          "meaning_vi": "lịch trình, hành trình chuyến đi",
+          "example_en": "Before leaving, our guide sent us a detailed itinerary for the five-day trip.",
+          "example_vi": "Trước khi khởi hành, hướng dẫn viên gửi cho chúng tôi lịch trình chi tiết cho chuyến đi năm ngày.",
+          "collocations": [
+            "detailed itinerary",
+            "plan an itinerary",
+            "fixed itinerary"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 2 (/aɪˈtɪn-/); hay xuất hiện trong câu từ vựng chủ đề du lịch."
+        },
+        {
+          "id": "vg9-u8-14",
+          "word": "loft",
+          "phonetic": "/lɒft/",
+          "part_of_speech": "n",
+          "meaning_vi": "gác mái, căn gác áp mái",
+          "example_en": "They converted the old loft into a cosy bedroom for visiting guests.",
+          "example_vi": "Họ đã cải tạo căn gác mái cũ thành một phòng ngủ ấm cúng cho khách đến chơi.",
+          "collocations": [
+            "cosy loft",
+            "loft apartment",
+            "attic loft"
+          ],
+          "tip": "Gần nghĩa với 'attic' (gác mái); danh từ 1 âm tiết dễ nhớ."
+        },
+        {
+          "id": "vg9-u8-15",
+          "word": "low season",
+          "phonetic": "/ˈləʊ siːzn/",
+          "part_of_speech": "np",
+          "meaning_vi": "mùa (du lịch) vắng khách, mùa thấp điểm",
+          "example_en": "Hotel rooms are much more affordable if you travel during the low season.",
+          "example_vi": "Phòng khách sạn có giá phải chăng hơn nhiều nếu bạn đi du lịch vào mùa vắng khách.",
+          "collocations": [
+            "in the low season",
+            "off-peak season",
+            "high/peak season"
+          ],
+          "tip": "Trái nghĩa trực tiếp với 'high season' hoặc 'peak season' (mùa cao điểm)."
+        },
+        {
+          "id": "vg9-u8-16",
+          "word": "online app",
+          "phonetic": "/ˌɒnˈlaɪn æp/",
+          "part_of_speech": "np",
+          "meaning_vi": "ứng dụng trực tuyến (trên mạng)",
+          "example_en": "You can compare hotel prices easily with a reliable online app.",
+          "example_vi": "Bạn có thể so sánh giá khách sạn dễ dàng bằng một ứng dụng trực tuyến đáng tin cậy.",
+          "collocations": [
+            "download an online app",
+            "travel booking app",
+            "online application"
+          ],
+          "tip": "'App' là dạng viết tắt của 'application' (/ˌæplɪˈkeɪʃn/)."
+        },
+        {
+          "id": "vg9-u8-17",
+          "word": "package holiday",
+          "phonetic": "/ˈpækɪdʒ ˈhɒlədeɪ/",
+          "part_of_speech": "np",
+          "meaning_vi": "kì nghỉ trọn gói",
+          "example_en": "My grandparents prefer a package holiday because flights and meals are all included.",
+          "example_vi": "Ông bà tôi thích kì nghỉ trọn gói vì vé máy bay và bữa ăn đều đã được bao gồm.",
+          "collocations": [
+            "book a package holiday",
+            "all-inclusive package tour"
+          ],
+          "tip": "Đồng nghĩa với 'package tour'; trái nghĩa với 'self-guided tour' (chuyến đi tự túc)."
+        },
+        {
+          "id": "vg9-u8-18",
+          "word": "ruinous",
+          "phonetic": "/ˈruːɪnəs/",
+          "part_of_speech": "adj",
+          "meaning_vi": "đổ nát, hoang tàn, tàn phá",
+          "example_en": "Tourists walked quietly around the ruinous walls of the ancient citadel.",
+          "example_vi": "Du khách đi dạo lặng lẽ quanh những bức tường đổ nát của tòa thành cổ.",
+          "collocations": [
+            "ruinous site",
+            "ruinous walls",
+            "in ruins"
+          ],
+          "tip": "Tính từ của 'ruin' (sự đổ nát/phế tích); trọng âm rơi vào âm tiết 1 (/ˈruː-/)."
+        },
+        {
+          "id": "vg9-u8-19",
+          "word": "self-guided",
+          "phonetic": "/ˌself ˈɡaɪdɪd/",
+          "part_of_speech": "adj",
+          "meaning_vi": "tự tổ chức, tự túc (không có hướng dẫn viên)",
+          "example_en": "With a good map, a self-guided walking tour of the Old Quarter is very enjoyable.",
+          "example_vi": "Với một tấm bản đồ tốt, chuyến đi bộ tự túc quanh Phố Cổ rất thú vị.",
+          "collocations": [
+            "self-guided tour",
+            "self-guided trip"
+          ],
+          "tip": "Tính từ ghép có dấu gạch nối; thường đối lập với 'guided tour' (tour có hướng dẫn viên)."
+        },
+        {
+          "id": "vg9-u8-20",
+          "word": "shopping tourism",
+          "phonetic": "/ˈʃɒpɪŋ ˈtʊərɪzəm/",
+          "part_of_speech": "np",
+          "meaning_vi": "du lịch mua sắm",
+          "example_en": "Bangkok and Singapore are well-known hubs for shopping tourism.",
+          "example_vi": "Bangkok và Singapore là những trung tâm nổi tiếng về du lịch mua sắm.",
+          "collocations": [
+            "shopping tourism destination",
+            "duty-free shopping"
+          ],
+          "tip": "Một trong các loại hình du lịch trọng tâm của Unit 8 cùng với food/domestic tourism."
+        },
+        {
+          "id": "vg9-u8-21",
+          "word": "smooth",
+          "phonetic": "/smuːð/",
+          "part_of_speech": "adj",
+          "meaning_vi": "trôi chảy, suôn sẻ, êm ả",
+          "example_en": "Good preparation ensures a smooth and stress-free family vacation.",
+          "example_vi": "Sự chuẩn bị tốt giúp đảm bảo một kỳ nghỉ gia đình suôn sẻ và không căng thẳng.",
+          "collocations": [
+            "smooth trip",
+            "go smoothly",
+            "smoothly (adv)"
+          ],
+          "tip": "Chú ý âm cuối 'th' đọc là âm hữu thanh /ð/ (/smuːð/), hay ra trong bài phát âm!"
+        },
+        {
+          "id": "vg9-u8-22",
+          "word": "wander",
+          "phonetic": "/ˈwɒndə/",
+          "part_of_speech": "v",
+          "meaning_vi": "dạo chơi, đi lang thang, tản bộ",
+          "example_en": "We spent the afternoon wandering through the lantern-lit streets of Hoi An.",
+          "example_vi": "Chúng tôi dành cả buổi chiều tản bộ qua những con phố rực rỡ đèn lồng của Hội An.",
+          "collocations": [
+            "wander around",
+            "wander through the streets"
+          ],
+          "tip": "Cẩn thận phân biệt với 'wonder' (/ˈwʌndə/ - tự hỏi, kỳ quan) cả về nghĩa lẫn cách phát âm!"
+        },
+        {
+          "id": "vg9-u8-23",
+          "word": "world-famous",
+          "phonetic": "/ˌwɜːld ˈfeɪməs/",
+          "part_of_speech": "adj",
+          "meaning_vi": "nổi tiếng thế giới",
+          "example_en": "Ha Long Bay is a world-famous UNESCO Natural Heritage Site.",
+          "example_vi": "Vịnh Hạ Long là một Di sản Thiên nhiên UNESCO nổi tiếng thế giới.",
+          "collocations": [
+            "world-famous landmark",
+            "world-famous cuisine",
+            "well-known"
+          ],
+          "tip": "Tính từ ghép luôn có gạch nối khi đứng trước danh từ; đồng nghĩa: globally renowned."
+        },
+        {
+          "id": "vg9-u8-24",
+          "word": "work out",
+          "phonetic": "/wɜːk aʊt/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "soạn thảo, lên (kế hoạch), tính toán ra",
+          "example_en": "Let's sit down and work out the total budget for our summer trip.",
+          "example_vi": "Hãy ngồi lại và tính toán tổng ngân sách cho chuyến đi mùa hè của chúng ta.",
+          "collocations": [
+            "work out a plan",
+            "work out the cost",
+            "work out an itinerary"
+          ],
+          "tip": "Cụm động từ đa nghĩa: trong Unit 8 nghĩa là 'lên kế hoạch/tính toán ra' (khác nghĩa 'tập thể dục')."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-u9-world-englishes",
+      "title": "Unit 9: World Englishes (Các biến thể tiếng Anh trên thế giới)",
+      "topic": "World Englishes",
+      "level": "thcs",
+      "description": "Bộ từ vựng trọng tâm Unit 9 Tiếng Anh 9 (Global Success) chủ đề Các biến thể tiếng Anh và phương pháp học ngôn ngữ.",
+      "is_free_preview": false,
+      "order_index": 9,
+      "cards": [
+        {
+          "id": "vg9-u9-01",
+          "word": "bilingual",
+          "phonetic": "/baɪˈlɪŋɡwəl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "sử dụng được hai ngôn ngữ, song ngữ",
+          "example_en": "Growing up in Canada, Mai became bilingual in English and French.",
+          "example_vi": "Lớn lên ở Canada, Mai đã trở nên thông thạo song ngữ tiếng Anh và tiếng Pháp.",
+          "collocations": [
+            "be bilingual in",
+            "bilingual dictionary",
+            "bilingual education"
+          ],
+          "tip": "Tiền tố 'bi-' nghĩa là 'hai' (giống bicycle); trọng âm rơi vào âm tiết 2 (/baɪˈlɪŋ-/)."
+        },
+        {
+          "id": "vg9-u9-02",
+          "word": "borrowed word",
+          "phonetic": "/ˈbɒrəʊd wɜːd/",
+          "part_of_speech": "np",
+          "meaning_vi": "từ mượn",
+          "example_en": "'Tsunami' and 'karaoke' are common borrowed words from Japanese in English.",
+          "example_vi": "'Tsunami' và 'karaoke' là những từ mượn phổ biến từ tiếng Nhật trong tiếng Anh.",
+          "collocations": [
+            "use a borrowed word",
+            "loanword"
+          ],
+          "tip": "Đồng nghĩa với 'loanword'; dùng phân từ quá khứ 'borrowed' (được mượn)."
+        },
+        {
+          "id": "vg9-u9-03",
+          "word": "concentric",
+          "phonetic": "/kənˈsentrɪk/",
+          "part_of_speech": "adj",
+          "meaning_vi": "đồng tâm",
+          "example_en": "Kachru's model uses three concentric circles to describe World Englishes.",
+          "example_vi": "Mô hình của Kachru sử dụng ba vòng tròn đồng tâm để mô tả các biến thể tiếng Anh trên thế giới.",
+          "collocations": [
+            "concentric circles",
+            "three concentric rings"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 2 (trước đuôi -ic): /kənˈsentrɪk/."
+        },
+        {
+          "id": "vg9-u9-04",
+          "word": "consist",
+          "phonetic": "/kənˈsɪst/",
+          "part_of_speech": "v",
+          "meaning_vi": "bao gồm (thường dùng: consist of)",
+          "example_en": "The English exam consists of four sections: listening, reading, writing, and speaking.",
+          "example_vi": "Bài thi tiếng Anh bao gồm bốn phần: nghe, đọc, viết và nói.",
+          "collocations": [
+            "consist of sth",
+            "be made up of"
+          ],
+          "tip": "Luôn đi với 'of' (consist of = comprise = be made up of) và KHÔNG chia thể bị động!"
+        },
+        {
+          "id": "vg9-u9-05",
+          "word": "copy",
+          "phonetic": "/ˈkɒpi/",
+          "part_of_speech": "v",
+          "meaning_vi": "chép lại, sao chép, bắt chước",
+          "example_en": "You can copy new phrases into a small notebook to review on the bus.",
+          "example_vi": "Bạn có thể chép lại các cụm từ mới vào một cuốn sổ nhỏ để ôn tập trên xe buýt.",
+          "collocations": [
+            "copy into a notebook",
+            "copy sb's pronunciation",
+            "make a copy"
+          ],
+          "tip": "Khi chia quá khứ/ngôi 3 số ít, đổi 'y' thành 'i': copied, copies."
+        },
+        {
+          "id": "vg9-u9-06",
+          "word": "establish",
+          "phonetic": "/ɪˈstæblɪʃ/",
+          "part_of_speech": "v",
+          "meaning_vi": "thành lập, thiết lập",
+          "example_en": "Our school plans to establish an English speaking club this semester.",
+          "example_vi": "Trường chúng tôi dự định thành lập một câu lạc bộ nói tiếng Anh trong học kỳ này.",
+          "collocations": [
+            "establish a club",
+            "establish rules",
+            "establishment (n)"
+          ],
+          "tip": "Đồng nghĩa cực hay thi: establish = set up = found; trọng âm rơi vào âm tiết 2."
+        },
+        {
+          "id": "vg9-u9-07",
+          "word": "exchange student",
+          "phonetic": "/ɪksˈtʃeɪndʒ ˈstjuːdnt/",
+          "part_of_speech": "np",
+          "meaning_vi": "học sinh trao đổi",
+          "example_en": "An exchange student from Australia stayed with my family for two months.",
+          "example_vi": "Một học sinh trao đổi đến từ Úc đã ở cùng gia đình tôi trong hai tháng.",
+          "collocations": [
+            "student exchange programme",
+            "host an exchange student"
+          ],
+          "tip": "Thường gặp trong bài nghe và bài đọc về giao lưu văn hóa, học ngôn ngữ."
+        },
+        {
+          "id": "vg9-u9-08",
+          "word": "Expanding Circle",
+          "phonetic": "/ɪkˈspændɪŋ ˈsɜːkl/",
+          "part_of_speech": "np",
+          "meaning_vi": "vòng tròn mở rộng (các nước học tiếng Anh như ngoại ngữ)",
+          "example_en": "Viet Nam and Japan belong to the Expanding Circle of English speakers.",
+          "example_vi": "Việt Nam và Nhật Bản thuộc vòng tròn mở rộng của những người sử dụng tiếng Anh.",
+          "collocations": [
+            "belong to the Expanding Circle",
+            "foreign language"
+          ],
+          "tip": "Thuật ngữ trong mô hình 3 vòng tròn của Kachru: nơi tiếng Anh là ngoại ngữ (EFL)."
+        },
+        {
+          "id": "vg9-u9-09",
+          "word": "first language",
+          "phonetic": "/ˌfɜːst ˈlæŋɡwɪdʒ/",
+          "part_of_speech": "np",
+          "meaning_vi": "ngôn ngữ thứ nhất, tiếng mẹ đẻ",
+          "example_en": "Vietnamese is my first language, and I study English at school.",
+          "example_vi": "Tiếng Việt là ngôn ngữ thứ nhất của tôi, và tôi học tiếng Anh ở trường.",
+          "collocations": [
+            "mother tongue",
+            "native language",
+            "speak sth as a first language"
+          ],
+          "tip": "Đồng nghĩa với 'mother tongue' hoặc 'native language'."
+        },
+        {
+          "id": "vg9-u9-10",
+          "word": "fluent",
+          "phonetic": "/ˈfluːənt/",
+          "part_of_speech": "adj",
+          "meaning_vi": "trôi chảy, lưu loát, thành thạo",
+          "example_en": "After living in London for three years, he became fluent in English.",
+          "example_vi": "Sau ba năm sống ở Luân Đôn, anh ấy đã nói tiếng Anh lưu loát.",
+          "collocations": [
+            "be fluent in a language",
+            "speak fluently",
+            "fluency (n)"
+          ],
+          "tip": "Cấu trúc quan trọng: be fluent IN + ngôn ngữ; trạng từ: fluently, danh từ: fluency."
+        },
+        {
+          "id": "vg9-u9-11",
+          "word": "go over",
+          "phonetic": "/ɡəʊ ˈəʊvə/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "ôn tập lại, xem xét kỹ lại",
+          "example_en": "Always go over your essay carefully before handing it in.",
+          "example_vi": "Hãy luôn xem lại bài luận của bạn thật kỹ trước khi nộp.",
+          "collocations": [
+            "go over notes",
+            "go over a lesson",
+            "go over your answers"
+          ],
+          "tip": "Cụm động từ rất hay thi vào 10: go over = review / examine carefully."
+        },
+        {
+          "id": "vg9-u9-12",
+          "word": "immigrant",
+          "phonetic": "/ˈɪmɪɡrənt/",
+          "part_of_speech": "n",
+          "meaning_vi": "người nhập cư",
+          "example_en": "Many immigrants have contributed new words and customs to American English.",
+          "example_vi": "Nhiều người nhập cư đã đóng góp những từ ngữ và phong tục mới cho tiếng Anh-Mỹ.",
+          "collocations": [
+            "new immigrants",
+            "immigrant community",
+            "immigrate (v)"
+          ],
+          "tip": "Phân biệt: immigrant (người nhập cư đến) vs. emigrant (người di cư rời đi)."
+        },
+        {
+          "id": "vg9-u9-13",
+          "word": "Inner Circle",
+          "phonetic": "/ˌɪnə ˈsɜːkl/",
+          "part_of_speech": "np",
+          "meaning_vi": "vòng tròn bên trong (các nước nói tiếng Anh là tiếng mẹ đẻ)",
+          "example_en": "The UK, the US, and Australia are countries in the Inner Circle.",
+          "example_vi": "Vương quốc Anh, Mỹ và Úc là những quốc gia nằm trong vòng tròn bên trong.",
+          "collocations": [
+            "Inner Circle countries",
+            "native English speakers"
+          ],
+          "tip": "Trong mô hình Kachru, Inner Circle gồm các nước dùng tiếng Anh làm ngôn ngữ thứ nhất."
+        },
+        {
+          "id": "vg9-u9-14",
+          "word": "look up",
+          "phonetic": "/lʊk ʌp/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "tra (từ điển), tra cứu thông tin",
+          "example_en": "If you don't know the meaning of a word, look it up in an online dictionary.",
+          "example_vi": "Nếu bạn không biết nghĩa của một từ, hãy tra nó trong từ điển trực tuyến.",
+          "collocations": [
+            "look up a word",
+            "look it up in a dictionary"
+          ],
+          "tip": "Khi tân ngữ là đại từ (it/them), PHẢI đặt ở giữa: 'look it up' (không viết 'look up it')."
+        },
+        {
+          "id": "vg9-u9-15",
+          "word": "mean",
+          "phonetic": "/miːn/",
+          "part_of_speech": "v",
+          "meaning_vi": "nghĩa là, có nghĩa là",
+          "example_en": "What does the Australian slang word 'mate' mean?",
+          "example_vi": "Từ lóng 'mate' của người Úc có nghĩa là gì?",
+          "collocations": [
+            "mean sth to sb",
+            "meaning (n)",
+            "meaningful (adj)"
+          ],
+          "tip": "Động từ bất quy tắc: mean – meant (/ment/) – meant (/ment/)."
+        },
+        {
+          "id": "vg9-u9-16",
+          "word": "model",
+          "phonetic": "/ˈmɒdl/",
+          "part_of_speech": "n",
+          "meaning_vi": "mô hình, kiểu mẫu",
+          "example_en": "Our teacher drew a clear model to explain how English spread worldwide.",
+          "example_vi": "Cô giáo chúng tôi đã vẽ một mô hình rõ ràng để giải thích cách tiếng Anh lan rộng toàn cầu.",
+          "collocations": [
+            "Kachru's model",
+            "role model",
+            "follow a model"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết 1 (/ˈmɒ-/); phân biệt với 'modal' (động từ khuyết thiếu)."
+        },
+        {
+          "id": "vg9-u9-17",
+          "word": "official language",
+          "phonetic": "/əˈfɪʃl ˈlæŋɡwɪdʒ/",
+          "part_of_speech": "np",
+          "meaning_vi": "ngôn ngữ chính thức",
+          "example_en": "English is one of the four official languages of Singapore.",
+          "example_vi": "Tiếng Anh là một trong bốn ngôn ngữ chính thức của Singapore.",
+          "collocations": [
+            "recognised official language",
+            "national language"
+          ],
+          "tip": "'Official' có trọng âm rơi vào âm tiết thứ 2 (/əˈfɪʃl/), âm 'ci' đọc là /ʃ/."
+        },
+        {
+          "id": "vg9-u9-18",
+          "word": "Outer Circle",
+          "phonetic": "/ˌaʊtə ˈsɜːkl/",
+          "part_of_speech": "np",
+          "meaning_vi": "vòng tròn bên ngoài (các nước dùng tiếng Anh là ngôn ngữ thứ hai)",
+          "example_en": "India and Singapore are well-known members of the Outer Circle.",
+          "example_vi": "Ấn Độ và Singapore là những thành viên nổi bật của vòng tròn bên ngoài.",
+          "collocations": [
+            "Outer Circle countries",
+            "English as a second language"
+          ],
+          "tip": "Trong mô hình Kachru, Outer Circle là nơi tiếng Anh đóng vai trò ngôn ngữ thứ hai/chính thức."
+        },
+        {
+          "id": "vg9-u9-19",
+          "word": "pick up",
+          "phonetic": "/pɪk ʌp/",
+          "part_of_speech": "phr v",
+          "meaning_vi": "học lỏm, học (ngôn ngữ một cách tự nhiên)",
+          "example_en": "Children can pick up a new accent very quickly when they live abroad.",
+          "example_vi": "Trẻ em có thể học một giọng nói mới rất nhanh khi sống ở nước ngoài.",
+          "collocations": [
+            "pick up a language",
+            "pick up new vocabulary",
+            "pick up an accent"
+          ],
+          "tip": "Cụm động từ cực hay thi: pick up (a language) = learn a language naturally without formal study."
+        },
+        {
+          "id": "vg9-u9-20",
+          "word": "propose",
+          "phonetic": "/prəˈpəʊz/",
+          "part_of_speech": "v",
+          "meaning_vi": "đề xuất, đề nghị",
+          "example_en": "Linguist Braj Kachru proposed the Three Concentric Circles model in 1985.",
+          "example_vi": "Nhà ngôn ngữ học Braj Kachru đã đề xuất mô hình Ba vòng tròn đồng tâm vào năm 1985.",
+          "collocations": [
+            "propose a model",
+            "propose an idea",
+            "proposal (n)"
+          ],
+          "tip": "Đồng nghĩa: suggest / put forward; danh từ là 'proposal' (/prəˈpəʊzl/)."
+        },
+        {
+          "id": "vg9-u9-21",
+          "word": "second language",
+          "phonetic": "/ˌsekənd ˈlæŋɡwɪdʒ/",
+          "part_of_speech": "np",
+          "meaning_vi": "ngôn ngữ thứ hai",
+          "example_en": "Millions of people in the Philippines speak English as a second language.",
+          "example_vi": "Hàng triệu người ở Philippines nói tiếng Anh như ngôn ngữ thứ hai.",
+          "collocations": [
+            "English as a second language (ESL)",
+            "learn a second language"
+          ],
+          "tip": "Khác với 'foreign language' (ngoại ngữ ít dùng trong đời sống hằng ngày tại địa phương)."
+        },
+        {
+          "id": "vg9-u9-22",
+          "word": "standard",
+          "phonetic": "/ˈstændəd/",
+          "part_of_speech": "n",
+          "meaning_vi": "chuẩn mực, tiêu chuẩn",
+          "example_en": "Many schools teach British English as the standard for pronunciation.",
+          "example_vi": "Nhiều trường học dạy tiếng Anh-Anh làm chuẩn mực cho phát âm.",
+          "collocations": [
+            "meet the standard",
+            "standard English",
+            "set a standard"
+          ],
+          "tip": "Vừa là danh từ vừa là tính từ (standard English - tiếng Anh chuẩn); nhấn âm 1."
+        },
+        {
+          "id": "vg9-u9-23",
+          "word": "translate",
+          "phonetic": "/trænzˈleɪt/",
+          "part_of_speech": "v",
+          "meaning_vi": "dịch, biên dịch",
+          "example_en": "Try not to translate every single sentence word for word into Vietnamese.",
+          "example_vi": "Đừng cố dịch từng câu một theo từng chữ sang tiếng Việt.",
+          "collocations": [
+            "translate sth into sth",
+            "translation (n)",
+            "translator (n)"
+          ],
+          "tip": "Cấu trúc chuẩn: translate A from (ngôn ngữ nguồn) into (ngôn ngữ đích); nhấn âm 2."
+        },
+        {
+          "id": "vg9-u9-24",
+          "word": "variety",
+          "phonetic": "/vəˈraɪəti/",
+          "part_of_speech": "n",
+          "meaning_vi": "biến thể, sự đa dạng",
+          "example_en": "Indian English is a fascinating variety with its own unique expressions.",
+          "example_vi": "Tiếng Anh-Ấn là một biến thể thú vị với những cách diễn đạt độc đáo riêng.",
+          "collocations": [
+            "a variety of",
+            "regional variety",
+            "varieties of English"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết 2 (/vəˈraɪ-/); trong Unit 9 'variety' mang nghĩa 'biến thể ngôn ngữ'."
+        },
+        {
+          "id": "vg9-u9-25",
+          "word": "vocabulary",
+          "phonetic": "/vəˈkæbjələri/",
+          "part_of_speech": "n",
+          "meaning_vi": "từ vựng",
+          "example_en": "Reading English stories every day is a great way to expand your vocabulary.",
+          "example_vi": "Đọc truyện tiếng Anh mỗi ngày là cách tuyệt vời để mở rộng vốn từ vựng của bạn.",
+          "collocations": [
+            "expand your vocabulary",
+            "rich vocabulary",
+            "active vocabulary"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 2 (/vəˈkæb-/), thường dùng như danh từ không đếm được."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-u10-planet-earth",
+      "title": "Unit 10: Planet Earth (Hành tinh Trái Đất)",
+      "topic": "Planet Earth",
+      "level": "thcs",
+      "description": "Bộ từ vựng trọng tâm Unit 10 Tiếng Anh 9 (Global Success) chủ đề Hành tinh Trái Đất, môi trường sống và cân bằng sinh thái.",
+      "is_free_preview": false,
+      "order_index": 10,
+      "cards": [
+        {
+          "id": "vg9-u10-01",
+          "word": "affect",
+          "phonetic": "/əˈfekt/",
+          "part_of_speech": "v",
+          "meaning_vi": "gây ảnh hưởng, tác động đến",
+          "example_en": "Rising sea temperatures strongly affect marine plants and animals.",
+          "example_vi": "Nhiệt độ nước biển tăng cao ảnh hưởng mạnh mẽ đến các loài thực vật và động vật biển.",
+          "collocations": [
+            "seriously affect",
+            "negatively affect",
+            "be affected by"
+          ],
+          "tip": "Cẩn thận cặp từ dễ nhầm nhất đề thi: 'affect' (động từ) vs. 'effect' (danh từ: have an effect on)."
+        },
+        {
+          "id": "vg9-u10-02",
+          "word": "appreciate",
+          "phonetic": "/əˈpriːʃieɪt/",
+          "part_of_speech": "v",
+          "meaning_vi": "đánh giá cao, trân trọng, biết ơn",
+          "example_en": "Learning about wildlife helps students appreciate the beauty of nature.",
+          "example_vi": "Tìm hiểu về động vật hoang dã giúp học sinh trân trọng vẻ đẹp của thiên nhiên.",
+          "collocations": [
+            "appreciate nature",
+            "deeply appreciate",
+            "appreciation (n)"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết 2 (/əˈpriː-/); sau appreciate có thể dùng V-ing."
+        },
+        {
+          "id": "vg9-u10-03",
+          "word": "climate change",
+          "phonetic": "/ˈklaɪmət tʃeɪndʒ/",
+          "part_of_speech": "np",
+          "meaning_vi": "biến đổi khí hậu",
+          "example_en": "Climate change is causing more extreme droughts and floods around the globe.",
+          "example_vi": "Biến đổi khí hậu đang gây ra nhiều đợt hạn hán và lũ lụt khắc nghiệt hơn trên toàn cầu.",
+          "collocations": [
+            "combat climate change",
+            "effects of climate change",
+            "global warming"
+          ],
+          "tip": "Chủ đề kinh điển trong đề đọc hiểu và viết đoạn văn thi vào lớp 10."
+        },
+        {
+          "id": "vg9-u10-04",
+          "word": "droppings",
+          "phonetic": "/ˈdrɒpɪŋz/",
+          "part_of_speech": "n",
+          "meaning_vi": "phân (động vật, chim)",
+          "example_en": "Bird droppings help spread plant seeds across large forest areas.",
+          "example_vi": "Phân chim giúp phát tán hạt giống thực vật trên những khu vực rừng rộng lớn.",
+          "collocations": [
+            "animal droppings",
+            "bird droppings"
+          ],
+          "tip": "Luôn dùng ở dạng số nhiều có 's' (droppings) khi chỉ chất thải của động vật."
+        },
+        {
+          "id": "vg9-u10-05",
+          "word": "essential",
+          "phonetic": "/ɪˈsenʃl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "vô cùng quan trọng, thiết yếu",
+          "example_en": "Clean water and fresh air are essential for all living things on Earth.",
+          "example_vi": "Nước sạch và không khí trong lành là vô cùng thiết yếu đối với mọi sinh vật trên Trái Đất.",
+          "collocations": [
+            "be essential for/to",
+            "essential role",
+            "play an essential part"
+          ],
+          "tip": "Đồng nghĩa hay thi: essential = vital = crucial = indispensable; trọng âm âm 2."
+        },
+        {
+          "id": "vg9-u10-06",
+          "word": "ecological balance",
+          "phonetic": "/ˌiːkəˈlɒdʒɪkl ˈbæləns/",
+          "part_of_speech": "np",
+          "meaning_vi": "cân bằng sinh thái",
+          "example_en": "Hunting predators can upset the natural ecological balance of a forest.",
+          "example_vi": "Việc săn bắt động vật săn mồi có thể làm phá vỡ sự cân bằng sinh thái tự nhiên của khu rừng.",
+          "collocations": [
+            "maintain ecological balance",
+            "upset ecological balance",
+            "keep the balance"
+          ],
+          "tip": "'Ecological' có trọng âm chính rơi vào âm tiết thứ 3 (/ˌiːkəˈlɒ-/)."
+        },
+        {
+          "id": "vg9-u10-07",
+          "word": "fascinating",
+          "phonetic": "/ˈfæsɪneɪtɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "rất thú vị và hấp dẫn, lôi cuốn",
+          "example_en": "We watched a fascinating documentary about deep-sea creatures.",
+          "example_vi": "Chúng tôi đã xem một bộ phim tài liệu vô cùng hấp dẫn về các sinh vật biển sâu.",
+          "collocations": [
+            "fascinating documentary",
+            "fascinating fact",
+            "be fascinated by"
+          ],
+          "tip": "Tính từ đuôi -ing mô tả vật/sự việc gây hứng thú; chỉ cảm xúc người dùng 'fascinated'."
+        },
+        {
+          "id": "vg9-u10-08",
+          "word": "fertilizer",
+          "phonetic": "/ˈfɜːtəlaɪzə/",
+          "part_of_speech": "n",
+          "meaning_vi": "phân bón",
+          "example_en": "Using too much chemical fertilizer can pollute nearby rivers and lakes.",
+          "example_vi": "Sử dụng quá nhiều phân bón hóa học có thể làm ô nhiễm sông hồ gần đó.",
+          "collocations": [
+            "chemical fertilizer",
+            "organic fertilizer",
+            "fertilize (v)"
+          ],
+          "tip": "Anh-Anh cũng viết 'fertiliser'; trọng âm rơi vào âm tiết đầu tiên (/ˈfɜː-/)."
+        },
+        {
+          "id": "vg9-u10-09",
+          "word": "food chain",
+          "phonetic": "/ˈfuːd tʃeɪn/",
+          "part_of_speech": "np",
+          "meaning_vi": "chuỗi thức ăn",
+          "example_en": "Every species, even tiny insects, plays a key role in the food chain.",
+          "example_vi": "Mọi loài sinh vật, kể cả côn trùng nhỏ bé, đều đóng vai trò quan trọng trong chuỗi thức ăn.",
+          "collocations": [
+            "in the food chain",
+            "top of the food chain",
+            "disrupt the food chain"
+          ],
+          "tip": "Thuật ngữ sinh học cơ bản xuất hiện xuyên suốt bài đọc Unit 10."
+        },
+        {
+          "id": "vg9-u10-10",
+          "word": "grassland",
+          "phonetic": "/ˈɡrɑːslænd/",
+          "part_of_speech": "n",
+          "meaning_vi": "khu vực đồng cỏ, thảo nguyên",
+          "example_en": "Zebras and lions live together on the vast African grasslands.",
+          "example_vi": "Ngựa vằn và sư tử sống cùng nhau trên những thảo nguyên rộng lớn ở châu Phi.",
+          "collocations": [
+            "vast grassland",
+            "grassland habitat",
+            "savanna grassland"
+          ],
+          "tip": "Danh từ ghép từ 'grass' + 'land', trọng âm chính ở âm tiết 1."
+        },
+        {
+          "id": "vg9-u10-11",
+          "word": "habitat",
+          "phonetic": "/ˈhæbɪtæt/",
+          "part_of_speech": "n",
+          "meaning_vi": "môi trường sống của động thực vật",
+          "example_en": "Deforestation destroys the natural habitat of many endangered species.",
+          "example_vi": "Nạn phá rừng phá hủy môi trường sống tự nhiên của nhiều loài có nguy cơ tuyệt chủng.",
+          "collocations": [
+            "natural habitat",
+            "habitat loss",
+            "protect wildlife habitats"
+          ],
+          "tip": "Cụm từ cực hay thi: 'habitat loss' (mất môi trường sống), 'natural habitat'."
+        },
+        {
+          "id": "vg9-u10-12",
+          "word": "harm",
+          "phonetic": "/hɑːm/",
+          "part_of_speech": "v",
+          "meaning_vi": "làm hại, gây hại",
+          "example_en": "Oil spills can severely harm seabirds and coastal wildlife.",
+          "example_vi": "Các vụ tràn dầu có thể gây hại nghiêm trọng cho chim biển và động vật hoang dã ven bờ.",
+          "collocations": [
+            "harm the environment",
+            "do harm to",
+            "harmful (adj)"
+          ],
+          "tip": "Dạng danh từ đi với động từ 'do': do harm to sth (= be harmful to sth)."
+        },
+        {
+          "id": "vg9-u10-13",
+          "word": "landform",
+          "phonetic": "/ˈlændfɔːm/",
+          "part_of_speech": "n",
+          "meaning_vi": "dạng địa hình, địa mạo",
+          "example_en": "Mountains, valleys, and plateaus are common types of landforms on Earth.",
+          "example_vi": "Núi, thung lũng và cao nguyên là những dạng địa hình phổ biến trên Trái Đất.",
+          "collocations": [
+            "natural landform",
+            "major landforms",
+            "coastal landform"
+          ],
+          "tip": "Danh từ ghép từ 'land' + 'form', trọng âm rơi vào âm tiết 1."
+        },
+        {
+          "id": "vg9-u10-14",
+          "word": "nature reserve",
+          "phonetic": "/ˈneɪtʃə rɪˈzɜːv/",
+          "part_of_speech": "np",
+          "meaning_vi": "khu bảo tồn thiên nhiên",
+          "example_en": "Rare cranes migrate to this nature reserve every winter.",
+          "example_vi": "Những đàn sếu quý hiếm di cư đến khu bảo tồn thiên nhiên này vào mỗi mùa đông.",
+          "collocations": [
+            "establish a nature reserve",
+            "wildlife reserve",
+            "national park"
+          ],
+          "tip": "Chú ý 'reserve' ở đây là danh từ nghĩa là 'khu bảo tồn' (khác động từ 'đặt bàn/đặt chỗ')."
+        },
+        {
+          "id": "vg9-u10-15",
+          "word": "observe",
+          "phonetic": "/əbˈzɜːv/",
+          "part_of_speech": "v",
+          "meaning_vi": "quan sát, theo dõi, chú ý",
+          "example_en": "Scientists use telescopes to observe distant planets in the night sky.",
+          "example_vi": "Các nhà khoa học dùng kính thiên văn để quan sát những hành tinh xa xôi trên bầu trời đêm.",
+          "collocations": [
+            "observe wildlife",
+            "observe closely",
+            "observation (n)"
+          ],
+          "tip": "Trọng âm âm 2 (/əbˈzɜːv/); danh từ là 'observation' (/ˌɒbzəˈveɪʃn/)."
+        },
+        {
+          "id": "vg9-u10-16",
+          "word": "orbit",
+          "phonetic": "/ˈɔːbɪt/",
+          "part_of_speech": "v",
+          "meaning_vi": "quay quanh quỹ đạo",
+          "example_en": "It takes the Earth about 365 days to orbit the Sun once.",
+          "example_vi": "Trái Đất mất khoảng 365 ngày để quay hết một vòng quanh Mặt Trời.",
+          "collocations": [
+            "orbit the Sun",
+            "in orbit",
+            "go into orbit"
+          ],
+          "tip": "Vừa là động từ (quay quanh) vừa là danh từ (quỹ đạo: in orbit around Earth)."
+        },
+        {
+          "id": "vg9-u10-17",
+          "word": "outer space",
+          "phonetic": "/ˌaʊtə ˈspeɪs/",
+          "part_of_speech": "np",
+          "meaning_vi": "ngoài vũ trụ, không gian vũ trụ",
+          "example_en": "Seen from outer space, our planet looks like a bright blue marble.",
+          "example_vi": "Nhìn từ ngoài vũ trụ, hành tinh của chúng ta trông giống như một viên bi xanh sáng.",
+          "collocations": [
+            "explore outer space",
+            "from outer space",
+            "space exploration"
+          ],
+          "tip": "Không dùng mạo từ 'the' trước 'outer space' (viết: in outer space, from outer space)."
+        },
+        {
+          "id": "vg9-u10-18",
+          "word": "pesticide",
+          "phonetic": "/ˈpestɪsaɪd/",
+          "part_of_speech": "n",
+          "meaning_vi": "thuốc trừ sâu, thuốc bảo vệ thực vật",
+          "example_en": "Farmers are encouraged to reduce the use of harmful pesticides.",
+          "example_vi": "Nông dân được khuyến khích giảm thiểu việc sử dụng các loại thuốc trừ sâu độc hại.",
+          "collocations": [
+            "chemical pesticide",
+            "spray pesticides",
+            "pesticide-free"
+          ],
+          "tip": "Gốc 'pest' (sâu bệnh/loài gây hại) + '-cide' (diệt); trọng âm rơi vào âm tiết 1."
+        },
+        {
+          "id": "vg9-u10-19",
+          "word": "pole",
+          "phonetic": "/pəʊl/",
+          "part_of_speech": "n",
+          "meaning_vi": "cực (Bắc / Nam)",
+          "example_en": "Ice at the North and South Poles is melting faster than ever before.",
+          "example_vi": "Băng ở Bắc Cực và Nam Cực đang tan chảy nhanh hơn bao giờ hết.",
+          "collocations": [
+            "the North Pole",
+            "the South Pole",
+            "polar (adj)"
+          ],
+          "tip": "Tính từ liên quan là 'polar' (thuộc vùng cực: polar bear, polar ice caps)."
+        },
+        {
+          "id": "vg9-u10-20",
+          "word": "preserve",
+          "phonetic": "/prɪˈzɜːv/",
+          "part_of_speech": "v",
+          "meaning_vi": "bảo tồn, giữ gìn",
+          "example_en": "Everyone has a responsibility to preserve our planet's natural resources.",
+          "example_vi": "Mọi người đều có trách nhiệm bảo tồn các nguồn tài nguyên thiên nhiên của hành tinh.",
+          "collocations": [
+            "preserve wildlife",
+            "preserve natural resources",
+            "preservation (n)"
+          ],
+          "tip": "Đồng nghĩa hay thi: preserve = protect / conserve; danh từ là 'preservation'."
+        },
+        {
+          "id": "vg9-u10-21",
+          "word": "threat",
+          "phonetic": "/θret/",
+          "part_of_speech": "n",
+          "meaning_vi": "mối đe dọa",
+          "example_en": "Illegal hunting poses a serious threat to wild elephants and rhinos.",
+          "example_vi": "Nạn săn bắt trái phép đặt ra mối đe dọa nghiêm trọng đối với voi và tê giác hoang dã.",
+          "collocations": [
+            "pose a threat to",
+            "under threat",
+            "threaten (v)"
+          ],
+          "tip": "Cụm collocation vàng trong đề thi: 'pose a threat to sth' (gây ra mối đe dọa cho...)."
+        },
+        {
+          "id": "vg9-u10-22",
+          "word": "vital",
+          "phonetic": "/ˈvaɪtl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "quan trọng ở mức sống còn, thiết yếu",
+          "example_en": "Rainforests play a vital role in producing oxygen for the Earth.",
+          "example_vi": "Rừng mưa nhiệt đới đóng vai trò sống còn trong việc tạo ra oxy cho Trái Đất.",
+          "collocations": [
+            "play a vital role in",
+            "be vital for/to",
+            "vital importance"
+          ],
+          "tip": "Đồng nghĩa: essential / crucial; cụm cực hay gặp: 'play a vital role in + V-ing/N'."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-u11-electronic-devices",
+      "title": "Unit 11: Electronic Devices (Thiết bị điện tử)",
+      "topic": "Electronic Devices",
+      "level": "thcs",
+      "description": "Bộ từ vựng trọng tâm Unit 11 Tiếng Anh 9 (Global Success) chủ đề Thiết bị điện tử, vật liệu và công nghệ hiện đại.",
+      "is_free_preview": false,
+      "order_index": 11,
+      "cards": [
+        {
+          "id": "vg9-u11-01",
+          "word": "3D printer",
+          "phonetic": "/ˌθriː diː ˈprɪntə/",
+          "part_of_speech": "np",
+          "meaning_vi": "máy in 3D",
+          "example_en": "Students in our robotics club use a 3D printer to create small plastic parts.",
+          "example_vi": "Học sinh trong câu lạc bộ robot của chúng tôi dùng máy in 3D để tạo các bộ phận nhựa nhỏ.",
+          "collocations": [
+            "use a 3D printer",
+            "3D printing",
+            "print (v)"
+          ],
+          "tip": "Họ từ liên quan: print (v - in), printer (n - máy in), printable (adj - có thể in)."
+        },
+        {
+          "id": "vg9-u11-02",
+          "word": "aluminium",
+          "phonetic": "/ˌæljəˈmɪniəm/",
+          "part_of_speech": "n",
+          "meaning_vi": "nhôm",
+          "example_en": "Many modern laptops have lightweight aluminium cases.",
+          "example_vi": "Nhiều máy tính xách tay hiện đại có vỏ bằng nhôm siêu nhẹ.",
+          "collocations": [
+            "aluminium case",
+            "aluminium foil",
+            "made of aluminium"
+          ],
+          "tip": "Anh-Anh viết 'aluminium' (/ˌæljəˈmɪniəm/), Anh-Mỹ viết 'aluminum' (/əˈluːmɪnəm/)."
+        },
+        {
+          "id": "vg9-u11-03",
+          "word": "camcorder",
+          "phonetic": "/ˈkæmkɔːdə/",
+          "part_of_speech": "n",
+          "meaning_vi": "máy quay phim xách tay",
+          "example_en": "My uncle brought a digital camcorder to film our graduation ceremony.",
+          "example_vi": "Chú tôi đã mang theo một chiếc máy quay phim kỹ thuật số để quay lễ tốt nghiệp của chúng tôi.",
+          "collocations": [
+            "digital camcorder",
+            "handheld camcorder"
+          ],
+          "tip": "Từ ghép từ 'camera' + 'recorder'; trọng âm rơi vào âm tiết 1 (/ˈkæm-/)."
+        },
+        {
+          "id": "vg9-u11-04",
+          "word": "cardboard",
+          "phonetic": "/ˈkɑːdbɔːd/",
+          "part_of_speech": "n",
+          "meaning_vi": "bìa cứng, các-tông",
+          "example_en": "The new tablet arrived safely packed in a recycled cardboard box.",
+          "example_vi": "Chiếc máy tính bảng mới được giao đến an toàn trong hộp bìa cứng tái chế.",
+          "collocations": [
+            "cardboard box",
+            "recycled cardboard"
+          ],
+          "tip": "Danh từ không đếm được khi chỉ chất liệu (made of cardboard)."
+        },
+        {
+          "id": "vg9-u11-05",
+          "word": "copper",
+          "phonetic": "/ˈkɒpə/",
+          "part_of_speech": "n",
+          "meaning_vi": "đồng (kim loại)",
+          "example_en": "Copper is widely used in electrical wires because it conducts electricity well.",
+          "example_vi": "Đồng được dùng rộng rãi trong dây điện vì nó dẫn điện rất tốt.",
+          "collocations": [
+            "copper wire",
+            "copper pipe",
+            "made of copper"
+          ],
+          "tip": "Trọng âm âm tiết 1 (/ˈkɒ-/); phân biệt chất liệu trong Unit 11 cùng steel, aluminium, rubber."
+        },
+        {
+          "id": "vg9-u11-06",
+          "word": "e-reader",
+          "phonetic": "/ˈiː riːdə/",
+          "part_of_speech": "n",
+          "meaning_vi": "máy đọc sách điện tử",
+          "example_en": "An e-reader lets me carry hundreds of books without hurting my eyes.",
+          "example_vi": "Một chiếc máy đọc sách điện tử cho phép tôi mang theo hàng trăm cuốn sách mà không hại mắt.",
+          "collocations": [
+            "use an e-reader",
+            "read on an e-reader",
+            "e-book"
+          ],
+          "tip": "Tiền tố 'e-' viết tắt của 'electronic' (điện tử), giống e-book, e-mail."
+        },
+        {
+          "id": "vg9-u11-07",
+          "word": "leaflet",
+          "phonetic": "/ˈliːflət/",
+          "part_of_speech": "n",
+          "meaning_vi": "tờ rơi (để quảng cáo, cung cấp thông tin)",
+          "example_en": "The store handed out leaflets introducing their latest smartphones.",
+          "example_vi": "Cửa hàng đã phát tờ rơi giới thiệu những mẫu điện thoại thông minh mới nhất của họ.",
+          "collocations": [
+            "hand out leaflets",
+            "advertising leaflet",
+            "information leaflet"
+          ],
+          "tip": "Gần nghĩa với 'flyer' và 'brochure'; trọng âm rơi vào âm tiết 1 (/ˈliːf-/)."
+        },
+        {
+          "id": "vg9-u11-08",
+          "word": "plastic",
+          "phonetic": "/ˈplæstɪk/",
+          "part_of_speech": "n",
+          "meaning_vi": "chất dẻo, nhựa",
+          "example_en": "The casing of this keyboard is made from recycled plastic.",
+          "example_vi": "Phần vỏ của chiếc bàn phím này được làm từ nhựa tái chế.",
+          "collocations": [
+            "recycled plastic",
+            "plastic case",
+            "single-use plastic"
+          ],
+          "tip": "Vừa là danh từ không đếm được vừa là tính từ bổ nghĩa chất liệu trước danh từ."
+        },
+        {
+          "id": "vg9-u11-09",
+          "word": "portable",
+          "phonetic": "/ˈpɔːtəbl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "có thể mang theo, xách tay, nhỏ gọn",
+          "example_en": "A portable charger is very useful when you travel long distances.",
+          "example_vi": "Một cục sạc dự phòng nhỏ gọn rất hữu ích khi bạn đi xa.",
+          "collocations": [
+            "portable device",
+            "portable charger",
+            "portability (n)"
+          ],
+          "tip": "Gốc 'port' nghĩa là 'mang/chở'; danh từ là 'portability' (tính di động)."
+        },
+        {
+          "id": "vg9-u11-10",
+          "word": "portable music player",
+          "phonetic": "/ˈpɔːtəbl ˈmjuːzɪk ˌpleɪə/",
+          "part_of_speech": "np",
+          "meaning_vi": "máy nghe nhạc cầm tay",
+          "example_en": "Before smartphones became common, people listened to songs on a portable music player.",
+          "example_vi": "Trước khi điện thoại thông minh phổ biến, mọi người nghe nhạc trên máy nghe nhạc cầm tay.",
+          "collocations": [
+            "digital portable music player",
+            "listen to music on"
+          ],
+          "tip": "Cụm danh từ chỉ thiết bị giải trí nhỏ gọn; chú ý 'portable' nhấn âm 1."
+        },
+        {
+          "id": "vg9-u11-11",
+          "word": "robotic vacuum cleaner",
+          "phonetic": "/rəʊˈbɒtɪk ˈvækjuəm ˌkliːnə/",
+          "part_of_speech": "np",
+          "meaning_vi": "robot hút bụi tự động",
+          "example_en": "A robotic vacuum cleaner can sweep and mop the floor while you are at school.",
+          "example_vi": "Robot hút bụi tự động có thể quét và lau sàn trong khi bạn đang ở trường.",
+          "collocations": [
+            "smart robotic vacuum cleaner",
+            "clean the floor automatically"
+          ],
+          "tip": "Chú ý phát âm 'vacuum' (/ˈvækjuəm/ - có hai chữ u) và 'robotic' nhấn âm 2."
+        },
+        {
+          "id": "vg9-u11-12",
+          "word": "rubber",
+          "phonetic": "/ˈrʌbə/",
+          "part_of_speech": "n",
+          "meaning_vi": "cao su",
+          "example_en": "Soft rubber covers help protect smartphones when they fall onto the ground.",
+          "example_vi": "Ốp lưng cao su mềm giúp bảo vệ điện thoại thông minh khi rơi xuống đất.",
+          "collocations": [
+            "rubber case",
+            "natural rubber",
+            "rubber tyres"
+          ],
+          "tip": "Trong tiếng Anh-Anh, 'rubber' còn có nghĩa là 'cục tẩy' (giống 'eraser' ở Anh-Mỹ)."
+        },
+        {
+          "id": "vg9-u11-13",
+          "word": "self-portrait",
+          "phonetic": "/ˌself ˈpɔːtreɪt/",
+          "part_of_speech": "n",
+          "meaning_vi": "ảnh chân dung tự chụp, tranh chân dung tự họa",
+          "example_en": "She used the front camera on her phone to take a quick self-portrait.",
+          "example_vi": "Cô ấy dùng camera trước trên điện thoại để chụp nhanh một bức ảnh chân dung tự chụp.",
+          "collocations": [
+            "take a self-portrait",
+            "paint a self-portrait",
+            "selfie"
+          ],
+          "tip": "Trang trọng hơn từ 'selfie'; chú ý phát âm 'portrait' là /ˈpɔːtreɪt/ hoặc /ˈpɔːtrət/."
+        },
+        {
+          "id": "vg9-u11-14",
+          "word": "smartwatch",
+          "phonetic": "/ˈsmɑːtwɒtʃ/",
+          "part_of_speech": "n",
+          "meaning_vi": "đồng hồ thông minh",
+          "example_en": "My dad wears a smartwatch to track his daily steps and heart rate.",
+          "example_vi": "Bố tôi đeo đồng hồ thông minh để theo dõi số bước chân hằng ngày và nhịp tim.",
+          "collocations": [
+            "wear a smartwatch",
+            "connect a smartwatch",
+            "fitness tracker"
+          ],
+          "tip": "Viết liền thành một từ; trọng âm chính ở âm tiết 1 (/ˈsmɑːt-/)."
+        },
+        {
+          "id": "vg9-u11-15",
+          "word": "steel",
+          "phonetic": "/stiːl/",
+          "part_of_speech": "n",
+          "meaning_vi": "thép",
+          "example_en": "Stainless steel is strong and does not rust easily.",
+          "example_vi": "Thép không gỉ rất chắc chắn và không dễ bị gỉ sét.",
+          "collocations": [
+            "stainless steel",
+            "steel frame",
+            "made of steel"
+          ],
+          "tip": "Đồng âm hoàn toàn với động từ 'steal' (/stiːl/ - ăn cắp); chú ý ngữ cảnh!"
+        },
+        {
+          "id": "vg9-u11-16",
+          "word": "stylish",
+          "phonetic": "/ˈstaɪlɪʃ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "hợp thời trang, kiểu cách, sành điệu",
+          "example_en": "The new headphones are both stylish and comfortable to wear.",
+          "example_vi": "Chiếc tai nghe mới vừa hợp thời trang vừa thoải mái khi đeo.",
+          "collocations": [
+            "stylish design",
+            "stylish look",
+            "fashionable"
+          ],
+          "tip": "Tính từ của 'style'; đồng nghĩa hay gặp: fashionable / trendy."
+        },
+        {
+          "id": "vg9-u11-17",
+          "word": "suck",
+          "phonetic": "/sʌk/",
+          "part_of_speech": "v",
+          "meaning_vi": "hút",
+          "example_en": "This vacuum cleaner is powerful enough to suck up tiny dust particles.",
+          "example_vi": "Chiếc máy hút bụi này đủ mạnh để hút sạch những hạt bụi nhỏ li ti.",
+          "collocations": [
+            "suck up dust",
+            "suck in air"
+          ],
+          "tip": "Thường đi với tiểu từ 'up' (suck up: hút lên/hút sạch) khi mô tả máy hút bụi."
+        },
+        {
+          "id": "vg9-u11-18",
+          "word": "touchscreen",
+          "phonetic": "/ˈtʌtʃskriːn/",
+          "part_of_speech": "n",
+          "meaning_vi": "màn hình cảm ứng",
+          "example_en": "Most modern tablets and smartphones have a large, clear touchscreen.",
+          "example_vi": "Hầu hết máy tính bảng và điện thoại thông minh hiện đại đều có màn hình cảm ứng lớn, sắc nét.",
+          "collocations": [
+            "responsive touchscreen",
+            "touchscreen device",
+            "tap the touchscreen"
+          ],
+          "tip": "Lưu ý 'ou' trong 'touch' đọc là /ʌ/ (/tʌtʃ/), rất hay ra trong bài trắc nghiệm phát âm!"
+        },
+        {
+          "id": "vg9-u11-19",
+          "word": "virtual",
+          "phonetic": "/ˈvɜːtʃuəl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "ảo (tạo ra bằng máy tính)",
+          "example_en": "Students can take a virtual tour of the museum using VR headsets.",
+          "example_vi": "Học sinh có thể tham gia chuyến tham quan ảo bảo tàng bằng kính thực tế ảo.",
+          "collocations": [
+            "virtual reality (VR)",
+            "virtual tour",
+            "virtually (adv)"
+          ],
+          "tip": "Chú ý trạng từ 'virtually' thường mang nghĩa 'hầu như, gần như' (= almost)."
+        },
+        {
+          "id": "vg9-u11-20",
+          "word": "window shade",
+          "phonetic": "/ˈwɪndəʊ ʃeɪd/",
+          "part_of_speech": "np",
+          "meaning_vi": "mành cửa sổ, rèm che nắng cửa sổ",
+          "example_en": "Smart window shades can close automatically when the afternoon sun gets too bright.",
+          "example_vi": "Mành cửa sổ thông minh có thể tự động đóng lại khi nắng chiều quá gắt.",
+          "collocations": [
+            "smart window shade",
+            "pull down the window shade"
+          ],
+          "tip": "Trong Unit 11 nói về các thiết bị thông minh tự động hóa trong ngôi nhà hiện đại."
+        },
+        {
+          "id": "vg9-u11-21",
+          "word": "wireless",
+          "phonetic": "/ˈwaɪələs/",
+          "part_of_speech": "adj",
+          "meaning_vi": "không dây, vô tuyến",
+          "example_en": "Wireless earphones allow you to move freely while listening to podcasts.",
+          "example_vi": "Tai nghe không dây cho phép bạn di chuyển thoải mái trong khi nghe podcast.",
+          "collocations": [
+            "wireless connection",
+            "wireless charger",
+            "wire (n)"
+          ],
+          "tip": "Gốc 'wire' (dây điện) + hậu tố '-less' (không có); trái nghĩa: wired (có dây)."
+        },
+        {
+          "id": "vg9-u11-22",
+          "word": "application",
+          "phonetic": "/ˌæplɪˈkeɪʃn/",
+          "part_of_speech": "n",
+          "meaning_vi": "ứng dụng, sự áp dụng",
+          "example_en": "This learning application helps Grade 9 students practise English grammar daily.",
+          "example_vi": "Ứng dụng học tập này giúp học sinh lớp 9 luyện ngữ pháp tiếng Anh hằng ngày.",
+          "collocations": [
+            "mobile application",
+            "practical application",
+            "apply (v)"
+          ],
+          "tip": "Họ từ hay thi Word Form: apply (v), application (n), applicant (n - ứng viên), applicable (adj)."
+        },
+        {
+          "id": "vg9-u11-23",
+          "word": "responsive",
+          "phonetic": "/rɪˈspɒnsɪv/",
+          "part_of_speech": "adj",
+          "meaning_vi": "phản ứng nhanh nhạy, nhạy bén",
+          "example_en": "The new tablet has a very responsive screen that reacts immediately to every tap.",
+          "example_vi": "Chiếc máy tính bảng mới có màn hình rất nhạy, phản hồi ngay lập tức với mọi cú chạm.",
+          "collocations": [
+            "responsive touchscreen",
+            "responsiveness (n)",
+            "respond (v)"
+          ],
+          "tip": "Đừng nhầm với 'responsible' (có trách nhiệm)! Cùng gốc 'respond' nhưng nghĩa hoàn toàn khác."
+        },
+        {
+          "id": "vg9-u11-24",
+          "word": "vision",
+          "phonetic": "/ˈvɪʒn/",
+          "part_of_speech": "n",
+          "meaning_vi": "tầm nhìn, thị lực",
+          "example_en": "Staring at bright electronic screens for too long can harm your vision.",
+          "example_vi": "Nhìn chằm chằm vào màn hình điện tử sáng quá lâu có thể gây hại cho thị lực của bạn.",
+          "collocations": [
+            "good vision",
+            "protect your vision",
+            "visual (adj)"
+          ],
+          "tip": "Họ từ liên quan: visual (adj - thuộc thị giác), visible (adj - nhìn thấy được), invisible (adj - vô hình)."
+        }
+      ]
+    },
+    {
+      "id": "vocab-g9-u12-career-choices",
+      "title": "Unit 12: Career Choices (Lựa chọn nghề nghiệp)",
+      "topic": "Career Choices",
+      "level": "thcs",
+      "description": "Bộ từ vựng trọng tâm Unit 12 Tiếng Anh 9 (Global Success) chủ đề Nghề nghiệp, kỹ năng làm việc và định hướng tương lai.",
+      "is_free_preview": false,
+      "order_index": 12,
+      "cards": [
+        {
+          "id": "vg9-u12-01",
+          "word": "agriculture engineering",
+          "phonetic": "/ˈæɡrɪkʌltʃə ˌendʒɪˈnɪərɪŋ/",
+          "part_of_speech": "np",
+          "meaning_vi": "ngành kĩ sư nông nghiệp",
+          "example_en": "He chose to study agriculture engineering to help modernize farming in his hometown.",
+          "example_vi": "Anh ấy chọn học ngành kĩ sư nông nghiệp để giúp hiện đại hóa nông nghiệp ở quê hương.",
+          "collocations": [
+            "study agriculture engineering",
+            "agricultural engineer"
+          ],
+          "tip": "Cũng thường gặp dạng tính từ 'agricultural engineering'; 'agriculture' nhấn âm 1."
+        },
+        {
+          "id": "vg9-u12-02",
+          "word": "assembly worker",
+          "phonetic": "/əˈsembli ˈwɜːkə/",
+          "part_of_speech": "np",
+          "meaning_vi": "công nhân dây chuyền, công nhân lắp ráp",
+          "example_en": "An assembly worker puts electronic components together on a factory production line.",
+          "example_vi": "Công nhân dây chuyền lắp ráp các linh kiện điện tử trên dây chuyền sản xuất của nhà máy.",
+          "collocations": [
+            "factory assembly worker",
+            "assembly line"
+          ],
+          "tip": "'Assembly' nhấn âm tiết thứ 2 (/əˈsem-/); đi kèm cụm 'assembly line' (dây chuyền lắp ráp)."
+        },
+        {
+          "id": "vg9-u12-03",
+          "word": "bartender",
+          "phonetic": "/ˈbɑːtendə/",
+          "part_of_speech": "n",
+          "meaning_vi": "thợ pha chế đồ uống (tại quầy bar)",
+          "example_en": "A skilled bartender needs to be friendly, quick, and creative with drinks.",
+          "example_vi": "Một thợ pha chế lành nghề cần thân thiện, nhanh nhẹn và sáng tạo với các món đồ uống.",
+          "collocations": [
+            "skilled bartender",
+            "work as a bartender"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết 1 (/ˈbɑː-/); phân biệt với 'barista' (thợ pha chế cà phê)."
+        },
+        {
+          "id": "vg9-u12-04",
+          "word": "career",
+          "phonetic": "/kəˈrɪə/",
+          "part_of_speech": "n",
+          "meaning_vi": "sự nghiệp, nghề nghiệp lâu dài",
+          "example_en": "Choosing the right career path is an important decision for teenagers.",
+          "example_vi": "Lựa chọn đúng con đường sự nghiệp là một quyết định quan trọng đối với thanh thiếu niên.",
+          "collocations": [
+            "career path",
+            "career choice",
+            "career orientation"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết 2 (/kəˈrɪə/); khác với 'job' (một công việc cụ thể)."
+        },
+        {
+          "id": "vg9-u12-05",
+          "word": "cashier",
+          "phonetic": "/kæˈʃɪə/",
+          "part_of_speech": "n",
+          "meaning_vi": "nhân viên thu ngân",
+          "example_en": "The supermarket cashier scanned all our groceries in less than a minute.",
+          "example_vi": "Nhân viên thu ngân siêu thị đã quét toàn bộ đồ tạp hóa của chúng tôi trong chưa đầy một phút.",
+          "collocations": [
+            "supermarket cashier",
+            "work as a cashier",
+            "cash (n)"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 2 (đuôi -ier/-eer thường nhận trọng âm): /kæˈʃɪə/."
+        },
+        {
+          "id": "vg9-u12-06",
+          "word": "decisive",
+          "phonetic": "/dɪˈsaɪsɪv/",
+          "part_of_speech": "adj",
+          "meaning_vi": "quyết đoán, mang tính quyết định",
+          "example_en": "A good leader must be decisive when facing difficult problems.",
+          "example_vi": "Một người lãnh đạo giỏi phải quyết đoán khi đối mặt với những vấn đề khó khăn.",
+          "collocations": [
+            "be decisive",
+            "decisive action",
+            "decision (n)"
+          ],
+          "tip": "Họ từ hay thi Word Form: decide (v), decision (n), decisive (adj), decisively (adv)."
+        },
+        {
+          "id": "vg9-u12-07",
+          "word": "demanding",
+          "phonetic": "/dɪˈmɑːndɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "(yêu cầu) khắt khe, đòi hỏi cao, vất vả",
+          "example_en": "Being a surgeon is a demanding job that requires years of training.",
+          "example_vi": "Làm bác sĩ phẫu thuật là một công việc đòi hỏi cao và cần nhiều năm đào tạo.",
+          "collocations": [
+            "demanding job",
+            "physically demanding",
+            "high demand"
+          ],
+          "tip": "Đồng nghĩa trong ngữ cảnh công việc: challenging / tough; trọng âm rơi vào âm 2."
+        },
+        {
+          "id": "vg9-u12-08",
+          "word": "fabric",
+          "phonetic": "/ˈfæbrɪk/",
+          "part_of_speech": "n",
+          "meaning_vi": "vải vóc, chất liệu vải",
+          "example_en": "Fashion designers carefully choose soft fabric for summer clothes.",
+          "example_vi": "Các nhà thiết kế thời trang cẩn thận chọn loại vải mềm cho trang phục mùa hè.",
+          "collocations": [
+            "cotton fabric",
+            "silk fabric",
+            "cut fabric"
+          ],
+          "tip": "Trọng âm âm 1 (/ˈfæ-/); thường đi cùng 'sew' và 'garment worker'."
+        },
+        {
+          "id": "vg9-u12-09",
+          "word": "garment worker",
+          "phonetic": "/ˈɡɑːmənt ˈwɜːkə/",
+          "part_of_speech": "np",
+          "meaning_vi": "công nhân may",
+          "example_en": "Thousands of garment workers produce clothes for both local and export markets.",
+          "example_vi": "Hàng nghìn công nhân may sản xuất quần áo cho cả thị trường trong nước và xuất khẩu.",
+          "collocations": [
+            "garment factory",
+            "garment industry"
+          ],
+          "tip": "'Garment' nghĩa trang trọng là 'quần áo/hàng may mặc'; nhấn âm 1 (/ˈɡɑː-/)."
+        },
+        {
+          "id": "vg9-u12-10",
+          "word": "hand-eye coordination",
+          "phonetic": "/ˌhænd ˈaɪ kəʊˌɔːdɪˈneɪʃn/",
+          "part_of_speech": "np",
+          "meaning_vi": "sự phối hợp tay và mắt",
+          "example_en": "Surgeons and pilots need excellent hand-eye coordination to work safely.",
+          "example_vi": "Bác sĩ phẫu thuật và phi công cần sự phối hợp tay và mắt xuất sắc để làm việc an toàn.",
+          "collocations": [
+            "good hand-eye coordination",
+            "improve hand-eye coordination"
+          ],
+          "tip": "Cụm danh từ chỉ kỹ năng nghề nghiệp nổi bật trong bài đọc Unit 12."
+        },
+        {
+          "id": "vg9-u12-11",
+          "word": "hands-on",
+          "phonetic": "/ˌhændz ˈɒn/",
+          "part_of_speech": "adj",
+          "meaning_vi": "có tính thực tiễn, thực hành trực tiếp",
+          "example_en": "Vocational colleges provide students with valuable hands-on experience.",
+          "example_vi": "Các trường cao đẳng nghề mang đến cho sinh viên kinh nghiệm thực hành quý giá.",
+          "collocations": [
+            "hands-on experience",
+            "hands-on training",
+            "practical skills"
+          ],
+          "tip": "Đồng nghĩa: practical; luôn có chữ 's' trong 'hands-on'."
+        },
+        {
+          "id": "vg9-u12-12",
+          "word": "inquiring",
+          "phonetic": "/ɪnˈkwaɪərɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "ham học hỏi, thích tìm tòi, tò mò khám phá",
+          "example_en": "Scientists and journalists should have an inquiring mind.",
+          "example_vi": "Các nhà khoa học và nhà báo nên có một đầu óc ham tìm tòi học hỏi.",
+          "collocations": [
+            "an inquiring mind",
+            "inquire (v)",
+            "curious"
+          ],
+          "tip": "Collocation đặc trưng nhất: 'an inquiring mind' (tư duy ham học hỏi); nhấn âm 2."
+        },
+        {
+          "id": "vg9-u12-13",
+          "word": "knowledgeable",
+          "phonetic": "/ˈnɒlɪdʒəbl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "am hiểu, thông thạo, có kiến thức sâu rộng",
+          "example_en": "Our tour guide is very knowledgeable about Vietnamese history.",
+          "example_vi": "Hướng dẫn viên của chúng tôi rất am hiểu về lịch sử Việt Nam.",
+          "collocations": [
+            "be knowledgeable about",
+            "knowledge (n)"
+          ],
+          "tip": "Đi với giới từ 'about' (knowledgeable about sth); chú ý chữ 'k' câm và nhấn âm 1."
+        },
+        {
+          "id": "vg9-u12-14",
+          "word": "mechanic",
+          "phonetic": "/məˈkænɪk/",
+          "part_of_speech": "n",
+          "meaning_vi": "thợ sửa chữa (máy móc, ô tô, xe máy)",
+          "example_en": "We took the car to a local mechanic to fix the noisy engine.",
+          "example_vi": "Chúng tôi mang ô tô đến một thợ sửa xe gần nhà để sửa động cơ bị kêu.",
+          "collocations": [
+            "car mechanic",
+            "skilled mechanic",
+            "mechanical (adj)"
+          ],
+          "tip": "Lưu ý phát âm: 'ch' trong 'mechanic' đọc là /k/ (/məˈkænɪk/), rất hay ra đề phát âm!"
+        },
+        {
+          "id": "vg9-u12-15",
+          "word": "orientation",
+          "phonetic": "/ˌɔːriənˈteɪʃn/",
+          "part_of_speech": "n",
+          "meaning_vi": "sự định hướng, buổi định hướng",
+          "example_en": "Grade 9 students attend career orientation sessions before choosing high schools.",
+          "example_vi": "Học sinh lớp 9 tham dự các buổi định hướng nghề nghiệp trước khi chọn trường cấp ba.",
+          "collocations": [
+            "career orientation",
+            "orientation day",
+            "orientation session"
+          ],
+          "tip": "Trọng âm chính rơi vào âm tiết thứ 4 (trước đuôi -tion): /ˌɔːriənˈteɪʃn/."
+        },
+        {
+          "id": "vg9-u12-16",
+          "word": "repetitive",
+          "phonetic": "/rɪˈpetətɪv/",
+          "part_of_speech": "adj",
+          "meaning_vi": "lặp đi lặp lại (dễ gây nhàm chán)",
+          "example_en": "Some people dislike factory jobs because the tasks can be repetitive.",
+          "example_vi": "Một số người không thích công việc nhà máy vì các thao tác có thể lặp đi lặp lại.",
+          "collocations": [
+            "repetitive task",
+            "repetitive work",
+            "repetition (n)"
+          ],
+          "tip": "Họ từ hay thi: repeat (v), repetition (n), repetitive (adj - nhấn âm 2)."
+        },
+        {
+          "id": "vg9-u12-17",
+          "word": "rewarding",
+          "phonetic": "/rɪˈwɔːdɪŋ/",
+          "part_of_speech": "adj",
+          "meaning_vi": "bổ ích, xứng đáng, mang lại nhiều niềm vui",
+          "example_en": "Teaching young children can be tiring, but it is a deeply rewarding career.",
+          "example_vi": "Dạy trẻ nhỏ có thể mệt mỏi, nhưng đó là một sự nghiệp vô cùng bổ ích và xứng đáng.",
+          "collocations": [
+            "rewarding career",
+            "rewarding experience",
+            "reward (n, v)"
+          ],
+          "tip": "Tính từ mang nghĩa tích cực; gần nghĩa với 'fulfilling' / 'worthwhile'."
+        },
+        {
+          "id": "vg9-u12-18",
+          "word": "sew",
+          "phonetic": "/səʊ/",
+          "part_of_speech": "v",
+          "meaning_vi": "khâu, may vá",
+          "example_en": "My grandmother taught me how to sew a loose button back onto my shirt.",
+          "example_vi": "Bà tôi đã dạy tôi cách khâu lại chiếc cúc bị tuột lên áo sơ mi.",
+          "collocations": [
+            "sew clothes",
+            "sewing machine",
+            "sewing (n)"
+          ],
+          "tip": "Đọc là /səʊ/ (đồng âm với 'so' và 'sow'), KHÔNG đọc là /suː/! Quá khứ: sewed – sewn/sewed."
+        },
+        {
+          "id": "vg9-u12-19",
+          "word": "software engineer",
+          "phonetic": "/ˈsɒftweər ˌendʒɪˈnɪə/",
+          "part_of_speech": "np",
+          "meaning_vi": "kĩ sư phần mềm",
+          "example_en": "Nam hopes to become a software engineer and build helpful educational apps.",
+          "example_vi": "Nam hy vọng trở thành kĩ sư phần mềm và xây dựng các ứng dụng giáo dục hữu ích.",
+          "collocations": [
+            "work as a software engineer",
+            "software engineering"
+          ],
+          "tip": "Chú ý 'engineer' có trọng âm rơi vào âm tiết cuối (đuôi -eer): /ˌendʒɪˈnɪə/."
+        },
+        {
+          "id": "vg9-u12-20",
+          "word": "surgeon",
+          "phonetic": "/ˈsɜːdʒən/",
+          "part_of_speech": "n",
+          "meaning_vi": "bác sĩ phẫu thuật",
+          "example_en": "A surgeon must stay calm and focused during long operations.",
+          "example_vi": "Bác sĩ phẫu thuật phải giữ bình tĩnh và tập trung trong những ca mổ kéo dài.",
+          "collocations": [
+            "heart surgeon",
+            "perform surgery",
+            "surgical (adj)"
+          ],
+          "tip": "Trọng âm âm 1 (/ˈsɜː-/); danh từ chỉ ca phẫu thuật là 'surgery' (/ˈsɜːdʒəri/)."
+        },
+        {
+          "id": "vg9-u12-21",
+          "word": "vocational",
+          "phonetic": "/vəʊˈkeɪʃənl/",
+          "part_of_speech": "adj",
+          "meaning_vi": "thuộc về nghề nghiệp, hướng nghiệp, dạy nghề",
+          "example_en": "After Grade 9, some students choose vocational schools to learn practical trades.",
+          "example_vi": "Sau lớp 9, một số học sinh chọn trường dạy nghề để học các nghề thực tiễn.",
+          "collocations": [
+            "vocational school",
+            "vocational college",
+            "vocational training"
+          ],
+          "tip": "Thường đối lập với 'academic' (thuộc học thuật); trọng âm âm tiết 2 (/vəʊˈkeɪ-/)."
+        },
+        {
+          "id": "vg9-u12-22",
+          "word": "well-paid",
+          "phonetic": "/ˌwel ˈpeɪd/",
+          "part_of_speech": "adj",
+          "meaning_vi": "được trả lương cao",
+          "example_en": "Software engineering is widely considered a well-paid profession.",
+          "example_vi": "Kỹ thuật phần mềm được nhiều người xem là một nghề được trả lương cao.",
+          "collocations": [
+            "well-paid job",
+            "well-paid career",
+            "badly-paid"
+          ],
+          "tip": "Tính từ ghép; trái nghĩa là 'low-paid' hoặc 'badly-paid'."
+        },
+        {
+          "id": "vg9-u12-23",
+          "word": "academic",
+          "phonetic": "/ˌækəˈdemɪk/",
+          "part_of_speech": "adj",
+          "meaning_vi": "thuộc học thuật, hàn lâm",
+          "example_en": "She prefers academic subjects like mathematics and literature to practical workshops.",
+          "example_vi": "Cô ấy thích các môn học thuật như toán và văn hơn là các xưởng thực hành.",
+          "collocations": [
+            "academic subject",
+            "academic performance",
+            "academy (n)"
+          ],
+          "tip": "Trọng âm rơi vào âm tiết thứ 3 (trước đuôi -ic): /ˌækəˈdemɪk/; trạng từ: academically."
+        },
+        {
+          "id": "vg9-u12-24",
+          "word": "alternatively",
+          "phonetic": "/ɔːlˈtɜːnətɪvli/",
+          "part_of_speech": "adv",
+          "meaning_vi": "ngoài ra, như một lựa chọn thay thế",
+          "example_en": "You can go to high school; alternatively, you can attend a vocational college.",
+          "example_vi": "Bạn có thể học tiếp cấp ba; ngoài ra, bạn có thể theo học một trường cao đẳng nghề.",
+          "collocations": [
+            "alternatively, you can...",
+            "alternative (adj, n)"
+          ],
+          "tip": "Trạng từ nối rất hay dùng trong bài viết luận để đưa ra phương án thứ hai."
+        },
+        {
+          "id": "vg9-u12-25",
+          "word": "certificate",
+          "phonetic": "/səˈtɪfɪkət/",
+          "part_of_speech": "n",
+          "meaning_vi": "chứng chỉ, giấy chứng nhận",
+          "example_en": "After completing the course, every trainee receives an official certificate.",
+          "example_vi": "Sau khi hoàn thành khóa học, mỗi học viên sẽ nhận được một chứng chỉ chính thức.",
+          "collocations": [
+            "training certificate",
+            "earn a certificate",
+            "certification (n)"
+          ],
+          "tip": "Trọng âm âm 2 (/səˈtɪf-/); phân biệt với 'degree' (bằng đại học) và 'diploma' (bằng cao đẳng/trung cấp)."
+        },
+        {
+          "id": "vg9-u12-26",
+          "word": "enrol",
+          "phonetic": "/ɪnˈrəʊl/",
+          "part_of_speech": "v",
+          "meaning_vi": "đăng ký học, ghi danh",
+          "example_en": "More teenagers are deciding to enrol in short coding courses this summer.",
+          "example_vi": "Ngày càng nhiều thanh thiếu niên quyết định đăng ký các khóa học lập trình ngắn hạn vào mùa hè này.",
+          "collocations": [
+            "enrol in a course",
+            "enrol at a college",
+            "enrolment (n)"
+          ],
+          "tip": "Anh-Anh viết 'enrol' (enrolling, enrolled), Anh-Mỹ viết 'enroll'; luôn đi với giới từ 'in' hoặc 'at'."
+        },
+        {
+          "id": "vg9-u12-27",
+          "word": "profession",
+          "phonetic": "/prəˈfeʃn/",
+          "part_of_speech": "n",
+          "meaning_vi": "nghề nghiệp (đòi hỏi đào tạo chuyên môn cao)",
+          "example_en": "Medicine and law are among the most respected professions in society.",
+          "example_vi": "Y học và luật nằm trong số những nghề nghiệp được tôn trọng nhất trong xã hội.",
+          "collocations": [
+            "medical profession",
+            "enter a profession",
+            "professional (adj)"
+          ],
+          "tip": "Họ từ hay thi Word Form: profession (n), professional (adj/n), professionally (adv), professionalism (n)."
+        }
+      ]
+    }
+  ]
+}

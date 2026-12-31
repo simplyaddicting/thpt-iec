@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT03",
+  "exam_title": "Đề luyện tập Form 2025 — Test 3",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt03-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "adven<u>t</u>ure",
+            "B": "educa<u>t</u>ion",
+            "C": "jurisdic<u>t</u>ion",
+            "D": "qualifica<u>t</u>ion"
+          },
+          "correct_answer": "A",
+          "explanation": "Chữ 't' trong 'adventure' /ədˈventʃə(r)/ phát âm là /tʃ/; còn trong 'education', 'jurisdiction' và 'qualification' (đuôi -tion) phát âm là /ʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>a</u>llegiance",
+            "B": "<u>a</u>esthetic",
+            "C": "<u>a</u>dvantage",
+            "D": "b<u>a</u>nana"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 'a' trong 'allegiance' /əˈliːdʒəns/, 'advantage' /ədˈvɑːntɪdʒ/ và 'banana' /bəˈnɑːnə/ đều phát âm là /ə/; còn trong 'aesthetic' /iːsˈθetɪk/ (hoặc /esˈθetɪk/) là phần của tổ hợp 'ae' phát âm là /iː/ (hoặc /e/).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "replace",
+            "B": "lifestyle",
+            "C": "campus",
+            "D": "promise"
+          },
+          "correct_answer": "A",
+          "explanation": "'replace' /rɪˈpleɪs/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('lifestyle', 'campus', 'promise') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "occupy",
+            "B": "religious",
+            "C": "dependent",
+            "D": "concentric"
+          },
+          "correct_answer": "A",
+          "explanation": "'occupy' /ˈɒkjupaɪ/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('religious', 'dependent', 'concentric') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "I can't understand how your father managed to ______ that man. He had deceived all the rest of us.",
+          "options": {
+            "A": "see off",
+            "B": "see through",
+            "C": "see to",
+            "D": "see out"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'see through somebody' nghĩa là nhìn thấu bản chất / bộ mặt thật của ai đó (phù hợp với vế sau 'anh ta đã lừa tất cả chúng tôi').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "An artist does ______ tasks, such as painting or making music.",
+          "options": {
+            "A": "create",
+            "B": "creative",
+            "C": "creation",
+            "D": "creator"
+          },
+          "correct_answer": "B",
+          "explanation": "Trước danh từ 'tasks' cần một tính từ bổ nghĩa → 'creative' (các công việc sáng tạo).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "We ______ each other since we ______ middle school in 2024.",
+          "options": {
+            "A": "haven't met - left",
+            "B": "meet - left",
+            "C": "met - have left",
+            "D": "haven't meet - left"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc với 'since': Hiện tại hoàn thành + since + Quá khứ đơn → 'haven't met - left'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "He didn't tell me the reason ______ he came late.",
+          "options": {
+            "A": "when",
+            "B": "for which",
+            "C": "why",
+            "D": "Both B and C"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau 'the reason' có thể dùng trạng từ quan hệ 'why' hoặc cụm giới từ + đại từ quan hệ 'for which' → cả B và C đều đúng (D).",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Minh and Jack are doing their homework in a self-study room.\n- Minh: \"Jack, can you give me the textbook?\"\n- Jack: \"______\"",
+          "options": {
+            "A": "What?",
+            "B": "I'm coming.",
+            "C": "Never mind.",
+            "D": "Sorry?"
+          },
+          "correct_answer": "D",
+          "explanation": "'Sorry?' là cách lịch sự để hỏi lại khi chưa nghe rõ lời người khác nói (trái với 'What?' nghe cộc lốc; 'I'm coming' và 'Never mind' không phù hợp ngữ cảnh).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "My mother asked ______ I planned to go climbing in the summer.",
+          "options": {
+            "A": "which",
+            "B": "if",
+            "C": "unless",
+            "D": "what"
+          },
+          "correct_answer": "B",
+          "explanation": "Tường thuật câu hỏi Yes/No dùng 'asked + if/whether + S + V' → chọn 'if'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "John takes actions ______ in this turn with ______ mistakes than he did in the previous one.",
+          "options": {
+            "A": "more careful / more",
+            "B": "more careful / fewer",
+            "C": "more carefully / less",
+            "D": "more carefully / fewer"
+          },
+          "correct_answer": "D",
+          "explanation": "Bổ nghĩa cho động từ 'takes actions' dùng trạng từ 'more carefully'; trước danh từ đếm được số nhiều 'mistakes' dùng 'fewer' (không dùng 'less').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Among its ______ other uses, fresh water is required by humans for drinking and agriculture.",
+          "options": {
+            "A": "many",
+            "B": "more",
+            "C": "less",
+            "D": "each"
+          },
+          "correct_answer": "A",
+          "explanation": "Trước danh từ đếm được số nhiều 'other uses' và không có so sánh → dùng lượng từ 'many' ('trong số nhiều công dụng khác của nó').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Join us for Community Clean-Up Day on Saturday, October 14th, from 9 a.m. to 1 p.m. at Central Park. Supplies will be {{1}}.</li><li>Bring your friends and family! Everyone is welcome to participate, regardless {{2}} age or ability.</li><li>Help improve our neighbourhood by picking up litter, planting flowers, and {{3}} local spaces.</li><li>Refreshments provided! Enjoy free snacks and drinks for all volunteers. Let's work together to create {{4}} cleaner, greener community!</li></ol>",
+      "passage_title": "Community Clean-Up Day",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "furnished",
+            "B": "provided",
+            "C": "covered",
+            "D": "delivered"
+          },
+          "correct_answer": "B",
+          "explanation": "'Supplies will be provided' (Các dụng cụ sẽ được cung cấp sẵn) là cách diễn đạt thông dụng trong thông báo tình nguyện.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "of",
+            "B": "off",
+            "C": "from",
+            "D": "about"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm giới từ cố định: 'regardless of' (bất kể, không phân biệt tuổi tác hay năng lực).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "décor",
+            "B": "decorated",
+            "C": "decorative",
+            "D": "decorating"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc song song các danh động từ (V-ing) sau giới từ 'by': 'picking up..., planting..., and decorating...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "the",
+            "B": "an",
+            "C": "a",
+            "D": "Ø (no article)"
+          },
+          "correct_answer": "C",
+          "explanation": "Trước danh từ đếm được số ít 'community' bắt đầu bằng phụ âm /k/ ('cleaner') và mang nghĩa chung → dùng mạo từ 'a'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>I recently took a trip to the enchanting city of Paris, a place that truly has a special spot in my heart. Last summer, I checked out the famous Eiffel Tower and strolled through the delightful streets of Montmartre, soaking in the stunning views and artistic vibe. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Over the years, I've been lucky enough to visit Paris several times, and each experience has only increased my love for its rich history and lively culture.</p><p><b>b.</b> As I explored its galleries, I realized just how much I've learned about art and history since my very first trip.</p><p><b>c.</b> The Louvre Museum, known for its incredible artworks, was definitely a highlight of my visits.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-a-b"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự mạch lạc: (a) Mở rộng sang nhiều lần tới Paris trong những năm qua → (c) Bảo tàng Louvre là điểm nhấn trong các chuyến đi đó ('my visits') → (b) Khi tham quan các phòng trưng bày của bảo tàng ('its galleries' thay cho The Louvre Museum), tác giả nhận ra mình học thêm nhiều về nghệ thuật và lịch sử.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Paris is also famous for its cozy cafes, where you can enjoy coffee and pastries.",
+            "B": "The vibrant street art scene adds a modern touch to the city's classic charm.",
+            "C": "Exploring the museums offers a peaceful escape from the city's hustle and bustle.",
+            "D": "Paris remains a magical destination that has left a lasting impression on my memories."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu D tổng kết tình cảm sâu sắc của tác giả với Paris, hô ứng tự nhiên với câu mở đầu ('a special spot in my heart').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>I've had many great moments in class but perhaps the best one took place in my English class about a month ago. I had a {{1}} presentation and I felt pretty confident. 30 minutes before my presentation, I decided to incorporate an actor for visual appeal, to correspond with my presentation. I felt even more confident, assured that I would {{2}} and keep the audience engaged. When my presentation started, I gave a signal to my actor, {{3}} led me to drop my 8 notecards all over the floor. I was aware that the time was ticking, so I quickly grabbed all the notecards off the floor. I became overwhelmed with embarrassment, listening to the echoing laughter of the audience {{4}} I tried to rearrange the cards. The cards in my hand then became extremely restraining. My anxiety levels {{5}}, and the cards just added stress to my emotions. I placed the cards down, and felt a great {{6}}. My words, my explanations, my connections all flowed out of my mouth with harmony, and I felt more natural and free as I presented my topic.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "10-minute",
+            "B": "10 minutes",
+            "C": "ten-minutes",
+            "D": "ten of minute"
+          },
+          "correct_answer": "A",
+          "explanation": "Tính từ ghép bổ nghĩa cho danh từ 'presentation' có gạch nối và danh từ ở dạng số ít: 'a 10-minute presentation'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "catch the eye",
+            "B": "take notice",
+            "C": "draw attention",
+            "D": "pay attention"
+          },
+          "correct_answer": "C",
+          "explanation": "'draw attention' (thu hút sự chú ý) phù hợp với chủ ngữ chỉ người thuyết trình ('I would draw attention and keep the audience engaged').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "where",
+            "B": "when",
+            "C": "that",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ nối tiếp sau dấu phẩy thay thế cho cả mệnh đề phía trước luôn dùng 'which' (không dùng 'that').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "but",
+            "B": "yet",
+            "C": "although",
+            "D": "as"
+          },
+          "correct_answer": "D",
+          "explanation": "Liên từ chỉ thời gian 'as' (= while: trong khi) nối hai hành động xảy ra song song ('nghe tiếng cười vang lên trong khi tôi cố xếp lại các tấm thẻ').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "risen",
+            "B": "rose",
+            "C": "arose",
+            "D": "rise"
+          },
+          "correct_answer": "B",
+          "explanation": "Kể lại sự việc trong quá khứ dùng thì Quá khứ đơn của nội động từ 'rise' (tăng lên) → 'rose' ('mức độ lo âu tăng lên').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "sense of relief",
+            "B": "state of relief",
+            "C": "state of worry",
+            "D": "feeling of fear"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'a great sense of relief' (cảm giác nhẹ nhõm vô cùng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Jim: \"Why don't you call a taxi to the ceremony?\"",
+          "options": {
+            "A": "Jim hoped that I went to the ceremony by taxi.",
+            "B": "Jim asked why I didn't call a taxi to the ceremony.",
+            "C": "Jim asked for a taxi to the ceremony.",
+            "D": "Jim suggested that I should call a taxi to the ceremony."
+          },
+          "correct_answer": "D",
+          "explanation": "Mẫu câu 'Why don't you + V?' là lời gợi ý → tường thuật bằng 'suggested that + S + (should) + V' (D).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "John decided to stop playing chess because of his headache.",
+          "options": {
+            "A": "John decided to take up playing chess because of his headache.",
+            "B": "John decided to give up playing chess because of his headache.",
+            "C": "John decided to put up with playing chess because of his headache.",
+            "D": "John decided to cut down on playing chess because of his headache."
+          },
+          "correct_answer": "B",
+          "explanation": "'give up' (từ bỏ) đồng nghĩa với 'stop'; còn 'take up' (bắt đầu), 'put up with' (chịu đựng), 'cut down on' (cắt giảm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "There / some / difference / vocabulary / American English / British English.",
+          "options": {
+            "A": "There are some differences in vocabulary of American English and British English.",
+            "B": "There are some differences in vocabulary between American English and British English.",
+            "C": "There are some differences from vocabulary in American English and British English.",
+            "D": "There are some differences from vocabulary of American English and British English."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc chuẩn: 'differences in + lĩnh vực + between A and B' (sự khác biệt về từ vựng giữa tiếng Anh-Mỹ và tiếng Anh-Anh).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "You / should / sleep early, / eat / healthy diet / do / physical exercise / regularly.",
+          "options": {
+            "A": "You should sleeps early, eats a healthy diet and does physical exercise regularly.",
+            "B": "You should sleep early, eat a healthy diet, do physical exercise regularly.",
+            "C": "You should sleep early, eat a healthy diet and do physical exercise regularly.",
+            "D": "You should sleep early, eat healthy diet, and do physical exercise regularly."
+          },
+          "correct_answer": "C",
+          "explanation": "Sau 'should' là các động từ nguyên thể song song nối bằng 'and', kèm mạo từ 'a' trong 'a healthy diet' → C chuẩn xác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": "/exam-media/f25-lt-img05.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "There were problems building the library, so it is not open until next March.",
+            "B": "The library won't open until next March due to problems in the building.",
+            "C": "The library will close next March because of problems in the building.",
+            "D": "The library is open until next March due to problems in the building."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo ghi thư viện đóng cửa vì sự cố trong tòa nhà và sẽ tiếp tục đóng đến tháng 3 năm sau → thư viện sẽ chưa mở cửa lại cho tới tháng 3 năm sau (B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": "/exam-media/f25-lt-img06.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Children can bring all their toys.",
+            "B": "Children can bring home all the toys.",
+            "C": "Running in Kids' Zone is hazardous.",
+            "D": "Running in Kids' Zone is forbidden."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo ghi 'Running is not allowed.' (Không được phép chạy) đồng nghĩa với 'Running in Kids' Zone is forbidden' (D).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>At the World Cities Summit, Resilient Cities Network today released a white paper, titled \"Urban Eats: How Cities Leverage Opportunities to Build Resilient Food Systems through Circular Pathways\". The report argues that food waste presents an untapped business opportunity that can unlock multiple benefits, such as economic growth and green jobs, improved food security and a healthier planet. Globally, 150 million urban residents are food insecure, while cities generate over 2.8 billion tons of organic waste each year. Only 2% of this waste is captured and recycled to contribute to reduced emissions and increased employment, while also recapturing nutrients for growing food.</p><p>\"Given that cities will consume 80% of the world's food in 2050 while food insecurity continues to rise, it is clear that action must begin there,\" said Lauren Sorkin, Executive Director of the Resilient Cities Network. \"By advancing circular practices that both reduce waste and create value from waste, we can <b><u>unlock</u></b> multiple resilience benefits, such as reducing the carbon footprint of food, improving food distribution, breaking the dependence on non-renewable inputs in food production, generating jobs and boosting food system efficiency.\"</p><p>A circular food economy, which builds resilience, would help deliver an adequate food supply to meet global nutritional needs, and <b><u>support</u></b> regenerative practices based on reduced waste, recovering nutrients and addressing pollution in the food system.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt03-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "Benefits of a resilient circular food system",
+            "B": "Benefits of food waste to the economy",
+            "C": "Actions that people should take to prevent food waste",
+            "D": "Effects of food waste on the global food consumption"
+          },
+          "correct_answer": "A",
+          "explanation": "Cả 3 đoạn đều phân tích các lợi ích về kinh tế, việc làm, môi trường và an ninh lương thực của hệ thống thực phẩm tuần hoàn có khả năng chống chịu tốt → A.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-reading-q2",
+          "order_in_group": 2,
+          "prompt": "According to paragraph 1, which of the following is NOT the benefit of food waste?",
+          "options": {
+            "A": "Encouraging economic development",
+            "B": "Creating environmentally friendly jobs",
+            "C": "Causing food insecurity",
+            "D": "Protecting the Earth"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 1 nêu lợi ích là 'improved food security' (cải thiện an ninh lương thực), chứ không phải 'causing food insecurity' (gây mất an ninh lương thực).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-reading-q3",
+          "order_in_group": 3,
+          "prompt": "How much food waste is not recycled and captured each year?",
+          "options": {
+            "A": "150 tons",
+            "B": "2.8 billion tons",
+            "C": "98% of 2.8 billion tons",
+            "D": "2% of 2.8 billion tons"
+          },
+          "correct_answer": "C",
+          "explanation": "Các thành phố thải ra hơn 2,8 tỷ tấn rác hữu cơ mỗi năm và chỉ có 2% được thu gom, tái chế → lượng CHƯA được thu gom và tái chế là 98% của 2,8 tỷ tấn (C).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What can circular practices do to help the food economy?",
+          "options": {
+            "A": "Increasing carbon footprint for food",
+            "B": "Reducing waste and creating values",
+            "C": "Damaging food distribution",
+            "D": "Using more non-renewable inputs"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 nêu rõ: 'advancing circular practices that both reduce waste and create value from waste' → B đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>unlock</u> in paragraph 2 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "discover",
+            "B": "limit",
+            "C": "open",
+            "D": "strain"
+          },
+          "correct_answer": "C",
+          "explanation": "'unlock' (mở khóa, mở ra nhiều lợi ích) gần nghĩa nhất với 'open'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word <u>support</u> in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "back",
+            "B": "assist",
+            "C": "sustain",
+            "D": "reject"
+          },
+          "correct_answer": "D",
+          "explanation": "'support' (ủng hộ, hỗ trợ) trái nghĩa với 'reject' (từ chối, bác bỏ); các từ 'back', 'assist', 'sustain' đều đồng nghĩa với 'support'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt03-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 3",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Picky eating in children is largely influenced by genetics rather than parenting, according to recent research. {{1}} Genetic variation accounted for a significant portion of this behaviour, explaining up to 74% of differences in pickiness as children aged. Dr. Zeynep Nas, a behavioural geneticist, emphasizes that food preferences stem from our genetic makeup, though environmental factors also play a role, {{2}}. Analysis of twins revealed that identical twins shared more similar eating habits than non-identical twins, underscoring the genetic link. While genetics is important, parents can still influence their children's diets {{3}}. {{4}}</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "As children grow, peer influence becomes more significant, but ongoing support from parents can encourage a broader diet throughout childhood and adolescence.",
+        "B": "by offering a variety of foods, especially during toddler years",
+        "C": "A study examining eating habits from toddlers to teenagers found that food pickiness remains relatively stable, peaking at age seven.",
+        "D": "such as family meal dynamics and the foods available at home"
+      },
+      "questions": [
+        {
+          "id": "f25-lt03-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Nối tiếp cụm 'according to recent research.' bằng câu giới thiệu cụ thể nghiên cứu đó → C ('A study examining eating habits...').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Đưa ví dụ cho 'environmental factors' sau dấu phẩy → D ('such as family meal dynamics and the foods available at home').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Chỉ cách thức cha mẹ có thể tác động đến chế độ ăn của con ('influence their children's diets') → B ('by offering a variety of foods, especially during toddler years').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt03-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Phát triển tiếp theo giai đoạn tuổi tập đi ('toddler years') ở câu trước khi trẻ lớn hơn ('As children grow...') → A.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

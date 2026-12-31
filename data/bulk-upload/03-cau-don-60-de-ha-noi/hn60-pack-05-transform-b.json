@@ -1,0 +1,3855 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "HN60-P5",
+  "exam_title": "Ngân hàng 60 Đề Hà Nội — Viết lại câu Phần 2 (Lọc chuẩn 2025)",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "60 DE TIENG ANH VAO 10 HA NOI",
+  "groups": [
+    {
+      "id": "hn60-p5-001",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-001-q1",
+          "order_in_group": 1,
+          "prompt": "The meeting was put off because of pressure of time.",
+          "options": {
+            "A": "There was not enough time to hold the meeting.",
+            "B": "People wanted to get away, so the meeting began early.",
+            "C": "The meeting was planned to start in a short time.",
+            "D": "The meeting lasted much longer than usual."
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'put off' (hoãn lại) vì 'pressure of time' (áp lực thời gian) đồng nghĩa với việc không có đủ thời gian để tổ chức cuộc họp ('There was not enough time to hold the meeting').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-002",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-002-q1",
+          "order_in_group": 1,
+          "prompt": "When they arrived, the good seats were already taken.",
+          "options": {
+            "A": "They didn't get good seats because they arrived too late.",
+            "B": "They arrived late enough to get good seats.",
+            "C": "They had to stand for the whole show.",
+            "D": "We couldn't get good seats although we arrived early."
+          },
+          "correct_answer": "A",
+          "explanation": "'Khi họ đến thì các chỗ ngồi tốt đã có người ngồi rồi' đồng nghĩa với việc họ không có chỗ ngồi tốt vì đến quá muộn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-003",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-003-q1",
+          "order_in_group": 1,
+          "prompt": "They would never have accepted his money if they had known his plans.",
+          "options": {
+            "A": "They knew what he wanted to do, so they refused his money.",
+            "B": "They agreed with his wishes because they were glad to have his money.",
+            "C": "They didn't know his plans and never took money from him.",
+            "D": "They took the money he offered them without realizing his purpose."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 3 diễn tả giả định trái với quá khứ (giá như biết kế hoạch thì đã không nhận tiền), nghĩa là thực tế họ đã nhận tiền mà không biết mục đích của anh ta.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-004",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-004-q1",
+          "order_in_group": 1,
+          "prompt": "He could not afford to buy the car.",
+          "options": {
+            "A": "He couldn't buy the car because it was too expensive.",
+            "B": "He bought the car because it was expensive.",
+            "C": "He bought the car though it was expensive.",
+            "D": "He had enough money but he didn't buy the car."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'could not afford to V' (không đủ tiền để làm gì) đồng nghĩa với việc anh ấy không thể mua chiếc xe vì nó quá đắt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-005",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-005-q1",
+          "order_in_group": 1,
+          "prompt": "Tam is not good at English and neither am I.",
+          "options": {
+            "A": "Neither Tam nor I am good at English.",
+            "B": "Either Tam or I am good at English.",
+            "C": "I'm not as good at English as Tam is.",
+            "D": "Tam isn't good at English but I am."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'Neither S1 nor S2 + V (chia theo S2)' diễn tả 'cả hai đều không', động từ chia theo chủ ngữ gần nhất 'I' là 'am'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-006",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-006-q1",
+          "order_in_group": 1,
+          "prompt": "my / opinion / wear / uniforms / encourage / students / proud / school.",
+          "options": {
+            "A": "In my opinion, wear uniforms encourages students to be proud of their school.",
+            "B": "In my opinion, wearing uniforms encourages students to be proud of their school.",
+            "C": "In my opinion, to wear uniforms encourages students to be proud of their school.",
+            "D": "In my opinion, to wearing uniforms encourages students to be proud of their school."
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng danh động từ 'wearing uniforms' làm chủ ngữ số ít, kết hợp với cấu trúc 'encourage sb to V' và 'be proud of sth'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-007",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-007-q1",
+          "order_in_group": 1,
+          "prompt": "holiday / be / so / disappointing / they / decide / ask / money / back.",
+          "options": {
+            "A": "The holiday was so disappointing that they decided to ask for their money back.",
+            "B": "The holiday was such disappointing that they decided to ask for their money back.",
+            "C": "The holiday was too disappointing that they decided to ask for their money back.",
+            "D": "The holiday was enough disappointing that they decided to ask for their money back."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'so + adj + that + mệnh đề' (quá... đến nỗi mà), kết hợp với 'decide to V' và 'ask for sth back'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-008",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-008-q1",
+          "order_in_group": 1,
+          "prompt": "if / there / be / much / exhaust fume / air / more / people / cope / respiratory problem.",
+          "options": {
+            "A": "If there is too much exhaust fume in the air, more and more people will cope with respiratory problems.",
+            "B": "If there will be too much exhaust fume in the air, more and more people will cope with respiratory problems.",
+            "C": "If there are too much exhaust fume in the air, more and more people will cope with respiratory problems.",
+            "D": "If there was too much exhaust fume in the air, more and more people will cope with respiratory problems."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 dùng thì hiện tại đơn ở mệnh đề 'If', đi với danh từ không đếm được 'much exhaust fume' nên chia 'there is'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-009",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-009-q1",
+          "order_in_group": 1,
+          "prompt": "you / know / name / lecturer / talk / natural disasters / workshop / two days ago?",
+          "options": {
+            "A": "Do you know the name of the lecturer whom talked about natural disasters at the workshop two days ago?",
+            "B": "Do you know the name of the lecturer whose talked about natural disasters at the workshop two days ago?",
+            "C": "Do you know the name of the lecturer which talked about natural disasters at the workshop two days ago?",
+            "D": "Do you know the name of the lecturer who talked about natural disasters at the workshop two days ago?"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng đại từ quan hệ 'who' thay thế cho danh từ chỉ người 'the lecturer' và đóng vai trò chủ ngữ trước động từ 'talked'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-010",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-010-q1",
+          "order_in_group": 1,
+          "prompt": "I'm always nervous when I travel by air.",
+          "options": {
+            "A": "I feel safe when I travel by air.",
+            "B": "I've never travelled by air because I sometimes feel nervous.",
+            "C": "Travelling by air always makes me nervous.",
+            "D": "I always feel nervous, so I never travel by air."
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng danh động từ làm chủ ngữ với cấu trúc 'make sb + adj' ('Travelling by air always makes me nervous' — Đi máy bay luôn khiến tôi lo lắng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-011",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-011-q1",
+          "order_in_group": 1,
+          "prompt": "\"Let's go for a walk today,\" said Trang.",
+          "options": {
+            "A": "Trang suggested going for a walk.",
+            "B": "Trang wanted us to going for a walk.",
+            "C": "Trang suggested to go for a walk.",
+            "D": "Trang allowed us to go for a walk."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu đề nghị 'Let's + V' được tường thuật bằng cấu trúc 'suggest + V-ing' ('Trang suggested going for a walk').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-012",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-012-q1",
+          "order_in_group": 1,
+          "prompt": "Although his legs were broken, he managed to get out of the car before it exploded.",
+          "options": {
+            "A": "Despite his legs to be broken, he managed to get out of the car before it exploded.",
+            "B": "Despite his broken legs, he was able to get out of the car before exploding.",
+            "C": "Despite his legs were broken, he managed to get out of the car before it exploded.",
+            "D": "Despite his broken legs, he was able to get out of the car before it exploded."
+          },
+          "correct_answer": "D",
+          "explanation": "Sau 'Despite' dùng cụm danh từ 'his broken legs', còn mệnh đề 'before it exploded' phải giữ nguyên chủ ngữ 'it' (chiếc xe) để tránh sai nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-013",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-013-q1",
+          "order_in_group": 1,
+          "prompt": "I haven't eaten this kind of food before.",
+          "options": {
+            "A": "This is the first time I've eaten this kind of food.",
+            "B": "I haven't eaten this kind of food already.",
+            "C": "This is the first kind of food I have eaten.",
+            "D": "Even before I have not eaten this kind of food."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'S + haven't/hasn't + V3/ed ... before' đồng nghĩa với 'This is the first time + S + have/has + V3/ed'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-014",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 19)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-014-q1",
+          "order_in_group": 1,
+          "prompt": "\"I'm sorry I have to leave so early,\" he said.",
+          "options": {
+            "A": "He apologized for having to leave early.",
+            "B": "He apologize that he has to leave early.",
+            "C": "He apologizes for having to leave early.",
+            "D": "He apologize for having to leave early."
+          },
+          "correct_answer": "A",
+          "explanation": "Lời xin lỗi tường thuật ở quá khứ dùng cấu trúc 'apologized for + V-ing' ('He apologized for having to leave early').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-015",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 19)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-015-q1",
+          "order_in_group": 1,
+          "prompt": "\"Why don't you put a better lock on the door?\" said John.",
+          "options": {
+            "A": "John suggested to put a better lock on the door.",
+            "B": "John asked why not putting a better lock on the door.",
+            "C": "John suggested putting a better lock on the door.",
+            "D": "John made us put a better lock on the door."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu gợi ý 'Why don't you + V...?' được tường thuật bằng 'suggest + V-ing' ('John suggested putting a better lock on the door').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-016",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 19)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-016-q1",
+          "order_in_group": 1,
+          "prompt": "I don't have enough money with me now; otherwise I would buy that coat.",
+          "options": {
+            "A": "If I didn't have enough money with me now, I would buy that coat.",
+            "B": "If I had enough money with me now, I would buy that coat.",
+            "C": "If I had enough money with me now, I wouldn't buy that coat.",
+            "D": "If I didn't have enough money now, I wouldn't buy that coat."
+          },
+          "correct_answer": "B",
+          "explanation": "Hiện tại không có đủ tiền nên viết lại bằng câu điều kiện loại 2 giả định ngược lại: 'If I had enough money with me now, I would buy that coat.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-017",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 19)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-017-q1",
+          "order_in_group": 1,
+          "prompt": "You should clean this room every day.",
+          "options": {
+            "A": "This room should be cleaned every day.",
+            "B": "This room should been cleaned every day.",
+            "C": "This room should clean every day.",
+            "D": "This room should be clean every day."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu bị động với động từ khuyết thiếu 'should' có cấu trúc 'should + be + V3/ed' → 'should be cleaned'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-018",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-018-q1",
+          "order_in_group": 1,
+          "prompt": "Despite the fact that it was snowing, I didn't feel cold.",
+          "options": {
+            "A": "In spite of the snow, I felt quite cold.",
+            "B": "In spite of feeling warm, it was snowing.",
+            "C": "Although it was snowing, I didn't feel cold.",
+            "D": "Although I didn't feel cold, it was snowing."
+          },
+          "correct_answer": "C",
+          "explanation": "'Despite the fact that + mệnh đề' đồng nghĩa với 'Although + mệnh đề' ('Although it was snowing, I didn't feel cold').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-019",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-019-q1",
+          "order_in_group": 1,
+          "prompt": "People say that prevention is better than cure.",
+          "options": {
+            "A": "That prevention is said is better than cure.",
+            "B": "It is said that prevention is better than cure.",
+            "C": "Prevention is better than cure is said by people.",
+            "D": "Prevention says to be better than cure."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu bị động khách quan ở thì hiện tại đơn dùng cấu trúc 'It is said that + mệnh đề'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-020",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-020-q1",
+          "order_in_group": 1,
+          "prompt": "He said, \"If I have a pen, I can write the answers.\"",
+          "options": {
+            "A": "He said if he had a pen, he could write the answers.",
+            "B": "He told me to give him a pen to write the answers.",
+            "C": "He could write the answers because he had my pen.",
+            "D": "I could write the answers if he gave me his pen."
+          },
+          "correct_answer": "A",
+          "explanation": "Khi tường thuật câu điều kiện loại 1 với động từ 'said', lùi thì 'have → had', 'can → could' và đổi đại từ 'I → he'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-021",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-021-q1",
+          "order_in_group": 1,
+          "prompt": "The woman was too weak to lift the suitcase.",
+          "options": {
+            "A": "Although she was very weak, she could lift the suitcase.",
+            "B": "The woman shouldn't lift the suitcase because she was so weak.",
+            "C": "The woman lifted the suitcase, so she wasn't very weak.",
+            "D": "She was so weak that she couldn't lift the suitcase."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'was too + adj + to V' đồng nghĩa với 'was so + adj + that + S + couldn't + V'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-022",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-022-q1",
+          "order_in_group": 1,
+          "prompt": "People must not leave bicycles in the hall.",
+          "options": {
+            "A": "Bicycles must not be left in the hall.",
+            "B": "Bicycles in the hall must not being left.",
+            "C": "Bicycles in the hall must not left.",
+            "D": "Bicycles must been not left in the hall."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu bị động với động từ khuyết thiếu phủ định 'must not' có dạng 'must not + be + V3/ed' → 'must not be left'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-023",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-023-q1",
+          "order_in_group": 1,
+          "prompt": "If the homework is difficult, I will ask you for help.",
+          "options": {
+            "A": "Unless the homework is easy, I will ask you for help.",
+            "B": "Unless the homework is difficult, I will ask you for help.",
+            "C": "Unless the homework is easy, I won't ask you for help.",
+            "D": "Unless the homework isn't difficult, I won't ask you for help."
+          },
+          "correct_answer": "A",
+          "explanation": "'Unless the homework is easy' (= If the homework is not easy, tức là bài tập khó) đồng nghĩa với 'If the homework is difficult'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-024",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-024-q1",
+          "order_in_group": 1,
+          "prompt": "That expression on his face has some meaning.",
+          "options": {
+            "A": "That expression on his face is meaningless.",
+            "B": "That expression on his face means.",
+            "C": "That expression on his face is mean.",
+            "D": "That expression on his face is meaningful."
+          },
+          "correct_answer": "D",
+          "explanation": "'has some meaning' (có ý nghĩa) đồng nghĩa với tính từ 'meaningful' (đầy ý nghĩa), trái nghĩa với 'meaningless' (vô nghĩa).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-025",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-025-q1",
+          "order_in_group": 1,
+          "prompt": "Bad habits can do harm to our health.",
+          "options": {
+            "A": "Bad habits cannot be harmful to our health.",
+            "B": "Bad habits can be harmful to our health.",
+            "C": "Bad habits can be harmless to our health.",
+            "D": "Bad habits can be harmful with our health."
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'do harm to sth' đồng nghĩa với 'be harmful to sth' (có hại cho cái gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-026",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 21)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-026-q1",
+          "order_in_group": 1,
+          "prompt": "The cake was so hard that I couldn't eat it.",
+          "options": {
+            "A": "It was such hard cake that I couldn't eat it.",
+            "B": "It was so a hard cake that I couldn't eat it.",
+            "C": "It was such a hard cake that I couldn't eat.",
+            "D": "It was such a hard cake that I couldn't eat it."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'such + a/an + adj + N (đếm được số ít) + that + mệnh đề' với đầy đủ tân ngữ 'it' ở cuối câu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-027",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 24)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-027-q1",
+          "order_in_group": 1,
+          "prompt": "Do you know the man who sat next to me at Nam's birthday party last night?",
+          "options": {
+            "A": "You know the man who sat next to me at Nam's birthday party last night, don't you?",
+            "B": "You know the man which sat next to me at Nam's birthday party last night, don't you?",
+            "C": "You know the man who sat next to me at Nam's birthday party last night, do you?",
+            "D": "You knew the man who sat next to me at Nam's birthday party last night, don't you?"
+          },
+          "correct_answer": "A",
+          "explanation": "Chuyển sang câu hỏi đuôi ở thì hiện tại đơn: mệnh đề chính khẳng định 'You know...' nên phần đuôi phủ định là 'don't you?', giữ nguyên 'who'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-028",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 24)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-028-q1",
+          "order_in_group": 1,
+          "prompt": "It takes Minh 2 hours to do his homework every day.",
+          "options": {
+            "A": "Minh spends 2 hours do his homework every day.",
+            "B": "Minh spends 2 hours to do his homework every day.",
+            "C": "Minh spends 2 hours doing his homework every day.",
+            "D": "Minh spends 2 hours to doing his homework every day."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'It takes sb + thời gian + to V' tương đương với 'S + spend + thời gian + V-ing' → 'spends 2 hours doing'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-029",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 24)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-029-q1",
+          "order_in_group": 1,
+          "prompt": "We were late for school because of the heavy rain.",
+          "options": {
+            "A": "Because it rained heavy, we were late for school.",
+            "B": "Because of it rained heavily, we were late for school.",
+            "C": "Because it rained heavily, we were late for school.",
+            "D": "Because it rains heavily, we were late for school."
+          },
+          "correct_answer": "C",
+          "explanation": "Sau 'Because' dùng mệnh đề quá khứ đơn (đồng thì với 'were') và trạng từ 'heavily' bổ nghĩa cho động từ 'rained'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-030",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 24)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-030-q1",
+          "order_in_group": 1,
+          "prompt": "\"I'm working in a restaurant, and don't care much for it,\" she said.",
+          "options": {
+            "A": "She said that she was working in a restaurant and didn't care much for it.",
+            "B": "She said that she were working in a restaurant and didn't care much for it.",
+            "C": "She said that she was worked in a restaurant and didn't care much for it.",
+            "D": "She said that she was working in a restaurant and wasn't care much for it."
+          },
+          "correct_answer": "A",
+          "explanation": "Chuyển sang câu gián tiếp: lùi thì 'am working → was working' và 'don't care → didn't care'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-031",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 24)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-031-q1",
+          "order_in_group": 1,
+          "prompt": "It's two years since I last spoke to her.",
+          "options": {
+            "A": "I haven't spoken to her since two years.",
+            "B": "I haven't spoken to her for two years.",
+            "C": "I haven't spoken to her for two years ago.",
+            "D": "I haven't spoke to her for two years."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'It's + khoảng thời gian + since + S + last + V2/ed' đồng nghĩa với 'S + haven't/hasn't + V3/ed + for + khoảng thời gian' ('haven't spoken ... for two years').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-032",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 24)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-032-q1",
+          "order_in_group": 1,
+          "prompt": "Going swimming in the river in the summer is interesting.",
+          "options": {
+            "A": "It is interested to go swimming in the river in the summer.",
+            "B": "It is interesting go swimming in the river in the summer.",
+            "C": "It interesting to go swimming in the river in the summer.",
+            "D": "It is interesting to go swimming in the river in the summer."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc chủ ngữ giả 'It + is + adj (interesting) + to V' thay cho danh động từ làm chủ ngữ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-033",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 25)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-033-q1",
+          "order_in_group": 1,
+          "prompt": "Somebody repaired her car yesterday.",
+          "options": {
+            "A": "She has someone repair her car yesterday.",
+            "B": "She was had someone repair her car yesterday.",
+            "C": "She had someone repaired her car yesterday.",
+            "D": "She had someone repair her car yesterday."
+          },
+          "correct_answer": "D",
+          "explanation": "Thể nhờ vả chủ động ở quá khứ đơn có cấu trúc 'have sb + V nguyên thể' → 'She had someone repair her car yesterday.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-034",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 25)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-034-q1",
+          "order_in_group": 1,
+          "prompt": "You must see the manager tomorrow morning.",
+          "options": {
+            "A": "You've got to seeing the manager tomorrow morning.",
+            "B": "You've got to seen the manager tomorrow morning.",
+            "C": "You've got to see the manager tomorrow morning.",
+            "D": "You've seen the manager tomorrow morning."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'have got to + V nguyên thể' đồng nghĩa với 'must + V' (phải làm gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-035",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 25)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-035-q1",
+          "order_in_group": 1,
+          "prompt": "There was never any answer when we rang.",
+          "options": {
+            "A": "Every time we rang there wasn't any answer.",
+            "B": "Every time we rang there was any answer.",
+            "C": "Every time we rang there was some answer.",
+            "D": "Every time we rang there weren't any answer."
+          },
+          "correct_answer": "A",
+          "explanation": "'never any answer' đồng nghĩa với 'wasn't any answer' (dùng 'wasn't' vì 'answer' là danh từ số ít).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-036",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 25)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-036-q1",
+          "order_in_group": 1,
+          "prompt": "That's an insulting name to use for him.",
+          "options": {
+            "A": "Aren't call him that insulting name.",
+            "B": "Don't call him that insulting name.",
+            "C": "Don't call he that insulting name.",
+            "D": "Don't called him that insulting name."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu mệnh lệnh phủ định có dạng 'Don't + V nguyên thể + tân ngữ (him)' → 'Don't call him that insulting name.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-037",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 25)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-037-q1",
+          "order_in_group": 1,
+          "prompt": "John asked if it was the blue one or the green she wanted.",
+          "options": {
+            "A": "\"Which one do you want, the blue and the green?\" John asked.",
+            "B": "\"Which one do you want, the blue or the green?\" John asked.",
+            "C": "\"Which one are you want, the blue or the green?\" John asked.",
+            "D": "\"Which one do you want, the blue or the green?\" John asks."
+          },
+          "correct_answer": "B",
+          "explanation": "Chuyển câu hỏi lựa chọn gián tiếp về trực tiếp: dùng 'Which one do you want, ... or ...?' và giữ nguyên động từ tường thuật quá khứ 'John asked'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-038",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 25)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-038-q1",
+          "order_in_group": 1,
+          "prompt": "She liked Paris very little, and Rome less.",
+          "options": {
+            "A": "She thought Rome was even better than Paris.",
+            "B": "She thought Rome was even worse as Paris.",
+            "C": "She thought Rome was even worse than Paris.",
+            "D": "She thought Rome were even worse than Paris."
+          },
+          "correct_answer": "C",
+          "explanation": "Ít thích Rome hơn cả Paris nghĩa là cô ấy nghĩ Rome còn tệ hơn cả Paris: dùng so sánh hơn 'worse than' với động từ số ít 'was'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-039",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 25)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-039-q1",
+          "order_in_group": 1,
+          "prompt": "I can meet you if you arrive before eleven.",
+          "options": {
+            "A": "So long so you arrive before 11, I can meet you.",
+            "B": "So long as you arrive before 11, I can't meet you.",
+            "C": "So long as you arrive before 11, I must meet you.",
+            "D": "So long as you arrive before 11, I can meet you."
+          },
+          "correct_answer": "D",
+          "explanation": "Liên từ 'So long as' (miễn là) đồng nghĩa với 'If' và giữ nguyên ý 'I can meet you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-040",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 25)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-040-q1",
+          "order_in_group": 1,
+          "prompt": "They will catch all the prisoners again by tonight.",
+          "options": {
+            "A": "All the prisoners will be caught again by tonight.",
+            "B": "All the prisoners will caught again by tonight.",
+            "C": "All the prisoners will catch again by tonight.",
+            "D": "All the prisoners will be caught again tonight."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu bị động thì tương lai đơn dùng 'will be + V3/ed' ('will be caught') và giữ nguyên cụm chỉ thời gian 'by tonight' (trước tối nay).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-041",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 26)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-041-q1",
+          "order_in_group": 1,
+          "prompt": "I can't afford to buy the car.",
+          "options": {
+            "A": "The car is too expensive for me to buy.",
+            "B": "The car is so expensive for me to buy.",
+            "C": "The car is too expensive for me to buy it.",
+            "D": "The car is too expensive for I to buy."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'too + adj + for + đại từ tân ngữ (me) + to V' (không lặp lại tân ngữ 'it' vì chủ ngữ đã là 'The car').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-042",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 27)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-042-q1",
+          "order_in_group": 1,
+          "prompt": "You remembered to post the letter, didn't you?",
+          "options": {
+            "A": "You didn't forget to post the letter, didn't you?",
+            "B": "You didn't forget to post the letter, did you?",
+            "C": "You didn't forget to post the letter, were you?",
+            "D": "You did forget to post the letter, did you?"
+          },
+          "correct_answer": "B",
+          "explanation": "'remembered' tương đương với 'didn't forget', và mệnh đề chính phủ định ở quá khứ đơn nên câu hỏi đuôi khẳng định là 'did you?'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-043",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 27)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-043-q1",
+          "order_in_group": 1,
+          "prompt": "Speaking English fluently is not easy.",
+          "options": {
+            "A": "It is not easily to speak English fluently.",
+            "B": "It is easy to speak English fluently.",
+            "C": "It is not easy to speak English fluently.",
+            "D": "It is not never easy to speak English fluently."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc chủ ngữ giả 'It is + (not) + adj (easy) + to V' đồng nghĩa với 'V-ing + is + (not) + adj'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-044",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-044-q1",
+          "order_in_group": 1,
+          "prompt": "She and I have never been there before.",
+          "options": {
+            "A": "Neither she or I have been there before.",
+            "B": "Neither she nor I have been there before.",
+            "C": "Neither she nor I has been there before.",
+            "D": "Either she nor I have been there before."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'Neither S1 nor S2 + V' chia động từ theo chủ ngữ gần nhất 'I' → 'have been'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-045",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-045-q1",
+          "order_in_group": 1,
+          "prompt": "It was such good weather that we went swimming.",
+          "options": {
+            "A": "The weather is so good that we went swimming.",
+            "B": "The weather was too good that we went swimming.",
+            "C": "The weather was so good that we went swimming.",
+            "D": "The weather was so good than we went swimming."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển từ 'such + adj + N + that' sang 'so + adj + that' và giữ nguyên thì quá khứ đơn 'was'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-046",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-046-q1",
+          "order_in_group": 1,
+          "prompt": "I can't see that far.",
+          "options": {
+            "A": "It is too far for me to see.",
+            "B": "It is so far for me to see.",
+            "C": "It is too far for me to seeing.",
+            "D": "It is too far for me to see it."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'It is + too + adj + for sb + to V' (quá xa để tôi có thể nhìn thấy), không lặp lại 'it' ở cuối.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-047",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-047-q1",
+          "order_in_group": 1,
+          "prompt": "I have never been to the ballet before.",
+          "options": {
+            "A": "It is a first time I have been to the ballet.",
+            "B": "It is the first time I have never been to the ballet.",
+            "C": "It is the first time I have been to the ballet before.",
+            "D": "It is the first time I have been to the ballet."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'S + have/has + never + V3/ed ... before' tương đương 'It is the first time + S + have/has + V3/ed' (không dùng thêm 'never' hay 'before').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-048",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-048-q1",
+          "order_in_group": 1,
+          "prompt": "John doesn't always speak the truth, I'm afraid.",
+          "options": {
+            "A": "You can't believe that John always speaks the truth.",
+            "B": "You can't believe that John always speak the truth.",
+            "C": "You can't believe that John never speaks the truth.",
+            "D": "You can believe that John always speaks the truth."
+          },
+          "correct_answer": "A",
+          "explanation": "Tôi e rằng John không phải lúc nào cũng nói thật đồng nghĩa với 'You can't believe that John always speaks the truth' (động từ 'speaks' chia số ít theo 'John').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-049",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-049-q1",
+          "order_in_group": 1,
+          "prompt": "\"Why don't you put your luggage under the seat?\" he asked.",
+          "options": {
+            "A": "He suggested me to put my luggage under the seat.",
+            "B": "He suggested I should putting my luggage under the seat.",
+            "C": "He suggested I should put my luggage under the seat.",
+            "D": "He suggested I putting my luggage under the seat."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc câu đề nghị gián tiếp 'suggest + (that) + S + (should) + V nguyên thể' → 'He suggested I should put...'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-050",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-050-q1",
+          "order_in_group": 1,
+          "prompt": "The restaurant is so dirty that no one wants to eat there.",
+          "options": {
+            "A": "It is so a dirty restaurant that no one wants to eat there.",
+            "B": "It is such an dirty restaurant that no one wants to eat there.",
+            "C": "It is too dirty restaurant that no one wants to eat there.",
+            "D": "It is such a dirty restaurant that no one wants to eat there."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'such + a + adj + N (đếm được số ít) + that + mệnh đề' (dùng 'a' trước phụ âm /d/ trong 'dirty').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-051",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-051-q1",
+          "order_in_group": 1,
+          "prompt": "I'm always nervous when I face a lot of people.",
+          "options": {
+            "A": "Facing a lot of people always makes me nervously.",
+            "B": "Facing a lot of people always makes me nervous.",
+            "C": "Facing a lot of people always make me nervous.",
+            "D": "Facing a lot of people always make me nervously."
+          },
+          "correct_answer": "B",
+          "explanation": "Danh động từ 'Facing a lot of people' làm chủ ngữ số ít nên động từ chia 'makes', theo sau bởi cấu trúc 'make sb + adj (nervous)'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-052",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 29)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-052-q1",
+          "order_in_group": 1,
+          "prompt": "John smoked cigarettes when he was a young man.",
+          "options": {
+            "A": "John used to smoke cigarettes when he was a young man.",
+            "B": "John used smoke cigarettes when he was a young man.",
+            "C": "John used to smoking cigarettes when he was a young man.",
+            "D": "John used to smoke cigarettes since he was a young man."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'used to + V nguyên thể' diễn tả thói quen trong quá khứ ('when he was a young man').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-053",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 29)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-053-q1",
+          "order_in_group": 1,
+          "prompt": "\"Hand your books to me when you have finished, please,\" he said.",
+          "options": {
+            "A": "He asked me to hand my books to him when I finished.",
+            "B": "He asked me to hand my books to him when I had finished.",
+            "C": "He asked me hand my books to him when I had finished.",
+            "D": "He asked me if hand my books to him when I had finished."
+          },
+          "correct_answer": "B",
+          "explanation": "Tường thuật câu yêu cầu bằng 'ask sb to V', đồng thời lùi thì hiện tại hoàn thành 'have finished' thành quá khứ hoàn thành 'had finished'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-054",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 29)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-054-q1",
+          "order_in_group": 1,
+          "prompt": "In countries like Britain, the weather changes all the time.",
+          "options": {
+            "A": "In countries like Britain, the weather change very changeable.",
+            "B": "In countries like Britain, the weather is very changeable.",
+            "C": "In countries like Britain, the weather changed very changeable.",
+            "D": "In countries like Britain, the weathers is very changeable."
+          },
+          "correct_answer": "B",
+          "explanation": "'changes all the time' (thay đổi liên tục) đồng nghĩa với 'is very changeable' (rất hay thay đổi), với danh từ không đếm được 'the weather'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-055",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 29)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-055-q1",
+          "order_in_group": 1,
+          "prompt": "You do not have to pay for secondary education in Britain.",
+          "options": {
+            "A": "Secondary education is sometimes free in Britain.",
+            "B": "Secondary education isn't free in Britain.",
+            "C": "Secondary education is never free in Britain.",
+            "D": "Secondary education is free in Britain."
+          },
+          "correct_answer": "D",
+          "explanation": "'do not have to pay for' (không phải trả tiền cho) đồng nghĩa với 'is free' (miễn phí).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-056",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 29)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-056-q1",
+          "order_in_group": 1,
+          "prompt": "He had a weak heart which meant he couldn't walk very far.",
+          "options": {
+            "A": "His heart was too weak that he couldn't walk very far.",
+            "B": "His heart was such a weak that he couldn't walk very far.",
+            "C": "His heart was so weak that he couldn't walk very far.",
+            "D": "His heart was so weak that he couldn't walk very farly."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'so + adj (weak) + that + mệnh đề' kết hợp với trạng từ bất quy tắc 'far' (không thêm '-ly').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-057",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 29)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-057-q1",
+          "order_in_group": 1,
+          "prompt": "Unless he phones immediately, he won't get any information.",
+          "options": {
+            "A": "If he doesn't phones immediately, he won't get any information.",
+            "B": "If he doesn't phone immediately, he will get some information.",
+            "C": "If he phones immediately, he won't get any information.",
+            "D": "If he doesn't phone immediately, he won't get any information."
+          },
+          "correct_answer": "D",
+          "explanation": "'Unless he phones' tương đương với 'If he doesn't phone' (sau 'doesn't' dùng động từ nguyên thể 'phone').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-058",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 29)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-058-q1",
+          "order_in_group": 1,
+          "prompt": "How long is it since they bought the house?",
+          "options": {
+            "A": "When did they buy the house?",
+            "B": "When did they bought the house?",
+            "C": "When do they buy the house?",
+            "D": "When have they bought the house?"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu hỏi 'How long is it since + S + V2/ed?' tương đương câu hỏi quá khứ đơn 'When did + S + V nguyên thể?' → 'When did they buy the house?'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-059",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 29)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-059-q1",
+          "order_in_group": 1,
+          "prompt": "He couldn't repair the broken vase.",
+          "options": {
+            "A": "The broken vase couldn't be repair by him.",
+            "B": "The broken vase couldn't repaired by him.",
+            "C": "The broken vase couldn't be repaired by him.",
+            "D": "The broken vase couldn't be repaired for him."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu bị động với 'couldn't' có cấu trúc 'couldn't + be + V3/ed + by O' → 'couldn't be repaired by him'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-060",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 30)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-060-q1",
+          "order_in_group": 1,
+          "prompt": "When I was younger, I used to go climbing more than I do now.",
+          "options": {
+            "A": "Now I do not go climbing as much as I used to when I was younger.",
+            "B": "Now I not go climbing as much as I used to when I was younger.",
+            "C": "Now I am not go climbing as much as I used to when I was younger.",
+            "D": "Now I do not go climbing as much as I used when I was younger."
+          },
+          "correct_answer": "A",
+          "explanation": "Phủ định động từ thường ở hiện tại đơn dùng 'do not go', kết hợp so sánh không bằng 'as much as I used to' (giữ 'to' sau 'used').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-061",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 30)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-061-q1",
+          "order_in_group": 1,
+          "prompt": "England no longer has dreadful fogs.",
+          "options": {
+            "A": "There use to be dreadful fogs in England.",
+            "B": "There used be dreadful fogs in England.",
+            "C": "There used to be dreadful fogs in England.",
+            "D": "There used to being dreadful fogs in England."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'no longer + V' (không còn nữa) chuyển sang 'There used to be + N' (trước đây từng có).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-062",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 30)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-062-q1",
+          "order_in_group": 1,
+          "prompt": "It is years since we decorated the room.",
+          "options": {
+            "A": "We have decorated the room for years.",
+            "B": "We haven't decorate the room for years.",
+            "C": "We haven't decorated the room since years.",
+            "D": "We haven't decorated the room for years."
+          },
+          "correct_answer": "D",
+          "explanation": "'It is years since + S + V2/ed' đồng nghĩa với 'S + haven't/hasn't + V3/ed + for years' ('haven't decorated ... for years').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-063",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 30)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-063-q1",
+          "order_in_group": 1,
+          "prompt": "By the time we arrive, the other guests will have already started dinner.",
+          "options": {
+            "A": "The other guests will start dinner before we will arrive.",
+            "B": "The other guests will start dinner after we arrive.",
+            "C": "The other guests will start dinner before we arrive.",
+            "D": "The other guests will start dinner before they arrive."
+          },
+          "correct_answer": "C",
+          "explanation": "Các vị khách khác sẽ bắt đầu ăn tối trước khi chúng ta đến; sau liên từ thời gian 'before' dùng thì hiện tại đơn 'we arrive' (không dùng 'will').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-064",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 30)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-064-q1",
+          "order_in_group": 1,
+          "prompt": "I would like the school holidays to be longer.",
+          "options": {
+            "A": "I wish the school holidays were longer.",
+            "B": "I wish the school holidays was longer.",
+            "C": "I wish the school holidays weren't longer.",
+            "D": "I wish the school holidays are longer."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu ước ở hiện tại 'S + wish + S + V2/ed (were)' với chủ ngữ số nhiều 'the school holidays' → 'were longer'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-065",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 30)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-065-q1",
+          "order_in_group": 1,
+          "prompt": "John is not old enough to join the club.",
+          "options": {
+            "A": "John is so young to join the club.",
+            "B": "John is too young to join the club.",
+            "C": "John is too young join the club.",
+            "D": "John is too young to joining the club."
+          },
+          "correct_answer": "B",
+          "explanation": "'not old enough to V' (chưa đủ tuổi) đồng nghĩa với 'too young to V' (quá trẻ để làm gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-066",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 31)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-066-q1",
+          "order_in_group": 1,
+          "prompt": "My father stopped smoking two years ago.",
+          "options": {
+            "A": "My father hasn't smoke for two years.",
+            "B": "My father hasn't smoked for two years.",
+            "C": "My father has smoked for two years.",
+            "D": "My father hasn't smoke since two years."
+          },
+          "correct_answer": "B",
+          "explanation": "'stopped + V-ing + khoảng thời gian + ago' đồng nghĩa với 'hasn't + V3/ed + for + khoảng thời gian' ('hasn't smoked for two years').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-067",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 31)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-067-q1",
+          "order_in_group": 1,
+          "prompt": "It is useful to get access to the Internet.",
+          "options": {
+            "A": "Getting access to the Internet isn't useful.",
+            "B": "Getting access to the Internet are useful.",
+            "C": "Getting access to the Internet is useful.",
+            "D": "Get access to the Internet is useful."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển 'It is + adj + to V' sang dùng danh động từ làm chủ ngữ số ít: 'Getting access to the Internet is useful.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-068",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 31)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-068-q1",
+          "order_in_group": 1,
+          "prompt": "Wine is bad for us, and so are cigarettes.",
+          "options": {
+            "A": "Both wine with cigarettes are bad for us.",
+            "B": "Both wine and cigarettes is bad for us.",
+            "C": "Both wine and cigarettes are bad for us.",
+            "D": "Both wine and cigarettes are not bad for us."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'Both A and B + V (số nhiều)' diễn tả cả hai đều có hại → 'Both wine and cigarettes are bad for us.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-069",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 31)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-069-q1",
+          "order_in_group": 1,
+          "prompt": "Mount Everest is higher than any other mountain in the world.",
+          "options": {
+            "A": "Mount Everest is the highest mountain in the world.",
+            "B": "Mount Everest is the higher mountain in the world.",
+            "C": "Mount Everest is highest mountain in the world.",
+            "D": "Mount Everest is the most highest mountain in the world."
+          },
+          "correct_answer": "A",
+          "explanation": "So sánh nhất của tính từ ngắn 'high' là 'the highest' (có mạo từ 'the' và không dùng kèm 'most').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-070",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 31)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-070-q1",
+          "order_in_group": 1,
+          "prompt": "Staying at home is better than going out in this wet weather.",
+          "options": {
+            "A": "I would rather stay at home than go out in this wet weather.",
+            "B": "I would rather stay at home than going out in this wet weather.",
+            "C": "I would rather stay at home to go out in this wet weather.",
+            "D": "I would rather staying at home than go out in this wet weather."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'would rather + V1 nguyên thể + than + V2 nguyên thể' (thích làm gì hơn làm gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-071",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 31)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-071-q1",
+          "order_in_group": 1,
+          "prompt": "The furniture was so expensive that I didn't buy it.",
+          "options": {
+            "A": "This was such an expensive furniture that I didn't buy it.",
+            "B": "This was such a expensive furniture that I didn't buy it.",
+            "C": "This was such expensive furniture that I didn't buy.",
+            "D": "This was such expensive furniture that I didn't buy it."
+          },
+          "correct_answer": "D",
+          "explanation": "'furniture' là danh từ không đếm được nên dùng 'such + adj + N' (không dùng 'a/an') và giữ đủ tân ngữ 'it' ở cuối.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-072",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-072-q1",
+          "order_in_group": 1,
+          "prompt": "The problem is so difficult that we cannot solve it.",
+          "options": {
+            "A": "The problem is too difficult for us to solve it.",
+            "B": "The problem is too difficult for us to solve.",
+            "C": "The problem is so difficult for us to solve.",
+            "D": "The problem is very difficult for us to solve."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'so + adj + that + S + cannot + V' chuyển sang 'too + adj + for sb + to V' (bỏ tân ngữ thừa 'it' ở cuối).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-073",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-073-q1",
+          "order_in_group": 1,
+          "prompt": "You forgot to lock the front door last night, didn't you?",
+          "options": {
+            "A": "You didn't remember to lock the front door, did you?",
+            "B": "You didn't remember to lock the front door, didn't you?",
+            "C": "You did remember to lock the front door, didn't you?",
+            "D": "You didn't remember to lock the front door, were you?"
+          },
+          "correct_answer": "A",
+          "explanation": "'forgot' đồng nghĩa với 'didn't remember', và mệnh đề chính phủ định ở quá khứ đơn nên câu hỏi đuôi khẳng định là 'did you?'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-074",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-074-q1",
+          "order_in_group": 1,
+          "prompt": "Nick told the stranger, \"If I were you, I wouldn't write anything on the walls of the cavern.\"",
+          "options": {
+            "A": "Nick suggested that the stranger should write anything on the walls of the cavern.",
+            "B": "Nick suggested that the stranger not writing anything on the walls of the cavern.",
+            "C": "Nick suggested that the stranger shouldn't be write anything on the walls of the cavern.",
+            "D": "Nick suggested that the stranger shouldn't write anything on the walls of the cavern."
+          },
+          "correct_answer": "D",
+          "explanation": "Tường thuật lời khuyên phủ định bằng cấu trúc 'suggest that + S + shouldn't + V nguyên thể' → 'shouldn't write'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-075",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-075-q1",
+          "order_in_group": 1,
+          "prompt": "Although his leg was broken, he managed to get out of the car.",
+          "options": {
+            "A": "In spite his broken leg, he managed to get out of the car.",
+            "B": "Despite of his broken leg, he managed to get out of the car.",
+            "C": "In spite of his broken leg, he managed to get out of the car.",
+            "D": "In spite of his broken leg, but he managed to get out of the car."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển từ 'Although + mệnh đề' sang 'In spite of + cụm danh từ' ('In spite of his broken leg'), không dùng kèm 'but'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-076",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-076-q1",
+          "order_in_group": 1,
+          "prompt": "She doesn't want to mention the cause. She divorced her husband for this cause.",
+          "options": {
+            "A": "She doesn't want to mention the cause why she divorce her husband.",
+            "B": "She doesn't want to mention the cause why she divorced her husband.",
+            "C": "She doesn't want to mention the cause why divorced her husband.",
+            "D": "She doesn't want to mention if why she divorced her husband."
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng trạng từ quan hệ 'why' sau 'the cause', theo sau là mệnh đề đầy đủ chủ ngữ và động từ ở thì quá khứ đơn 'she divorced'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-077",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-077-q1",
+          "order_in_group": 1,
+          "prompt": "It is thought that you shouldn't break with tradition.",
+          "options": {
+            "A": "People thought that you shouldn't break with tradition.",
+            "B": "People is thought that you shouldn't break with tradition.",
+            "C": "People think that you shouldn't break with tradition.",
+            "D": "People think that you should break with tradition."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển câu bị động khách quan ở thì hiện tại đơn 'It is thought that...' sang chủ động thì hiện tại đơn 'People think that...'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-078",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-078-q1",
+          "order_in_group": 1,
+          "prompt": "I had no difficulty in making the last decision.",
+          "options": {
+            "A": "It wasn't difficult for me make the last decision.",
+            "B": "It wasn't difficult for me to make the last decision.",
+            "C": "It wasn't difficult with me to make the last decision.",
+            "D": "It wasn't difficult for me to making the last decision."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'have no difficulty in V-ing' ở quá khứ tương đương với 'It wasn't difficult for sb + to V' → 'for me to make'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-079",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-079-q1",
+          "order_in_group": 1,
+          "prompt": "I look forward to having lunch with you again.",
+          "options": {
+            "A": "I hope to have lunch with you again.",
+            "B": "I hope have lunch with you again.",
+            "C": "I hope will have lunch with you again.",
+            "D": "I hope having lunch with you again."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'look forward to + V-ing' (mong chờ) đồng nghĩa với 'hope + to V' → 'I hope to have lunch with you again.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-080",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 34)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-080-q1",
+          "order_in_group": 1,
+          "prompt": "He is such a slow speaker that his students get bored.",
+          "options": {
+            "A": "He speak so slowly that his students get bored.",
+            "B": "He speaks so slow that his students get bored.",
+            "C": "He speaks so slowly that his students get bored.",
+            "D": "He speaks too slowly that his students get bored."
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ ngữ ngôi thứ ba số ít 'He' chia 'speaks', đi với cấu trúc 'so + trạng từ (slowly) + that' bổ nghĩa cho động từ thường.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-081",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 34)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-081-q1",
+          "order_in_group": 1,
+          "prompt": "If you tried better, you could win the contest.",
+          "options": {
+            "A": "Were you try better, you could win the contest.",
+            "B": "Were you to try better, you could win the contest.",
+            "C": "If you to try better, you could win the contest.",
+            "D": "If you didn't try better, you could win the contest."
+          },
+          "correct_answer": "B",
+          "explanation": "Đảo ngữ câu điều kiện loại 2 với động từ thường có cấu trúc 'Were + S + to V' → 'Were you to try better'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-082",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 34)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-082-q1",
+          "order_in_group": 1,
+          "prompt": "Romeo and Juliet were lovers. Their parents hated each other.",
+          "options": {
+            "A": "Romeo and Juliet, whose parents hated each other, were lovers.",
+            "B": "Romeo and Juliet, who's parents hated each other, were lovers.",
+            "C": "Romeo and Juliet, whose parents hated each other, was lovers.",
+            "D": "Romeo and Juliet whose parents hated each other, were lovers."
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng mệnh đề quan hệ không xác định có hai dấu phẩy, đại từ sở hữu 'whose' thay cho 'Their', và động từ số nhiều 'were' theo chủ ngữ 'Romeo and Juliet'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-083",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 34)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-083-q1",
+          "order_in_group": 1,
+          "prompt": "Ancient people thought that the stars would fall on the ground.",
+          "options": {
+            "A": "It was thought by ancient people that the stars will fall on the ground.",
+            "B": "It was thought by ancient people that the stars would be fall on the ground.",
+            "C": "It thought by ancient people that the stars would fall on the ground.",
+            "D": "It was thought by ancient people that the stars would fall on the ground."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu bị động khách quan ở thì quá khứ đơn dùng 'It was thought (by...) that...' và giữ nguyên mệnh đề 'the stars would fall on the ground'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-084",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-084-q1",
+          "order_in_group": 1,
+          "prompt": "Everyone heard about your trip before I did.",
+          "options": {
+            "A": "I was the last person to hear about your trip.",
+            "B": "I was the last person hear about your trip.",
+            "C": "I was the last person to hearing about your trip.",
+            "D": "I was the last person hearing about your trip."
+          },
+          "correct_answer": "A",
+          "explanation": "Sau số thứ tự như 'the first/second/last (+ N)' dùng động từ nguyên thể có 'to' ('the last person to hear').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-085",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-085-q1",
+          "order_in_group": 1,
+          "prompt": "A new club for the youth will be built in the city centre.",
+          "options": {
+            "A": "They will built a new club for the youth in the city centre.",
+            "B": "They will be built a new club for the youth in the city centre.",
+            "C": "They will build a new club for the youth in the city centre.",
+            "D": "They will be build a new club for the youth in the city centre."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển câu bị động thì tương lai đơn 'will be built' sang chủ động dùng 'will + V nguyên thể' → 'They will build...'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-086",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-086-q1",
+          "order_in_group": 1,
+          "prompt": "There's no need for you to clean the house again.",
+          "options": {
+            "A": "You don't need to clean the house again.",
+            "B": "You aren't need to clean the house again.",
+            "C": "You don't need to be clean the house again.",
+            "D": "You don't need clean the house again."
+          },
+          "correct_answer": "A",
+          "explanation": "'There's no need for sb to V' đồng nghĩa với 'S + don't/doesn't need to V' (động từ thường 'need' cần có 'to' trước động từ theo sau).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-087",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-087-q1",
+          "order_in_group": 1,
+          "prompt": "I haven't yet decided whether to buy that expensive computer or not.",
+          "options": {
+            "A": "I am considering bought that expensive computer.",
+            "B": "I am considering to buying that expensive computer.",
+            "C": "I am considering to buy that expensive computer.",
+            "D": "I am considering buying that expensive computer."
+          },
+          "correct_answer": "D",
+          "explanation": "Chưa quyết định có mua hay không đồng nghĩa với đang cân nhắc mua, dùng cấu trúc 'consider + V-ing' → 'considering buying'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-088",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-088-q1",
+          "order_in_group": 1,
+          "prompt": "We understood him in spite of his strong accent.",
+          "options": {
+            "A": "We understood him though he had a strong accent.",
+            "B": "We understood him though he has a strong accent.",
+            "C": "We didn't understand him though he had a strong accent.",
+            "D": "He had a strong accent though we understood him."
+          },
+          "correct_answer": "A",
+          "explanation": "Chuyển từ 'in spite of + cụm danh từ' sang 'though + mệnh đề' và chia quá khứ đơn 'had' để đồng thì với 'understood'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-089",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-089-q1",
+          "order_in_group": 1,
+          "prompt": "I can't come because I have to help my dad with something.",
+          "options": {
+            "A": "If I didn't have to help my dad with anything, I could come.",
+            "B": "If I had to help my dad with anything, I could come.",
+            "C": "If I don't have to help my dad with anything, I could come.",
+            "D": "If I didn't have to help my dad with anything, I couldn't come."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 2 diễn tả giả định trái với hiện tại: 'If + S + V2/ed (didn't have to), S + could + V (could come)'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-090",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-090-q1",
+          "order_in_group": 1,
+          "prompt": "I am sorry that I didn't finish my homework last night.",
+          "options": {
+            "A": "I wish I have finished my homework.",
+            "B": "I wish I finished my homework.",
+            "C": "I wish I hadn't finished my homework.",
+            "D": "I wish I had finished my homework."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu ước trái với sự việc đã xảy ra trong quá khứ (tiếc vì đã không làm xong bài) dùng quá khứ hoàn thành khẳng định: 'I wish I had finished my homework.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-091",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-091-q1",
+          "order_in_group": 1,
+          "prompt": "I don't have a washing machine, so I have to wash clothes myself.",
+          "options": {
+            "A": "If I had a washing machine, I would have to wash clothes myself.",
+            "B": "If I had a washing machine, I wouldn't have to wash clothes myself.",
+            "C": "If I have a washing machine, I wouldn't have to wash clothes myself.",
+            "D": "If I had a washing machine, I won't have to wash clothes myself."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu điều kiện loại 2 trái với hiện tại: 'If I had a washing machine, I wouldn't have to wash clothes myself.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-092",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-092-q1",
+          "order_in_group": 1,
+          "prompt": "Someone has moved my chair.",
+          "options": {
+            "A": "My chair has been moved.",
+            "B": "My chair hasn't been moved.",
+            "C": "My chair has to be moved.",
+            "D": "My chair has been move."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu bị động thì hiện tại hoàn thành có cấu trúc 'has/have + been + V3/ed' → 'My chair has been moved.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-093",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-093-q1",
+          "order_in_group": 1,
+          "prompt": "I started to learn English four years ago.",
+          "options": {
+            "A": "I have learned English for four years ago.",
+            "B": "I have learned English since four years.",
+            "C": "I have been learned English for four years.",
+            "D": "I have learned English for four years."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'started to V + khoảng thời gian + ago' tương đương với 'have/has + V3/ed + for + khoảng thời gian' (không dùng 'ago' hay 'since').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-094",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-094-q1",
+          "order_in_group": 1,
+          "prompt": "\"I'm sorry. I cannot help you with your thesis,\" Mark said to me.",
+          "options": {
+            "A": "Mark refused help me with my thesis.",
+            "B": "Mark refused helping me with my thesis.",
+            "C": "Mark refused to help me with my thesis.",
+            "D": "Mark refuses to help me with my thesis."
+          },
+          "correct_answer": "C",
+          "explanation": "Tường thuật lời từ chối ở quá khứ dùng cấu trúc 'refused + to V' → 'Mark refused to help me with my thesis.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-095",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-095-q1",
+          "order_in_group": 1,
+          "prompt": "I didn't buy that car last week.",
+          "options": {
+            "A": "I wish I bought that car last week.",
+            "B": "I wish I hadn't bought that car last week.",
+            "C": "I wish I had buy that car last week.",
+            "D": "I wish I had bought that car last week."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu ước trái với sự việc trong quá khứ ('last week') dùng thì quá khứ hoàn thành 'had + V3/ed' → 'I wish I had bought that car last week.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-096",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-096-q1",
+          "order_in_group": 1,
+          "prompt": "The film was so boring that I turned off the TV set and went to bed.",
+          "options": {
+            "A": "It was such an boring film that I turned off the TV set and went to bed.",
+            "B": "It was so a boring film that I turned off the TV set and went to bed.",
+            "C": "It was such a boring film that I turned off the TV set and went to bed.",
+            "D": "It was boring film enough that I turned off the TV set and went to bed."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển từ 'so + adj + that' sang 'such + a/an + adj + N + that', dùng 'a' trước 'boring' → 'such a boring film'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-097",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-097-q1",
+          "order_in_group": 1,
+          "prompt": "Despite his hunger, he turned down any food that his mom cooked.",
+          "options": {
+            "A": "Although he was hungry, but he turned down any food that his mom cooked.",
+            "B": "Although he was hungry, he turned down any food that his mom cooked.",
+            "C": "Although he was hungry, so he turned down any food that his mom cooked.",
+            "D": "Although his hungry, he turned down any food that his mom cooked."
+          },
+          "correct_answer": "B",
+          "explanation": "Sau 'Although' dùng mệnh đề đầy đủ 'he was hungry' (quá khứ đơn đồng thì với 'turned down') và không dùng kèm 'but' hay 'so'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-098",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-098-q1",
+          "order_in_group": 1,
+          "prompt": "My son was ill. I had to take a day off to look after him.",
+          "options": {
+            "A": "My son was ill, so I had to take a day off to look after him.",
+            "B": "Because my son was ill, so I had to take a day off to look after him.",
+            "C": "So my son was ill, I had to take a day off to look after him.",
+            "D": "My son is ill, so I had to take a day off to look after him."
+          },
+          "correct_answer": "A",
+          "explanation": "Nối hai mệnh đề nguyên nhân – kết quả ở quá khứ đơn bằng liên từ 'so' (vì vậy), không dùng đồng thời cả 'Because' và 'so'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-099",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-099-q1",
+          "order_in_group": 1,
+          "prompt": "The children are too young to be in class 6.",
+          "options": {
+            "A": "The children are not enough old to be in class 6.",
+            "B": "The children are not old enough to be in class 6.",
+            "C": "The children are not old enough be in class 6.",
+            "D": "The children are old enough to be in class 6."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'too + adj + to V' tương đương 'not + adj + enough + to V' ('enough' đứng sau tính từ 'old' → 'not old enough to be').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-100",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-100-q1",
+          "order_in_group": 1,
+          "prompt": "They built the cathedral in the 19th century.",
+          "options": {
+            "A": "The cathedral was built in the 19th century.",
+            "B": "The cathedral is built in the 19th century.",
+            "C": "The cathedral were built in the 19th century.",
+            "D": "The cathedral was build in the 19th century."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu bị động thì quá khứ đơn với chủ ngữ số ít 'The cathedral' dùng 'was + V3/ed' → 'was built'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-101",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-101-q1",
+          "order_in_group": 1,
+          "prompt": "The girl has just gone out. Do you know her?",
+          "options": {
+            "A": "Do you know the girl whom has just gone out?",
+            "B": "Do you know the girl which has just gone out?",
+            "C": "Do you know the girl who has just gone out?",
+            "D": "Do you know the girl whose has just gone out?"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng đại từ quan hệ 'who' thay cho danh từ chỉ người 'the girl' làm chủ ngữ của động từ 'has just gone out'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-102",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-102-q1",
+          "order_in_group": 1,
+          "prompt": "I did this test in an hour.",
+          "options": {
+            "A": "It took me an hour to doing this test.",
+            "B": "It took me an hour do this test.",
+            "C": "It took me an hour did this test.",
+            "D": "It took me an hour to do this test."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'It took + sb + thời gian + to V' ở quá khứ đơn → 'It took me an hour to do this test.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-103",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-103-q1",
+          "order_in_group": 1,
+          "prompt": "The traffic in big cities is horrible. I can't bear it.",
+          "options": {
+            "A": "I can't put up for the horrible traffic in big cities.",
+            "B": "I can't put up about the horrible traffic in big cities.",
+            "C": "I can't put up with the horrible traffic in big cities.",
+            "D": "I can put up with the horrible traffic in big cities."
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'put up with sth' đồng nghĩa với 'bear sth' (chịu đựng điều gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-104",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-104-q1",
+          "order_in_group": 1,
+          "prompt": "Ancient people thought that the stars would fall on them.",
+          "options": {
+            "A": "It thought by ancient people that the stars would fall on them.",
+            "B": "It was thought by ancient people that the stars would fall on them.",
+            "C": "It was think by ancient people that the stars would fall on them.",
+            "D": "They were thought by ancient people that the stars would fall on them."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu bị động khách quan ở quá khứ đơn có dạng 'It was thought (by...) that + mệnh đề'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-105",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-105-q1",
+          "order_in_group": 1,
+          "prompt": "When I was a child, I would go to the local park every Saturday afternoon.",
+          "options": {
+            "A": "I used to go to the local park every Saturday afternoon when I was a child.",
+            "B": "I used to go to the local park every Saturday afternoon since I was a child.",
+            "C": "I used go to the local park every Saturday afternoon when I was a child.",
+            "D": "I used to going to the local park every Saturday afternoon when I was a child."
+          },
+          "correct_answer": "A",
+          "explanation": "Thói quen trong quá khứ 'would + V' được viết lại bằng 'used to + V nguyên thể' đi với mệnh đề thời gian 'when I was a child'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-106",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-106-q1",
+          "order_in_group": 1,
+          "prompt": "Lang Lieu brought special cakes that he made. The King was very happy.",
+          "options": {
+            "A": "When Lang Lieu brought special cakes that he made because the King was very happy.",
+            "B": "When Lang Lieu brought special cakes that he made, the King is very happy.",
+            "C": "Lang Lieu brought special cakes that he made when the King was very happy.",
+            "D": "When Lang Lieu brought special cakes that he made, the King was very happy."
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng liên từ 'When' đặt trước hành động xảy ra trước (Lang Liêu dâng bánh) và giữ đồng nhất thì quá khứ đơn ở cả hai mệnh đề ('brought ... was').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-107",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 38)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-107-q1",
+          "order_in_group": 1,
+          "prompt": "Our package holiday was wonderful; the price was reasonable.",
+          "options": {
+            "A": "It was an wonderful package holiday with a reasonable price.",
+            "B": "It was a wonderful package holiday with a reasonable price.",
+            "C": "It is a wonderful package holiday with a reasonable price.",
+            "D": "It was a wonderful package holiday on a reasonable price."
+          },
+          "correct_answer": "B",
+          "explanation": "Giữ thì quá khứ đơn 'It was', dùng mạo từ 'a' trước phụ âm /w/ trong 'wonderful' và giới từ 'with' ('with a reasonable price').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-108",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 38)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-108-q1",
+          "order_in_group": 1,
+          "prompt": "Although Tom was a poor student, he studied very well.",
+          "options": {
+            "A": "In spite being a poor student, Tom studied very well.",
+            "B": "Despite of being a poor student, Tom studied very well.",
+            "C": "In spite of being a poor student, Tom studied very well.",
+            "D": "In spite of being a poor student, but Tom studied very well."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'In spite of + V-ing' (khi hai mệnh đề cùng chủ ngữ), không dùng 'Despite of' hay thêm 'but'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-109",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 38)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-109-q1",
+          "order_in_group": 1,
+          "prompt": "\"I went to Da Nang last year, but I didn't visit Ba Na Hills,\" said Rosy.",
+          "options": {
+            "A": "Rosy said that she had gone to Da Nang the year before, but she hadn't visited Ba Na Hills.",
+            "B": "Rosy said that she went to Da Nang the year before, but she hadn't visited Ba Na Hills.",
+            "C": "Rosy said that she had gone to Da Nang the year after, but she hadn't visited Ba Na Hills.",
+            "D": "Rosy said that she had gone to Da Nang the year before, but she hadn't visit Ba Na Hills."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu gián tiếp lùi quá khứ đơn về quá khứ hoàn thành ('went → had gone', 'didn't visit → hadn't visited') và đổi 'last year → the year before'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-110",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 38)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-110-q1",
+          "order_in_group": 1,
+          "prompt": "Dave is seriously stressed because he can't study as well as his classmates.",
+          "options": {
+            "A": "Dave is seriously stressed because he can't keep up with his classmates.",
+            "B": "Dave is seriously stressed because he can't keep pace with his classmates.",
+            "C": "Dave is seriously stressed because he can't keep with his classmates.",
+            "D": "Both A and B are correct."
+          },
+          "correct_answer": "D",
+          "explanation": "Cả hai cụm động từ 'keep up with' và 'keep pace with' đều có nghĩa là 'theo kịp ai đó', nên cả A và B đều đúng.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-111",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 38)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-111-q1",
+          "order_in_group": 1,
+          "prompt": "The director offered him a good job, but he refused.",
+          "options": {
+            "A": "The director offered him a good job, but he turned it down.",
+            "B": "The director offered him a good job, so he turned it down.",
+            "C": "The director offered him a good job because he turned it down.",
+            "D": "The director offered him an good job, but he turned it down."
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'turn sth down' đồng nghĩa với 'refuse' (từ chối), giữ nguyên liên từ tương phản 'but' và mạo từ 'a good job'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-112",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 38)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-112-q1",
+          "order_in_group": 1,
+          "prompt": "Mary can't apply for the scholarship because she doesn't have an IELTS certificate.",
+          "options": {
+            "A": "If Mary has an IELTS certificate, she could apply for the scholarship.",
+            "B": "If Mary had an IELTS certificate, she can apply for the scholarship.",
+            "C": "If Mary had an IELTS certificate, she could apply for the scholarship.",
+            "D": "If Mary has an IELTS certificate, she can apply for the scholarship."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 2 diễn tả giả định trái với hiện tại: 'If + S + V2/ed (had), S + could + V (could apply)'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-113",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 39)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-113-q1",
+          "order_in_group": 1,
+          "prompt": "We have never been here before.",
+          "options": {
+            "A": "This is the first time we haven't been here.",
+            "B": "This is the first time we have never been here.",
+            "C": "This is the first time we have been here.",
+            "D": "This is the first time we were here."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'S + have/has + never + V3/ed ... before' tương đương với 'This is the first time + S + have/has + V3/ed' ở thể khẳng định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-114",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 39)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-114-q1",
+          "order_in_group": 1,
+          "prompt": "\"Don't make so much noise, Phong,\" said the teacher.",
+          "options": {
+            "A": "The teacher told Phong not to make so much noise.",
+            "B": "The teacher told Phong to not make so much noise.",
+            "C": "The teacher told Phong to make so much noise.",
+            "D": "The teacher told Phong does not to make so much noise."
+          },
+          "correct_answer": "A",
+          "explanation": "Tường thuật câu mệnh lệnh phủ định dùng cấu trúc 'tell sb + not to V' → 'The teacher told Phong not to make so much noise.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-115",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 39)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-115-q1",
+          "order_in_group": 1,
+          "prompt": "Watching movies, listening to music and reading books in English are the only effective ways to help improve my English level.",
+          "options": {
+            "A": "If I didn't watch movies, listening to music and read books in English, my English level couldn't be improved.",
+            "B": "If I don't watch movies, listen to music and read books in English, my English level couldn't be improved.",
+            "C": "If I didn't watch movies, listen to music and read books in English, my English level can't be improved.",
+            "D": "If I didn't watch movies, listen to music and read books in English, my English level couldn't be improved."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 2 trái với hiện tại dùng 'If I didn't + V nguyên thể' song song ('watch, listen ... and read') và mệnh đề chính 'couldn't be improved'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-116",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 39)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-116-q1",
+          "order_in_group": 1,
+          "prompt": "primary role / young / people / get / good education / become / better citizens / tomorrow.",
+          "options": {
+            "A": "The primary role of young people to get a good education in order to become better citizens of tomorrow.",
+            "B": "The primary role of young people is get a good education in order to become better citizens of tomorrow.",
+            "C": "The primary role of young people is to get a good education in order to become better citizens of tomorrow.",
+            "D": "The primary role of young people is to get a good education in order to become well citizens of tomorrow."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'The primary role of ... is to V' (vai trò chính là làm gì) kết hợp 'in order to become better citizens of tomorrow'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-117",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 39)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-117-q1",
+          "order_in_group": 1,
+          "prompt": "The youth / ability / bring about / change / country.",
+          "options": {
+            "A": "The youth have the ability to bring about a change in their country.",
+            "B": "The youth having the ability to bring about a change in their country.",
+            "C": "The youth have the ability bring about a change in their country.",
+            "D": "The youth have the ability to bring about a change in them country."
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm danh từ 'The youth' (giới trẻ) chia động từ số nhiều 'have' tương ứng với 'their country', kết hợp cấu trúc 'have the ability to V'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-118",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 39)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-118-q1",
+          "order_in_group": 1,
+          "prompt": "Self-confidence / help / speak better / every English conversation.",
+          "options": {
+            "A": "Self-confidence help you speak better in every English conversation.",
+            "B": "Self-confidence helps you speak better in every English conversations.",
+            "C": "Self-confidence helping you speak better in every English conversation.",
+            "D": "Self-confidence helps you speak better in every English conversation."
+          },
+          "correct_answer": "D",
+          "explanation": "Chủ ngữ không đếm được 'Self-confidence' chia động từ số ít 'helps', cấu trúc 'help sb + V', và 'every' đi với danh từ số ít 'conversation'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-119",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 40)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-119-q1",
+          "order_in_group": 1,
+          "prompt": "She prefers watching TV to reading books.",
+          "options": {
+            "A": "She would rather watch TV than read books.",
+            "B": "She would rather watch TV rather than read books.",
+            "C": "She would rather watch TV to reading books.",
+            "D": "She would rather watching TV than read books."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'prefer V-ing to V-ing' tương đương với 'would rather + V nguyên thể + than + V nguyên thể'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-120",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 40)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-120-q1",
+          "order_in_group": 1,
+          "prompt": "If you wanted my advice, I wouldn't buy a new house here.",
+          "options": {
+            "A": "If I am you, I wouldn't buy a new house here.",
+            "B": "If I were you, I would buy a new house here.",
+            "C": "If I were you, I wouldn't buy a new house here.",
+            "D": "If I were you, I won't buy a new house here."
+          },
+          "correct_answer": "C",
+          "explanation": "Lời khuyên bằng câu điều kiện loại 2 có cấu trúc chuẩn 'If I were you, I wouldn't + V nguyên thể'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-121",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 40)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-121-q1",
+          "order_in_group": 1,
+          "prompt": "Is it all right if I come to the club with you tonight?",
+          "options": {
+            "A": "Would you mind if I come to the club with you tonight?",
+            "B": "Would you mind if I coming to the club with you tonight?",
+            "C": "Would you mind if I came to the club with you tonight?",
+            "D": "Do you mind if I came to the club with you tonight?"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc xin phép lịch sự 'Would you mind if + S + V2/ed' → 'Would you mind if I came...?' (khác với 'Do you mind if + S + V hiện tại').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-122",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 40)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-122-q1",
+          "order_in_group": 1,
+          "prompt": "They said that the car driver was driving very fast at the time of the crash.",
+          "options": {
+            "A": "The car driver was said to driving very fast at the time of the crash.",
+            "B": "The car driver was said to drive very fast at the time of the crash.",
+            "C": "The car driver were said to be driving very fast at the time of the crash.",
+            "D": "The car driver was said to be driving very fast at the time of the crash."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu bị động kép diễn tả hành động đang diễn ra cùng thời điểm quá khứ dùng 'was said to be + V-ing' ('was said to be driving').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-123",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 40)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-123-q1",
+          "order_in_group": 1,
+          "prompt": "Has anybody shown you what to do?",
+          "options": {
+            "A": "Have you been shown what do?",
+            "B": "Have you been shown what to do?",
+            "C": "Have you been shown what to doing?",
+            "D": "Have you been show what to do?"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu hỏi bị động thì hiện tại hoàn thành có dạng 'Have/Has + S + been + V3/ed...?' → 'Have you been shown what to do?'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p5-124",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 40)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p5-124-q1",
+          "order_in_group": 1,
+          "prompt": "A woman wrote to me. She wants my advice.",
+          "options": {
+            "A": "The woman whom wants my advice wrote to me.",
+            "B": "The woman which wants my advice wrote to me.",
+            "C": "The woman whose wants my advice wrote to me.",
+            "D": "The woman who wants my advice wrote to me."
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng đại từ quan hệ 'who' thay cho danh từ chỉ người 'The woman' làm chủ ngữ của mệnh đề quan hệ 'who wants my advice'.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

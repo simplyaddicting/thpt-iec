@@ -1,0 +1,5622 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "GRAM-P3",
+  "exam_title": "Ngân hàng Ngữ pháp Chuyên đề — Phần 3 (Thì, Bị động, Đại từ & Giới từ)",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "25 Chuyên đề & Bài tập Ngữ pháp",
+  "groups": [
+    {
+      "id": "gram-p3-001",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 21: PREPOSITIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-001-q1",
+          "order_in_group": 1,
+          "prompt": "May I introduce you ______ Mrs Brown?",
+          "options": {
+            "A": "with",
+            "B": "for",
+            "C": "to",
+            "D": "of"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'introduce sb to sb' mang nghĩa giới thiệu ai với ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-002",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 21: PREPOSITIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-002-q1",
+          "order_in_group": 1,
+          "prompt": "She likes reading books ______ the library.",
+          "options": {
+            "A": "in",
+            "B": "at",
+            "C": "on",
+            "D": "from"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng giới từ 'in' để chỉ vị trí bên trong một không gian kín ('in the library': ở trong thư viện).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-003",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 21: PREPOSITIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-003-q1",
+          "order_in_group": 1,
+          "prompt": "Many students aren't keen ______ their study at school.",
+          "options": {
+            "A": "about",
+            "B": "for",
+            "C": "with",
+            "D": "on"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'be keen on sth' mang nghĩa say mê, hứng thú với điều gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-004",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 21: PREPOSITIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-004-q1",
+          "order_in_group": 1,
+          "prompt": "Please write your answers ______ ink.",
+          "options": {
+            "A": "in",
+            "B": "with",
+            "C": "of",
+            "D": "by"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm giới từ cố định 'in ink' mang nghĩa viết bằng mực.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-005",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 21: PREPOSITIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-005-q1",
+          "order_in_group": 1,
+          "prompt": "Bread is usually made ______ wheat.",
+          "options": {
+            "A": "from",
+            "B": "of",
+            "C": "with",
+            "D": "by"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng 'be made from' khi nguyên liệu ban đầu (lúa mì) đã biến đổi hoàn toàn về chất để tạo thành sản phẩm (bánh mì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-006",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 21: PREPOSITIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-006-q1",
+          "order_in_group": 1,
+          "prompt": "Education in many countries is compulsory ______ the age of 16.",
+          "options": {
+            "A": "for",
+            "B": "when",
+            "C": "until",
+            "D": "forwards"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng giới từ 'until' (cho đến) để chỉ mốc thời gian kết thúc của giáo dục bắt buộc ('until the age of 16').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-007",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 21: PREPOSITIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-007-q1",
+          "order_in_group": 1,
+          "prompt": "Lack ______ food had stunted his growth.",
+          "options": {
+            "A": "of",
+            "B": "in",
+            "C": "for",
+            "D": "on"
+          },
+          "correct_answer": "A",
+          "explanation": "Danh từ 'lack' đi với giới từ 'of' ('lack of sth': sự thiếu hụt cái gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-008",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 21: PREPOSITIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-008-q1",
+          "order_in_group": 1,
+          "prompt": "Family members who live apart try to get together ______ Tet.",
+          "options": {
+            "A": "in",
+            "B": "at",
+            "C": "on",
+            "D": "during"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng giới từ 'at' trước tên các dịp lễ, Tết nói chung ('at Tet').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-009",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 21: PREPOSITIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-009-q1",
+          "order_in_group": 1,
+          "prompt": "On Christmas Eve children go to bed full ______ excitement.",
+          "options": {
+            "A": "of",
+            "B": "with",
+            "C": "up",
+            "D": "in"
+          },
+          "correct_answer": "A",
+          "explanation": "Tính từ 'full' đi với giới từ 'of' ('full of excitement': tràn đầy sự hào hứng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-010",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-010-q1",
+          "order_in_group": 1,
+          "prompt": "Stephen always wanted to be an actor when he ______ up.",
+          "options": {
+            "A": "came",
+            "B": "grew",
+            "C": "brought",
+            "D": "settled"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'grow up' (quá khứ: 'grew up') mang nghĩa lớn lên, trưởng thành.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-011",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-011-q1",
+          "order_in_group": 1,
+          "prompt": "The bus only stops here to ______ passengers.",
+          "options": {
+            "A": "put down",
+            "B": "get on",
+            "C": "get off",
+            "D": "pick up"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'pick up' mang nghĩa đón khách lên xe.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-012",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-012-q1",
+          "order_in_group": 1,
+          "prompt": "If anything urgent comes ______, you can contact me at this number.",
+          "options": {
+            "A": "across",
+            "B": "by",
+            "C": "up",
+            "D": "round"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'come up' mang nghĩa xảy ra, phát sinh bất ngờ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-013",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-013-q1",
+          "order_in_group": 1,
+          "prompt": "Your daughter's just started work, hasn't she? How's she getting ______?",
+          "options": {
+            "A": "by",
+            "B": "on",
+            "C": "out",
+            "D": "in"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'get on' dùng để hỏi về tình hình thích nghi và tiến triển trong công việc hoặc cuộc sống.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-014",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-014-q1",
+          "order_in_group": 1,
+          "prompt": "We had to turn ______ their invitation to lunch as we had a previous appointment.",
+          "options": {
+            "A": "over",
+            "B": "out",
+            "C": "up",
+            "D": "down"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'turn down' mang nghĩa từ chối một lời mời hoặc đề nghị.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-015",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-015-q1",
+          "order_in_group": 1,
+          "prompt": "He died ______ heart disease.",
+          "options": {
+            "A": "from",
+            "B": "because",
+            "C": "of",
+            "D": "in"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'die of + tên bệnh' mang nghĩa qua đời vì một căn bệnh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-016",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-016-q1",
+          "order_in_group": 1,
+          "prompt": "The elevator is not running today. It is ______ order.",
+          "options": {
+            "A": "to",
+            "B": "out",
+            "C": "out of",
+            "D": "in"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm cố định 'out of order' mang nghĩa bị hỏng, không hoạt động (thường dùng cho máy móc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-017",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-017-q1",
+          "order_in_group": 1,
+          "prompt": "I explained ______ him what it meant.",
+          "options": {
+            "A": "to",
+            "B": "about",
+            "C": "over",
+            "D": "from"
+          },
+          "correct_answer": "A",
+          "explanation": "Động từ 'explain' đi với giới từ 'to' trước tân ngữ chỉ người ('explain to sb sth').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-018",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-018-q1",
+          "order_in_group": 1,
+          "prompt": "Who will ______ the children while you go out to work?",
+          "options": {
+            "A": "look for",
+            "B": "look up",
+            "C": "look after",
+            "D": "look at"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'look after' mang nghĩa chăm sóc, trông nom ai đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-019",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-019-q1",
+          "order_in_group": 1,
+          "prompt": "If you want to join this club, you must ______ this application form.",
+          "options": {
+            "A": "make up",
+            "B": "write down",
+            "C": "do up",
+            "D": "fill in"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'fill in' mang nghĩa điền thông tin vào đơn hoặc biểu mẫu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-020",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-020-q1",
+          "order_in_group": 1,
+          "prompt": "The water company will have to ______ off water supplies while repairs to the pipes are carried ______.",
+          "options": {
+            "A": "take / in",
+            "B": "cut / out",
+            "C": "set / up",
+            "D": "break / to"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'cut off' nghĩa là cắt nguồn cung cấp và 'carry out' nghĩa là tiến hành, thực hiện.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-021",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-021-q1",
+          "order_in_group": 1,
+          "prompt": "They were 30 minutes late because their car ______ down.",
+          "options": {
+            "A": "got",
+            "B": "put",
+            "C": "cut",
+            "D": "broke"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'break down' (quá khứ: 'broke down') mang nghĩa xe cộ hoặc máy móc bị hỏng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-022",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-022-q1",
+          "order_in_group": 1,
+          "prompt": "That problem is ______ them. We can't make ______ our minds yet.",
+          "options": {
+            "A": "out of / on",
+            "B": "up to / up",
+            "C": "away from / for",
+            "D": "on for / off"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'be up to sb' nghĩa là tùy thuộc vào ai và 'make up one's mind' nghĩa là quyết định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-023",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-023-q1",
+          "order_in_group": 1,
+          "prompt": "Do you want to stop in this town, or shall we ______?",
+          "options": {
+            "A": "turn on",
+            "B": "turn off",
+            "C": "go on",
+            "D": "look after"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'go on' mang nghĩa tiếp tục đi hoặc tiếp tục làm việc gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-024",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-024-q1",
+          "order_in_group": 1,
+          "prompt": "Please ______ the light; it's getting dark here.",
+          "options": {
+            "A": "turn on",
+            "B": "turn off",
+            "C": "turn over",
+            "D": "turn into"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'turn on' mang nghĩa bật thiết bị điện hoặc đèn, phù hợp với ngữ cảnh trời đang tối dần.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-025",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-025-q1",
+          "order_in_group": 1,
+          "prompt": "The nurse has to ______ the patients at midnight.",
+          "options": {
+            "A": "look after",
+            "B": "look up",
+            "C": "look at",
+            "D": "look for"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'look after' mang nghĩa chăm sóc bệnh nhân.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-026",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-026-q1",
+          "order_in_group": 1,
+          "prompt": "There is inflation. The prices ______.",
+          "options": {
+            "A": "are going on",
+            "B": "are going down",
+            "C": "are going over",
+            "D": "are going up"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'go up' mang nghĩa tăng lên, phù hợp với tình trạng lạm phát ('inflation').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-027",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-027-q1",
+          "order_in_group": 1,
+          "prompt": "Remember to ______ your shoes when you are in a Japanese house.",
+          "options": {
+            "A": "take care",
+            "B": "take on",
+            "C": "take over",
+            "D": "take off"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'take off' mang nghĩa cởi giày dép hoặc quần áo.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-028",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-028-q1",
+          "order_in_group": 1,
+          "prompt": "You can ______ the new words in the dictionary.",
+          "options": {
+            "A": "look for",
+            "B": "look after",
+            "C": "look up",
+            "D": "look at"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'look up' mang nghĩa tra cứu từ mới hoặc thông tin trong từ điển.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-029",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-029-q1",
+          "order_in_group": 1,
+          "prompt": "It's cold outside. ______ your coat.",
+          "options": {
+            "A": "Put on",
+            "B": "Put down",
+            "C": "Put off",
+            "D": "Put into"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'put on' mang nghĩa mặc quần áo hoặc khoác áo choàng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-030",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-030-q1",
+          "order_in_group": 1,
+          "prompt": "If you want to be healthy, you should ______ your bad habits in your lifestyle.",
+          "options": {
+            "A": "give up",
+            "B": "call off",
+            "C": "break down",
+            "D": "get over"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'give up' mang nghĩa từ bỏ một thói quen xấu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-031",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-031-q1",
+          "order_in_group": 1,
+          "prompt": "Why do they ______ talking about money all the time?",
+          "options": {
+            "A": "keep on",
+            "B": "give up",
+            "C": "take after",
+            "D": "stop by"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'keep on + V-ing' mang nghĩa cứ tiếp tục làm điều gì đó liên tục.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-032",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-032-q1",
+          "order_in_group": 1,
+          "prompt": "The government hopes to ______ its plans for introducing cable TV.",
+          "options": {
+            "A": "turn out",
+            "B": "carry out",
+            "C": "carry on",
+            "D": "keep on"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'carry out' mang nghĩa tiến hành, triển khai thực hiện các kế hoạch.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-033",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-033-q1",
+          "order_in_group": 1,
+          "prompt": "When the tenants failed to pay their bill, the authorities decided to ______ the gas supply to the flat.",
+          "options": {
+            "A": "cut down",
+            "B": "cut out",
+            "C": "cut off",
+            "D": "cut up"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'cut off' mang nghĩa cắt, ngừng cung cấp điện, nước hoặc khí đốt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-034",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-034-q1",
+          "order_in_group": 1,
+          "prompt": "You go on ahead and then I'll catch ______ you.",
+          "options": {
+            "A": "along with",
+            "B": "forward to",
+            "C": "up with",
+            "D": "on to"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'catch up with sb' mang nghĩa đuổi kịp ai đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-035",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-035-q1",
+          "order_in_group": 1,
+          "prompt": "The national curriculum is made ______ of the following subjects: English, Maths, Chemistry and so on.",
+          "options": {
+            "A": "from",
+            "B": "on",
+            "C": "up",
+            "D": "in"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'be made up of' mang nghĩa được cấu thành, bao gồm những thành phần nào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-036",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 22: PHRASAL VERBS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-036-q1",
+          "order_in_group": 1,
+          "prompt": "Shy people often find it difficult to ______ group discussions.",
+          "options": {
+            "A": "take place in",
+            "B": "take part in",
+            "C": "get on with",
+            "D": "get in touch with"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'take part in' mang nghĩa tham gia vào một hoạt động hoặc cuộc thảo luận.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-037",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-037-q1",
+          "order_in_group": 1,
+          "prompt": "There's a list of repairs as long as ______.",
+          "options": {
+            "A": "your arm",
+            "B": "a pole",
+            "C": "your arms",
+            "D": "a mile"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ 'as long as your arm' mang nghĩa rất dài (thường dùng để nói về một danh sách dài dằng dặc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-038",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-038-q1",
+          "order_in_group": 1,
+          "prompt": "I tried to talk to her, but she was as high as a ______.",
+          "options": {
+            "A": "kite",
+            "B": "house",
+            "C": "sky",
+            "D": "wall"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ 'as high as a kite' mang nghĩa quá phấn khích hoặc say xỉn, không tỉnh táo.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-039",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-039-q1",
+          "order_in_group": 1,
+          "prompt": "We're over the ______! Who wouldn't be? We've just won £1 million!",
+          "options": {
+            "A": "planet",
+            "B": "clouds",
+            "C": "stars",
+            "D": "moon"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ 'over the moon' mang nghĩa vô cùng sung sướng, hạnh phúc vỡ òa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-040",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-040-q1",
+          "order_in_group": 1,
+          "prompt": "I've never really enjoyed going to the ballet or the opera; they're not really my ______.",
+          "options": {
+            "A": "piece of cake",
+            "B": "sweets and candy",
+            "C": "biscuit",
+            "D": "cup of tea"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ 'not one's cup of tea' mang nghĩa không phải sở thích hay gu của ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-041",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-041-q1",
+          "order_in_group": 1,
+          "prompt": "Thomas knows Paris like the back of his ______. He used to be a taxi driver there for 2 years.",
+          "options": {
+            "A": "head",
+            "B": "mind",
+            "C": "hand",
+            "D": "life"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ 'know sth like the back of one's hand' mang nghĩa biết rõ điều gì như lòng bàn tay.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-042",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-042-q1",
+          "order_in_group": 1,
+          "prompt": "By appearing on the soap powder commercials, she became a ______ name.",
+          "options": {
+            "A": "housekeeper",
+            "B": "housewife",
+            "C": "household",
+            "D": "house"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'a household name' mang nghĩa một cái tên nổi tiếng quen thuộc với mọi nhà.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-043",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-043-q1",
+          "order_in_group": 1,
+          "prompt": "When his parents are away, his oldest brother ______.",
+          "options": {
+            "A": "knocks it off",
+            "B": "calls the shots",
+            "C": "draws the line",
+            "D": "is in the same boat"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ 'call the shots' mang nghĩa nắm quyền kiểm soát và đưa ra mọi quyết định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-044",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-044-q1",
+          "order_in_group": 1,
+          "prompt": "Hearing about people who mistreat animals makes me go hot under the ______.",
+          "options": {
+            "A": "chin",
+            "B": "collar",
+            "C": "sleeves",
+            "D": "vest"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ 'get/go hot under the collar' mang nghĩa trở nên tức giận, nổi nóng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-045",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-045-q1",
+          "order_in_group": 1,
+          "prompt": "I know you are upset about breaking up with Tom, but there are plenty more ______.",
+          "options": {
+            "A": "horses in the stable",
+            "B": "cows in the shed",
+            "C": "tigers in the jungle",
+            "D": "fish in the sea"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ 'plenty more fish in the sea' dùng để an ủi người mới chia tay rằng vẫn còn rất nhiều đối tượng tốt khác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-046",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-046-q1",
+          "order_in_group": 1,
+          "prompt": "I'll have to go to the funeral of Ms. Jane, a ______ of mine.",
+          "options": {
+            "A": "heart to heart",
+            "B": "body and soul",
+            "C": "flesh and blood",
+            "D": "skin and bones"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ 'flesh and blood' mang nghĩa người thân ruột thịt, họ hàng máu mủ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-047",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-047-q1",
+          "order_in_group": 1,
+          "prompt": "When the kids asked him about his girlfriend, he'd go as red as a ______.",
+          "options": {
+            "A": "tomato",
+            "B": "chili",
+            "C": "strawberry",
+            "D": "beetroot"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ 'as red as a beetroot' mang nghĩa đỏ bừng mặt vì xấu hổ hoặc ngượng ngùng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-048",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-048-q1",
+          "order_in_group": 1,
+          "prompt": "\"What I've got to say to you now is strictly ______ the record and most certainly not for publication,\" said the government official to the reporter.",
+          "options": {
+            "A": "off",
+            "B": "on",
+            "C": "in",
+            "D": "at"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ 'off the record' mang nghĩa không chính thức, không được phép công bố hay trích dẫn trên báo chí.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-049",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-049-q1",
+          "order_in_group": 1,
+          "prompt": "I can't give you the answer on the ______; I'll have to think about it for a few days.",
+          "options": {
+            "A": "place",
+            "B": "minute",
+            "C": "scene",
+            "D": "spot"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ 'on the spot' mang nghĩa ngay lập tức, tại chỗ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-050",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-050-q1",
+          "order_in_group": 1,
+          "prompt": "Someone is going to have to take responsibility for this disaster. Who is going to ______?",
+          "options": {
+            "A": "foot the bill",
+            "B": "carry the can",
+            "C": "hatch the chicken",
+            "D": "catch the worms"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ 'carry the can' mang nghĩa đứng ra chịu trách nhiệm hoặc gánh tội cho một sai lầm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-051",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-051-q1",
+          "order_in_group": 1,
+          "prompt": "I am sure your sister will lend you a sympathetic ______ when you explain the situation to her.",
+          "options": {
+            "A": "eye",
+            "B": "ear",
+            "C": "arm",
+            "D": "finger"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ 'lend a sympathetic ear' mang nghĩa lắng nghe một cách cảm thông và chia sẻ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-052",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-052-q1",
+          "order_in_group": 1,
+          "prompt": "Unfortunately, the injury may keep him out of football ______. He may never play again.",
+          "options": {
+            "A": "for good",
+            "B": "now and then",
+            "C": "once in a while",
+            "D": "every so often"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ 'for good' mang nghĩa mãi mãi, vĩnh viễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-053",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-053-q1",
+          "order_in_group": 1,
+          "prompt": "- John: \"Oh, I forgot my girlfriend's birthday last week.\"\n- Anne: \"______\"",
+          "options": {
+            "A": "Not on your life.",
+            "B": "So I guess you are in the doghouse again.",
+            "C": "Sure, knock on wood.",
+            "D": "You really should get a life."
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ 'be in the doghouse' mang nghĩa đang bị ai đó giận dỗi hoặc gặp rắc rối vì làm sai, rất phù hợp khi John quên sinh nhật bạn gái.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-054",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 23: IDIOMS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-054-q1",
+          "order_in_group": 1,
+          "prompt": "Sometimes in a bad situation, there may still be some good things. Try not to \"throw out the ______ with the bathwater\".",
+          "options": {
+            "A": "fish",
+            "B": "duck",
+            "C": "baby",
+            "D": "child"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ 'throw out the baby with the bathwater' khuyên không nên vì bỏ đi cái xấu mà vứt bỏ luôn cả những giá trị tốt đẹp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-055",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-055-q1",
+          "order_in_group": 1,
+          "prompt": "After congratulating his team, the coach left, allowing the players to let their ______ down for a while.",
+          "options": {
+            "A": "hearts",
+            "B": "hair",
+            "C": "souls",
+            "D": "heads"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm thành ngữ 'let one's hair down' mang nghĩa thư giãn, xõa và tận hưởng thoải mái.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-056",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-056-q1",
+          "order_in_group": 1,
+          "prompt": "Alice said: \"That guy is ______ gorgeous. I wish he would ask me out.\"",
+          "options": {
+            "A": "dead-centre",
+            "B": "drop shot",
+            "C": "jumped-up",
+            "D": "drop-dead"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ 'drop-dead gorgeous' mang nghĩa đẹp mê hồn, cực kỳ cuốn hút.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-057",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-057-q1",
+          "order_in_group": 1,
+          "prompt": "The party leader travelled the length and ______ of the country in an attempt to spread his message.",
+          "options": {
+            "A": "width",
+            "B": "distance",
+            "C": "diameter",
+            "D": "breadth"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm cố định 'the length and breadth of sth' mang nghĩa khắp mọi miền, mọi ngóc ngách của một đất nước.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-058",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-058-q1",
+          "order_in_group": 1,
+          "prompt": "Vietnam U23 made not only Asia but also Europe keep a close eye on them. They ______ internationally.",
+          "options": {
+            "A": "have made headlines",
+            "B": "had made headlines",
+            "C": "have done headlines",
+            "D": "did headlines"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'make headlines' mang nghĩa trở thành tâm điểm tin tức trên báo chí, dùng thì hiện tại hoàn thành để nhấn mạnh kết quả đến hiện tại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-059",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-059-q1",
+          "order_in_group": 1,
+          "prompt": "If we didn't ______ any measures to protect whales, they would disappear forever.",
+          "options": {
+            "A": "use",
+            "B": "make",
+            "C": "take",
+            "D": "do"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ kết hợp 'take measures' mang nghĩa thực hiện các biện pháp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-060",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-060-q1",
+          "order_in_group": 1,
+          "prompt": "It is the ______ of stupidity to go walking in the mountains in this weather.",
+          "options": {
+            "A": "height",
+            "B": "depth",
+            "C": "source",
+            "D": "matter"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'the height of stupidity' mang nghĩa đỉnh điểm của sự ngu ngốc.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-061",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-061-q1",
+          "order_in_group": 1,
+          "prompt": "Both universities speak ______ of the programme of student exchange and hope to cooperate more in the future.",
+          "options": {
+            "A": "highly",
+            "B": "largely",
+            "C": "strongly",
+            "D": "widely"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'speak highly of sb/sth' mang nghĩa đánh giá rất cao, ca ngợi ai hoặc điều gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-062",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-062-q1",
+          "order_in_group": 1,
+          "prompt": "We were all in a ______ mood because the weather was good and we were going on holiday the next day.",
+          "options": {
+            "A": "bad",
+            "B": "well",
+            "C": "excellent",
+            "D": "good"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ 'in a good mood' mang nghĩa đang có tâm trạng vui vẻ (không dùng 'excellent' vì phía trước là mạo từ 'a').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-063",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-063-q1",
+          "order_in_group": 1,
+          "prompt": "With this type of insurance, you're buying ______ of mind.",
+          "options": {
+            "A": "peace",
+            "B": "satisfaction",
+            "C": "calmness",
+            "D": "contentment"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định 'peace of mind' mang nghĩa sự yên tâm, thanh thản trong tâm trí.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-064",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-064-q1",
+          "order_in_group": 1,
+          "prompt": "Could you ______ me a lift into town?",
+          "options": {
+            "A": "give",
+            "B": "get",
+            "C": "do",
+            "D": "make"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'give sb a lift' mang nghĩa cho ai đó đi nhờ xe.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-065",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-065-q1",
+          "order_in_group": 1,
+          "prompt": "The players' protests ______ no difference to the referee's decision at all.",
+          "options": {
+            "A": "did",
+            "B": "made",
+            "C": "caused",
+            "D": "created"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'make no difference to sth' mang nghĩa không tạo ra bất kỳ sự khác biệt hay ảnh hưởng nào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-066",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-066-q1",
+          "order_in_group": 1,
+          "prompt": "In a formal interview, it is essential to maintain good eye ______ with the interviewers.",
+          "options": {
+            "A": "link",
+            "B": "connection",
+            "C": "touch",
+            "D": "contact"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ 'eye contact' mang nghĩa giao tiếp bằng ánh mắt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-067",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-067-q1",
+          "order_in_group": 1,
+          "prompt": "It was no accident that he broke my glasses. He did it ______ purpose.",
+          "options": {
+            "A": "with",
+            "B": "on",
+            "C": "by",
+            "D": "about"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm giới từ cố định 'on purpose' mang nghĩa cố ý, có chủ đích.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-068",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-068-q1",
+          "order_in_group": 1,
+          "prompt": "I read the contract again and again ______ avoiding making spelling mistakes.",
+          "options": {
+            "A": "in terms of",
+            "B": "by means of",
+            "C": "with a view to",
+            "D": "in view of"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'with a view to + V-ing' mang nghĩa với mục đích làm điều gì đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-069",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-069-q1",
+          "order_in_group": 1,
+          "prompt": "Please don't ______ a word of this to anyone else; it's highly confidential.",
+          "options": {
+            "A": "speak",
+            "B": "pass",
+            "C": "mutter",
+            "D": "breathe"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm cố định 'not breathe a word (of sth) to anyone' mang nghĩa giữ kín bí mật, không hé lộ một lời với ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-070",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-070-q1",
+          "order_in_group": 1,
+          "prompt": "When you consider all the advantages you've gained, I think you'll admit you had a good ______ for your money.",
+          "options": {
+            "A": "run",
+            "B": "way",
+            "C": "earn",
+            "D": "drive"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ 'have a good run for one's money' mang nghĩa nhận được kết quả xứng đáng với số tiền hay công sức đã bỏ ra.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-071",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-071-q1",
+          "order_in_group": 1,
+          "prompt": "In a modern family, the husband is expected to join hands with his wife to ______ the household chores.",
+          "options": {
+            "A": "do",
+            "B": "make",
+            "C": "run",
+            "D": "take"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ kết hợp 'do the household chores' mang nghĩa làm việc nhà.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-072",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-072-q1",
+          "order_in_group": 1,
+          "prompt": "While everyone else in this class prefers working in groups, Alice likes working ______.",
+          "options": {
+            "A": "on her own",
+            "B": "of her own",
+            "C": "on herself",
+            "D": "in herself"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'on one's own' mang nghĩa tự mình, làm việc một mình.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-073",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-073-q1",
+          "order_in_group": 1,
+          "prompt": "Foreign students who are ______ a decision about which school to attend may not know exactly where the choices are located.",
+          "options": {
+            "A": "doing",
+            "B": "making",
+            "C": "taking",
+            "D": "having"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ kết hợp chuẩn 'make a decision' mang nghĩa đưa ra quyết định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-074",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-074-q1",
+          "order_in_group": 1,
+          "prompt": "Since he failed his exam, he had to ______ for it again.",
+          "options": {
+            "A": "pass",
+            "B": "make",
+            "C": "take",
+            "D": "sit"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'sit for an exam' mang nghĩa tham dự kỳ thi (trong khi 'take' đi trực tiếp với 'an exam' không có 'for').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-075",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-075-q1",
+          "order_in_group": 1,
+          "prompt": "It is very important for a firm or a company to keep ______ the changes in the market.",
+          "options": {
+            "A": "pace of",
+            "B": "track about",
+            "C": "touch with",
+            "D": "up with"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'keep up with sth' mang nghĩa theo kịp, bắt kịp với những thay đổi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-076",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-076-q1",
+          "order_in_group": 1,
+          "prompt": "My brother left his job last week because he did not have any ______ to travel.",
+          "options": {
+            "A": "position",
+            "B": "chance",
+            "C": "ability",
+            "D": "location"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'have a chance to do sth' mang nghĩa có cơ hội làm điều gì đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-077",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-077-q1",
+          "order_in_group": 1,
+          "prompt": "I haven't read any medical books or articles on the subject for a long time, so I'm ______ with recent developments.",
+          "options": {
+            "A": "out of reach",
+            "B": "out of the condition",
+            "C": "out of touch",
+            "D": "out of the question"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'be out of touch with sth' mang nghĩa không còn cập nhật hoặc mất liên lạc với điều gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-078",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-078-q1",
+          "order_in_group": 1,
+          "prompt": "I get quite depressed when I think about the damage we are ______ to the environment.",
+          "options": {
+            "A": "having",
+            "B": "taking",
+            "C": "making",
+            "D": "causing"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ kết hợp 'cause damage to sth' mang nghĩa gây thiệt hại, tổn hại cho cái gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-079",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-079-q1",
+          "order_in_group": 1,
+          "prompt": "I used to run a mile before breakfast, but now I am ______.",
+          "options": {
+            "A": "not used to it",
+            "B": "no longer practice it",
+            "C": "out of practice",
+            "D": "out of the habit"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'be out of practice' mang nghĩa lâu ngày không luyện tập nên không còn quen hay thành thạo nữa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-080",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-080-q1",
+          "order_in_group": 1,
+          "prompt": "Can I ______ your brain for a moment? I can't do this crossword by myself.",
+          "options": {
+            "A": "use",
+            "B": "have",
+            "C": "mind",
+            "D": "pick"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ 'pick someone's brain' mang nghĩa hỏi ý kiến hoặc nhờ người hiểu biết chỉ giúp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-081",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 24: COLLOCATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-081-q1",
+          "order_in_group": 1,
+          "prompt": "We are going to build a fence around the field with ______ to breeding sheep and cattle.",
+          "options": {
+            "A": "a goal",
+            "B": "an outlook",
+            "C": "a reason",
+            "D": "a view"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc cố định 'with a view to + V-ing' mang nghĩa nhằm mục đích làm gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-082",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-082-q1",
+          "order_in_group": 1,
+          "prompt": "David is talking to Lucy about her painting.\n- David: \"What a beautiful painting!\"\n- Lucy: \"______\"",
+          "options": {
+            "A": "No problem.",
+            "B": "It's on the wall.",
+            "C": "I'm glad you like it.",
+            "D": "You're welcome."
+          },
+          "correct_answer": "C",
+          "explanation": "Đáp lại lời khen một cách lịch sự bằng câu 'I'm glad you like it.' (Mình rất vui vì bạn thích nó.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-083",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-083-q1",
+          "order_in_group": 1,
+          "prompt": "Peter and Dane are talking about environmental protection.\n- Peter: \"We should limit the use of plastic bags.\"\n- Dane: \"______ We can use paper bags instead.\"",
+          "options": {
+            "A": "I completely agree.",
+            "B": "It's not true.",
+            "C": "I don't quite agree.",
+            "D": "You're wrong."
+          },
+          "correct_answer": "A",
+          "explanation": "Vế sau Dane gợi ý dùng túi giấy thay thế chứng tỏ anh ấy hoàn toàn đồng tình ('I completely agree.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-084",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-084-q1",
+          "order_in_group": 1,
+          "prompt": "David is apologising to his teacher for being late.\n- David: \"Sorry I'm late! The traffic is so heavy.\"\n- Teacher: \"______ Come in and sit down.\"",
+          "options": {
+            "A": "You're so kind.",
+            "B": "It's alright.",
+            "C": "Me neither.",
+            "D": "Thank you."
+          },
+          "correct_answer": "B",
+          "explanation": "Đáp lại lời xin lỗi khi đi muộn một cách nhẹ nhàng bằng 'It's alright.' (Không sao đâu.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-085",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-085-q1",
+          "order_in_group": 1,
+          "prompt": "Peter and Mary are talking about social networks.\n- Peter: \"Using social networks may have negative effects on students.\"\n- Mary: \"______ It distracts them from their studies.\"",
+          "options": {
+            "A": "I'm not sure about that.",
+            "B": "I don't quite agree.",
+            "C": "You're wrong.",
+            "D": "That's quite true."
+          },
+          "correct_answer": "D",
+          "explanation": "Vế sau Mary bổ sung lý do mạng xã hội gây xao nhãng việc học nên cô ấy đồng ý với Peter ('That's quite true.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-086",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-086-q1",
+          "order_in_group": 1,
+          "prompt": "Linda and Peter are talking about safe driving.\n- Linda: \"I think drink-driving should be severely punished.\"\n- Peter: \"______ It may cause accidents or even deaths.\"",
+          "options": {
+            "A": "You must be kidding.",
+            "B": "I don't think so.",
+            "C": "I don't understand what you mean.",
+            "D": "I absolutely agree with you."
+          },
+          "correct_answer": "D",
+          "explanation": "Peter nêu tác hại gây tai nạn và chết người để ủng hộ quan điểm của Linda, nên chọn lời đồng tình 'I absolutely agree with you.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-087",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-087-q1",
+          "order_in_group": 1,
+          "prompt": "A porter is talking to Mary in the hotel lobby.\n- Porter: \"May I help you with your suitcase?\"\n- Mary: \"______\"",
+          "options": {
+            "A": "What a shame.",
+            "B": "Me too.",
+            "C": "You're welcome.",
+            "D": "Yes, please."
+          },
+          "correct_answer": "D",
+          "explanation": "Đáp lại lời đề nghị giúp đỡ ('May I help you...?') bằng cách lịch sự đồng ý là 'Yes, please.' (Vâng, làm ơn.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-088",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-088-q1",
+          "order_in_group": 1,
+          "prompt": "John is having dinner at Linda's house.\n- John: \"This roast beef is so delicious.\"\n- Linda: \"______\"",
+          "options": {
+            "A": "Sure, I'd love to.",
+            "B": "I'm glad you like it.",
+            "C": "No, don't worry.",
+            "D": "I don't either."
+          },
+          "correct_answer": "B",
+          "explanation": "Khi khách khen món ăn ngon, chủ nhà đáp lại lịch sự bằng 'I'm glad you like it.' (Mình rất vui vì bạn thích nó.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-089",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-089-q1",
+          "order_in_group": 1,
+          "prompt": "Joana and David, two lecturers, are talking about library skills.\n- Joana: \"I think we should teach our students how to use the library.\"\n- David: \"______\"",
+          "options": {
+            "A": "You're absolutely wrong.",
+            "B": "You must be kidding.",
+            "C": "I couldn't agree with you more.",
+            "D": "That's not a good idea."
+          },
+          "correct_answer": "C",
+          "explanation": "Với một đề xuất tích cực về kỹ năng học tập, câu đáp lịch sự và đồng tình hoàn toàn là 'I couldn't agree with you more.' (Tôi hoàn toàn đồng ý với bạn.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-090",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-090-q1",
+          "order_in_group": 1,
+          "prompt": "A shop assistant is talking to a customer.\n- Shop assistant: \"Do you need anything else?\"\n- Customer: \"______\"",
+          "options": {
+            "A": "That's all. Thanks.",
+            "B": "Good job!",
+            "C": "With pleasure.",
+            "D": "You're welcome."
+          },
+          "correct_answer": "A",
+          "explanation": "Khi nhân viên bán hàng hỏi khách có cần gì thêm không, cách trả lời phù hợp là 'That's all. Thanks.' (Thế là đủ rồi, cảm ơn.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-091",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-091-q1",
+          "order_in_group": 1,
+          "prompt": "Ann and Peter are talking about housework.\n- Ann: \"I think children should be paid for doing the housework.\"\n- Peter: \"______ It's their duty in the family.\"",
+          "options": {
+            "A": "That's what I think.",
+            "B": "You're exactly right.",
+            "C": "There's no doubt about it.",
+            "D": "I don't think so."
+          },
+          "correct_answer": "D",
+          "explanation": "Peter cho rằng làm việc nhà là bổn phận của con cái nên anh ấy không đồng tình với Ann ('I don't think so.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-092",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-092-q1",
+          "order_in_group": 1,
+          "prompt": "Ken and Tom are high-school students. They are discussing where their study group will meet.\n- Ken: \"Where is our study group going to meet next weekend?\"\n- Tom: \"______\"",
+          "options": {
+            "A": "Studying in a group is great fun.",
+            "B": "We are too busy on weekdays.",
+            "C": "Why don't you look at the atlas?",
+            "D": "The library would be best."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu hỏi 'Where...' hỏi về địa điểm gặp mặt, nên câu trả lời đề xuất địa điểm phù hợp nhất là 'The library would be best.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-093",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-093-q1",
+          "order_in_group": 1,
+          "prompt": "A waiter in a restaurant is talking to a customer who has just finished his meal there.\n- Waiter: \"Here's your bill, sir.\"\n- Customer: \"______\"",
+          "options": {
+            "A": "Don't mention it.",
+            "B": "Can I pay by credit card?",
+            "C": "What do you have?",
+            "D": "You're welcome."
+          },
+          "correct_answer": "B",
+          "explanation": "Khi phục vụ đưa hóa đơn thanh toán, khách hỏi phương thức trả tiền bằng 'Can I pay by credit card?' là hoàn toàn hợp lý.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-094",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-094-q1",
+          "order_in_group": 1,
+          "prompt": "Two close friends Tom and Kyle are talking about Kyle's upcoming birthday.\n- Tom: \"Can I bring a friend to your birthday party?\"\n- Kyle: \"______\"",
+          "options": {
+            "A": "It's my honour.",
+            "B": "Let's do it then.",
+            "C": "The more the merrier.",
+            "D": "That's right."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu thành ngữ 'The more the merrier.' (Càng đông càng vui.) dùng để vui vẻ đồng ý khi bạn hỏi có thể dẫn thêm người tới tiệc không.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-095",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-095-q1",
+          "order_in_group": 1,
+          "prompt": "Two friends Diana and Anne are talking about Anne's new blouse.\n- Diana: \"That blouse suits you perfectly, Anne.\"\n- Anne: \"______\"",
+          "options": {
+            "A": "Never mind.",
+            "B": "Don't mention it.",
+            "C": "Thank you.",
+            "D": "You're welcome."
+          },
+          "correct_answer": "C",
+          "explanation": "Đáp lại lời khen chiếc áo mới hợp với mình một cách tự nhiên nhất là 'Thank you.' (Cảm ơn bạn.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-096",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-096-q1",
+          "order_in_group": 1,
+          "prompt": "Mary is talking to a porter in the hotel lobby.\n- Porter: \"Shall I help you with your suitcase?\"\n- Mary: \"______\"",
+          "options": {
+            "A": "Not a chance.",
+            "B": "That's very kind of you.",
+            "C": "I can't agree more.",
+            "D": "What a pity!"
+          },
+          "correct_answer": "B",
+          "explanation": "Đáp lại lời đề nghị giúp xách hành lý một cách lịch sự và trân trọng bằng 'That's very kind of you.' (Bạn thật tốt bụng.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-097",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-097-q1",
+          "order_in_group": 1,
+          "prompt": "Jolie and Tom are meeting at the supermarket.\n- Jolie: \"Hi, Tom. How are you doing?\"\n- Tom: \"______ How about you?\"",
+          "options": {
+            "A": "I'm waiting for my sister.",
+            "B": "I'm shopping for food.",
+            "C": "I'm doing nothing.",
+            "D": "I'm doing well."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu hỏi chào hỏi 'How are you doing?' hỏi thăm sức khỏe và tình hình gần đây, nên đáp bằng 'I'm doing well.' (Mình rất ổn.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-098",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-098-q1",
+          "order_in_group": 1,
+          "prompt": "Maria and Alex are talking about the environment.\n- Maria: \"Our environment is getting more and more polluted. Do you think so?\"\n- Alex: \"______ It's really worrying.\"",
+          "options": {
+            "A": "I'll think about that.",
+            "B": "I don't agree.",
+            "C": "I don't think so.",
+            "D": "I can't agree more."
+          },
+          "correct_answer": "D",
+          "explanation": "Alex nói thêm rằng điều đó thực sự đáng lo ngại nên anh ấy hoàn toàn đồng tình với Maria ('I can't agree more.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-099",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-099-q1",
+          "order_in_group": 1,
+          "prompt": "Liz is telling Andrew about her first novel.\n- Liz: \"Guess what? My first novel has just been published.\"\n- Andrew: \"______\"",
+          "options": {
+            "A": "It's my pleasure.",
+            "B": "Congratulations!",
+            "C": "Better luck next time!",
+            "D": "It's very kind of you."
+          },
+          "correct_answer": "B",
+          "explanation": "Khi bạn báo tin vui cuốn tiểu thuyết đầu tay vừa xuất bản, lời đáp phù hợp nhất là chúc mừng ('Congratulations!').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-100",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-100-q1",
+          "order_in_group": 1,
+          "prompt": "Jenny and her teacher are meeting at the bus stop.\n- Jenny: \"Good afternoon, Miss. How are you?\"\n- Teacher: \"______ And you?\"",
+          "options": {
+            "A": "I'm going home.",
+            "B": "I'm leaving now.",
+            "C": "I'm thirty years old.",
+            "D": "Fine, thank you."
+          },
+          "correct_answer": "D",
+          "explanation": "Đáp lại câu hỏi thăm sức khỏe 'How are you?' bằng cách lịch sự quen thuộc là 'Fine, thank you.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-101",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-101-q1",
+          "order_in_group": 1,
+          "prompt": "Linda is thanking Daniel for his birthday present.\n- Linda: \"Thanks for the book. I've been looking for it for months.\"\n- Daniel: \"______\"",
+          "options": {
+            "A": "You can say that again.",
+            "B": "Thank you for looking for it.",
+            "C": "I like reading books.",
+            "D": "I'm glad you like it."
+          },
+          "correct_answer": "D",
+          "explanation": "Khi người nhận cảm ơn món quà sinh nhật, người tặng đáp lại tự nhiên bằng 'I'm glad you like it.' (Mình mừng vì bạn thích nó.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-102",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-102-q1",
+          "order_in_group": 1,
+          "prompt": "David and his teacher are meeting at the school gate.\n- David: \"Good morning, Mr Deakin. How are you?\"\n- Mr Deakin: \"______ And you?\"",
+          "options": {
+            "A": "I'm busy now.",
+            "B": "I'm fine. Thank you.",
+            "C": "I'm going home.",
+            "D": "I'm having a class now."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu đáp chuẩn mực cho lời hỏi thăm 'How are you?' là 'I'm fine. Thank you.' (Thầy khỏe, cảm ơn em.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-103",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-103-q1",
+          "order_in_group": 1,
+          "prompt": "Mrs Smith and her students are visiting the zoo.\n- Mike: \"Can I feed the gorilla, Mrs Smith?\"\n- Mrs Smith: \"______ The sign says 'No feeding the animals'.\"",
+          "options": {
+            "A": "Of course you can.",
+            "B": "I don't think it works.",
+            "C": "I'm sure about that.",
+            "D": "I'm afraid not."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo cấm cho thú ăn nên cô Smith từ chối lịch sự bằng 'I'm afraid not.' (Cô e là không được rồi.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-104",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-104-q1",
+          "order_in_group": 1,
+          "prompt": "Andrew is talking to a waiter in a restaurant.\n- Andrew: \"Can I have the bill, please?\"\n- Waiter: \"______\"",
+          "options": {
+            "A": "You are very kind.",
+            "B": "Just a minute, please.",
+            "C": "My pleasure.",
+            "D": "You're exactly right."
+          },
+          "correct_answer": "B",
+          "explanation": "Khi khách yêu cầu tính tiền, nhân viên phục vụ đáp lịch sự bằng 'Just a minute, please.' (Xin vui lòng đợi một lát ạ.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-105",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-105-q1",
+          "order_in_group": 1,
+          "prompt": "Silas is talking to his roommate, Salah, about the Olympic Games.\n- Silas: \"Do you think our country can host the Olympic Games some day in the future?\"\n- Salah: \"______ We can't afford such a big event.\"",
+          "options": {
+            "A": "You can say that again.",
+            "B": "I can't agree with you more.",
+            "C": "Yes, you're right.",
+            "D": "No, I don't think so."
+          },
+          "correct_answer": "D",
+          "explanation": "Vế sau Salah nêu lý do không đủ khả năng tài chính nên anh ấy trả lời phủ định bằng 'No, I don't think so.'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-106",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-106-q1",
+          "order_in_group": 1,
+          "prompt": "Laura is telling Bob about her exam results.\n- Laura: \"______\"\n- Bob: \"That's great. Congratulations!\"",
+          "options": {
+            "A": "I hope I'll pass the exam tomorrow.",
+            "B": "I've passed the exam with an A.",
+            "C": "I'll get the exam results tomorrow.",
+            "D": "I didn't do well in the exam."
+          },
+          "correct_answer": "B",
+          "explanation": "Bob chúc mừng ('Congratulations!') nên trước đó Laura chắc chắn đã báo tin vui vượt qua kỳ thi với điểm A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-107",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-107-q1",
+          "order_in_group": 1,
+          "prompt": "Nancy and James are talking about their school days.\n- Nancy: \"I think school days are the best time of our lives.\"\n- James: \"______ We had sweet memories together then.\"",
+          "options": {
+            "A": "I'm afraid so.",
+            "B": "Absolutely.",
+            "C": "That's nonsense.",
+            "D": "I doubt it."
+          },
+          "correct_answer": "B",
+          "explanation": "James nhắc lại những kỷ niệm ngọt ngào chứng tỏ anh ấy hoàn toàn đồng tình ('Absolutely.'); 'I'm afraid so' chỉ dùng khi đồng ý với điều tiêu cực.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-108",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-108-q1",
+          "order_in_group": 1,
+          "prompt": "John and Mike are talking about Mike's new car.\n- John: \"______\"\n- Mike: \"Thanks. I'm glad to hear that.\"",
+          "options": {
+            "A": "Where did you buy your car?",
+            "B": "What a nice car!",
+            "C": "Your car is new, isn't it?",
+            "D": "My car is very expensive."
+          },
+          "correct_answer": "B",
+          "explanation": "Mike cảm ơn và nói rất vui khi nghe điều đó, chứng tỏ John vừa dành một lời khen cho chiếc xe mới ('What a nice car!').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-109",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-109-q1",
+          "order_in_group": 1,
+          "prompt": "Two students are talking about the school curriculum.\n- Ted: \"Swimming should be made part of the school curriculum.\"\n- Kate: \"______ It is an essential life skill.\"",
+          "options": {
+            "A": "Oh, that's a problem.",
+            "B": "I can't agree with you more.",
+            "C": "Not at all.",
+            "D": "You can make it."
+          },
+          "correct_answer": "B",
+          "explanation": "Kate bổ sung rằng bơi lội là kỹ năng sống thiết yếu nên cô ấy hoàn toàn đồng ý với Ted ('I can't agree with you more.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-110",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-110-q1",
+          "order_in_group": 1,
+          "prompt": "Jane is talking to Mike, who has just helped her with her luggage.\n- Jane: \"______\"\n- Mike: \"It's my pleasure.\"",
+          "options": {
+            "A": "It's too heavy.",
+            "B": "It's not my duty.",
+            "C": "Thanks a lot, indeed.",
+            "D": "Welcome back."
+          },
+          "correct_answer": "C",
+          "explanation": "Mike đáp 'It's my pleasure.' (Rất hân hạnh.) là cách trả lời cho một lời cảm ơn chân thành ('Thanks a lot, indeed.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-111",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-111-q1",
+          "order_in_group": 1,
+          "prompt": "Adam and Janet are at the school canteen.\n- Adam: \"______\"\n- Janet: \"Yes, please.\"",
+          "options": {
+            "A": "Do you mind if I sit here?",
+            "B": "Can you pass me the salt, please?",
+            "C": "It's a bit hot in here, isn't it?",
+            "D": "Would you like a cup of coffee?"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu trả lời 'Yes, please.' dùng để lịch sự nhận lời mời đồ ăn hoặc thức uống ('Would you like a cup of coffee?').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-112",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "CHUYÊN ĐỀ 25: COMMUNICATIONS",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-112-q1",
+          "order_in_group": 1,
+          "prompt": "Jenny and Jimmy are talking about university education.\n- Jenny: \"I think having a university degree is the only way to succeed in life.\"\n- Jimmy: \"______ There are successful people without a degree.\"",
+          "options": {
+            "A": "That's life.",
+            "B": "That's all right.",
+            "C": "I don't quite agree.",
+            "D": "I can't agree more."
+          },
+          "correct_answer": "C",
+          "explanation": "Jimmy đưa ra dẫn chứng có nhiều người thành công mà không cần bằng đại học nên anh ấy không đồng tình với Jenny ('I don't quite agree.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-113",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Thì động từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-113-q1",
+          "order_in_group": 1,
+          "prompt": "How many languages ______ John speak?",
+          "options": {
+            "A": "do",
+            "B": "does",
+            "C": "did",
+            "D": "will"
+          },
+          "correct_answer": "B",
+          "explanation": "Hỏi về khả năng hoặc sự thật ở hiện tại với chủ ngữ ngôi thứ ba số ít 'John', nên dùng trợ động từ 'does'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-114",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Thì động từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-114-q1",
+          "order_in_group": 1,
+          "prompt": "Hurry! The train ______. I don't want to miss it.",
+          "options": {
+            "A": "comes",
+            "B": "is coming",
+            "C": "came",
+            "D": "has come"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu mệnh lệnh 'Hurry!' báo hiệu hành động đang diễn ra ngay lúc nói nên chia thì hiện tại tiếp diễn ('is coming').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-115",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Thì động từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-115-q1",
+          "order_in_group": 1,
+          "prompt": "After I ______ lunch, I looked for my bag.",
+          "options": {
+            "A": "had",
+            "B": "had had",
+            "C": "have has",
+            "D": "have had"
+          },
+          "correct_answer": "B",
+          "explanation": "Hành động ăn trưa xảy ra và hoàn tất trước hành động tìm túi trong quá khứ ('looked') nên chia thì quá khứ hoàn thành ('had had').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-116",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Thì động từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-116-q1",
+          "order_in_group": 1,
+          "prompt": "Henry ______ into the restaurant when the writer was having dinner.",
+          "options": {
+            "A": "was going",
+            "B": "went",
+            "C": "has gone",
+            "D": "did go"
+          },
+          "correct_answer": "B",
+          "explanation": "Hành động ngắn xen vào ('went') một hành động đang diễn ra trong quá khứ ('was having dinner') được chia ở thì quá khứ đơn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-117",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Thì động từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-117-q1",
+          "order_in_group": 1,
+          "prompt": "He will take the dog out for a walk as soon as he ______ dinner.",
+          "options": {
+            "A": "finish",
+            "B": "finishes",
+            "C": "will finish",
+            "D": "shall have finished"
+          },
+          "correct_answer": "B",
+          "explanation": "Trong mệnh đề trạng ngữ chỉ thời gian tương lai bắt đầu bằng 'as soon as', động từ chia thì hiện tại đơn ('finishes' với chủ ngữ 'he').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-118",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Thì động từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-118-q1",
+          "order_in_group": 1,
+          "prompt": "Look! The bus ______.",
+          "options": {
+            "A": "left",
+            "B": "has left",
+            "C": "leaves",
+            "D": "is leaving"
+          },
+          "correct_answer": "D",
+          "explanation": "Từ cảm thán 'Look!' dấu hiệu của hành động đang xảy ra ngay tại thời điểm nói nên chia thì hiện tại tiếp diễn ('is leaving').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-119",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Thì động từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-119-q1",
+          "order_in_group": 1,
+          "prompt": "Mike ______ one hour ago.",
+          "options": {
+            "A": "phoned",
+            "B": "was phoning",
+            "C": "had phoned",
+            "D": "has phoned"
+          },
+          "correct_answer": "A",
+          "explanation": "Trạng ngữ chỉ thời gian 'one hour ago' là dấu hiệu của thì quá khứ đơn ('phoned').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-120",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-120-q1",
+          "order_in_group": 1,
+          "prompt": "\"The maintenance people didn't remove the chairs from the ballroom.\" - \"Don't worry. They ______ them before the dance begins.\"",
+          "options": {
+            "A": "will have been moved",
+            "B": "will have moved",
+            "C": "were moved",
+            "D": "moved"
+          },
+          "correct_answer": "B",
+          "explanation": "Chủ ngữ 'They' chỉ nhân viên bảo trì (thể chủ động) cùng mệnh đề 'before + hiện tại đơn' nên chia thì tương lai hoàn thành chủ động ('will have moved').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-121",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-121-q1",
+          "order_in_group": 1,
+          "prompt": "Gold ______ in California in the 19th century.",
+          "options": {
+            "A": "was discovered",
+            "B": "has been discovered",
+            "C": "was discover",
+            "D": "they discovered"
+          },
+          "correct_answer": "A",
+          "explanation": "Chủ ngữ 'Gold' chịu tác động và có mốc quá khứ 'in the 19th century' nên dùng bị động quá khứ đơn ('was discovered').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-122",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-122-q1",
+          "order_in_group": 1,
+          "prompt": "The students ______ to be at school at 8 a.m.",
+          "options": {
+            "A": "tell",
+            "B": "told",
+            "C": "have told",
+            "D": "were told"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc bị động 'be told to do sth' mang nghĩa học sinh được dặn phải có mặt ở trường lúc 8 giờ sáng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-123",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-123-q1",
+          "order_in_group": 1,
+          "prompt": "Bicycles ______ in the driveway.",
+          "options": {
+            "A": "must not leave",
+            "B": "must not be leaving",
+            "C": "must not be left",
+            "D": "must not have left"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu bị động với động từ khuyết thiếu 'must not' có dạng 'must not be + V3/ed' ('must not be left').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-124",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-124-q1",
+          "order_in_group": 1,
+          "prompt": "It ______ that learning a foreign language ______ a lot of time.",
+          "options": {
+            "A": "says / is take",
+            "B": "is saying / has been taken",
+            "C": "is said / takes",
+            "D": "was said / was taken"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng cấu trúc bị động khách quan 'It is said that...' kết hợp động từ chủ động số ít 'takes' theo chủ ngữ danh động từ 'learning a foreign language'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-125",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-125-q1",
+          "order_in_group": 1,
+          "prompt": "All bottles ______ before transportation.",
+          "options": {
+            "A": "frozen",
+            "B": "were froze",
+            "C": "were frozen",
+            "D": "are froze"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu bị động thì quá khứ đơn dùng 'were + V3', mà quá khứ phân từ của 'freeze' là 'frozen' ('were frozen').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-126",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-126-q1",
+          "order_in_group": 1,
+          "prompt": "English has become a second language in countries like India, Nigeria or Singapore, where ______ for administration, broadcasting and education.",
+          "options": {
+            "A": "is used",
+            "B": "it is used",
+            "C": "used",
+            "D": "being used"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau trạng từ quan hệ 'where' cần một mệnh đề đầy đủ gồm chủ ngữ và động từ bị động ('it is used').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-127",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-127-q1",
+          "order_in_group": 1,
+          "prompt": "The telephone ______ by Alexander Graham Bell.",
+          "options": {
+            "A": "is invented",
+            "B": "is inventing",
+            "C": "invented",
+            "D": "was invented"
+          },
+          "correct_answer": "D",
+          "explanation": "Sự kiện phát minh điện thoại đã diễn ra trong quá khứ và có 'by + tác nhân' nên dùng bị động quá khứ đơn ('was invented').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-128",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-128-q1",
+          "order_in_group": 1,
+          "prompt": "Lots of houses ______ by the earthquake.",
+          "options": {
+            "A": "are destroying",
+            "B": "destroyed",
+            "C": "were destroyed",
+            "D": "were destroying"
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ ngữ số nhiều 'Lots of houses' bị phá hủy bởi trận động đất nên dùng bị động quá khứ đơn ('were destroyed').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-129",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-129-q1",
+          "order_in_group": 1,
+          "prompt": "In the US, the first stage of compulsory education ______ as elementary education.",
+          "options": {
+            "A": "to be generally known",
+            "B": "is generally known",
+            "C": "generally known",
+            "D": "is generally knowing"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu cần động từ chính chia ở bị động hiện tại đơn với cấu trúc 'be known as' ('is generally known').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-130",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-130-q1",
+          "order_in_group": 1,
+          "prompt": "Education ______ to be the most important element to develop a country.",
+          "options": {
+            "A": "often be considered",
+            "B": "can be often considered",
+            "C": "can often considered",
+            "D": "can often be considered"
+          },
+          "correct_answer": "D",
+          "explanation": "Trong câu bị động với động từ khuyết thiếu, trạng từ tần suất 'often' đứng ngay sau 'can' và trước 'be + V3/ed' ('can often be considered').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-131",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-131-q1",
+          "order_in_group": 1,
+          "prompt": "The keys ______ somewhere.",
+          "options": {
+            "A": "must have been leaving",
+            "B": "must have left",
+            "C": "must be leaving",
+            "D": "must have been left"
+          },
+          "correct_answer": "D",
+          "explanation": "Phỏng đoán chắc chắn một việc bị động đã xảy ra trong quá khứ dùng cấu trúc 'must have been + V3/ed' ('must have been left').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-132",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-132-q1",
+          "order_in_group": 1,
+          "prompt": "______ in that company?",
+          "options": {
+            "A": "Do shoes make",
+            "B": "Are shoes be made",
+            "C": "Shoes are made",
+            "D": "Are shoes made"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu hỏi nghi vấn bị động thì hiện tại đơn có cấu trúc 'Are + S + V3/ed?' ('Are shoes made').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-133",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-133-q1",
+          "order_in_group": 1,
+          "prompt": "More than ten victims ______ missing in the storm last week.",
+          "options": {
+            "A": "are reported to be",
+            "B": "are reported to have been",
+            "C": "are reporting to have been",
+            "D": "are reporting to be"
+          },
+          "correct_answer": "B",
+          "explanation": "Vì sự việc mất tích xảy ra từ tuần trước ('last week', trước thời điểm đưa tin ở hiện tại) nên dùng bị động kép 'are reported to have been'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-134",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-134-q1",
+          "order_in_group": 1,
+          "prompt": "No longer ______ in our office since it ______.",
+          "options": {
+            "A": "have typewriters been used / computerized",
+            "B": "typewriters have been used / was computerized",
+            "C": "have typewriters been used / was computerized",
+            "D": "typewriters have been used / computerized"
+          },
+          "correct_answer": "C",
+          "explanation": "Đảo ngữ sau 'No longer' ở hiện tại hoàn thành bị động ('have typewriters been used') kết hợp quá khứ đơn bị động sau 'since' ('was computerized').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-135",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-135-q1",
+          "order_in_group": 1,
+          "prompt": "When ______?",
+          "options": {
+            "A": "were computers used first",
+            "B": "were computers first used",
+            "C": "did computers first use",
+            "D": "are computers first using"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu hỏi bị động quá khứ đơn với trạng từ 'first' đặt trước phân từ hai: 'When were computers first used?'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-136",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-136-q1",
+          "order_in_group": 1,
+          "prompt": "Everything that ______ remained a secret.",
+          "options": {
+            "A": "overheard",
+            "B": "had been overheard",
+            "C": "had overheard",
+            "D": "was overhearing"
+          },
+          "correct_answer": "B",
+          "explanation": "Mọi thứ bị nghe lỏm xảy ra trước lúc được giữ bí mật ('remained') và mang nghĩa bị động nên chia quá khứ hoàn thành bị động ('had been overheard').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-137",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-137-q1",
+          "order_in_group": 1,
+          "prompt": "It ______ it is parents' responsibility to take good care of their children.",
+          "options": {
+            "A": "commonly says that",
+            "B": "commonly to be said that",
+            "C": "is commonly said that",
+            "D": "is commonly saying"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc bị động khách quan ở hiện tại đơn có dạng 'It is (commonly) said that + mệnh đề'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-138",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Câu bị động",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-138-q1",
+          "order_in_group": 1,
+          "prompt": "John ______ a respectful and obedient student.",
+          "options": {
+            "A": "said to be",
+            "B": "is said",
+            "C": "is said being",
+            "D": "is said to be"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc bị động truyền thuật với chủ ngữ chỉ người là 'S + be said + to V' ('is said to be').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-139",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-139-q1",
+          "order_in_group": 1,
+          "prompt": "The women ______ I gave the money were glad.",
+          "options": {
+            "A": "to whom",
+            "B": "to that",
+            "C": "for whom",
+            "D": "for that"
+          },
+          "correct_answer": "A",
+          "explanation": "Động từ 'give sth to sb' đi với giới từ 'to' và đại từ quan hệ chỉ người sau giới từ phải là 'whom' ('to whom').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-140",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-140-q1",
+          "order_in_group": 1,
+          "prompt": "The periodic table contains all the elements, ______ has a particular atomic weight and atomic number.",
+          "options": {
+            "A": "which of each",
+            "B": "each of which",
+            "C": "which each",
+            "D": "each"
+          },
+          "correct_answer": "B",
+          "explanation": "Trong mệnh đề quan hệ không xác định nối sau dấu phẩy, dùng lượng từ + 'of which' chỉ vật ('each of which' đi với động từ số ít 'has').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-141",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-141-q1",
+          "order_in_group": 1,
+          "prompt": "Did you see the men ______ I gave the money?",
+          "options": {
+            "A": "to whom",
+            "B": "which",
+            "C": "from whom",
+            "D": "to that"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'give sth to sb' yêu cầu giới từ 'to' đặt trước đại từ quan hệ chỉ người 'whom' ('to whom').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-142",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-142-q1",
+          "order_in_group": 1,
+          "prompt": "They asked me a lot of questions, ______ I couldn't answer.",
+          "options": {
+            "A": "most of which",
+            "B": "of which most",
+            "C": "most of that",
+            "D": "of that most"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc lượng từ đi với đại từ quan hệ chỉ vật sau dấu phẩy là 'most of which' (không dùng 'that' sau giới từ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-143",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-143-q1",
+          "order_in_group": 1,
+          "prompt": "The concert ______ I listened last weekend was boring.",
+          "options": {
+            "A": "to that",
+            "B": "to which",
+            "C": "about which",
+            "D": "for which"
+          },
+          "correct_answer": "B",
+          "explanation": "Động từ 'listen' đi với giới từ 'to', khi đảo lên trước đại từ quan hệ chỉ vật phải dùng 'to which' (không dùng 'to that').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-144",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-144-q1",
+          "order_in_group": 1,
+          "prompt": "I don't know the reason ______ she hasn't talked to me recently.",
+          "options": {
+            "A": "on which",
+            "B": "for which",
+            "C": "of which",
+            "D": "about which"
+          },
+          "correct_answer": "B",
+          "explanation": "Danh từ 'reason' đi với giới từ 'for', nên dùng 'for which' (tương đương với 'why').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-145",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-145-q1",
+          "order_in_group": 1,
+          "prompt": "I like the village ______ I used to live.",
+          "options": {
+            "A": "in that",
+            "B": "in where",
+            "C": "which",
+            "D": "in which"
+          },
+          "correct_answer": "D",
+          "explanation": "Động từ 'live in a village' khi chuyển sang mệnh đề quan hệ dùng 'in which' (tương đương trạng từ 'where').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-146",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-146-q1",
+          "order_in_group": 1,
+          "prompt": "The little girl ______ I borrowed this pen has gone.",
+          "options": {
+            "A": "at whom",
+            "B": "for whom",
+            "C": "to whom",
+            "D": "from whom"
+          },
+          "correct_answer": "D",
+          "explanation": "Động từ 'borrow sth from sb' đi với giới từ 'from', đặt trước đại từ chỉ người 'whom' thành 'from whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-147",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-147-q1",
+          "order_in_group": 1,
+          "prompt": "The knife ______ we cut bread is very sharp.",
+          "options": {
+            "A": "with that",
+            "B": "which",
+            "C": "with which",
+            "D": "that"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng giới từ 'with' chỉ công cụ ('cut bread with a knife'), kết hợp đại từ chỉ vật thành 'with which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-148",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-148-q1",
+          "order_in_group": 1,
+          "prompt": "The authority gathered those villagers ______ they explained the importance of forests.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "to whom",
+            "D": "to that"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'explain sth to sb' cần giới từ 'to' đi trước đại từ quan hệ chỉ người 'whom' ('to whom').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-149",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-149-q1",
+          "order_in_group": 1,
+          "prompt": "He is the only boy ______ in this game.",
+          "options": {
+            "A": "who participating",
+            "B": "participated",
+            "C": "to participate",
+            "D": "who participate"
+          },
+          "correct_answer": "C",
+          "explanation": "Rút gọn mệnh đề quan hệ đứng sau 'the only + danh từ' ở thể chủ động dùng động từ nguyên mẫu có 'to' ('to participate').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-150",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-150-q1",
+          "order_in_group": 1,
+          "prompt": "This is the seventh person ______ late.",
+          "options": {
+            "A": "coming",
+            "B": "to come",
+            "C": "come",
+            "D": "all are correct"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau số thứ tự ('the seventh'), mệnh đề quan hệ chủ động chỉ được rút gọn bằng dạng 'to V' ('to come').",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-151",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-151-q1",
+          "order_in_group": 1,
+          "prompt": "The United States consists of fifty states, ______ has its own government.",
+          "options": {
+            "A": "they each",
+            "B": "each of which",
+            "C": "hence each",
+            "D": "each of that"
+          },
+          "correct_answer": "B",
+          "explanation": "Nối hai mệnh đề qua dấu phẩy để chỉ từng bang trong 50 bang cần dùng 'each of which' (không dùng 'that' sau giới từ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-152",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-152-q1",
+          "order_in_group": 1,
+          "prompt": "I saw a lot of new people at the party, ______ seemed familiar.",
+          "options": {
+            "A": "some of whom",
+            "B": "some of who",
+            "C": "whom",
+            "D": "some of that"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau giới từ 'of' thay thế cho danh từ chỉ người ('new people') bắt buộc dùng 'whom' ('some of whom').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-153",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-153-q1",
+          "order_in_group": 1,
+          "prompt": "I talked to some students, ______ are in my school.",
+          "options": {
+            "A": "most of they",
+            "B": "some of that",
+            "C": "some of who",
+            "D": "some of whom"
+          },
+          "correct_answer": "D",
+          "explanation": "Để nối mệnh đề quan hệ chỉ một phần trong nhóm người đã nhắc tới, dùng cấu trúc 'some of whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-154",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-154-q1",
+          "order_in_group": 1,
+          "prompt": "The house was full of boys, ten of ______ were grandchildren.",
+          "options": {
+            "A": "who",
+            "B": "which",
+            "C": "whom",
+            "D": "whose"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau giới từ 'of' thay cho danh từ chỉ người ('boys') phải dùng đại từ quan hệ 'whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-155",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-155-q1",
+          "order_in_group": 1,
+          "prompt": "I must thank the man from ______ I got the present.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "that",
+            "D": "which"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'from' thay thế cho danh từ chỉ người ('the man') chỉ dùng 'whom', không dùng 'who' hay 'that'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-156",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-156-q1",
+          "order_in_group": 1,
+          "prompt": "The film about ______ they are talking is fantastic.",
+          "options": {
+            "A": "who",
+            "B": "which",
+            "C": "whom",
+            "D": "that"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'about' thay thế cho danh từ chỉ vật ('The film') bắt buộc dùng đại từ quan hệ 'which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-157",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-157-q1",
+          "order_in_group": 1,
+          "prompt": "That's the woman to ______ Jim used to be married.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "which",
+            "D": "that"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'to' (trong 'be married to sb') thay thế cho người phải dùng 'whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-158",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-158-q1",
+          "order_in_group": 1,
+          "prompt": "The boy to ______ I lent my money is poor.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "which",
+            "D": "that"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'to' (trong 'lend sth to sb') thay thế cho danh từ chỉ người ('The boy') phải dùng 'whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-159",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-159-q1",
+          "order_in_group": 1,
+          "prompt": "This is the last time ______ I speak to you.",
+          "options": {
+            "A": "of which",
+            "B": "whose",
+            "C": "that",
+            "D": "which"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau cụm 'the last time' dùng đại từ quan hệ 'that' (thay cho trạng từ 'when').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-160",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-160-q1",
+          "order_in_group": 1,
+          "prompt": "Jack has three brothers, all of ______ are married.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "which",
+            "D": "that"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau 'all of' thay thế cho danh từ chỉ người ('three brothers') phải dùng đại từ quan hệ 'whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-161",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-161-q1",
+          "order_in_group": 1,
+          "prompt": "They gave us a lot of information, most of ______ was useless.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "which",
+            "D": "that"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau 'most of' thay thế cho danh từ chỉ vật ('information') phải dùng đại từ quan hệ 'which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-162",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-162-q1",
+          "order_in_group": 1,
+          "prompt": "There were a lot of people at the party, only a few of ______ I had met before.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "them",
+            "D": "that"
+          },
+          "correct_answer": "B",
+          "explanation": "Giữa hai mệnh đề chỉ có dấu phẩy (không có liên từ) nên phải dùng đại từ quan hệ 'whom' sau 'of' thay cho 'people'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-163",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-163-q1",
+          "order_in_group": 1,
+          "prompt": "I have sent him two letters, neither of ______ has arrived.",
+          "options": {
+            "A": "who",
+            "B": "them",
+            "C": "which",
+            "D": "that"
+          },
+          "correct_answer": "C",
+          "explanation": "Nối hai mệnh đề bằng dấu phẩy thay cho danh từ chỉ vật ('two letters') cần dùng đại từ quan hệ 'which' sau 'neither of'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-164",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-164-q1",
+          "order_in_group": 1,
+          "prompt": "John won $600, half of ______ he gave to his parents.",
+          "options": {
+            "A": "whom",
+            "B": "which",
+            "C": "that",
+            "D": "it"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau 'half of' thay thế cho khoản tiền ($600) và nối mệnh đề qua dấu phẩy phải dùng đại từ quan hệ 'which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-165",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-165-q1",
+          "order_in_group": 1,
+          "prompt": "Ten people applied for the job, none of ______ were suitable.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "them",
+            "D": "that"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'of' trong mệnh đề quan hệ thay thế cho người ('Ten people') phải dùng 'whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-166",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-166-q1",
+          "order_in_group": 1,
+          "prompt": "Bob is the kind of person to ______ one can talk about anything.",
+          "options": {
+            "A": "who",
+            "B": "whom",
+            "C": "that",
+            "D": "him"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'to' thay thế cho danh từ chỉ người ('person') chỉ được dùng 'whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-167",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-167-q1",
+          "order_in_group": 1,
+          "prompt": "Those are the students, ______ was given a paper test yesterday.",
+          "options": {
+            "A": "whom",
+            "B": "each of whom",
+            "C": "each of which",
+            "D": "each of that"
+          },
+          "correct_answer": "B",
+          "explanation": "Động từ phía sau chia số ít ('was given') và danh từ đứng trước chỉ người ('the students') nên chọn 'each of whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-168",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-168-q1",
+          "order_in_group": 1,
+          "prompt": "Geometry, about ______ he knows nothing, seems a very dull subject for him.",
+          "options": {
+            "A": "that",
+            "B": "it",
+            "C": "which",
+            "D": "what"
+          },
+          "correct_answer": "C",
+          "explanation": "Trong mệnh đề quan hệ không xác định sau giới từ 'about' thay thế cho môn học ('Geometry') phải dùng 'which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-169",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-169-q1",
+          "order_in_group": 1,
+          "prompt": "Melanie was the only person ______ a letter of thanks.",
+          "options": {
+            "A": "wrote",
+            "B": "written",
+            "C": "to write",
+            "D": "writing"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau cụm 'the only person', rút gọn mệnh đề quan hệ ở thể chủ động dùng động từ nguyên mẫu có 'to' ('to write').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-170",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-170-q1",
+          "order_in_group": 1,
+          "prompt": "Sunday is the day on ______ I am least busy.",
+          "options": {
+            "A": "where",
+            "B": "when",
+            "C": "which",
+            "D": "that"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau giới từ 'on' thay thế cho danh từ chỉ ngày ('the day') phải dùng 'which' ('on which' = 'when').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-171",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-171-q1",
+          "order_in_group": 1,
+          "prompt": "Do you know the man about ______ they're talking?",
+          "options": {
+            "A": "whom",
+            "B": "whose",
+            "C": "that",
+            "D": "A & C are correct"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau giới từ 'about' chỉ người bắt buộc dùng 'whom' và tuyệt đối không được dùng 'that'.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-172",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-172-q1",
+          "order_in_group": 1,
+          "prompt": "What's the music to ______ you are listening?",
+          "options": {
+            "A": "whose",
+            "B": "which",
+            "C": "that",
+            "D": "B & C are correct"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'to' chỉ vật bắt buộc dùng 'which' và không được dùng 'that'.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-173",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-173-q1",
+          "order_in_group": 1,
+          "prompt": "That is the house in ______ I used to live.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "where",
+            "D": "there"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau giới từ 'in' thay cho danh từ chỉ nơi chốn ('the house') phải dùng đại từ quan hệ 'which' ('in which' = 'where').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-174",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-174-q1",
+          "order_in_group": 1,
+          "prompt": "The music ______ we listened last night was boring.",
+          "options": {
+            "A": "to which",
+            "B": "which to",
+            "C": "to that",
+            "D": "that"
+          },
+          "correct_answer": "A",
+          "explanation": "Động từ 'listen' cần giới từ 'to', đặt trước đại từ quan hệ chỉ vật thành 'to which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-175",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-175-q1",
+          "order_in_group": 1,
+          "prompt": "Tom was the last ______ the classroom yesterday.",
+          "options": {
+            "A": "to leave",
+            "B": "leaving",
+            "C": "left",
+            "D": "leaves"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau 'the last', rút gọn mệnh đề quan hệ ở thể chủ động dùng dạng nguyên mẫu có 'to' ('to leave').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-176",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-176-q1",
+          "order_in_group": 1,
+          "prompt": "Linda was the last student ______ at the oral exam.",
+          "options": {
+            "A": "to be asked",
+            "B": "asking",
+            "C": "asks",
+            "D": "to ask"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau 'the last student', mệnh đề quan hệ mang nghĩa bị động (được hỏi trong kỳ thi vấn đáp) được rút gọn thành 'to be + V3/ed' ('to be asked').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-177",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-177-q1",
+          "order_in_group": 1,
+          "prompt": "That's the doctor for ______ Cliff works.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "whom",
+            "D": "whose"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau giới từ 'for' (trong 'work for sb') thay thế cho người ('the doctor') phải dùng 'whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-178",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-178-q1",
+          "order_in_group": 1,
+          "prompt": "He is the singer about ______ I often tell you.",
+          "options": {
+            "A": "that",
+            "B": "who",
+            "C": "whom",
+            "D": "him"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau giới từ 'about' thay thế cho danh từ chỉ người ('the singer') phải dùng 'whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-179",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-179-q1",
+          "order_in_group": 1,
+          "prompt": "The speech ______ we listened last night was informative.",
+          "options": {
+            "A": "to which",
+            "B": "which to",
+            "C": "to that",
+            "D": "that"
+          },
+          "correct_answer": "A",
+          "explanation": "Động từ 'listen' đi với giới từ 'to', khi đảo giới từ lên trước đại từ quan hệ chỉ vật ta dùng 'to which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-180",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-180-q1",
+          "order_in_group": 1,
+          "prompt": "They're my two brothers, ______ are architects like me. They don't like the job.",
+          "options": {
+            "A": "who neither",
+            "B": "both of those",
+            "C": "neither of whom",
+            "D": "neither"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu sau cho biết cả hai không thích nghề này, nên dùng cấu trúc phủ định cho hai người sau dấu phẩy là 'neither of whom'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p3-181",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Đại từ & Giới từ",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p3-181-q1",
+          "order_in_group": 1,
+          "prompt": "That's the house ______ he used to stay.",
+          "options": {
+            "A": "in which",
+            "B": "of which",
+            "C": "on which",
+            "D": "which"
+          },
+          "correct_answer": "A",
+          "explanation": "Động từ 'stay in a house' cần giới từ 'in', nên dùng 'in which' để thay cho trạng từ chỉ nơi chốn.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

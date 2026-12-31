@@ -1,0 +1,1902 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "SIGN-P2",
+  "exam_title": "Ngân hàng Biển báo & Thông báo (Phần 2)",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "DẠNG CÂU HỎI BIỂN BÁO",
+  "groups": [
+    {
+      "id": "sign-p2-001",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-104.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-001-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?\n\"The dining area is closed for setup. It will be open after 1 PM.\"",
+          "options": {
+            "A": "The dining area only opens after 1 PM.",
+            "B": "The dining area will be closed for preparation. Please eat within 1 hour.",
+            "C": "You can eat within 1 hour while we finish preparing.",
+            "D": "The dining area is closed for setup and will open after 1 PM."
+          },
+          "correct_answer": "D",
+          "explanation": "Thông báo nêu rõ khu vực ăn uống đang đóng cửa để chuẩn bị ('closed for setup') và sẽ mở cửa sau 1 giờ chiều ('open after 1 PM').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-002",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-105.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-002-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?\n\"The garden is closed for planting. Will be open to visitors next week.\"",
+          "options": {
+            "A": "You can visit the garden any day, not just next week.",
+            "B": "The garden is open for planting and visitors are allowed in now.",
+            "C": "The garden is always open and is not closed for planting.",
+            "D": "The garden will be open after planting is completed."
+          },
+          "correct_answer": "D",
+          "explanation": "Thông báo cho biết khu vườn đang đóng cửa để trồng cây ('closed for planting') và sẽ mở cửa đón khách vào tuần sau, tức là sau khi việc trồng cây hoàn tất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-003",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-121.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-003-q1",
+          "order_in_group": 1,
+          "prompt": "What does the message mean?",
+          "options": {
+            "A": "If there are library books you want, borrow them before the end of term.",
+            "B": "You must take back all the library books you've got before the summer holiday.",
+            "C": "To keep any library books for holiday reading, you don't need to ask for any permission.",
+            "D": "You can keep the books from the library until you finish your summer holiday."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo yêu cầu học sinh trả lại toàn bộ sách đã mượn thư viện trước khi kết thúc học kỳ/trước kỳ nghỉ hè (trừ khi đến quầy xin phép giữ lại).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-004",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-122.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-004-q1",
+          "order_in_group": 1,
+          "prompt": "What does the message mean?",
+          "options": {
+            "A": "Take tablets three times a day after meals; suitable for children under 12.",
+            "B": "Take tablets three times a day after meals; not for children under 12.",
+            "C": "Take tablets once a day; suitable for children under 12.",
+            "D": "Take tablets three times a day before meals; suitable for children under 12."
+          },
+          "correct_answer": "B",
+          "explanation": "Nhãn thuốc hướng dẫn uống ba lần mỗi ngày sau bữa ăn ('three times a day after meals') và không dùng cho trẻ em dưới 12 tuổi ('must not be given to children under 12').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-005",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-123.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-005-q1",
+          "order_in_group": 1,
+          "prompt": "What does the message mean?",
+          "options": {
+            "A": "You can park very close to the school entrance.",
+            "B": "You must park at least 25 metres away from the school entrance.",
+            "C": "You can park in front of the school entrance.",
+            "D": "You must park inside the school entrance."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo ghi 'Parking not permitted within 25 metres of school entrance', nghĩa là không được đỗ xe trong phạm vi 25 mét tính từ cổng trường nên bạn phải đỗ cách đó ít nhất 25 mét.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-006",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-124.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-006-q1",
+          "order_in_group": 1,
+          "prompt": "What does the message mean?",
+          "options": {
+            "A": "The ski boots are for sale; you can suggest a price.",
+            "B": "The ski boots are free.",
+            "C": "The ski boots are not for sale.",
+            "D": "The ski boots are only for kids."
+          },
+          "correct_answer": "A",
+          "explanation": "Tờ rao bán ghi 'FOR SALE - Ski boots' và 'Make me an offer!', nghĩa là đôi giày trượt tuyết đang được bán và người mua có thể đề xuất mức giá.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-007",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-125.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-007-q1",
+          "order_in_group": 1,
+          "prompt": "What does the message mean?",
+          "options": {
+            "A": "Mum will drive you if you finish your homework first.",
+            "B": "Mum will drive you anytime, no need to do homework.",
+            "C": "You can go out before doing your homework.",
+            "D": "Mum cannot drive you to your friend's house."
+          },
+          "correct_answer": "A",
+          "explanation": "Lời nhắn của mẹ nói rằng mẹ có thể chở con đến nhà bạn tối nay nhưng con phải làm xong bài tập về nhà trước khi ra ngoài.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-008",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-152.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-008-q1",
+          "order_in_group": 1,
+          "prompt": "This sign means:",
+          "options": {
+            "A": "Cameras cannot be used near this school.",
+            "B": "You must look after your cameras here.",
+            "C": "This school is guarded by cameras.",
+            "D": "The teacher doesn't look at the cameras."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển cảnh báo ghi 'Security cameras in use around this school', nghĩa là ngôi trường này được giám sát và bảo vệ bằng camera an ninh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-009",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-153.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-009-q1",
+          "order_in_group": 1,
+          "prompt": "Look at this sign. What should you do when you are driving and you see the sign?",
+          "options": {
+            "A": "We should stop driving cars.",
+            "B": "Cars must not be turned left.",
+            "C": "Cars must be turned right.",
+            "D": "Cars must be parked here."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cấm có hình ô tô kèm mũi tên rẽ trái bị gạch chéo cho biết xe ô tô không được phép rẽ trái.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-010",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-154.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-010-q1",
+          "order_in_group": 1,
+          "prompt": "Look at this sign. What do you think about it?",
+          "options": {
+            "A": "I allow myself to make noise.",
+            "B": "I should keep quiet.",
+            "C": "I shouldn't point my finger to the nose.",
+            "D": "I can talk as much as possible."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo có hình người đặt ngón tay lên môi là ký hiệu yêu cầu mọi người giữ im lặng ('keep quiet').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-011",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-155.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-011-q1",
+          "order_in_group": 1,
+          "prompt": "Look at this sign. What does it say?",
+          "options": {
+            "A": "Recycle bottles and cans only.",
+            "B": "Recycle paper only.",
+            "C": "Reduce bottles only.",
+            "D": "Reduce paper only."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo gồm biểu tượng tái chế (ba mũi tên xoay vòng) cùng hình chai và lon, mang ý nghĩa chỉ bỏ chai và lon để tái chế.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-012",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-156.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-012-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "You must cut down the trees.",
+            "B": "You can cut down the trees.",
+            "C": "You mustn't cut down the trees.",
+            "D": "You should cut down the trees."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển cấm có hình người đang chặt cây bị gạch chéo mang nghĩa nghiêm cấm chặt phá cây cối.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-013",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-157.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-013-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "You cannot go straight.",
+            "B": "You can go at the speed of 60 km/h.",
+            "C": "You aren't allowed to turn around.",
+            "D": "You should be careful due to the crowd ahead."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển cấm có mũi tên quay đầu chữ U bị gạch chéo nghĩa là không được phép quay đầu xe ('aren't allowed to turn around').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-014",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-158.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-014-q1",
+          "order_in_group": 1,
+          "prompt": "To protect yourself from COVID-19, we should ____.",
+          "options": {
+            "A": "Wash your hands with soap and water regularly.",
+            "B": "Drink water after washing hands.",
+            "C": "Rub your hands carefully to kill viruses.",
+            "D": "Hold water in your hands."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo minh họa đôi bàn tay đang được rửa dưới vòi nước với bọt xà phòng, nhắc nhở rửa tay thường xuyên bằng xà phòng và nước sạch để phòng COVID-19.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-015",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-159.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-015-q1",
+          "order_in_group": 1,
+          "prompt": "When we see this sign in public, it means:",
+          "options": {
+            "A": "You can park here.",
+            "B": "This is a path for cars only.",
+            "C": "Only bikes are allowed here.",
+            "D": "You are allowed to drive cars here."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo ghi 'BIKE PATH' kèm hình xe đạp và biển cấm ô tô bên dưới, cho biết đây là làn đường chỉ dành riêng cho xe đạp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-016",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-160.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-016-q1",
+          "order_in_group": 1,
+          "prompt": "The sign says:",
+          "options": {
+            "A": "You should use more water.",
+            "B": "You shouldn't use water.",
+            "C": "You should turn off the tap.",
+            "D": "You should save water for our children."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo ghi 'Please Don't Waste Water - Protect the environment for our children', kêu gọi tiết kiệm nước vì thế hệ con cháu chúng ta.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-017",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-161.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-017-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "We should wear a mask for nothing.",
+            "B": "It is dangerous to wear a mask nowadays.",
+            "C": "A mask doesn't help to prevent virus disease.",
+            "D": "Wearing a mask is helpful to prevent coronavirus."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển cảnh báo 'COVID-19 - High risk of infection beyond this point - Please wear a mask' cho thấy đeo khẩu trang giúp phòng ngừa vi-rút corona.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-018",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-162.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-018-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "You are not allowed to feed the animals.",
+            "B": "You are permitted from playing with dogs.",
+            "C": "Do not put your hands over the fence.",
+            "D": "Do not take dogs in this area."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển cấm có hình bàn tay đang đưa thức ăn cho động vật bị gạch chéo nghĩa là bạn không được phép cho động vật ăn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-019",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-163.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-019-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Each tour of the castle lasts less than two hours.",
+            "B": "Two hours is the minimum time recommended for a visit to the castle.",
+            "C": "Visitors are only allowed to spend two hours inside the castle.",
+            "D": "Visitors are only allowed to visit the castle at 2 o'clock."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo bên cạnh hình lâu đài ghi 'Allow at least two hours for your visit', nghĩa là hai giờ là thời gian tối thiểu được khuyến nghị cho chuyến tham quan lâu đài.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-020",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-164.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-020-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "Please swing when you drive on this road.",
+            "B": "Please take care as the road is dark.",
+            "C": "Please take care as the road is slippery.",
+            "D": "Please swing if there is a car in front of you."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển cảnh báo hình ô tô có vết trượt ngoằn ngoèo báo hiệu mặt đường trơn trượt, người lái xe cần đi cẩn thận.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-021",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-165.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-021-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Steep hill ahead: be prepared to use a lower gear if necessary.",
+            "B": "Watch for fallen rock and be prepared to avoid a collision.",
+            "C": "Construction zone ahead.",
+            "D": "Road closed ahead due to fallen rocks."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển tam giác cảnh báo có hình sườn núi và các tảng đá lăn xuống nhắc người đi đường chú ý đá lở để tránh va chạm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-022",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-166.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-022-q1",
+          "order_in_group": 1,
+          "prompt": "What should you do if you see these words on the garbage bin?",
+          "options": {
+            "A": "Put recyclable things into it.",
+            "B": "Not put recyclable things into it.",
+            "C": "Not put garbage into it.",
+            "D": "Put garbage and recyclable things into it."
+          },
+          "correct_answer": "B",
+          "explanation": "Nhãn 'GARBAGE ONLY - NO RECYCLABLES' cho biết thùng này chỉ chứa rác thải thông thường và không được bỏ đồ tái chế vào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-023",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-167.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-023-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "The fence is safe.",
+            "B": "Electricity on the fence can kill you.",
+            "C": "You can put your hand on the fence.",
+            "D": "Electricity on the fence is permitted."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo tia sét kèm dòng chữ 'ELECTRIC FENCE' (Hàng rào điện) cảnh báo dòng điện trên hàng rào rất nguy hiểm và có thể gây chết người.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-024",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-168.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-024-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Visitors aren't allowed to enter this area.",
+            "B": "This area is open to everyone.",
+            "C": "This area is only for authorized persons.",
+            "D": "A & C are correct."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển 'PROTECTED AREA - KEEP OUT' (Khu vực được bảo vệ - Cấm vào) có nghĩa là khách tham quan không được phép vào và khu vực này chỉ dành cho người có thẩm quyền.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-025",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-169.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-025-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "No trucks allowed.",
+            "B": "No passing zone for trucks.",
+            "C": "Trucks must yield to other vehicles.",
+            "D": "Hill ahead."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển cảnh báo hình thoi có xe tải đang xuống dốc đứng báo hiệu phía trước có đoạn đường dốc ('Hill ahead').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-026",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-170.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-026-q1",
+          "order_in_group": 1,
+          "prompt": "The picture says:",
+          "options": {
+            "A": "If there is an earthquake, you must not stay inside.",
+            "B": "If you live in an earthquake zone, you can put a flower vase on the table.",
+            "C": "If there is an earthquake, you should sit under a strong table.",
+            "D": "If you live in an earthquake zone, you should check the furniture."
+          },
+          "correct_answer": "C",
+          "explanation": "Hình minh họa cảnh rung lắc làm rơi lọ hoa và người đang chui xuống gầm bàn chắc chắn để trú ẩn khi xảy ra động đất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-027",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-171.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-027-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You can buy a film ticket one hour before the film begins.",
+            "B": "You can buy tickets for live performances half an hour before the show starts.",
+            "C": "You must buy your tickets half an hour before the film begins.",
+            "D": "You can't buy tickets in advance."
+          },
+          "correct_answer": "B",
+          "explanation": "Phòng vé mở cửa từ 1 giờ trước buổi biểu diễn trực tiếp ('one hour before live performances'), nên bạn hoàn toàn có thể mua vé trước giờ diễn nửa tiếng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-028",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-172.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-028-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "If you want to go to the town museum you must join the History Club.",
+            "B": "Entrance is free to the History Club if you go to the town museum.",
+            "C": "By joining the History Club, you can get in free to the town museum.",
+            "D": "The History Club is in the town museum."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi 'Join the History Club now and enjoy free entrance to the [town museum]', nghĩa là tham gia Câu lạc bộ Lịch sử sẽ được vào cửa bảo tàng miễn phí.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-029",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-173.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-029-q1",
+          "order_in_group": 1,
+          "prompt": "What should you do?",
+          "options": {
+            "A": "You should throw waste paper into the right place.",
+            "B": "You mustn't sleep here.",
+            "C": "It's wet and slippery so you should be careful when coming into this place.",
+            "D": "You can play football here."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển 'CAUTION - SLIPPERY WHEN WET' cùng hình người bị trượt ngã cảnh báo sàn ướt và trơn trượt nên cần cẩn thận khi đi vào khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-030",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-174.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-030-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign want us to do?",
+          "options": {
+            "A": "This toy is suitable for children over 3 years old.",
+            "B": "This toy only works with an adult.",
+            "C": "Children at all ages must not play with this toy.",
+            "D": "This toy is only for small children."
+          },
+          "correct_answer": "A",
+          "explanation": "Nhãn cảnh báo ghi 'Not for children under 36 months' (không dành cho trẻ dưới 36 tháng tuổi, tức 3 tuổi), suy ra đồ chơi này phù hợp cho trẻ trên 3 tuổi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-031",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-175.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-031-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Users must lock the car park after leaving.",
+            "B": "People can park here while they are at work.",
+            "C": "This car park is for employees only.",
+            "D": "People can park here after business hours."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo 'THIS CAR PARK IS LOCKED AFTER BUSINESS HOURS EACH DAY' cho biết bãi xe chỉ bị khóa sau giờ làm việc, tức là mọi người có thể đỗ xe tại đây trong giờ làm việc.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-032",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-176.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-032-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "50% of the items will be sold next week.",
+            "B": "All items will be half price in the Spring.",
+            "C": "Many items will be half price next week.",
+            "D": "After the spring sale many items will cost 50% more."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi 'Spring sale next week! Up to 50% off on many items', nghĩa là tuần sau nhiều mặt hàng sẽ được giảm tới một nửa giá.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-033",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-177.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-033-q1",
+          "order_in_group": 1,
+          "prompt": "When you see this sign in a public place, it means:",
+          "options": {
+            "A": "Using mobile phones is allowed when pumping gas.",
+            "B": "Using mobile phones is prohibited when pumping gas.",
+            "C": "Making a phone call when pumping gas is possible.",
+            "D": "Using mobile phones isn't dangerous when pumping gas."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo 'DANGER - DON'T USE CELL PHONE WHILE PUMPING GAS' nghiêm cấm việc sử dụng điện thoại di động khi đang đổ xăng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-034",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-181.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-034-q1",
+          "order_in_group": 1,
+          "prompt": "The message describes a change in ____.",
+          "options": {
+            "A": "the day of the beginner's tennis class",
+            "B": "the time and day of the beginner's tennis class",
+            "C": "the day of both the beginner's and the advanced tennis classes",
+            "D": "the place of the beginner's tennis class"
+          },
+          "correct_answer": "A",
+          "explanation": "Thông báo cho biết lớp quần vợt cho người mới bắt đầu đổi từ thứ Hai sang thứ Sáu nhưng vẫn giữ nguyên khung giờ 5–6 giờ chiều, còn lớp nâng cao không đổi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-035",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-182.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-035-q1",
+          "order_in_group": 1,
+          "prompt": "What does the message say?",
+          "options": {
+            "A": "Marie is asking her mum to watch the tennis match.",
+            "B": "Marie needs her tennis racket so she can play tennis this afternoon.",
+            "C": "Marie is asking if her mum has found her tennis racket.",
+            "D": "Marie wants to go home."
+          },
+          "correct_answer": "B",
+          "explanation": "Marie nhắn nhờ mẹ mang cây vợt quần vợt bị quên ở nhà đến trường trước trận đấu lúc 3 giờ chiều để bạn ấy có thể thi đấu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-036",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-183.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-036-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "There is a drinks machine in the bar.",
+            "B": "This machine is not working at the moment.",
+            "C": "Use this machine when the bar is closed.",
+            "D": "Drinks cannot be ordered at the bar."
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'Machine out of order' mang nghĩa chiếc máy bán đồ uống hiện đang bị hỏng và không hoạt động.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-037",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-184.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-037-q1",
+          "order_in_group": 1,
+          "prompt": "What is this sign telling you?",
+          "options": {
+            "A": "Only the doctor working today can park here.",
+            "B": "You can park here if you are visiting the doctor.",
+            "C": "Tell the doctor if you need to park here.",
+            "D": "Park in this space only in an emergency."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển ghi 'PARKING IN THIS SPACE FOR DOCTORS ON DUTY ONLY', nghĩa là chỗ đỗ xe này chỉ dành riêng cho bác sĩ đang trực hôm nay.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-038",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-185.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-038-q1",
+          "order_in_group": 1,
+          "prompt": "What does this notice mean?",
+          "options": {
+            "A": "Buy three films for the price of two.",
+            "B": "Get a free film with every one you buy.",
+            "C": "Films bought here are printed free.",
+            "D": "Buy three films at a 70% discount."
+          },
+          "correct_answer": "A",
+          "explanation": "Chương trình 'Buy two films and get one FREE' (mua 2 tặng 1) tương đương với việc nhận 3 cuộn phim nhưng chỉ trả tiền cho 2 cuộn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-039",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-186.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-039-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "All Sunday evening tickets are already sold.",
+            "B": "You must book tickets for Sunday in advance.",
+            "C": "A ticket is not necessary for Sunday evening.",
+            "D": "Sunday's performance is canceled."
+          },
+          "correct_answer": "A",
+          "explanation": "Thông báo 'NO TICKETS LEFT FOR SUNDAY'S PERFORMANCE' cho biết toàn bộ vé cho buổi diễn tối Chủ nhật đã được bán hết.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-040",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-187.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-040-q1",
+          "order_in_group": 1,
+          "prompt": "What does Glen want Sam to do?",
+          "options": {
+            "A": "contact Sue for him",
+            "B": "give him some information",
+            "C": "post something for him",
+            "D": "buy a birthday gift for Sue"
+          },
+          "correct_answer": "B",
+          "explanation": "Lời nhắn hỏi 'Can you remind me where Sue lives?' vì người viết không tìm thấy địa chỉ của Sue, tức là muốn Sam cung cấp thông tin địa chỉ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-041",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-188.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-041-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "This car park is for people who use the shop.",
+            "B": "No parking here.",
+            "C": "Anyone can park here.",
+            "D": "This car park is free for everyone."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển ghi 'PARKING - Customers only in this area' cho biết khu vực đỗ xe này chỉ dành riêng cho khách hàng của cửa hàng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-042",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-226.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-042-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "You can go straight.",
+            "B": "You can't go ahead.",
+            "C": "You must go straight.",
+            "D": "This road is only for cars."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo màu cam ghi 'ROAD CLOSED AHEAD' (Đường phía trước bị đóng), nghĩa là bạn không thể tiếp tục đi thẳng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-043",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-227.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-043-q1",
+          "order_in_group": 1,
+          "prompt": "What does the picture say?",
+          "options": {
+            "A": "We must save water every day.",
+            "B": "We must spend less money on water.",
+            "C": "We must turn on the faucet to earn money.",
+            "D": "We must save money in the water pipe."
+          },
+          "correct_answer": "A",
+          "explanation": "Hình ảnh vòi nước đang nhỏ từng giọt nhắc nhở chúng ta phải biết tiết kiệm nước mỗi ngày.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-044",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-228.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-044-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "You have to stop.",
+            "B": "You can turn around.",
+            "C": "You must go straight.",
+            "D": "All cars have to turn around."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo màu vàng có mũi tên hình chữ U (không có gạch chéo cấm) cho biết người lái xe được phép quay đầu xe.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-045",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-229.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-045-q1",
+          "order_in_group": 1,
+          "prompt": "What does the picture say?",
+          "options": {
+            "A": "We can cross the road.",
+            "B": "We mustn't cross the road.",
+            "C": "We can't cross the road.",
+            "D": "We should go another way."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo hình tam giác có người đi bộ trên vạch kẻ đường báo hiệu lối sang đường dành cho người đi bộ, nghĩa là chúng ta có thể băng qua đường tại đây.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-046",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-233.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-046-q1",
+          "order_in_group": 1,
+          "prompt": "What is this sign about?",
+          "options": {
+            "A": "No food and drink allowed",
+            "B": "Don't drink coke",
+            "C": "Do not bring food and drink",
+            "D": "A and C are correct"
+          },
+          "correct_answer": "D",
+          "explanation": "Biển cấm có hình bánh hamburger và ly nước bị gạch chéo mang ý nghĩa không cho phép mang hoặc dùng đồ ăn, thức uống tại khu vực này.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-047",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-234.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-047-q1",
+          "order_in_group": 1,
+          "prompt": "What is this sign about?",
+          "options": {
+            "A": "You can go here",
+            "B": "This is the exit for the fire",
+            "C": "The emergency exit is on the left",
+            "D": "None is correct"
+          },
+          "correct_answer": "C",
+          "explanation": "Biển màu xanh lá ghi 'Fire exit' kèm hình người chạy và mũi tên chỉ sang trái cho biết lối thoát hiểm nằm ở bên trái.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-048",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-235.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-048-q1",
+          "order_in_group": 1,
+          "prompt": "What is this sign about?",
+          "options": {
+            "A": "There is no truck on this way",
+            "B": "We don't like trucks",
+            "C": "Trucks must not go this way",
+            "D": "Trucks can go here"
+          },
+          "correct_answer": "C",
+          "explanation": "Biển tròn viền đỏ gạch chéo hình xe tải là biển cấm xe tải, nghĩa là xe tải không được phép đi vào tuyến đường này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-049",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-236.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-049-q1",
+          "order_in_group": 1,
+          "prompt": "What is this sign about?",
+          "options": {
+            "A": "Dogs are welcome",
+            "B": "You have to keep your dog outside",
+            "C": "Guide dogs are allowed",
+            "D": "B & C are correct"
+          },
+          "correct_answer": "D",
+          "explanation": "Biển 'NO DOGS except guide dogs' cho biết không được mang chó vào bên trong nhưng chó dẫn đường vẫn được phép vào.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-050",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-237.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-050-q1",
+          "order_in_group": 1,
+          "prompt": "What is this sign about?",
+          "options": {
+            "A": "Do not hold your phone",
+            "B": "Mobile phones are dangerous",
+            "C": "Please use your mobile phone outside",
+            "D": "Do not use your friend's phone"
+          },
+          "correct_answer": "C",
+          "explanation": "Biển cấm 'No mobile phones' yêu cầu không sử dụng điện thoại bên trong khu vực này, vì vậy vui lòng ra ngoài khi cần dùng điện thoại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-051",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-238.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-051-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "You should stay away from this area",
+            "B": "There's thunder here",
+            "C": "High voltage is dangerous",
+            "D": "None is correct"
+          },
+          "correct_answer": "C",
+          "explanation": "Biển cảnh báo màu vàng có tia sét và dòng chữ 'Danger - High voltage' cho biết điện áp cao rất nguy hiểm.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-052",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-239.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-052-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "The construction site is ahead",
+            "B": "There's a worker there",
+            "C": "The emergency exit is on the left",
+            "D": "None is correct"
+          },
+          "correct_answer": "A",
+          "explanation": "Biển tam giác viền đỏ có hình công nhân đang xúc đất báo hiệu phía trước có công trường đang thi công.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-053",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-240.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-053-q1",
+          "order_in_group": 1,
+          "prompt": "What is this sign about?",
+          "options": {
+            "A": "Children play here",
+            "B": "A park is nearby",
+            "C": "You shouldn't go fast in this area",
+            "D": "Play with the children"
+          },
+          "correct_answer": "C",
+          "explanation": "Biển 'SLOW - CHILDREN AT PLAY' nhắc nhở người lái xe giảm tốc độ và không nên chạy nhanh vì có trẻ em đang chơi trong khu vực.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-054",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-241.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-054-q1",
+          "order_in_group": 1,
+          "prompt": "What is this sign about?",
+          "options": {
+            "A": "The minimum speed is 20",
+            "B": "You must go more than 20",
+            "C": "Your speed is 20",
+            "D": "You can't go faster than 20"
+          },
+          "correct_answer": "D",
+          "explanation": "Biển giới hạn tốc độ '20 SPEED LIMIT' quy định tốc độ tối đa là 20, nghĩa là bạn không được phép chạy nhanh hơn mức này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-055",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-242.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-055-q1",
+          "order_in_group": 1,
+          "prompt": "This sign means ____.",
+          "options": {
+            "A": "One-way traffic",
+            "B": "Intersection ahead",
+            "C": "Merging traffic from the right",
+            "D": "Highway curves ahead"
+          },
+          "correct_answer": "C",
+          "explanation": "Biển cảnh báo hình thoi có nhánh đường bên phải nhập vào mũi tên đi thẳng báo hiệu có dòng xe nhập làn từ phía bên phải.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-056",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-243.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-056-q1",
+          "order_in_group": 1,
+          "prompt": "This sign means ____.",
+          "options": {
+            "A": "Four-lane traffic ahead",
+            "B": "Turn on mobile data",
+            "C": "Intersection ahead",
+            "D": "Two-way traffic ahead"
+          },
+          "correct_answer": "D",
+          "explanation": "Biển cảnh báo màu vàng có hai mũi tên song song ngược chiều nhau báo hiệu phía trước là đoạn đường hai chiều.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-057",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-244.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-057-q1",
+          "order_in_group": 1,
+          "prompt": "This sign means ____.",
+          "options": {
+            "A": "Merging traffic from the right",
+            "B": "Road curves ahead",
+            "C": "Right lane ends ahead",
+            "D": "Divided highway ahead"
+          },
+          "correct_answer": "C",
+          "explanation": "Biển cảnh báo có vạch bên phải thu hẹp dần về phía làn trái báo hiệu làn đường bên phải sắp kết thúc ở phía trước.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-058",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-245.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-058-q1",
+          "order_in_group": 1,
+          "prompt": "This sign means ____.",
+          "options": {
+            "A": "Hill ahead",
+            "B": "Truck stop ahead",
+            "C": "No trucks allowed",
+            "D": "No stopping"
+          },
+          "correct_answer": "A",
+          "explanation": "Biển cảnh báo màu vàng có hình xe tải đi trên đoạn dốc nghiêng báo hiệu phía trước có dốc cao.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-059",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-247.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-059-q1",
+          "order_in_group": 1,
+          "prompt": "This sign means ____.",
+          "options": {
+            "A": "Don't let children play with this",
+            "B": "You can buy children's clothes here",
+            "C": "Children may use this",
+            "D": "These are dangerous children"
+          },
+          "correct_answer": "A",
+          "explanation": "Biển cảnh báo ghi 'DANGER! KEEP AWAY FROM CHILDREN' nghĩa là nguy hiểm, cần để xa tầm tay trẻ em và không cho trẻ em nghịch.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-060",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-248.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-060-q1",
+          "order_in_group": 1,
+          "prompt": "This sign means ____.",
+          "options": {
+            "A": "You can't leave your bicycle here",
+            "B": "This bicycle has no window",
+            "C": "Don't put this window on your bicycle",
+            "D": "You can go through this window with your bicycle"
+          },
+          "correct_answer": "A",
+          "explanation": "Biển ghi 'NO BICYCLES AGAINST THIS WINDOW' yêu cầu không dựng hay để xe đạp tựa vào cửa sổ này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p2-061",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 2)",
+      "media_url": "/exam-media/sign-249.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p2-061-q1",
+          "order_in_group": 1,
+          "prompt": "This sign means ____.",
+          "options": {
+            "A": "You can't go in this place under any circumstances",
+            "B": "Don't come in without proper equipment",
+            "C": "No hard hats nor boots are allowed in this area",
+            "D": "Hard hats and boots are dangerous"
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo 'DANGER! No hard hat? No boots? NO ENTRANCE' cho biết không được phép vào khu vực này nếu không trang bị đầy đủ mũ bảo hộ và giày bảo hộ.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

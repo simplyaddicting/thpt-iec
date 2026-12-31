@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT18",
+  "exam_title": "Đề luyện tập Form 2025 — Test 18",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt18-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "l<u>i</u>festyle",
+            "B": "tr<u>i</u>bal",
+            "C": "v<u>i</u>tal",
+            "D": "tr<u>i</u>vial"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'trivial' /ˈtrɪviəl/ phát âm là /ɪ/, còn trong 'lifestyle', 'tribal', 'vital' phát âm là /aɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "puff<u>s</u>",
+            "B": "sniff<u>s</u>",
+            "C": "triumph<u>s</u>",
+            "D": "crie<u>s</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-s' trong 'cries' /kraɪz/ phát âm là /z/ (sau nguyên âm), còn trong 'puffs', 'sniffs', 'triumphs' phát âm là /s/ (sau phụ âm vô thanh /f/).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "orient",
+            "B": "memorise",
+            "C": "compromise",
+            "D": "bilingual"
+          },
+          "correct_answer": "D",
+          "explanation": "'bilingual' /baɪˈlɪŋɡwəl/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (orient, memorise, compromise) nhấn vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "immigrant",
+            "B": "variant",
+            "C": "ascendant",
+            "D": "relevant"
+          },
+          "correct_answer": "C",
+          "explanation": "'ascendant' /əˈsendənt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (immigrant, variant, relevant) nhấn vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"You couldn't have done it, ______?\" said Arnold accusingly.",
+          "options": {
+            "A": "can't you",
+            "B": "did you",
+            "C": "couldn't you",
+            "D": "could you"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề chính dùng động từ khuyết thiếu phủ định 'couldn't' → câu hỏi đuôi ở dạng khẳng định 'could you?'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "The exhibit showcases a(n) ______ of different artworks during the Renaissance era.",
+          "options": {
+            "A": "kind",
+            "B": "little",
+            "C": "range",
+            "D": "amount"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'a range of + danh từ đếm được số nhiều' (một loạt, nhiều loại tác phẩm nghệ thuật khác nhau).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "All this emotional turmoil is taking a ______ on me! I don't think I can keep up with this any longer!",
+          "options": {
+            "A": "jump",
+            "B": "roll",
+            "C": "hit",
+            "D": "toll"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ cố định: 'take a toll on somebody/something' (gây ảnh hưởng nặng nề, làm kiệt sức).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "______ arrival, the star was immediately crowded ______ a group of reporters wanting to get the dirt on the recent rumours.",
+          "options": {
+            "A": "At - by",
+            "B": "Upon - with",
+            "C": "On - by",
+            "D": "At - with"
+          },
+          "correct_answer": "C",
+          "explanation": "'On arrival' (khi vừa đến nơi) và thể bị động 'was crowded by a group of reporters' (bị vây quanh bởi một nhóm phóng viên; còn 'crowded with' dùng cho nơi chốn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Harrison is asking his professor for feedback on an assignment.\n- Professor: \"Other than some minor flaws in the formatting of your thesis, I think you did an excellent job!\"\n- Harrison: \"______\"",
+          "options": {
+            "A": "I reject your criticism.",
+            "B": "I don't care.",
+            "C": "That's hilarious.",
+            "D": "Thank you, professor."
+          },
+          "correct_answer": "D",
+          "explanation": "Giáo sư khen ngợi bài luận ('I think you did an excellent job!') → đáp lại lịch sự và đúng phép tắc nhất là 'Thank you, professor.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "______ gambling is a bad habit that is difficult to get rid of.",
+          "options": {
+            "A": "Compulsion",
+            "B": "Compulsivity",
+            "C": "Compulsive",
+            "D": "Compulsory"
+          },
+          "correct_answer": "C",
+          "explanation": "Cần tính từ đứng trước danh động từ 'gambling': 'compulsive gambling' (chứng nghiện cờ bạc không kiểm soát được; 'compulsory' nghĩa là bắt buộc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "I wish we ______ more time to explore around the city. I ______ shown you so much more of Hanoi if only we weren't short on time.",
+          "options": {
+            "A": "had - could",
+            "B": "had - could have",
+            "C": "have - could",
+            "D": "have - could have"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước ở hiện tại dùng quá khứ đơn 'had'; vế sau có phân từ hai 'shown' nên bắt buộc dùng 'could have' ('could have shown').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "The 2024 Olympics opening incited a lot of ______ discussion in rather divisive ways.",
+          "options": {
+            "A": "in-person",
+            "B": "public",
+            "C": "communal",
+            "D": "community"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'public discussion' (cuộc thảo luận công khai / tranh luận trong dư luận).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>If you are trapped by the fire and cannot leave the building:</p><ol class='list-decimal pl-5 space-y-1.5'><li>Enter a safe room, preferably one with a window that {{1}} a road.</li><li>Shut the door behind you but don't lock it. Cover the bottom gap of the door with a blanket or rug to prevent smoke {{2}} seeping through.</li><li>If you have access to a phone, call 995 and inform {{3}} operator of your location, what is on fire and if there are others trapped with you.</li><li>If you do not have access to a phone, shout for help from the window. Never attempt to climb out or jump out of the building. Wait {{4}} until help comes.</li></ol>",
+      "passage_title": "What to Do in a Fire",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "overlooks",
+            "B": "oversees",
+            "C": "overwatched",
+            "D": "overviews"
+          },
+          "correct_answer": "A",
+          "explanation": "'a window that overlooks a road' nghĩa là cửa sổ nhìn ra mặt đường ('oversee' là giám sát).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "over",
+            "B": "of",
+            "C": "from",
+            "D": "about"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc cố định: 'prevent somebody/something from + V-ing' (ngăn cản khói lọt qua khe cửa).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Ø (no article)",
+            "B": "a",
+            "C": "an",
+            "D": "the"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng 'the operator' để chỉ nhân viên tổng đài trực đường dây nóng 995 cụ thể trong ngữ cảnh cuộc gọi khẩn cấp.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "anxiously",
+            "B": "patiently",
+            "C": "excitedly",
+            "D": "quietly"
+          },
+          "correct_answer": "B",
+          "explanation": "Khi bị mắc kẹt trong hỏa hoạn, không nên leo hay nhảy ra ngoài mà hãy kiên nhẫn chờ ('Wait patiently') cho đến khi lực lượng cứu hộ đến.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>\"Let's have a picnic lunch in the countryside.\" It is so nice to think about it. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> All around is lovely scenery and in the distance you can see the cows quietly eating the grass.</p><p><b>b.</b> You imagine a beautiful green field with a big tree in the middle which gives some shade from the sun.</p><p><b>c.</b> After a meal of delicious sandwiches and raw fruit, you can imagine lying in the warm sun, then as darkness comes...</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "B",
+          "explanation": "Trình tự hợp lý: (b) Tưởng tượng ra cánh đồng xanh với cái cây lớn tỏa bóng mát → (a) Miêu tả khung cảnh xung quanh và đàn bò gặm cỏ từ xa → (c) Sau bữa ăn trưa thì nằm tắm nắng cho tới khi trời tối dần.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Living in the countryside can be very hard.",
+            "B": "To begin with, it doesn't always happen like this.",
+            "C": "You strap up your basket and drive happily home.",
+            "D": "Finally, you get back home with disappointment."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu (c) kết bằng 'then as darkness comes...' (rồi khi màn đêm buông xuống...) → nối tiếp tự nhiên nhất với câu C ('bạn thu dọn giỏ đồ và vui vẻ lái xe về nhà').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Vietnamese cuisine, known for its freshness and healthy values, is getting {{1}} popular all over the world. It exhibits great diversity but can be {{2}} into three primary categories by location: the north, south, and central regions of the country. Many types of noodles and noodle soups and {{3}} types of spring rolls are popular here. Less use of oil and greater use of fresh vegetables is generally {{4}}. Soy sauce, fish sauce, mint, and basil are popular {{5}} ingredients. Rice is the main crop in all parts of the country, and so also one of the staples. The flavours of Vietnamese food range from spicy and sour to sweet. The Noodle Soup originating in North Vietnam is a noted Vietnamese dish and features rice noodles with beef, chicken, fish, seafood, soup and scallions or bean sprouts as {{6}}. There is vegetarian noodle soup too.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "more and most",
+            "B": "more and more",
+            "C": "more and less",
+            "D": "most and least"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc so sánh tăng tiến với tính từ dài: 'more and more + adj' ('more and more popular' — ngày càng phổ biến).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "sort",
+            "B": "blocked",
+            "C": "taken",
+            "D": "classified"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc bị động 'be classified into' nghĩa là được phân loại thành ba nhóm chính (Bắc, Trung, Nam).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "other",
+            "B": "another",
+            "C": "the other",
+            "D": "the others"
+          },
+          "correct_answer": "A",
+          "explanation": "'other + danh từ đếm được số nhiều' ('other types of spring rolls' — các loại nem/gỏi cuốn khác).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "prefer",
+            "B": "prefers",
+            "C": "preferred",
+            "D": "being preferred"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc bị động thì Hiện tại đơn 'is generally preferred' (thường được ưa chuộng hơn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "easy",
+            "B": "normal",
+            "C": "base",
+            "D": "basic"
+          },
+          "correct_answer": "D",
+          "explanation": "'popular basic ingredients' (những nguyên liệu cơ bản phổ biến như nước tương, nước mắm, rau thơm).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "tradition",
+            "B": "desserts",
+            "C": "mains",
+            "D": "accompaniments"
+          },
+          "correct_answer": "D",
+          "explanation": "'accompaniments' (đồ ăn kèm / gia vị ăn kèm) phù hợp với hành lá và giá đỗ ăn kèm món phở/bún.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"I wonder what I shall make for dinner tonight,\" thought Daniel.",
+          "options": {
+            "A": "Daniel thought about what he should have made for dinner that night.",
+            "B": "Daniel wondered what he should make for dinner that night.",
+            "C": "Daniel thought to wonder what he should make for dinner tonight.",
+            "D": "Daniel wondered what to make for dinner tonight."
+          },
+          "correct_answer": "B",
+          "explanation": "Chuyển sang câu tường thuật: 'shall' → 'should', 'tonight' → 'that night', động từ tường thuật 'wondered' → chọn B.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "She has a reputation for drunk driving.",
+          "options": {
+            "A": "It is a well-known fact that she never drives drunk.",
+            "B": "She's infamous for driving.",
+            "C": "Nobody knows that she drives drunk.",
+            "D": "Everyone knows that she drives drunk."
+          },
+          "correct_answer": "D",
+          "explanation": "'have a reputation for drunk driving' (có tiếng là hay lái xe khi say rượu) đồng nghĩa với 'Everyone knows that she drives drunk.' (B thiếu nghĩa 'drunk').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "If / we / not / come / bus stop / in time / we / miss / bus.",
+          "options": {
+            "A": "If we come to the bus stop in time, we will miss the bus.",
+            "B": "If we hadn't come to the bus stop in time, we will miss the bus.",
+            "C": "If we don't come to the bus stop in time, we miss the bus.",
+            "D": "If we don't come to the bus stop in time, we will miss the bus."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 1 chuẩn ngữ pháp: 'If + S + don't + V, S + will + V' → chọn D.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "She / study / hard / summer / so / not / fall behind / class.",
+          "options": {
+            "A": "She had studied hard in summer so that she doesn't fall behind in class.",
+            "B": "She studied hard during the summer so as to not fall behind in class.",
+            "C": "She studied hardly in the summer so as not to fall behind in class.",
+            "D": "She is studying hard in summer so she isn't falling behind in the class."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu B dùng đúng trạng từ 'hard' (chăm chỉ) và chia thì phù hợp (câu C sai vì 'hardly' nghĩa là hầu như không; câu A và D sai sự hòa hợp thì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": "/exam-media/f25-lt-img33.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Don't use water here.",
+            "B": "Don't turn off the tap.",
+            "C": "Don't touch the faucet in use.",
+            "D": "Don't leave the water tap on after use."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo gạch chéo lên hình vòi nước đang nhỏ giọt mang ý nghĩa tiết kiệm nước, không để vòi nước chảy sau khi dùng xong ('Don't leave the water tap on after use.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": "/exam-media/f25-lt-img34.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "The restaurant is closed all day.",
+            "B": "The restaurant is closed in the morning.",
+            "C": "The restaurant is open in the afternoon.",
+            "D": "The restaurant is open in the morning."
+          },
+          "correct_answer": "D",
+          "explanation": "Thông báo 'RESTAURANT - CLOSED AFTERNOONS' nghĩa là nhà hàng đóng cửa vào các buổi chiều → suy ra nhà hàng mở cửa vào buổi sáng ('The restaurant is open in the morning.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Amy Wyke is one of many new entrepreneurs making the most of the trend in second-hand clothing. It's not all plain sailing, though. As Amy says, \"With so many competitors, you've got to <b><u>find your edge</u></b>. Some sellers specialise in designer labels, for example, or clothing from a particular era. Of course, you have the problem of sourcing the right clothes for your brand. Trends change as well, which could turn around and bite you. Selling a bit of everything, as I do, means I'm not putting all my eggs in one basket, but it means I have to find other ways to attract customers.\"</p><p>\"I've learned important lessons in my work, especially regarding money. I struggled working alone and earning a pittance for ages, thinking <b><u>it</u></b> was more cost-effective than taking on staff. I'm so glad I'm not doing that now, as I'm bringing in far more even while paying out for two people's wages. It's the same with the website. The one I designed was decent enough, but it has really paid off since I took the plunge and paid professionals to improve the design. It doesn't come easily to me, as I'm not naturally a spendthrift.\"</p><p>I asked Amy her thoughts about the future of second-hand clothing. After all, a growing industry in second-hand clothes could hurt the industries that produce new clothes, so potentially, once all our second-hand ones are worn out, we might run out of clothes. Amy is more optimistic, however. \"The second-hand clothing market has brought in a new interest in adapting and redesigning old clothes or making them from scratch. That's something that really died out in the era of chain stores. So, in future, I think I'll be <b><u>stocking</u></b> more of those kinds of clothes, which is great.\"</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt18-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the best title for the passage?",
+          "options": {
+            "A": "Fashion Trends among The Youth",
+            "B": "Fast Fashion",
+            "C": "Second-hand Fashion — a Sustainable Way",
+            "D": "The Story of Amy Wyke"
+          },
+          "correct_answer": "D",
+          "explanation": "Toàn bài xoay quanh câu chuyện kinh doanh, bài học tài chính và góc nhìn của Amy Wyke khi khởi nghiệp với quần áo đã qua sử dụng (không bàn về tính bền vững môi trường) → chọn D.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The phrase \"<u>find your edge</u>\" is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "step out of your comfort zone",
+            "B": "stay stagnant",
+            "C": "stay inside your comfort zone",
+            "D": "find your strengths"
+          },
+          "correct_answer": "D",
+          "explanation": "'find your edge' (tìm ra lợi thế cạnh tranh của mình) gần nghĩa nhất với 'find your strengths' (tìm ra điểm mạnh của bản thân).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What could be disadvantageous when you're working as a second-hand clothing store owner, according to Amy?",
+          "options": {
+            "A": "Some other sellers",
+            "B": "Sourcing clothes is difficult.",
+            "C": "Trends change.",
+            "D": "Clothes sourcing and the fluctuation of trends."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 1 nêu rõ hai khó khăn: 'the problem of sourcing the right clothes for your brand' và 'Trends change as well' → D bao quát đầy đủ cả hai yếu tố.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word \"<u>it</u>\" in paragraph 2 refers to ______.",
+          "options": {
+            "A": "important lessons",
+            "B": "struggling",
+            "C": "taking on staff",
+            "D": "working alone and earning a pittance"
+          },
+          "correct_answer": "D",
+          "explanation": "Trong câu 'I struggled working alone and earning a pittance for ages, thinking it was more cost-effective than taking on staff', 'it' chỉ việc 'working alone and earning a pittance'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What are Amy's feelings about the future of second-hand clothing?",
+          "options": {
+            "A": "She is largely optimistic, but still somewhat doubtful.",
+            "B": "She is wholly optimistic.",
+            "C": "She doesn't consider it.",
+            "D": "She is skeptical."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn cuối viết 'Amy is more optimistic, however' và cô hoàn toàn tích cực về xu hướng tái thiết kế quần áo cũ ('which is great'), không hề tỏ ra nghi ngờ → chọn B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word \"<u>stocking</u>\" is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "storing",
+            "B": "supplying",
+            "C": "divesting",
+            "D": "preparing"
+          },
+          "correct_answer": "C",
+          "explanation": "'stocking' (nhập hàng, tích trữ hàng để bán) trái nghĩa với 'divesting' (bán tháo, thoái vốn, loại bỏ bớt hàng/tài sản).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt18-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Scientific research indicated that experiencing bullying has short and long-term physical, psychological, emotional and academic impact on both victims and perpetrators. Victims of bullying reported poor mental and physical health, more symptoms of anxiety, depression; feeling sad, being lonely; vomiting; sleep disturbance; nightmares, body ache; a headache; abdominal pain, and frequent illnesses. More seriously, depression, violent behavior, and substance abuse are among the most mediated factors between bullying and suicide. {{1}}, peer victimization and low academic performance are often correlated because children who are chronically victimized experience negative emotional and psychological outcomes. {{2}} A recent study among primary school children revealed that verbal bullying among female students was {{3}} poor academic performance on writing skills. Physical bullying is likely to degrade students' performance on numeracy and writing for both males and females. {{4}}, temporary victimization can seriously impair students' academic performance and achievement.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "associated with",
+        "B": "Apart from this",
+        "C": "It can inhibit their engagement in the classroom, thus affecting their academic achievement.",
+        "D": "Although small percentages of students are chronic victims of bullying"
+      },
+      "questions": [
+        {
+          "id": "f25-lt18-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Cần cụm nối đầu câu trước dấu phẩy để chuyển sang tác động học tập ngoài các tác động sức khỏe tâm thần → B ('Apart from this' — Ngoài ra).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Cần một câu hoàn chỉnh giải thích vì sao hệ quả cảm xúc/tâm lý tiêu cực dẫn đến kết quả học tập kém → C ('Điều này có thể cản trở sự tham gia của các em trên lớp, từ đó ảnh hưởng đến thành tích học tập.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'be associated with something' (có liên quan / gắn liền với điều gì) nối giữa 'was' và 'poor academic performance' → chọn A.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt18-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Cần mệnh đề chỉ sự nhượng bộ trước dấu phẩy đối lập 'chronic victims' với 'temporary victimization' → chọn D.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

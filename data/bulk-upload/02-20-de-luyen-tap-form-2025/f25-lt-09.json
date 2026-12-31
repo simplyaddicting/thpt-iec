@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT09",
+  "exam_title": "Đề luyện tập Form 2025 — Test 9",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt09-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "pr<u>o</u>mote",
+            "B": "househ<u>o</u>ld",
+            "C": "ec<u>o</u>system",
+            "D": "l<u>o</u>cate"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân 'o' đầu tiên trong 'promote' /prəˈməʊt/ phát âm là /ə/, còn trong 'household', 'ecosystem', 'locate' phát âm là /əʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "artis<u>a</u>n",
+            "B": "<u>a</u>rmy",
+            "C": "f<u>a</u>ttening",
+            "D": "l<u>a</u>ck"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân 'a' trong 'army' /ˈɑːmi/ phát âm là /ɑː/, còn trong 'artisan' /ˌɑːtɪˈzæn/, 'fattening' /ˈfætənɪŋ/, 'lack' /læk/ phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "village",
+            "B": "function",
+            "C": "hygiene",
+            "D": "downtown"
+          },
+          "correct_answer": "D",
+          "explanation": "'downtown' /ˌdaʊnˈtaʊn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('village', 'function', 'hygiene') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "facility",
+            "B": "community",
+            "C": "delivery",
+            "D": "electrician"
+          },
+          "correct_answer": "D",
+          "explanation": "'electrician' /ˌɪlekˈtrɪʃn/ có trọng âm rơi vào âm tiết thứ 3 (trước hậu tố '-ian'); các từ còn lại ('facility', 'community', 'delivery') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "My sister wishes that her best friend ______ back for her wedding.",
+          "options": {
+            "A": "was",
+            "B": "came",
+            "C": "come",
+            "D": "is"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước cho hiện tại dùng thì Quá khứ đơn (S + wish + S + V2/ed): 'came back for her wedding' (về dự đám cưới của chị ấy); động từ 'be' trong câu ước chuẩn ngữ pháp dùng 'were' thay vì 'was'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Our friends all recommended ______ Inside Out 2.",
+          "options": {
+            "A": "watching",
+            "B": "to watch",
+            "C": "watch",
+            "D": "watched"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'recommend + V-ing' (gợi ý / khuyên làm gì) → 'recommended watching'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Dave and Trang are talking about their flight on the next day.\n- Dave: \"Tomorrow our flight is at 10 a.m. Let's meet at the airport at 8:30. Don't be late.\"\n- Trang: \"______\"",
+          "options": {
+            "A": "OK, I promise I will be there by 8:20.",
+            "B": "Why don't you come and pick me up?",
+            "C": "Great news! Let's celebrate.",
+            "D": "I'd love to sit by the window."
+          },
+          "correct_answer": "A",
+          "explanation": "Đáp lại lời hẹn giờ và dặn không đến muộn của Dave, câu trả lời hứa đến đúng giờ ('OK, I promise I will be there by 8:20.') là phù hợp nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "______ helps manage garbage in an area to keep it clean.",
+          "options": {
+            "A": "A delivery person",
+            "B": "An artisan",
+            "C": "A police officer",
+            "D": "A garbage collector"
+          },
+          "correct_answer": "D",
+          "explanation": "'A garbage collector' (nhân viên thu gom rác) là người giúp xử lý rác thải để giữ khu vực sạch sẽ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "When I ______ school, my family ______ to a new city.",
+          "options": {
+            "A": "finished / moved",
+            "B": "am finishing / moved",
+            "C": "finished / move",
+            "D": "will finish / moves"
+          },
+          "correct_answer": "A",
+          "explanation": "Hai hành động xảy ra nối tiếp nhau trong quá khứ đều chia ở thì Quá khứ đơn → 'finished / moved'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "This old photo ______ me of our last summer in Dalat.",
+          "options": {
+            "A": "reminds",
+            "B": "shares",
+            "C": "tells",
+            "D": "calls"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'remind sb of sth' mang nghĩa gợi nhớ cho ai về điều gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Our family use reusable shopping bags to cut ______ plastic bags.",
+          "options": {
+            "A": "out on",
+            "B": "off",
+            "C": "down on",
+            "D": "down to"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'cut down on sth' nghĩa là cắt giảm tiêu thụ thứ gì (túi ni-lông).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "The teacher was ______ at how fast the students memorized 5 pages in 2 hours.",
+          "options": {
+            "A": "amazing",
+            "B": "surprising",
+            "C": "surprised",
+            "D": "amazed"
+          },
+          "correct_answer": "D",
+          "explanation": "Mô tả cảm xúc kinh ngạc mạnh mẽ của giáo viên trước tốc độ ghi nhớ ấn tượng (5 trang trong 2 giờ) → dùng tính từ đuôi '-ed' mang sắc thái mạnh hơn là 'amazed' ('be amazed at sth').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ul class='list-disc pl-5 space-y-1.5'><li><strong>The Internet is Permanent:</strong> Once you share something online, it may never go away, even {{1}} you delete it.</li><li><strong>Be Selective with Friends:</strong> Only accept friend requests from people you know {{2}} to avoid fake profiles.</li><li><strong>Caution with Links:</strong> Be careful when clicking on links, even from friends. Be skeptical of offers that seem {{3}} good to be true.</li><li><strong>Manage Privacy Settings:</strong> Regularly check your privacy settings to ensure you're only sharing with friends and family.</li><li><strong>Linked Information Across Networks:</strong> Be aware that sharing on one platform (like Instagram) might also share on another (like Facebook), {{4}} on your settings.</li></ul>",
+      "passage_title": "Protecting Yourself on Social Media",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "if",
+            "B": "unless",
+            "C": "while",
+            "D": "although"
+          },
+          "correct_answer": "A",
+          "explanation": "Liên từ 'even if' mang nghĩa 'ngay cả khi' (ngay cả khi bạn đã xóa nó đi).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "person",
+            "B": "personally",
+            "C": "personal",
+            "D": "personality"
+          },
+          "correct_answer": "B",
+          "explanation": "Cần trạng từ bổ nghĩa cho động từ 'know' → 'know personally' (quen biết trực tiếp ngoài đời).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "very",
+            "B": "enough",
+            "C": "too",
+            "D": "more"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ 'too good to be true' (quá tốt đến mức khó tin, đáng ngờ).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "to depend",
+            "B": "depends",
+            "C": "depend",
+            "D": "depending"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm giới từ phân từ 'depending on sth' mang nghĩa 'tùy thuộc vào cái gì'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>On the morning of her birthday, Emma woke up to the smell of fresh coffee and pancakes. As she made her way to the kitchen, her family gathered around the table, singing \"Happy Birthday\". ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> With a mix of excitement and curiosity, she tore off the wrapping paper to reveal a beautiful leather journal.</p><p><b>b.</b> Overwhelmed with joy, she hugged her family, knowing this gift would hold her dreams and adventures.</p><p><b>c.</b> After blowing out the candles on her pancake stack, she noticed a brightly wrapped gift sitting in the corner.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "c-a-b",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự sự kiện hợp lý: (c) Thổi nến trên chồng bánh kếp rồi phát hiện một hộp quà được gói rực rỡ ở góc phòng → (a) Xé giấy gói quà và thấy cuốn sổ bìa da tuyệt đẹp → (b) Vỡ òa hạnh phúc ôm gia đình vì biết món quà này ('this gift') sẽ lưu giữ những ước mơ của mình.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "That evening, she began writing, feeling grateful for people's love.",
+            "B": "The special birthday cake was made by her mom.",
+            "C": "Finally, she opened all her gifts and kept looking at them for hours.",
+            "D": "She wished that her birthday could be an entire week long."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu A ('Tối hôm đó, cô bắt đầu viết nhật ký, cảm thấy biết ơn tình yêu thương của mọi người') kết nối trực tiếp với món quà cuốn sổ bìa da ở trên và khép lại câu chuyện ấm áp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Childhood is one of the most impactful stages in one's life. Your experiences during childhood can {{1}} the way you see and view the world. {{2}} many people view childhood as a light-hearted and happy time, many children also experience adverse childhood experiences, {{3}} are known as childhood trauma. These experiences are often unavoidable, such as the tragic death of a loved one, but can have significant impacts on your child's wellbeing and development. If your child has been the victim or witness of a traumatic event, it is important to support them through their {{4}} process and provide them {{5}} as much help as possible. If trauma is left {{6}}, it can lead to a variety of negative effects on behavior, wellbeing, and mental health.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "shape",
+            "B": "make",
+            "C": "show",
+            "D": "give"
+          },
+          "correct_answer": "A",
+          "explanation": "'shape the way you see and view the world' nghĩa là định hình cách bạn nhìn nhận thế giới.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "When",
+            "B": "Because",
+            "C": "While",
+            "D": "Besides"
+          },
+          "correct_answer": "C",
+          "explanation": "Liên từ 'While' (Trong khi) thể hiện sự tương phản giữa hai vế: nhiều người coi tuổi thơ là thời gian vui vẻ >< nhiều trẻ em lại phải trải qua sang chấn.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "who",
+            "B": "which",
+            "C": "that",
+            "D": "when"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề quan hệ không xác định sau dấu phẩy thay cho danh từ chỉ vật ('adverse childhood experiences') → dùng 'which' (không dùng 'that' sau dấu phẩy).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "heal",
+            "B": "healer",
+            "C": "healing",
+            "D": "healed"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm danh từ cố định: 'healing process' (quá trình chữa lành).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "to",
+            "B": "with",
+            "C": "for",
+            "D": "by"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'provide sb with sth' (cung cấp cho ai cái gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "untreated children in",
+            "B": "children untreated",
+            "C": "untreated in children",
+            "D": "in untreated children"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc bị động 'be left + adj' (bị bỏ mặc trong tình trạng...) → 'If trauma is left untreated in children' (nếu sang chấn ở trẻ em không được điều trị).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"What time does the next bus arrive?\" June said to me.",
+          "options": {
+            "A": "June asked me what time the next bus arrived.",
+            "B": "June asked me what time did the next bus arrive.",
+            "C": "June asks me what time the next bus arrived.",
+            "D": "June asked me what time the next bus would arrive."
+          },
+          "correct_answer": "A",
+          "explanation": "Tường thuật câu hỏi Wh-question: bỏ đảo ngữ trợ động từ, đặt chủ ngữ trước động từ và lùi thì Hiện tại đơn ('does ... arrive') sang Quá khứ đơn ('arrived') → chọn A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "When a natural disaster happens, listening to instructions from local authorities is a must.",
+          "options": {
+            "A": "When a natural disaster happens, you must listening to instructions from local authorities.",
+            "B": "When a natural disaster happen, you must listen to instructions from local authorities.",
+            "C": "When a natural disaster happens, you must to listen to instructions from local authorities.",
+            "D": "When a natural disaster happens, you must listen to instructions from local authorities."
+          },
+          "correct_answer": "D",
+          "explanation": "'is a must' = 'you must + V-inf' (bạn phải làm gì), đồng thời động từ sau chủ ngữ số ít 'a natural disaster' phải thêm '-s' ('happens') → chọn D.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "It / important / take / care / both / physical / mental health.",
+          "options": {
+            "A": "It is important of taking care of both physical and mental health.",
+            "B": "It is important for taking care of both physical and mental health.",
+            "C": "It is important to take care both physical and mental health.",
+            "D": "It is important to take care of both physical and mental health."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'It is + adj + to-V' kết hợp cụm 'take care of' (chăm sóc) và 'both ... and ...' → chọn D.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "We / decide / stay / that / ancient / house / despite / old / facilities.",
+          "options": {
+            "A": "We decided stay in that ancient house despite its old facilities.",
+            "B": "We decided staying in that ancient house despite its old facilities.",
+            "C": "We decided to stay in that ancient house despite it has old facilities.",
+            "D": "We decided to stay in that ancient house despite its old facilities."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'decide + to-V' (quyết định làm gì) và 'despite + cụm danh từ' ('despite its old facilities') → chọn D.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": "/exam-media/f25-lt-img16.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You need to drink at least 8 glasses of water today.",
+            "B": "8 glasses of water is the punishment for forgetting your homework.",
+            "C": "Have you drunk water today?",
+            "D": "You cannot drink more than 8 glasses of water a day."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển nhắc nhở ghi 'Reminder: Don't forget to drink water! Aim for at least 8 glasses of water today.' → bạn cần uống ít nhất 8 cốc nước hôm nay.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": "/exam-media/f25-lt-img17.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Reflecting takes a moment so keep breathing deeply.",
+            "B": "Reflecting is a good way to recharge; however, breathing is not.",
+            "C": "Taking a deep breath is also a good way to recharge.",
+            "D": "Recharging is fine without deep breaths."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi 'Take a moment to breathe deeply and reflect. It's a great way to recharge!' nghĩa là hít thở sâu và suy ngẫm đều là cách tuyệt vời để nạp lại năng lượng → chọn C.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Phao Dat, clay firecracker hurling, is popular in northern Vietnam. It involves throwing clay firecrackers on the ground to create noise. A clay firecracker festival is held in many northern localities every year between the Lunar New Year and April when the locals are not busy with farm work. The event in Hai Duong province is the most famous. It's hard to say when clay firecracker hurling first appeared in Vietnam, but <b><u>legend has it that</u></b> the game began during the construction of the Red River dikes.</p><p>The game invites good harvests and wards off natural disasters. It is believed that the louder the noise of firecrackers is, the more bountiful the crops will be in the coming year. Pham Van Phuc of Quyet Thang commune in Ninh Giang district said, \"Every year, a clay firecracker festival is held between January and the end of March involving all communes and districts. There is a competition almost every day. The competition brings us joy, happiness, good luck, and the hope of a new favorable crop,\" Phuc added.</p><p>During the summer or when they had free time after school, rural children used to knead clay into firecrackers for <b><u>playful</u></b> fights. Before throwing the firecrackers, the children would sing a folk song that goes \"The big bang of firecrackers stirs the entire village...\". The children's folk game eventually became a game for adults and was popular at village festivals. According to people in Minh Duc commune, clay firecrackers began in the time of the Trung sisters from 12 to 43 AD when female General Le Chan asked her soldiers to make clay firecrackers to create loud explosions to threaten foreign invaders. It became a game to play during festivals.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt09-reading-q1",
+          "order_in_group": 1,
+          "prompt": "Where is a clay firecracker festival often held?",
+          "options": {
+            "A": "In the southern localities",
+            "B": "In the northern communities",
+            "C": "On the farm",
+            "D": "Hai Duong Province"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 1 nêu rõ lễ hội pháo đất được tổ chức ở nhiều địa phương miền Bắc ('held in many northern localities'); Hải Dương chỉ là nơi nổi tiếng nhất chứ không phải nơi duy nhất → chọn B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The phrase <u>legend has it that</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "It is legendary that",
+            "B": "According to legends",
+            "C": "A legend says that",
+            "D": "It is reported that"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ 'legend has it that + mệnh đề' (tương truyền rằng / truyền thuyết kể rằng) đồng nghĩa và tương đương cấu trúc trực tiếp với 'A legend says that'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-reading-q3",
+          "order_in_group": 3,
+          "prompt": "Which one is NOT true about the game?",
+          "options": {
+            "A": "The game brings good luck.",
+            "B": "The game teaches people to stop disaster.",
+            "C": "The game invites good harvests.",
+            "D": "The game makes everyone happy."
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc nói trò chơi mang ý nghĩa cầu mùa màng bội thu và xua đuổi thiên tai theo tín ngưỡng dân gian, chứ không hề 'dạy con người cách ngăn chặn thảm họa' → B không đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which of the following statements is TRUE about the clay firecracker game?",
+          "options": {
+            "A": "The festival is held between December and March of the following year.",
+            "B": "The festival involves all communes and districts in many northern provinces.",
+            "C": "The game is no longer a children's game now.",
+            "D": "The bigger the clay firecrackers are, the more bountiful the crops will be next year."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 1 và 2 xác nhận lễ hội được tổ chức ở nhiều địa phương miền Bắc với sự tham gia của tất cả các xã, huyện ('involving all communes and districts'). A sai thời gian, C không được nêu, D sai vì bài nói tiếng nổ càng to ('louder') chứ không phải pháo càng lớn.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-reading-q5",
+          "order_in_group": 5,
+          "prompt": "According to people in Minh Duc Commune, when did clay firecrackers begin?",
+          "options": {
+            "A": "When the Trung sisters were born.",
+            "B": "After 43 AD.",
+            "C": "When Viet soldiers made them to threaten invaders.",
+            "D": "Before 12 AD."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 3 nêu theo người dân xã Minh Đức, pháo đất bắt nguồn từ thời Hai Bà Trưng khi nữ tướng Lê Chân cho binh lính làm pháo đất tạo tiếng nổ lớn uy hiếp quân xâm lược → chọn C.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word <u>playful</u> in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "funny",
+            "B": "fun",
+            "C": "serious",
+            "D": "humorous"
+          },
+          "correct_answer": "C",
+          "explanation": "'playful' (vui đùa, nghịch ngợm) trái nghĩa với 'serious' (nghiêm túc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt09-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 9",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>First and foremost, we must understand that {{1}}, parents react — they pay attention and reach out for help. But if a child seems sad or irritable, or less interested in activities they used to enjoy, they tend to think of it as a phase, or teen angst, or something else that can be ignored. {{2}} Not only does mental health affect physical health, but untreated mental health problems interfere with learning, socialization, self-esteem, and other important aspects of child development that can have lifelong repercussions. And for some children, untreated mental health problems lead to suicide. {{3}}, and take what you see seriously. If your child is showing signs of anxiety or depression, call your doctor. Don't put it off. If your child talks about {{4}}, get help immediately, such as by going to your local emergency room. In this situation, it's better to overreact than underreact.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "if a child has a fever or a persistent cough",
+        "B": "So pay attention",
+        "C": "harming themselves or others",
+        "D": "The mental health of our children is crucial."
+      },
+      "questions": [
+        {
+          "id": "f25-lt09-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Cần mệnh đề điều kiện viết thường sau 'understand that' và trước ', parents react' để đối lập với câu sau 'But if a child seems sad or irritable...' → chọn A.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Cần một câu chủ đề hoàn chỉnh nhấn mạnh tầm quan trọng của sức khỏe tinh thần trẻ em để mở đầu cho phần phân tích tác hại ngay sau đó → chọn D.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Trước ', and take what you see seriously' cần mệnh đề mệnh lệnh viết hoa đầu câu nối kết luận từ câu trước → chọn B ('So pay attention').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt09-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Sau giới từ 'about' cần cụm danh động từ (V-ing) chỉ tình huống khẩn cấp cần đến phòng cấp cứu ngay lập tức → chọn C ('harming themselves or others').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

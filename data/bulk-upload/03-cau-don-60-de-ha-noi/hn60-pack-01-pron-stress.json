@@ -1,0 +1,5963 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "HN60-P1",
+  "exam_title": "Ngân hàng 60 Đề Hà Nội — Phát âm & Trọng âm (Lọc chuẩn 2025)",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "60 DE TIENG ANH VAO 10 HA NOI",
+  "groups": [
+    {
+      "id": "hn60-p1-001",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 1)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-001-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>o</u>ceanic",
+            "B": "rem<u>o</u>te",
+            "C": "<u>o</u>ccasion",
+            "D": "metr<u>o</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'occasion' /əˈkeɪʒn/ phát âm là /ə/; các từ còn lại (oceanic, remote, metro) phát âm là /əʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-002",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 1)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-002-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "fes<u>t</u>ival",
+            "B": "cul<u>t</u>ural",
+            "C": "sculp<u>t</u>ure",
+            "D": "vir<u>t</u>ual"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'festival' /ˈfestɪvl/ phát âm là /t/; các từ còn lại (cultural, sculpture, virtual) phát âm là /tʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-003",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 1)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-003-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "external",
+            "B": "determine",
+            "C": "mysterious",
+            "D": "customer"
+          },
+          "correct_answer": "D",
+          "explanation": "'customer' /ˈkʌstəmə(r)/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (external, determine, mysterious) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-004",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 1)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-004-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "miraculous",
+            "B": "individual",
+            "C": "certificate",
+            "D": "astronomy"
+          },
+          "correct_answer": "B",
+          "explanation": "'individual' /ˌɪndɪˈvɪdʒuəl/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (miraculous, certificate, astronomy) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-005",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 2)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-005-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "f<u>or</u>tress",
+            "B": "f<u>or</u>bid",
+            "C": "aff<u>or</u>d",
+            "D": "<u>or</u>bit"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'forbid' /fəˈbɪd/ phát âm là /ə/; các từ còn lại (fortress, afford, orbit) phát âm là /ɔː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-006",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 2)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-006-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "fa<u>c</u>ilitate",
+            "B": "pro<u>c</u>ess",
+            "C": "offi<u>c</u>ial",
+            "D": "simpli<u>c</u>ity"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'official' /əˈfɪʃl/ phát âm là /ʃ/; các từ còn lại (facilitate, process, simplicity) phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-007",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 2)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-007-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "media",
+            "B": "effect",
+            "C": "measure",
+            "D": "wonder"
+          },
+          "correct_answer": "B",
+          "explanation": "'effect' /ɪˈfekt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (media, measure, wonder) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-008",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 2)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-008-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "recognition",
+            "B": "affordable",
+            "C": "community",
+            "D": "congratulate"
+          },
+          "correct_answer": "A",
+          "explanation": "'recognition' /ˌrekəɡˈnɪʃn/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (affordable, community, congratulate) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-009",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 3)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-009-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "dragon",
+            "B": "factor",
+            "C": "design",
+            "D": "publish"
+          },
+          "correct_answer": "C",
+          "explanation": "'design' /dɪˈzaɪn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (dragon, factor, publish) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-010",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 3)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-010-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "particul<u>ar</u>",
+            "B": "superst<u>ar</u>",
+            "C": "sm<u>ar</u>t",
+            "D": "h<u>ar</u>vest"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'particular' /pəˈtɪkjələ(r)/ phát âm là /ə(r)/; các từ còn lại (superstar, smart, harvest) phát âm là /ɑː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-011",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 3)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-011-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "bo<u>x</u>ing",
+            "B": "lu<u>x</u>urious",
+            "C": "rela<u>x</u>",
+            "D": "gala<u>x</u>y"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'luxurious' /lʌɡˈʒʊəriəs/ phát âm là /ɡʒ/; các từ còn lại (boxing, relax, galaxy) phát âm là /ks/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-012",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 4)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-012-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "majorit<u>y</u>",
+            "B": "simplif<u>y</u>",
+            "C": "s<u>y</u>mbol",
+            "D": "ceremon<u>y</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'simplify' /ˈsɪmplɪfaɪ/ phát âm là /aɪ/; các từ còn lại (majority, symbol, ceremony) phát âm là /i/ hoặc /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-013",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 4)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-013-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>h</u>ighland",
+            "B": "<u>h</u>elpline",
+            "C": "<u>h</u>oney",
+            "D": "ex<u>h</u>ibition"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 'h' trong 'exhibition' /ˌeksɪˈbɪʃn/ là âm câm; các từ còn lại (highland, helpline, honey) phát âm là /h/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-014",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 4)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-014-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "diverse",
+            "B": "circle",
+            "C": "slogan",
+            "D": "poster"
+          },
+          "correct_answer": "A",
+          "explanation": "'diverse' /daɪˈvɜːs/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (circle, slogan, poster) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-015",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 5)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-015-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "fail<u>ure</u>",
+            "B": "inj<u>ure</u>",
+            "C": "sculpt<u>ure</u>",
+            "D": "meas<u>ure</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'failure' /ˈfeɪljə(r)/ phát âm là /jə(r)/; các từ còn lại (injure, sculpture, measure) phát âm là /ə(r)/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-016",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 5)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-016-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "telesc<u>o</u>pe",
+            "B": "f<u>o</u>lk",
+            "C": "n<u>o</u>mad",
+            "D": "c<u>o</u>mpanion"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'companion' /kəmˈpænjən/ phát âm là /ə/; các từ còn lại (telescope, folk, nomad) phát âm là /əʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-017",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 5)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-017-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "solar",
+            "B": "career",
+            "C": "complex",
+            "D": "fiction"
+          },
+          "correct_answer": "B",
+          "explanation": "'career' /kəˈrɪə(r)/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (solar, complex, fiction) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-018",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 5)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-018-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "orphanage",
+            "B": "versatile",
+            "C": "abundant",
+            "D": "discipline"
+          },
+          "correct_answer": "C",
+          "explanation": "'abundant' /əˈbʌndənt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (orphanage, versatile, discipline) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-019",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 6)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-019-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "com<u>ment</u>",
+            "B": "equip<u>ment</u>",
+            "C": "compart<u>ment</u>",
+            "D": "docu<u>ment</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'comment' /ˈkɒment/ phát âm là /ment/; các danh từ còn lại (equipment, compartment, document) phát âm là /mənt/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-020",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 6)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-020-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>e</u>dition",
+            "B": "d<u>e</u>vice",
+            "C": "c<u>e</u>lebrate",
+            "D": "r<u>e</u>place"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'celebrate' /ˈselɪbreɪt/ phát âm là /e/; các từ còn lại (edition, device, replace) phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-021",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 6)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-021-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "sector",
+            "B": "mission",
+            "C": "limit",
+            "D": "affect"
+          },
+          "correct_answer": "D",
+          "explanation": "'affect' /əˈfekt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (sector, mission, limit) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-022",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 6)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-022-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "pagoda",
+            "B": "continent",
+            "C": "disaster",
+            "D": "consumption"
+          },
+          "correct_answer": "B",
+          "explanation": "'continent' /ˈkɒntɪnənt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (pagoda, disaster, consumption) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-023",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 7)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-023-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "volcano<u>es</u>",
+            "B": "postpon<u>es</u>",
+            "C": "approach<u>es</u>",
+            "D": "prepar<u>es</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-es' trong 'approaches' /əˈprəʊtʃɪz/ đứng sau /tʃ/ nên phát âm là /ɪz/; các từ còn lại (volcanoes, postpones, prepares) phát âm là /z/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-024",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 7)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-024-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>ch</u>aotic",
+            "B": "tor<u>ch</u>",
+            "C": "ar<u>ch</u>way",
+            "D": "<u>ch</u>eckout"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'chaotic' /keɪˈɒtɪk/ phát âm là /k/; các từ còn lại (torch, archway, checkout) phát âm là /tʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-025",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 7)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-025-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "pavement",
+            "B": "vacancy",
+            "C": "versatile",
+            "D": "procession"
+          },
+          "correct_answer": "D",
+          "explanation": "'procession' /prəˈseʃn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (pavement, vacancy, versatile) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-026",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 7)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-026-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "exhausted",
+            "B": "fabulous",
+            "C": "hilarious",
+            "D": "embarrassed"
+          },
+          "correct_answer": "B",
+          "explanation": "'fabulous' /ˈfæbjələs/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (exhausted, hilarious, embarrassed) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-027",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 8)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-027-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "metr<u>o</u>politan",
+            "B": "f<u>o</u>ssil",
+            "C": "h<u>o</u>rror",
+            "D": "<u>o</u>ffering"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'metropolitan' /ˌmetrəˈpɒlɪtən/ phát âm là /ə/; các từ còn lại (fossil, horror, offering) phát âm là /ɒ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-028",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 8)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-028-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>con</u>centrate",
+            "B": "<u>con</u>fident",
+            "C": "<u>con</u>testant",
+            "D": "<u>con</u>sequent"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'contestant' /kənˈtestənt/ phát âm là /kən/; các từ còn lại (concentrate, confident, consequent) phát âm là /kɒn/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-029",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 8)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-029-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "violent",
+            "B": "cultural",
+            "C": "assistant",
+            "D": "compliment"
+          },
+          "correct_answer": "C",
+          "explanation": "'assistant' /əˈsɪstənt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (violent, cultural, compliment) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-030",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 8)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-030-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "community",
+            "B": "desirable",
+            "C": "electrical",
+            "D": "habitable"
+          },
+          "correct_answer": "D",
+          "explanation": "'habitable' /ˈhæbɪtəbl/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (community, desirable, electrical) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-031",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 9)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-031-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "f<u>or</u>tune",
+            "B": "acc<u>or</u>ding",
+            "C": "aff<u>or</u>d",
+            "D": "auth<u>or</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'author' /ˈɔːθə(r)/ phát âm là /ə(r)/; các từ còn lại (fortune, according, afford) phát âm là /ɔː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-032",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 9)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-032-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "exam<u>ine</u>",
+            "B": "fam<u>ine</u>",
+            "C": "underl<u>ine</u>",
+            "D": "determ<u>ine</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'underline' /ˌʌndəˈlaɪn/ phát âm là /aɪn/; các từ còn lại (examine, famine, determine) phát âm là /ɪn/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-033",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 9)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-033-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "critic",
+            "B": "review",
+            "C": "safety",
+            "D": "spacecraft"
+          },
+          "correct_answer": "B",
+          "explanation": "'review' /rɪˈvjuː/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (critic, safety, spacecraft) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-034",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 10)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-034-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "auth<u>e</u>ntic",
+            "B": "w<u>e</u>bsite",
+            "C": "sat<u>e</u>llite",
+            "D": "str<u>e</u>ssful"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'satellite' /ˈsætəlaɪt/ phát âm là /ə/; các từ còn lại (authentic, website, stressful) phát âm là /e/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-035",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 10)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-035-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>sc</u>issors",
+            "B": "<u>sc</u>enery",
+            "C": "<u>sc</u>ience",
+            "D": "<u>sc</u>oreboard"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'scoreboard' /ˈskɔːbɔːd/ phát âm là /sk/; các từ còn lại (scissors, scenery, science) phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-036",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 10)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-036-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "recognise",
+            "B": "frustrating",
+            "C": "informal",
+            "D": "astonish"
+          },
+          "correct_answer": "A",
+          "explanation": "'recognise' /ˈrekəɡnaɪz/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (frustrating, informal, astonish) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-037",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 10)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-037-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "particular",
+            "B": "operation",
+            "C": "ability",
+            "D": "commemorate"
+          },
+          "correct_answer": "B",
+          "explanation": "'operation' /ˌɒpəˈreɪʃn/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (particular, ability, commemorate) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-038",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 11)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-038-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>p</u>aper",
+            "B": "recei<u>p</u>t",
+            "C": "com<u>p</u>lain",
+            "D": "envelo<u>p</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 'p' trong 'receipt' /rɪˈsiːt/ là âm câm; các từ còn lại (paper, complain, envelop) phát âm là /p/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-039",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 11)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-039-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "offi<u>c</u>ial",
+            "B": "o<u>c</u>ean",
+            "C": "<u>c</u>onvenient",
+            "D": "pre<u>c</u>ious"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'convenient' /kənˈviːniənt/ phát âm là /k/; các từ còn lại (official, ocean, precious) phát âm là /ʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-040",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 11)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-040-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "secretary",
+            "B": "necessary",
+            "C": "classify",
+            "D": "vocabulary"
+          },
+          "correct_answer": "D",
+          "explanation": "'vocabulary' /vəˈkæbjələri/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (secretary, necessary, classify) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-041",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 12)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-041-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "cl<u>i</u>mate",
+            "B": "p<u>i</u>pe",
+            "C": "tr<u>i</u>ck",
+            "D": "t<u>i</u>dal"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'trick' /trɪk/ phát âm là /ɪ/; các từ còn lại (climate, pipe, tidal) phát âm là /aɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-042",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 12)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-042-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "n<u>u</u>clear",
+            "B": "t<u>u</u>nic",
+            "C": "h<u>u</u>mour",
+            "D": "poll<u>u</u>te"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'pollute' /pəˈluːt/ phát âm là /uː/; các từ còn lại theo giọng Anh-Anh (nuclear, tunic, humour) phát âm là /juː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-043",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 12)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-043-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "yesterday",
+            "B": "applicant",
+            "C": "employment",
+            "D": "uniform"
+          },
+          "correct_answer": "C",
+          "explanation": "'employment' /ɪmˈplɔɪmənt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (yesterday, applicant, uniform) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-044",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 13)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-044-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "cl<u>ear</u>",
+            "B": "d<u>ear</u>",
+            "C": "b<u>ear</u>",
+            "D": "n<u>ear</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'bear' /beə(r)/ phát âm là /eə/; các từ còn lại (clear, dear, near) phát âm là /ɪə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-045",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 13)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-045-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>h</u>obby",
+            "B": "<u>h</u>onest",
+            "C": "<u>h</u>onour",
+            "D": "<u>h</u>our"
+          },
+          "correct_answer": "A",
+          "explanation": "Chữ 'h' trong 'hobby' /ˈhɒbi/ phát âm là /h/; các từ còn lại (honest, honour, hour) có chữ 'h' câm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-046",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 13)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-046-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "intermediate",
+            "B": "documentary",
+            "C": "reputation",
+            "D": "communicate"
+          },
+          "correct_answer": "D",
+          "explanation": "'communicate' /kəˈmjuːnɪkeɪt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (intermediate, documentary, reputation) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-047",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 15)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-047-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "net<u>s</u>",
+            "B": "kick<u>s</u>",
+            "C": "cough<u>s</u>",
+            "D": "scissor<u>s</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-s' trong 'scissors' /ˈsɪzəz/ phát âm là /z/; các từ còn lại (nets, kicks, coughs) đứng sau âm vô thanh nên phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-048",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 15)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-048-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>k</u>ing",
+            "B": "<u>k</u>now",
+            "C": "<u>k</u>nock",
+            "D": "<u>k</u>neel"
+          },
+          "correct_answer": "A",
+          "explanation": "Chữ 'k' trong 'king' /kɪŋ/ phát âm là /k/; các từ còn lại (know, knock, kneel) có chữ 'k' câm trước 'n'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-049",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 15)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-049-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "community",
+            "B": "architect",
+            "C": "simplify",
+            "D": "comfortable"
+          },
+          "correct_answer": "A",
+          "explanation": "'community' /kəˈmjuːnəti/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (architect, simplify, comfortable) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-050",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-050-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "w<u>o</u>men",
+            "B": "l<u>o</u>ve",
+            "C": "c<u>o</u>me",
+            "D": "s<u>o</u>me"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'women' /ˈwɪmɪn/ phát âm là /ɪ/; các từ còn lại (love, come, some) phát âm là /ʌ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-051",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-051-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "w<u>ea</u>lth",
+            "B": "h<u>ea</u>d",
+            "C": "br<u>ea</u>d",
+            "D": "st<u>ea</u>l"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'steal' /stiːl/ phát âm là /iː/; các từ còn lại (wealth, head, bread) phát âm là /e/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-052",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-052-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "organize",
+            "B": "conclusion",
+            "C": "available",
+            "D": "ambition"
+          },
+          "correct_answer": "A",
+          "explanation": "'organize' /ˈɔːɡənaɪz/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (conclusion, available, ambition) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-053",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-053-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>th</u>ink",
+            "B": "dep<u>th</u>",
+            "C": "bro<u>th</u>er",
+            "D": "ma<u>th</u>ematics"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'brother' /ˈbrʌðə(r)/ phát âm là /ð/; các từ còn lại (think, depth, mathematics) phát âm là /θ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-054",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-054-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "l<u>au</u>ghter",
+            "B": "c<u>au</u>ght",
+            "C": "t<u>au</u>ght",
+            "D": "d<u>au</u>ghter"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'laughter' /ˈlɑːftə(r)/ phát âm là /ɑː/; các từ còn lại (caught, taught, daughter) phát âm là /ɔː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-055",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-055-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "contain",
+            "B": "achieve",
+            "C": "improve",
+            "D": "visit"
+          },
+          "correct_answer": "D",
+          "explanation": "'visit' /ˈvɪzɪt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (contain, achieve, improve) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-056",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 19)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-056-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "r<u>ea</u>dy",
+            "B": "pl<u>ea</u>se",
+            "C": "<u>Ea</u>ster",
+            "D": "b<u>ea</u>ch"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'ready' /ˈredi/ phát âm là /e/; các từ còn lại (please, Easter, beach) phát âm là /iː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-057",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 19)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-057-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "am<u>ou</u>nt",
+            "B": "sh<u>ou</u>t",
+            "C": "r<u>ou</u>nd",
+            "D": "r<u>ou</u>te"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'route' /ruːt/ phát âm là /uː/; các từ còn lại (amount, shout, round) phát âm là /aʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-058",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-058-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>ch</u>arity",
+            "B": "tea<u>ch</u>er",
+            "C": "<u>Ch</u>ristmas",
+            "D": "<u>ch</u>ildren"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'Christmas' /ˈkrɪsməs/ phát âm là /k/; các từ còn lại (charity, teacher, children) phát âm là /tʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-059",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-059-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "hi<u>s</u>tory",
+            "B": "di<u>s</u>aster",
+            "C": "exten<u>s</u>ive",
+            "D": "be<u>s</u>ide"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'disaster' /dɪˈzɑːstə(r)/ phát âm là /z/; các từ còn lại (history, extensive, beside) phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-060",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Khởi động Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-060-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "damage",
+            "B": "destroy",
+            "C": "erupt",
+            "D": "describe"
+          },
+          "correct_answer": "A",
+          "explanation": "'damage' /ˈdæmɪdʒ/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (destroy, erupt, describe) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-061",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 1)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-061-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "tri<u>ed</u>",
+            "B": "obey<u>ed</u>",
+            "C": "clean<u>ed</u>",
+            "D": "ask<u>ed</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-ed' trong 'asked' /ɑːskt/ đứng sau âm vô thanh /k/ nên phát âm là /t/; các từ còn lại (tried, obeyed, cleaned) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-062",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 1)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-062-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "n<u>ea</u>r",
+            "B": "f<u>ea</u>r",
+            "C": "b<u>ea</u>r",
+            "D": "d<u>ea</u>r"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'bear' /beə(r)/ phát âm là /eə/; các từ còn lại (near, fear, dear) phát âm là /ɪə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-063",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 1)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-063-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "correct",
+            "B": "provide",
+            "C": "produce",
+            "D": "finish"
+          },
+          "correct_answer": "D",
+          "explanation": "'finish' /ˈfɪnɪʃ/ có trọng âm rơi vào âm tiết thứ 1; các động từ còn lại (correct, provide, produce) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-064",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 1)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-064-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "engineer",
+            "B": "national",
+            "C": "architect",
+            "D": "scientist"
+          },
+          "correct_answer": "A",
+          "explanation": "'engineer' /ˌendʒɪˈnɪə(r)/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (national, architect, scientist) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-065",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 2)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-065-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "r<u>i</u>ckshaw",
+            "B": "carn<u>i</u>val",
+            "C": "c<u>i</u>tadel",
+            "D": "<u>i</u>sland"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'island' /ˈaɪlənd/ phát âm là /aɪ/; các từ còn lại (rickshaw, carnival, citadel) phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-066",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 2)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-066-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "pass<u>ed</u>",
+            "B": "realiz<u>ed</u>",
+            "C": "wish<u>ed</u>",
+            "D": "touch<u>ed</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Đuôi '-ed' trong 'realized' /ˈrɪəlaɪzd/ đứng sau âm hữu thanh /z/ nên phát âm là /d/; các từ còn lại (passed, wished, touched) phát âm là /t/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-067",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 2)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-067-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "unemployment",
+            "B": "afternoon",
+            "C": "overweight",
+            "D": "parallel"
+          },
+          "correct_answer": "D",
+          "explanation": "'parallel' /ˈpærəlel/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (unemployment, afternoon, overweight) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-068",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 2)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-068-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "intelligent",
+            "B": "population",
+            "C": "opportunity",
+            "D": "economics"
+          },
+          "correct_answer": "A",
+          "explanation": "'intelligent' /ɪnˈtelɪdʒənt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (population, opportunity, economics) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-069",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 3)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-069-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "hate<u>s</u>",
+            "B": "work<u>s</u>",
+            "C": "stop<u>s</u>",
+            "D": "live<u>s</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-s' trong 'lives' /lɪvz/ đứng sau âm hữu thanh /v/ nên phát âm là /z/; các từ còn lại (hates, works, stops) phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-070",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 3)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-070-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "s<u>ch</u>ool",
+            "B": "<u>ch</u>ild",
+            "C": "<u>ch</u>eese",
+            "D": "<u>ch</u>urch"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'school' /skuːl/ phát âm là /k/; các từ còn lại (child, cheese, church) phát âm là /tʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-071",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 3)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-071-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "recent",
+            "B": "suggest",
+            "C": "apply",
+            "D": "divide"
+          },
+          "correct_answer": "A",
+          "explanation": "'recent' /ˈriːsnt/ có trọng âm rơi vào âm tiết thứ 1; các động từ còn lại (suggest, apply, divide) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-072",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 3)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-072-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "expensive",
+            "B": "official",
+            "C": "impossible",
+            "D": "beautiful"
+          },
+          "correct_answer": "D",
+          "explanation": "'beautiful' /ˈbjuːtɪfl/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (expensive, official, impossible) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-073",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 4)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-073-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "leave<u>s</u>",
+            "B": "song<u>s</u>",
+            "C": "desert<u>s</u>",
+            "D": "knive<u>s</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-s' trong 'deserts' /ˈdezəts/ đứng sau âm vô thanh /t/ nên phát âm là /s/; các từ còn lại (leaves, songs, knives) phát âm là /z/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-074",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 4)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-074-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>ch</u>alk",
+            "B": "<u>ch</u>emistry",
+            "C": "<u>ch</u>apter",
+            "D": "approa<u>ch</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'chemistry' /ˈkemɪstri/ phát âm là /k/; các từ còn lại (chalk, chapter, approach) phát âm là /tʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-075",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 4)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-075-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "question",
+            "B": "investigate",
+            "C": "motorcycle",
+            "D": "notice"
+          },
+          "correct_answer": "B",
+          "explanation": "'investigate' /ɪnˈvestɪɡeɪt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (question, motorcycle, notice) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-076",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 4)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-076-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "comfortable",
+            "B": "restaurant",
+            "C": "informal",
+            "D": "special"
+          },
+          "correct_answer": "C",
+          "explanation": "'informal' /ɪnˈfɔːml/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (comfortable, restaurant, special) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-077",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 5)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-077-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "watch<u>es</u>",
+            "B": "miss<u>es</u>",
+            "C": "mak<u>es</u>",
+            "D": "wish<u>es</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-es' trong 'makes' /meɪks/ phát âm là /s/; các từ còn lại (watches, misses, wishes) phát âm là /ɪz/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-078",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 5)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-078-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "b<u>oo</u>k",
+            "B": "p<u>oo</u>l",
+            "C": "sch<u>oo</u>l",
+            "D": "s<u>oo</u>n"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'book' /bʊk/ phát âm là /ʊ/; các từ còn lại (pool, school, soon) phát âm là /uː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-079",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 5)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-079-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "suggested",
+            "B": "remember",
+            "C": "restaurant",
+            "D": "increase"
+          },
+          "correct_answer": "C",
+          "explanation": "'restaurant' /ˈrestrɒnt/ có trọng âm rơi vào âm tiết thứ 1; các động từ còn lại (suggested, remember, increase /ɪnˈkriːs/) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-080",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 5)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-080-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "population",
+            "B": "government",
+            "C": "understand",
+            "D": "scientific"
+          },
+          "correct_answer": "B",
+          "explanation": "'government' /ˈɡʌvənmənt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (population, understand, scientific) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-081",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 6)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-081-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "arrang<u>ed</u>",
+            "B": "want<u>ed</u>",
+            "C": "climb<u>ed</u>",
+            "D": "stay<u>ed</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Đuôi '-ed' trong 'wanted' /ˈwɒntɪd/ đứng sau âm /t/ nên phát âm là /ɪd/; các từ còn lại (arranged, climbed, stayed) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-082",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 6)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-082-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "laz<u>y</u>",
+            "B": "stick<u>y</u>",
+            "C": "suppl<u>y</u>",
+            "D": "bagg<u>y</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'supply' /səˈplaɪ/ phát âm là /aɪ/; các từ còn lại (lazy, sticky, baggy) phát âm là /i/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-083",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 6)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-083-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "habitat",
+            "B": "athletics",
+            "C": "interview",
+            "D": "memory"
+          },
+          "correct_answer": "B",
+          "explanation": "'athletics' /æθˈletɪks/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (habitat, interview, memory) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-084",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 6)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-084-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "benefit",
+            "B": "commercial",
+            "C": "encourage",
+            "D": "embroider"
+          },
+          "correct_answer": "A",
+          "explanation": "'benefit' /ˈbenɪfɪt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (commercial, encourage, embroider) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-085",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 7)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-085-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "volcan<u>o</u>",
+            "B": "l<u>o</u>cate",
+            "C": "<u>o</u>versleep",
+            "D": "ic<u>o</u>n"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'icon' /ˈaɪkɒn/ phát âm là /ɒ/; các từ còn lại (volcano, locate, oversleep) phát âm là /əʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-086",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 7)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-086-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "clos<u>ed</u>",
+            "B": "look<u>ed</u>",
+            "C": "rain<u>ed</u>",
+            "D": "follow<u>ed</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Đuôi '-ed' trong 'looked' /lʊkt/ đứng sau âm vô thanh /k/ nên phát âm là /t/; các từ còn lại (closed, rained, followed) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-087",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 7)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-087-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "surface",
+            "B": "remind",
+            "C": "wander",
+            "D": "spacecraft"
+          },
+          "correct_answer": "B",
+          "explanation": "'remind' /rɪˈmaɪnd/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (surface, wander, spacecraft) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-088",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 7)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-088-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "minority",
+            "B": "expedition",
+            "C": "technology",
+            "D": "commitment"
+          },
+          "correct_answer": "B",
+          "explanation": "'expedition' /ˌekspəˈdɪʃn/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (minority, technology, commitment) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-089",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 8)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-089-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "gr<u>a</u>te",
+            "B": "st<u>a</u>ple",
+            "C": "marin<u>a</u>te",
+            "D": "sh<u>a</u>llot"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'shallot' /ʃəˈlɒt/ phát âm là /ə/; các từ còn lại (grate, staple, marinate) phát âm là /eɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-090",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 8)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-090-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "dial<u>s</u>",
+            "B": "call<u>s</u>",
+            "C": "talk<u>s</u>",
+            "D": "play<u>s</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-s' trong 'talks' /tɔːks/ đứng sau âm vô thanh /k/ nên phát âm là /s/; các từ còn lại (dials, calls, plays) phát âm là /z/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-091",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 8)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-091-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "fashion",
+            "B": "pattern",
+            "C": "symbol",
+            "D": "design"
+          },
+          "correct_answer": "D",
+          "explanation": "'design' /dɪˈzaɪn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (fashion, pattern, symbol) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-092",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 8)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-092-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "prisoner",
+            "B": "disaster",
+            "C": "agency",
+            "D": "president"
+          },
+          "correct_answer": "B",
+          "explanation": "'disaster' /dɪˈzɑːstə(r)/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (prisoner, agency, president) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-093",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 9)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-093-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "g<u>ar</u>bage",
+            "B": "stand<u>ar</u>d",
+            "C": "sol<u>ar</u>",
+            "D": "lun<u>ar</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'garbage' /ˈɡɑːbɪdʒ/ phát âm là /ɑː/; các từ còn lại (standard, solar, lunar) phát âm là /ə(r)/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-094",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 9)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-094-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "work<u>ed</u>",
+            "B": "want<u>ed</u>",
+            "C": "stopp<u>ed</u>",
+            "D": "ask<u>ed</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Đuôi '-ed' trong 'wanted' /ˈwɒntɪd/ đứng sau âm /t/ nên phát âm là /ɪd/; các từ còn lại (worked, stopped, asked) phát âm là /t/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-095",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 9)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-095-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "dancer",
+            "B": "cycling",
+            "C": "traffic",
+            "D": "balloon"
+          },
+          "correct_answer": "D",
+          "explanation": "'balloon' /bəˈluːn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (dancer, cycling, traffic) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-096",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 9)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-096-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "develop",
+            "B": "introduce",
+            "C": "discover",
+            "D": "continue"
+          },
+          "correct_answer": "B",
+          "explanation": "'introduce' /ˌɪntrəˈdjuːs/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (develop, discover, continue) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-097",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 10)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-097-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "walk<u>ed</u>",
+            "B": "finish<u>ed</u>",
+            "C": "fix<u>ed</u>",
+            "D": "mend<u>ed</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-ed' trong 'mended' /ˈmendɪd/ đứng sau âm /d/ nên phát âm là /ɪd/; các từ còn lại (walked, finished, fixed) phát âm là /t/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-098",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 10)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-098-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "sp<u>e</u>nd",
+            "B": "inv<u>e</u>nt",
+            "C": "m<u>e</u>dia",
+            "D": "acc<u>e</u>ss"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'media' /ˈmiːdiə/ phát âm là /iː/; các từ còn lại (spend, invent, access) phát âm là /e/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-099",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 10)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-099-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "typhoon",
+            "B": "disaster",
+            "C": "temperature",
+            "D": "experience"
+          },
+          "correct_answer": "C",
+          "explanation": "'temperature' /ˈtemprətʃə(r)/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (typhoon, disaster, experience) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-100",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 10)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-100-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "eruption",
+            "B": "tornado",
+            "C": "predict",
+            "D": "snowstorm"
+          },
+          "correct_answer": "D",
+          "explanation": "'snowstorm' /ˈsnəʊstɔːm/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (eruption, tornado, predict) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-101",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 12)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-101-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "laugh<u>ed</u>",
+            "B": "miss<u>ed</u>",
+            "C": "wast<u>ed</u>",
+            "D": "dropp<u>ed</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-ed' trong 'wasted' /ˈweɪstɪd/ đứng sau âm /t/ nên phát âm là /ɪd/; các từ còn lại (laughed, missed, dropped) phát âm là /t/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-102",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 12)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-102-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "l<u>ea</u>k",
+            "B": "b<u>ea</u>ch",
+            "C": "l<u>ea</u>f",
+            "D": "gr<u>ea</u>t"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'great' /ɡreɪt/ phát âm là /eɪ/; các từ còn lại (leak, beach, leaf) phát âm là /iː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-103",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 12)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-103-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "account",
+            "B": "conserve",
+            "C": "install",
+            "D": "faucet"
+          },
+          "correct_answer": "D",
+          "explanation": "'faucet' /ˈfɔːsɪt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (account, conserve, install) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-104",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 12)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-104-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "energy",
+            "B": "natural",
+            "C": "appliance",
+            "D": "furniture"
+          },
+          "correct_answer": "C",
+          "explanation": "'appliance' /əˈplaɪəns/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (energy, natural, furniture) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-105",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 13)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-105-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "open<u>ed</u>",
+            "B": "clos<u>ed</u>",
+            "C": "contain<u>ed</u>",
+            "D": "finish<u>ed</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-ed' trong 'finished' /ˈfɪnɪʃt/ đứng sau âm vô thanh /ʃ/ nên phát âm là /t/; các từ còn lại (opened, closed, contained) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-106",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 13)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-106-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "p<u>o</u>nd",
+            "B": "p<u>o</u>st",
+            "C": "gh<u>o</u>st",
+            "D": "g<u>o</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'pond' /pɒnd/ phát âm là /ɒ/; các từ còn lại (post, ghost, go) phát âm là /əʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-107",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 13)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-107-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "admit",
+            "B": "suggest",
+            "C": "remind",
+            "D": "manage"
+          },
+          "correct_answer": "D",
+          "explanation": "'manage' /ˈmænɪdʒ/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (admit, suggest, remind) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-108",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 13)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-108-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "understand",
+            "B": "engineer",
+            "C": "benefit",
+            "D": "Japanese"
+          },
+          "correct_answer": "C",
+          "explanation": "'benefit' /ˈbenɪfɪt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (understand, engineer, Japanese) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-109",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 14)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-109-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "appear<u>ed</u>",
+            "B": "agre<u>ed</u>",
+            "C": "increas<u>ed</u>",
+            "D": "borrow<u>ed</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-ed' trong 'increased' /ɪnˈkriːst/ đứng sau âm vô thanh /s/ nên phát âm là /t/; các từ còn lại (appeared, agreed, borrowed) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-110",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 14)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-110-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "ra<u>th</u>er",
+            "B": "<u>th</u>em",
+            "C": "nei<u>th</u>er",
+            "D": "<u>th</u>ink"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'think' /θɪŋk/ phát âm là /θ/; các từ còn lại (rather, them, neither) phát âm là /ð/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-111",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 14)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-111-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "disease",
+            "B": "humour",
+            "C": "cancer",
+            "D": "treatment"
+          },
+          "correct_answer": "A",
+          "explanation": "'disease' /dɪˈziːz/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (humour, cancer, treatment) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-112",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 14)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-112-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "determine",
+            "B": "consider",
+            "C": "encourage",
+            "D": "overcome"
+          },
+          "correct_answer": "D",
+          "explanation": "'overcome' /ˌəʊvəˈkʌm/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (determine, consider, encourage) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-113",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 15)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-113-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "box<u>es</u>",
+            "B": "wash<u>es</u>",
+            "C": "watch<u>es</u>",
+            "D": "go<u>es</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-es' trong 'goes' /ɡəʊz/ phát âm là /z/; các từ còn lại (boxes, washes, watches) phát âm là /ɪz/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-114",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 15)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-114-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "enou<u>gh</u>",
+            "B": "lau<u>gh</u>",
+            "C": "cou<u>gh</u>",
+            "D": "plou<u>gh</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'plough' /plaʊ/ là âm câm; các từ còn lại (enough, laugh, cough) phát âm là /f/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-115",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 15)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-115-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "study",
+            "B": "apply",
+            "C": "rely",
+            "D": "reply"
+          },
+          "correct_answer": "A",
+          "explanation": "'study' /ˈstʌdi/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (apply, rely, reply) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-116",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 15)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-116-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "energy",
+            "B": "recycle",
+            "C": "logical",
+            "D": "grocery"
+          },
+          "correct_answer": "B",
+          "explanation": "'recycle' /ˌriːˈsaɪkl/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (energy, logical, grocery) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-117",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 16)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-117-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "eat<u>s</u>",
+            "B": "tape<u>s</u>",
+            "C": "live<u>s</u>",
+            "D": "cook<u>s</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-s' trong 'lives' /lɪvz/ đứng sau âm hữu thanh /v/ nên phát âm là /z/; các từ còn lại (eats, tapes, cooks) phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-118",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 16)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-118-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>o</u>fficial",
+            "B": "c<u>o</u>llect",
+            "C": "c<u>o</u>llapse",
+            "D": "c<u>o</u>lony"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'colony' /ˈkɒləni/ phát âm là /ɒ/; các từ còn lại (official, collect, collapse) phát âm là /ə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-119",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 16)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-119-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "inject",
+            "B": "victim",
+            "C": "treatment",
+            "D": "contact"
+          },
+          "correct_answer": "A",
+          "explanation": "'inject' /ɪnˈdʒekt/ có trọng âm rơi vào âm tiết thứ 2; các danh từ còn lại (victim, treatment, contact) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-120",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 16)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-120-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "advertise",
+            "B": "consumption",
+            "C": "history",
+            "D": "influence"
+          },
+          "correct_answer": "B",
+          "explanation": "'consumption' /kənˈsʌmpʃn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (advertise, history, influence) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-121",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-121-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "c<u>u</u>lture",
+            "B": "pop<u>u</u>lar",
+            "C": "reg<u>u</u>lar",
+            "D": "fab<u>u</u>lous"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'culture' /ˈkʌltʃə(r)/ phát âm là /ʌ/; các từ còn lại (popular, regular, fabulous) phát âm là /jə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-122",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-122-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "confl<u>i</u>ct",
+            "B": "forb<u>i</u>dden",
+            "C": "rel<u>i</u>able",
+            "D": "determ<u>i</u>ne"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'reliable' /rɪˈlaɪəbl/ phát âm là /aɪ/; các từ còn lại (conflict, forbidden, determine) phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-123",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-123-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "economics",
+            "B": "inspection",
+            "C": "regulation",
+            "D": "individual"
+          },
+          "correct_answer": "B",
+          "explanation": "'inspection' /ɪnˈspekʃn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (economics, regulation, individual) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-124",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 17)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-124-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "absolute",
+            "B": "important",
+            "C": "responsible",
+            "D": "familiar"
+          },
+          "correct_answer": "A",
+          "explanation": "'absolute' /ˈæbsəluːt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (important, responsible, familiar) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-125",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-125-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "dail<u>y</u>",
+            "B": "simpl<u>y</u>",
+            "C": "appl<u>y</u>",
+            "D": "emergenc<u>y</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'apply' /əˈplaɪ/ phát âm là /aɪ/; các từ còn lại (daily, simply, emergency) phát âm là /i/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-126",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-126-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "tou<u>gh</u>",
+            "B": "thou<u>gh</u>t",
+            "C": "lau<u>gh</u>",
+            "D": "cou<u>gh</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'thought' /θɔːt/ là âm câm; các từ còn lại (tough, laugh, cough) phát âm là /f/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-127",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-127-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "responsive",
+            "B": "bilingual",
+            "C": "attendance",
+            "D": "operate"
+          },
+          "correct_answer": "D",
+          "explanation": "'operate' /ˈɒpəreɪt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (responsive, bilingual, attendance) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-128",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 18)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-128-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "deceive",
+            "B": "sector",
+            "C": "mission",
+            "D": "burden"
+          },
+          "correct_answer": "A",
+          "explanation": "'deceive' /dɪˈsiːv/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (sector, mission, burden) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-129",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 19)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-129-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "weav<u>ed</u>",
+            "B": "wander<u>ed</u>",
+            "C": "publish<u>ed</u>",
+            "D": "inform<u>ed</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-ed' trong 'published' /ˈpʌblɪʃt/ đứng sau âm vô thanh /ʃ/ nên phát âm là /t/; các từ còn lại (weaved, wandered, informed) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-130",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 19)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-130-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "r<u>e</u>liable",
+            "B": "vari<u>e</u>ty",
+            "C": "pr<u>e</u>serve",
+            "D": "r<u>e</u>solve"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'variety' /vəˈraɪəti/ phát âm là /ə/; các từ còn lại (reliable, preserve, resolve) phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-131",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 19)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-131-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "helpline",
+            "B": "massive",
+            "C": "orbit",
+            "D": "career"
+          },
+          "correct_answer": "D",
+          "explanation": "'career' /kəˈrɪə(r)/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (helpline, massive, orbit) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-132",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 19)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-132-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "emergency",
+            "B": "illiterate",
+            "C": "independence",
+            "D": "machinery"
+          },
+          "correct_answer": "C",
+          "explanation": "'independence' /ˌɪndɪˈpendəns/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (emergency, illiterate, machinery) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-133",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-133-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "under<u>g</u>round",
+            "B": "packa<u>g</u>ing",
+            "C": "<u>g</u>lobal",
+            "D": "<u>g</u>alaxy"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'packaging' /ˈpækɪdʒɪŋ/ phát âm là /dʒ/; các từ còn lại (underground, global, galaxy) phát âm là /ɡ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-134",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-134-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "ch<u>a</u>nnel",
+            "B": "<u>a</u>ccess",
+            "C": "volc<u>a</u>no",
+            "D": "attr<u>a</u>ction"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'volcano' /vɒlˈkeɪnəʊ/ phát âm là /eɪ/; các từ còn lại (channel, access, attraction) phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-135",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-135-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "support",
+            "B": "precise",
+            "C": "explore",
+            "D": "system"
+          },
+          "correct_answer": "D",
+          "explanation": "'system' /ˈsɪstəm/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (support, precise, explore) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-136",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 20)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-136-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "scientific",
+            "B": "adventurous",
+            "C": "alternative",
+            "D": "contaminate"
+          },
+          "correct_answer": "A",
+          "explanation": "'scientific' /ˌsaɪənˈtɪfɪk/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (adventurous, alternative, contaminate) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-137",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 21)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-137-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "vill<u>age</u>",
+            "B": "lugg<u>age</u>",
+            "C": "p<u>age</u>",
+            "D": "dam<u>age</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'page' /peɪdʒ/ phát âm là /eɪdʒ/; các từ còn lại (village, luggage, damage) phát âm là /ɪdʒ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-138",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 21)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-138-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "s<u>i</u>mmer",
+            "B": "gr<u>i</u>ll",
+            "C": "wh<u>i</u>sk",
+            "D": "sl<u>i</u>ce"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'slice' /slaɪs/ phát âm là /aɪ/; các từ còn lại (simmer, grill, whisk) phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-139",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 21)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-139-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "bilingual",
+            "B": "magnificent",
+            "C": "inaccessible",
+            "D": "promote"
+          },
+          "correct_answer": "C",
+          "explanation": "'inaccessible' /ˌɪnækˈsesəbl/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (bilingual, magnificent, promote) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-140",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 21)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-140-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "effective",
+            "B": "efficiency",
+            "C": "appliance",
+            "D": "innovation"
+          },
+          "correct_answer": "D",
+          "explanation": "'innovation' /ˌɪnəˈveɪʃn/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (effective, efficiency, appliance) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-141",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 22)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-141-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "fluent",
+            "B": "language",
+            "C": "explore",
+            "D": "massive"
+          },
+          "correct_answer": "C",
+          "explanation": "'explore' /ɪkˈsplɔː(r)/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (fluent, language, massive) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-142",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 22)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-142-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "immersion",
+            "B": "multinational",
+            "C": "flexibility",
+            "D": "inaccessible"
+          },
+          "correct_answer": "A",
+          "explanation": "'immersion' /ɪˈmɜːʃn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (multinational, flexibility, inaccessible) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-143",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 23)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-143-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "adolescence",
+            "B": "multicultural",
+            "C": "metropolitan",
+            "D": "limestone"
+          },
+          "correct_answer": "D",
+          "explanation": "'limestone' /ˈlaɪmstəʊn/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (adolescence, multicultural, metropolitan) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-144",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 23)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-144-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "factor",
+            "B": "event",
+            "C": "complex",
+            "D": "tunnel"
+          },
+          "correct_answer": "B",
+          "explanation": "'event' /ɪˈvent/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (factor, complex, tunnel) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-145",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 23)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-145-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "f<u>a</u>bulous",
+            "B": "<u>a</u>dministrative",
+            "C": "par<u>a</u>dise",
+            "D": "urb<u>a</u>n"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'fabulous' /ˈfæbjələs/ phát âm là /æ/; các từ còn lại (administrative, paradise, urban) phát âm là /ə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-146",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 24)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-146-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "touchdown",
+            "B": "package",
+            "C": "sightseeing",
+            "D": "hotel"
+          },
+          "correct_answer": "D",
+          "explanation": "'hotel' /həʊˈtel/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (touchdown, package, sightseeing) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-147",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 24)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-147-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "sav<u>ed</u>",
+            "B": "help<u>ed</u>",
+            "C": "look<u>ed</u>",
+            "D": "reduc<u>ed</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Đuôi '-ed' trong 'saved' /seɪvd/ đứng sau âm hữu thanh /v/ nên phát âm là /d/; các từ còn lại (helped, looked, reduced) phát âm là /t/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-148",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 24)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-148-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "ques<u>tion</u>",
+            "B": "accommoda<u>tion</u>",
+            "C": "informa<u>tion</u>",
+            "D": "na<u>tion</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'question' /ˈkwestʃən/ phát âm là /tʃən/; các từ còn lại (accommodation, information, nation) phát âm là /ʃn/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-149",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 25)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-149-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "pollution",
+            "B": "visit",
+            "C": "listen",
+            "D": "open"
+          },
+          "correct_answer": "A",
+          "explanation": "'pollution' /pəˈluːʃn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (visit, listen, open) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-150",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 26)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-150-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "bamboo",
+            "B": "coffee",
+            "C": "career",
+            "D": "Chinese"
+          },
+          "correct_answer": "B",
+          "explanation": "'coffee' /ˈkɒfi/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (bamboo, career, Chinese) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-151",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 26)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-151-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "b<u>i</u>lingual",
+            "B": "d<u>i</u>alect",
+            "C": "s<u>i</u>mmer",
+            "D": "p<u>i</u>le-up"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'simmer' /ˈsɪmə(r)/ phát âm là /ɪ/; các từ còn lại (bilingual, dialect, pile-up) phát âm là /aɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-152",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 26)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-152-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "attrac<u>tion</u>",
+            "B": "exhibi<u>tion</u>",
+            "C": "multina<u>tion</u>al",
+            "D": "ques<u>tion</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'question' /ˈkwestʃən/ phát âm là /tʃən/; các từ còn lại (attraction, exhibition, multinational) phát âm là /ʃn/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-153",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 27)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-153-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "ordinary",
+            "B": "recent",
+            "C": "suggest",
+            "D": "regularly"
+          },
+          "correct_answer": "C",
+          "explanation": "'suggest' /səˈdʒest/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (ordinary, recent, regularly) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-154",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-154-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "bilingual",
+            "B": "contribute",
+            "C": "guarantee",
+            "D": "admission"
+          },
+          "correct_answer": "C",
+          "explanation": "'guarantee' /ˌɡærənˈtiː/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (bilingual, contribute, admission) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-155",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-155-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "translate",
+            "B": "pronounce",
+            "C": "persuade",
+            "D": "borrow"
+          },
+          "correct_answer": "D",
+          "explanation": "'borrow' /ˈbɒrəʊ/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (translate, pronounce, persuade) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-156",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-156-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "se<u>c</u>tor",
+            "B": "finan<u>c</u>ial",
+            "C": "pun<u>c</u>tual",
+            "D": "air<u>c</u>raft"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'financial' /faɪˈnænʃl/ phát âm là /ʃ/; các từ còn lại (sector, punctual, aircraft) phát âm là /k/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-157",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 28)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-157-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "wander<u>ed</u>",
+            "B": "embroider<u>ed</u>",
+            "C": "preserv<u>ed</u>",
+            "D": "embarrass<u>ed</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-ed' trong 'embarrassed' /ɪmˈbærəst/ đứng sau âm vô thanh /s/ nên phát âm là /t/; các từ còn lại (wandered, embroidered, preserved) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-158",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 31)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-158-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "watch<u>es</u>",
+            "B": "go<u>es</u>",
+            "C": "box<u>es</u>",
+            "D": "miss<u>es</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Đuôi '-es' trong 'goes' /ɡəʊz/ phát âm là /z/; các từ còn lại (watches, boxes, misses) phát âm là /ɪz/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-159",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 31)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-159-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "sn<u>a</u>ck",
+            "B": "f<u>a</u>cility",
+            "C": "<u>a</u>ctivity",
+            "D": "h<u>a</u>bit"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'facility' /fəˈsɪləti/ phát âm là /ə/; các từ còn lại (snack, activity, habit) phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-160",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 31)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-160-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "committee",
+            "B": "astounding",
+            "C": "picturesque",
+            "D": "contestant"
+          },
+          "correct_answer": "C",
+          "explanation": "'picturesque' /ˌpɪktʃəˈresk/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (committee, astounding, contestant) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-161",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 31)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-161-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "ancient",
+            "B": "treasure",
+            "C": "historical",
+            "D": "structure"
+          },
+          "correct_answer": "C",
+          "explanation": "'historical' /hɪˈstɒrɪkl/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (ancient, treasure, structure) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-162",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-162-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "phy<u>s</u>ical",
+            "B": "<u>s</u>eek",
+            "C": "<u>s</u>pecific",
+            "D": "we<u>s</u>t"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'physical' /ˈfɪzɪkl/ phát âm là /z/; các từ còn lại (seek, specific, west) phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-163",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-163-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "m<u>o</u>bile",
+            "B": "<u>o</u>ccasion",
+            "C": "c<u>o</u>nnect",
+            "D": "c<u>o</u>mmunicate"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'mobile' /ˈməʊbaɪl/ phát âm là /əʊ/; các từ còn lại (occasion, connect, communicate) phát âm là /ə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-164",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 33)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-164-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "connection",
+            "B": "landscape",
+            "C": "preserve",
+            "D": "security"
+          },
+          "correct_answer": "B",
+          "explanation": "'landscape' /ˈlændskeɪp/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (connection, preserve, security) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-165",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 34)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-165-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "s<u>ch</u>ool",
+            "B": "<u>ch</u>eer",
+            "C": "<u>ch</u>emist",
+            "D": "<u>Ch</u>ristmas"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'cheer' /tʃɪə(r)/ phát âm là /tʃ/; các từ còn lại (school, chemist, Christmas) phát âm là /k/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-166",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 34)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-166-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "min<u>u</u>te",
+            "B": "h<u>u</u>sband",
+            "C": "f<u>u</u>nny",
+            "D": "p<u>u</u>mpkin"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong danh từ 'minute' /ˈmɪnɪt/ phát âm là /ɪ/; các từ còn lại (husband, funny, pumpkin) phát âm là /ʌ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-167",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 34)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-167-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "romantic",
+            "B": "alternate",
+            "C": "service",
+            "D": "holiday"
+          },
+          "correct_answer": "A",
+          "explanation": "'romantic' /rəʊˈmæntɪk/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (động từ alternate /ˈɔːltəneɪt/, service, holiday) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-168",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 34)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-168-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "disaster",
+            "B": "committee",
+            "C": "cartoon",
+            "D": "cinema"
+          },
+          "correct_answer": "D",
+          "explanation": "'cinema' /ˈsɪnəmə/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (disaster, committee, cartoon) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-169",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-169-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "satell<u>i</u>te",
+            "B": "hab<u>i</u>table",
+            "C": "orb<u>i</u>t",
+            "D": "st<u>i</u>mulated"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'satellite' /ˈsætəlaɪt/ phát âm là /aɪ/; các từ còn lại (habitable, orbit, stimulated) phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-170",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-170-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "discu<u>ss</u>ion",
+            "B": "provi<u>s</u>ion",
+            "C": "permi<u>ss</u>ion",
+            "D": "cu<u>sh</u>ion"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'provision' /prəˈvɪʒn/ phát âm là /ʒ/; các từ còn lại (discussion, permission, cushion) phát âm là /ʃ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-171",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-171-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "generation",
+            "B": "entertain",
+            "C": "imagination",
+            "D": "seniority"
+          },
+          "correct_answer": "C",
+          "explanation": "'imagination' /ɪˌmædʒɪˈneɪʃn/ có trọng âm rơi vào âm tiết thứ 4; các từ còn lại (generation, entertain, seniority /ˌsiːniˈɒrəti/) rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-172",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 35)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-172-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "cognitive",
+            "B": "pressure",
+            "C": "abandon",
+            "D": "guidance"
+          },
+          "correct_answer": "C",
+          "explanation": "'abandon' /əˈbændən/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (cognitive, pressure, guidance) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-173",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-173-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "thr<u>ea</u>d",
+            "B": "tr<u>ea</u>t",
+            "C": "pl<u>ea</u>sure",
+            "D": "d<u>ea</u>dline"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'treat' /triːt/ phát âm là /iː/; các từ còn lại (thread, pleasure, deadline) phát âm là /e/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-174",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-174-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "exhaust<u>ed</u>",
+            "B": "employ<u>ed</u>",
+            "C": "behav<u>ed</u>",
+            "D": "consider<u>ed</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Đuôi '-ed' trong 'exhausted' /ɪɡˈzɔːstɪd/ đứng sau âm /t/ nên phát âm là /ɪd/; các từ còn lại (employed, behaved, considered) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-175",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-175-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "custom",
+            "B": "attendant",
+            "C": "postman",
+            "D": "programme"
+          },
+          "correct_answer": "B",
+          "explanation": "'attendant' /əˈtendənt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (custom, postman, programme) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-176",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 36)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-176-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "illiterate",
+            "B": "traditional",
+            "C": "entertainment",
+            "D": "communicate"
+          },
+          "correct_answer": "C",
+          "explanation": "'entertainment' /ˌentəˈteɪnmənt/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (illiterate, traditional, communicate) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-177",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-177-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "b<u>e</u>nd",
+            "B": "l<u>e</u>nd",
+            "C": "wom<u>e</u>n",
+            "D": "sp<u>e</u>nd"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'women' /ˈwɪmɪn/ phát âm là /ɪ/; các từ còn lại (bend, lend, spend) phát âm là /e/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-178",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-178-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "ga<u>th</u>er",
+            "B": "e<u>th</u>nic",
+            "C": "<u>th</u>ere",
+            "D": "al<u>th</u>ough"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'ethnic' /ˈeθnɪk/ phát âm là /θ/; các từ còn lại (gather, there, although) phát âm là /ð/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-179",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-179-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "essential",
+            "B": "furniture",
+            "C": "opposite",
+            "D": "fortunate"
+          },
+          "correct_answer": "A",
+          "explanation": "'essential' /ɪˈsenʃl/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (furniture, opposite, fortunate) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-180",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 37)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-180-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "adolescence",
+            "B": "adulthood",
+            "C": "cognitive",
+            "D": "concentrate"
+          },
+          "correct_answer": "A",
+          "explanation": "'adolescence' /ˌædəˈlesns/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại theo giọng Anh-Anh (adulthood /ˈædʌlthʊd/, cognitive, concentrate) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-181",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 38)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-181-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "f<u>a</u>bulous",
+            "B": "p<u>a</u>cked",
+            "C": "<u>a</u>sset",
+            "D": "c<u>a</u>nal"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'canal' /kəˈnæl/ phát âm là /ə/; các từ còn lại (fabulous, packed, asset) phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-182",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 38)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-182-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "deli<u>c</u>ious",
+            "B": "<u>c</u>ity",
+            "C": "pla<u>c</u>e",
+            "D": "fa<u>c</u>ility"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'delicious' /dɪˈlɪʃəs/ phát âm là /ʃ/; các từ còn lại (city, place, facility) phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-183",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 38)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-183-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "skyscraper",
+            "B": "affordable",
+            "C": "environment",
+            "D": "convenient"
+          },
+          "correct_answer": "A",
+          "explanation": "'skyscraper' /ˈskaɪskreɪpə(r)/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (affordable, environment, convenient) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-184",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 38)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-184-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "resident",
+            "B": "ocean",
+            "C": "metro",
+            "D": "variety"
+          },
+          "correct_answer": "D",
+          "explanation": "'variety' /vəˈraɪəti/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (resident, ocean, metro) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-185",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 39)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-185-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "herit<u>age</u>",
+            "B": "short<u>age</u>",
+            "C": "teen<u>age</u>",
+            "D": "lugg<u>age</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'teenage' /ˈtiːneɪdʒ/ phát âm là /eɪdʒ/; các từ còn lại (heritage, shortage, luggage) phát âm là /ɪdʒ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-186",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 39)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-186-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "s<u>u</u>rround",
+            "B": "j<u>u</u>ngle",
+            "C": "h<u>u</u>sk",
+            "D": "b<u>u</u>ffalo"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'surround' /səˈraʊnd/ phát âm là /ə/; các từ còn lại (jungle, husk, buffalo) phát âm là /ʌ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-187",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 39)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-187-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "November",
+            "B": "December",
+            "C": "October",
+            "D": "January"
+          },
+          "correct_answer": "D",
+          "explanation": "'January' /ˈdʒænjuəri/ có trọng âm rơi vào âm tiết thứ 1; các tháng còn lại (November, December, October) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-188",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 39)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-188-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "brother",
+            "B": "private",
+            "C": "receive",
+            "D": "children"
+          },
+          "correct_answer": "C",
+          "explanation": "'receive' /rɪˈsiːv/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (brother, private, children) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-189",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 40)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-189-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "n<u>a</u>rrow",
+            "B": "h<u>a</u>rrow",
+            "C": "tr<u>a</u>gic",
+            "D": "d<u>a</u>ncing"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'dancing' /ˈdɑːnsɪŋ/ (giọng Anh-Anh) phát âm là /ɑː/; các từ còn lại (narrow, harrow, tragic) phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-190",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 40)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-190-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "rinsele<u>ss</u>",
+            "B": "gue<u>ss</u>",
+            "C": "mi<u>ss</u>ion",
+            "D": "mi<u>ss</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'mission' /ˈmɪʃn/ phát âm là /ʃ/; các từ còn lại (rinseless, guess, miss) phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-191",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 40)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-191-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "turtle",
+            "B": "jellyfish",
+            "C": "cover",
+            "D": "entrapment"
+          },
+          "correct_answer": "D",
+          "explanation": "'entrapment' /ɪnˈtræpmənt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (turtle, jellyfish, cover) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "hn60-p1-192",
+      "section_type": "stress",
+      "sub_type": null,
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "60 Đề HN (Cán đích Đề 40)",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "hn60-p1-192-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "observatory",
+            "B": "historical",
+            "C": "activity",
+            "D": "parabolic"
+          },
+          "correct_answer": "D",
+          "explanation": "'parabolic' /ˌpærəˈbɒlɪk/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (observatory, historical, activity) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

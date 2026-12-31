@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TH18",
+  "exam_title": "Đề Form 2025 (Tổng hợp) — Practice Test 18",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TONG_HOP_PRACTICE_TESTS_1-20.docx",
+  "groups": [
+    {
+      "id": "f25-th18-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "tr<u>a</u>sh",
+            "B": "bl<u>a</u>nket",
+            "C": "f<u>a</u>de",
+            "D": "b<u>a</u>ggy"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'fade' /feɪd/ phát âm là /eɪ/; các từ còn lại ('trash', 'blanket', 'baggy') phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "exchang<u>es</u>",
+            "B": "communicat<u>es</u>",
+            "C": "experienc<u>es</u>",
+            "D": "relax<u>es</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Đuôi '-es' trong 'communicates' /kəˈmjuːnɪkeɪts/ phát âm là /s/ (sau âm /t/); các từ còn lại ('exchanges', 'experiences', 'relaxes') phát âm là /ɪz/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "pagoda",
+            "B": "collection",
+            "C": "institute",
+            "D": "appliance"
+          },
+          "correct_answer": "C",
+          "explanation": "'institute' /ˈɪnstɪtjuːt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('pagoda', 'collection', 'appliance') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "access",
+            "B": "deny",
+            "C": "persuade",
+            "D": "remote"
+          },
+          "correct_answer": "A",
+          "explanation": "'access' /ˈækses/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('deny', 'persuade', 'remote') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Susan: \"Well, it was nice talking to you, but I have to go now.\"\nClara: \"______\"",
+          "options": {
+            "A": "Yes, you are a nice person.",
+            "B": "Why did you go?",
+            "C": "No, it was so much fun.",
+            "D": "Ok, I hope we can chat again soon."
+          },
+          "correct_answer": "D",
+          "explanation": "Đáp lại lời chào tạm biệt lịch sự của Susan, câu trả lời tự nhiên nhất là 'Ok, I hope we can chat again soon.' (Được rồi, hy vọng sớm được trò chuyện với bạn tiếp).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "The denim jacket looks ______ on you, but I'm afraid it's not suitable for the meeting.",
+          "options": {
+            "A": "good",
+            "B": "well",
+            "C": "best",
+            "D": "beautifully"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau động từ nối 'look' dùng tính từ → cụm 'look good on somebody' (trông đẹp/hợp với ai).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "There aren't ______ vehicles in the countryside, so it's a great place to relax.",
+          "options": {
+            "A": "much",
+            "B": "many",
+            "C": "a few",
+            "D": "a little"
+          },
+          "correct_answer": "B",
+          "explanation": "'vehicles' là danh từ đếm được số nhiều trong câu phủ định → dùng 'many'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Some teenagers find it easy ______ friends while playing a sport.",
+          "options": {
+            "A": "doing",
+            "B": "to do",
+            "C": "making",
+            "D": "to make"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'find it + adj + to V' và cụm cố định 'make friends' (kết bạn) → 'to make'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Some people go to shopping centres just to ______ with friends or browse.",
+          "options": {
+            "A": "hang up",
+            "B": "hang out",
+            "C": "hang back",
+            "D": "hang around"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'hang out with friends' (đi chơi, tụ tập với bạn bè).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "I love the ______ on your scarf; they remind me of the flowers and leaves changing color in autumn.",
+          "options": {
+            "A": "colors",
+            "B": "crosses",
+            "C": "patterns",
+            "D": "materials"
+          },
+          "correct_answer": "C",
+          "explanation": "'patterns' (hoa văn, họa tiết) trên chiếc khăn gợi nhớ hình hoa và lá mùa thu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "______ TV now. It's time for bed.",
+          "options": {
+            "A": "Switch on",
+            "B": "Go on",
+            "C": "Turn off",
+            "D": "Look after"
+          },
+          "correct_answer": "C",
+          "explanation": "Đã đến giờ đi ngủ nên phải tắt TV → dùng 'Turn off'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "In some cities, people can't rely ______ the buses to be on time.",
+          "options": {
+            "A": "for",
+            "B": "at",
+            "C": "on",
+            "D": "in"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ cố định 'rely on' (tin cậy vào, dựa vào).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>For a safe camping trip, remember these important rules:</p><ul class='list-disc pl-5 space-y-1.5'><li>{{1}} to bring a first aid kit in case of emergencies.</li><li>Keep your food stored {{2}} from the tent to avoid attracting animals.</li><li>Never leave the campfire {{3}}; always put it out completely before leaving.</li><li>If you see any wild animals, {{4}} calm and move away slowly.</li></ul>",
+      "passage_title": "Camping Safety Rules",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "Forget",
+            "B": "Remember",
+            "C": "Leave",
+            "D": "Send"
+          },
+          "correct_answer": "B",
+          "explanation": "'Remember to bring a first aid kit' (Nhớ mang theo hộp sơ cứu phòng khi khẩn cấp).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "away",
+            "B": "under",
+            "C": "near",
+            "D": "above"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm giới từ 'away from the tent' (xa khỏi lều) để tránh thu hút động vật hoang dã.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "empty",
+            "B": "cold",
+            "C": "unattended",
+            "D": "clean"
+          },
+          "correct_answer": "C",
+          "explanation": "'leave the campfire unattended' (bỏ mặc lửa trại không người trông coi).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "stand",
+            "B": "stay",
+            "C": "be",
+            "D": "feel"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ chuẩn trong quy tắc an toàn: 'stay calm' (giữ bình tĩnh) khi gặp động vật hoang dã.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Our family vacation included visiting several countries and learning about their cultures. Here's what we did. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> In each country, we visited museums, tried local foods, and attended cultural events.</p><p><b>b.</b> We planned our trip to include different countries with rich cultural histories.</p><p><b>c.</b> We took lots of photos and enjoyed learning about the unique traditions and customs of each place.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-b-c",
+            "B": "b-a-c",
+            "C": "c-a-b",
+            "D": "a-c-b"
+          },
+          "correct_answer": "B",
+          "explanation": "Trình tự thời gian hợp lý: (b) Lên kế hoạch chuyến đi qua các quốc gia giàu lịch sử văn hóa → (a) Tại mỗi nước, tham quan bảo tàng, thử đồ ăn địa phương, dự sự kiện văn hóa → (c) Chụp nhiều ảnh và thích thú tìm hiểu phong tục độc đáo của từng nơi.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "We collected souvenirs from each country to remember our trip.",
+            "B": "We met many local people and learned interesting facts about their daily lives.",
+            "C": "The trip was an amazing experience, and we gained a deeper understanding of world cultures.",
+            "D": "We spent a lot of time planning our next vacation to explore even more countries."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu C tổng kết trọn vẹn cảm nhận về chuyến đi và ý nghĩa tìm hiểu văn hóa thế giới, phù hợp nhất làm câu kết đoạn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Hey everyone! This is my first blog post! I want to share some cool things I love {{1}} in my free time! I hope my blog makes you think about starting some new hobbies.</p><p>Books are my best friends! I love getting lost in strange worlds and learning new things from different stories. {{2}} I'm not reading, I enjoy trying out recipes and making meals for my family. It's fun, and sometimes the meals are quite good! I hope I {{3}} able to cook really well one day.</p><p>I love going for walks in parks or forests. I always take my camera with me. The photos are better than with my camera phone. I {{4}} pictures of everything – plants, animals, the clouds.</p><p>I play the guitar and piano. I've played both instruments for a long time, {{5}} I was about six. I'm not very good at either instrument, but I love making music anyway.</p><p>I'm learning Spanish and French as well {{6}} English, and I have email friends around the world. It's exciting to speak to people from different countries.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "having",
+            "B": "doing",
+            "C": "making",
+            "D": "going"
+          },
+          "correct_answer": "B",
+          "explanation": "'things I love doing in my free time' (những điều tôi thích làm vào thời gian rảnh).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "When",
+            "B": "Why",
+            "C": "What",
+            "D": "Where"
+          },
+          "correct_answer": "A",
+          "explanation": "Liên từ chỉ thời gian: 'When I'm not reading' (Khi tôi không đọc sách).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "going to",
+            "B": "will be",
+            "C": "would be",
+            "D": "going to be"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau 'I hope' diễn tả hy vọng trong tương lai ('one day') dùng thì Tương lai đơn: 'will be able to'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "make",
+            "B": "see",
+            "C": "get",
+            "D": "take"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'take pictures' (chụp ảnh).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "for",
+            "B": "since",
+            "C": "after",
+            "D": "before"
+          },
+          "correct_answer": "B",
+          "explanation": "Trong thì Hiện tại hoàn thành, dùng 'since' trước mệnh đề quá khứ đơn chỉ mốc thời gian ('since I was about six').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "to",
+            "B": "for",
+            "C": "as",
+            "D": "from"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm liên từ cố định: 'as well as' (cũng như là).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "It was not until midnight that the noise next door stopped.",
+          "options": {
+            "A": "The noise next door stopped before it was midnight.",
+            "B": "The noise next door only stopped at midnight.",
+            "C": "The next-door neighbours made noise after midnight.",
+            "D": "I wanted the noise next door to stop before midnight."
+          },
+          "correct_answer": "B",
+          "explanation": "'It was not until midnight that...' (Mãi đến nửa đêm thì tiếng ồn mới dừng) tương đương với 'The noise next door only stopped at midnight.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "Forests help release oxygen and absorb carbon dioxide.",
+          "options": {
+            "A": "It's good when forests release oxygen and absorb carbon dioxide.",
+            "B": "Releasing oxygen and absorbing carbon dioxide help forests.",
+            "C": "Forests contribute by releasing oxygen and absorbing carbon dioxide.",
+            "D": "Without forests, we would have no oxygen and carbon dioxide."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu C diễn đạt sát nghĩa nhất vai trò đóng góp của rừng trong việc nhả oxy và hấp thụ khí CO₂.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Mary / ask / me / what / word / UFO / stand / for.",
+          "options": {
+            "A": "Mary asked me what the word UFO standed for.",
+            "B": "Mary ask me what the word UFO stand for.",
+            "C": "Mary asked me what word UFO stood for.",
+            "D": "Mary asked me what the word UFO stood for."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu tường thuật dạng Wh-question ở quá khứ: cần mạo từ 'the' trước 'word UFO' và động từ bất quy tắc 'stand' lùi thì thành 'stood' → câu D đúng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Robots / replace / humans / 30 years' time.",
+          "options": {
+            "A": "Robots will replace humans in 30 years' time.",
+            "B": "Robots will replace humans by 30 years' time.",
+            "C": "Robots are replacing humans for 30 years' time.",
+            "D": "Robots replaced humans in 30 years' time."
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm thời gian tương lai chuẩn: 'in 30 years' time' (trong vòng 30 năm nữa) đi với thì Tương lai đơn 'will replace'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": "/exam-media/f25-th-img13.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You mustn't use the elevator when it is on fire.",
+            "B": "For your safety, do not use the elevator during a fire.",
+            "C": "Three people cannot ride the elevator at the same time during a fire.",
+            "D": "If there is a fire, you don't have to use the elevator."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo có vòng tròn đỏ gạch chéo hình thang máy kèm dòng chữ 'IN CASE OF FIRE – DO NOT USE ELEVATOR' nghĩa là không sử dụng thang máy khi xảy ra hỏa hoạn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": "/exam-media/f25-th-img14.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "The swimming pool opens at 6:30 every morning.",
+            "B": "The swimming pool opens earlier on Sundays.",
+            "C": "The swimming pool opens later during the week.",
+            "D": "The opening hour of the swimming pool on Sunday is 7 a.m."
+          },
+          "correct_answer": "D",
+          "explanation": "Thông báo ghi 'THE SWIMMING POOL OPENS AT 6:30 A.M. EXCEPT SUNDAYS WHEN IT OPENS AT 7 A.M' → giờ mở cửa vào Chủ nhật là 7 giờ sáng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In 1907, a soldier in the British Army called Baden-Powell had the idea of teaching boys some of the skills of living outdoors. He took a group of boys to an island near the south coast of England and taught them how to follow wild animals quietly, camp in the woods, cook food on a campfire and even the amazing skill of making fire without matches. These skills were not necessary for the boys, but Baden-Powell saw the activities as a way to teach young people to work together. He put the boys in a uniform like a soldier.</p><p>A scout is someone who goes out and finds things for people, especially soldiers, like water, food and places to stay. After Baden-Powell wrote a book in 1908 called Scouting for Boys, small scout organisations began to appear around England. When Baden-Powell held a meeting for all these organisations in 1909, some girls came wearing uniforms like the boys and calling themselves 'girl scouts'. One year later, Baden-Powell started two national organisations, one for boys, which he called 'Scouts', and one for girls, which he called 'Guides'.</p><p>The number of groups for boys and girls grew very quickly in Britain and then, just as quickly, around the world. Nowadays, there are more than 30 million scouts and guides in over 150 countries.</p><p>Scouts and guides still learn skills like camping and cooking, but their most important function now is helping communities. They do <b><u>volunteer</u></b> jobs like cleaning up parks, planting trees, helping at local events and visiting old people.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th18-reading-q1",
+          "order_in_group": 1,
+          "prompt": "Who had the idea of teaching boys outdoor skills?",
+          "options": {
+            "A": "A soldier named Baden-Powell",
+            "B": "A scout leader in America",
+            "C": "A teacher in England",
+            "D": "A local farmer"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu mở đầu đoạn 1 nêu rõ: 'In 1907, a soldier in the British Army called Baden-Powell had the idea of teaching boys some of the skills of living outdoors.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-reading-q2",
+          "order_in_group": 2,
+          "prompt": "What was the purpose of putting the boys in uniforms?",
+          "options": {
+            "A": "To make them look like soldiers",
+            "B": "To prepare them for battle",
+            "C": "To help them identify each other",
+            "D": "To make them feel special"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu cuối đoạn 1 nêu: 'He put the boys in a uniform like a soldier.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-reading-q3",
+          "order_in_group": 3,
+          "prompt": "Which of the original activities is the writer most surprised by?",
+          "options": {
+            "A": "Following wild animals quietly",
+            "B": "Making a camp",
+            "C": "Cooking food outdoors",
+            "D": "Lighting a fire"
+          },
+          "correct_answer": "D",
+          "explanation": "Tác giả dùng từ 'even the amazing skill of making fire without matches' (thậm chí kỹ năng đáng kinh ngạc là tạo lửa không cần diêm) để bày tỏ sự ngạc nhiên.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-reading-q4",
+          "order_in_group": 4,
+          "prompt": "How has Baden-Powell's organisation changed since 1910?",
+          "options": {
+            "A": "The members no longer learn the original skills.",
+            "B": "Girls are now allowed to join.",
+            "C": "The boys and girls now wear uniforms.",
+            "D": "Membership is more about service to their community."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn cuối nêu rõ: Hướng đạo sinh vẫn học kỹ năng cũ nhưng chức năng quan trọng nhất hiện nay là giúp đỡ cộng đồng ('their most important function now is helping communities').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What do scouts and guides focus on today?",
+          "options": {
+            "A": "Learning survival skills only",
+            "B": "Helping communities through volunteer work",
+            "C": "Competing in sports",
+            "D": "Traveling to other countries"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 4 nêu họ tập trung vào việc giúp đỡ cộng đồng qua các công việc tình nguyện như dọn công viên, trồng cây, thăm người già.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the OPPOSITE meaning of \"<u>volunteer</u>\" as used in the passage?",
+          "options": {
+            "A": "to help",
+            "B": "to refuse",
+            "C": "to work for pay",
+            "D": "to organise"
+          },
+          "correct_answer": "C",
+          "explanation": "'volunteer' (tình nguyện, làm không công) trái nghĩa với 'to work for pay' (làm việc để nhận lương).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th18-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 18",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Amusement parks are exciting places where people can have fun and enjoy different rides and games. Families often visit these parks during holidays or weekends. {{1}}. They have roller coasters, water slides, and other attractions for both kids and adults. People love the thrill of these rides and the variety of entertainment options available. People enjoy {{2}}. However, amusement parks can be crowded, especially during the summer. Visitors need to be prepared to wait in long lines. {{3}}. Some parks offer fast passes to skip the lines, but they cost extra. Despite these challenges, many people still visit because {{4}}.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "it's a great way to spend time together",
+        "B": "This can be frustrating for families with young children",
+        "C": "These parks offer a lot of excitement",
+        "D": "the experience with friends and family"
+      },
+      "questions": [
+        {
+          "id": "f25-th18-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Cần câu hoàn chỉnh nối giữa việc gia đình đến công viên giải trí và câu liệt kê tàu lượn, máng trượt → C ('These parks offer a lot of excitement').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Sau động từ 'People enjoy' cần một cụm danh từ làm tân ngữ → D ('the experience with friends and family').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "'This' thay cho việc phải xếp hàng chờ đợi lâu ở câu trước → B ('This can be frustrating for families with young children').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th18-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau 'because' cần một mệnh đề hoàn chỉnh nêu lý do mọi người vẫn thích đi công viên giải trí → A ('it's a great way to spend time together').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

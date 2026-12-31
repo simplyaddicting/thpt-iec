@@ -1,0 +1,5560 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "GRAM-P1",
+  "exam_title": "Ngân hàng 25 Chuyên đề Ngữ pháp — Phần 1",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TỖNG HỢP 25 CHUYÊN ĐỀ NGỮ PHÁP",
+  "groups": [
+    {
+      "id": "gram-p1-001",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-001-q1",
+          "order_in_group": 1,
+          "prompt": "Jane ______ law at Harvard for four years now.",
+          "options": {
+            "A": "is studying",
+            "B": "has been studying",
+            "C": "studies",
+            "D": "studied"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì hiện tại hoàn thành tiếp diễn ('has been studying') với 'for four years now' để diễn tả hành động bắt đầu trong quá khứ và vẫn đang tiếp tục ở hiện tại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-002",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-002-q1",
+          "order_in_group": 1,
+          "prompt": "This time tomorrow ______ on the beach sunbathing and drinking freshly squeezed fruit juice!",
+          "options": {
+            "A": "I'll have been lying",
+            "B": "I will lie",
+            "C": "I will be lying",
+            "D": "I will have lain"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng thì tương lai tiếp diễn ('I will be lying') với 'This time tomorrow' để diễn tả hành động đang diễn ra tại một thời điểm cụ thể trong tương lai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-003",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-003-q1",
+          "order_in_group": 1,
+          "prompt": "We ______ for three hours and we are very tired.",
+          "options": {
+            "A": "waited",
+            "B": "have been waiting",
+            "C": "wait",
+            "D": "had waited"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì hiện tại hoàn thành tiếp diễn ('have been waiting') với 'for three hours' để nhấn mạnh hành động kéo dài liên tục và để lại kết quả ở hiện tại ('are very tired').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-004",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-004-q1",
+          "order_in_group": 1,
+          "prompt": "She ______ for hours. That's why her eyes are red now.",
+          "options": {
+            "A": "cried",
+            "B": "has been crying",
+            "C": "was crying",
+            "D": "has cried"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì hiện tại hoàn thành tiếp diễn ('has been crying') để diễn tả hành động kéo dài vừa mới kết thúc và để lại dấu hiệu rõ rệt ở hiện tại ('her eyes are red now').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-005",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-005-q1",
+          "order_in_group": 1,
+          "prompt": "When I last saw him, he ______ in London.",
+          "options": {
+            "A": "is living",
+            "B": "has been living",
+            "C": "was living",
+            "D": "lived"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng thì quá khứ tiếp diễn ('was living') để diễn tả trạng thái đang diễn ra tại một thời điểm xác định trong quá khứ ('When I last saw him').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-006",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-006-q1",
+          "order_in_group": 1,
+          "prompt": "By the time he arrives here tomorrow, they ______ for London.",
+          "options": {
+            "A": "would have left",
+            "B": "will have left",
+            "C": "will left",
+            "D": "are leaving"
+          },
+          "correct_answer": "B",
+          "explanation": "Theo cấu trúc 'By the time + hiện tại đơn, tương lai hoàn thành', dùng 'will have left' để diễn tả hành động sẽ hoàn tất trước một mốc trong tương lai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-007",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-007-q1",
+          "order_in_group": 1,
+          "prompt": "Mr. Pike ______ English at our school for 20 years before he retired last year.",
+          "options": {
+            "A": "had been teaching",
+            "B": "has been teaching",
+            "C": "was teaching",
+            "D": "is teaching"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng thì quá khứ hoàn thành tiếp diễn ('had been teaching') với 'for 20 years before he retired' để diễn tả hành động kéo dài liên tục trước một mốc quá khứ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-008",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-008-q1",
+          "order_in_group": 1,
+          "prompt": "They ______ for Japan at 10.30 tomorrow.",
+          "options": {
+            "A": "will be leaving",
+            "B": "have left",
+            "C": "will have left",
+            "D": "will leave"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng thì tương lai tiếp diễn ('will be leaving') với mốc thời gian cụ thể trong tương lai ('at 10.30 tomorrow') để diễn tả hành động đang diễn ra hoặc theo lịch trình vào lúc đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-009",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-009-q1",
+          "order_in_group": 1,
+          "prompt": "When I ______ to the airport, I realized that I ______ my passport at home.",
+          "options": {
+            "A": "got / had left",
+            "B": "got / left",
+            "C": "had got / had left",
+            "D": "got / was left"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng quá khứ đơn ('got') cho hành động xảy ra sau và quá khứ hoàn thành ('had left') cho hành động xảy ra trước đó (để quên hộ chiếu trước khi tới sân bay).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-010",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-010-q1",
+          "order_in_group": 1,
+          "prompt": "I was angry when you saw me because I ______ with my sister.",
+          "options": {
+            "A": "have been arguing",
+            "B": "had been arguing",
+            "C": "argued",
+            "D": "would argue"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì quá khứ hoàn thành tiếp diễn ('had been arguing') để diễn tả hành động kéo dài trước một thời điểm quá khứ và là nguyên nhân dẫn đến trạng thái lúc đó ('was angry').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-011",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-011-q1",
+          "order_in_group": 1,
+          "prompt": "Call me as soon as you ______ your test results.",
+          "options": {
+            "A": "get",
+            "B": "will get",
+            "C": "will have got",
+            "D": "got"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong mệnh đề trạng ngữ chỉ thời gian với 'as soon as' mang nghĩa tương lai, động từ chia ở thì hiện tại đơn ('get') thay vì dùng 'will'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-012",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-012-q1",
+          "order_in_group": 1,
+          "prompt": "I ______ to Greece until Sally and I went there last summer.",
+          "options": {
+            "A": "have never been",
+            "B": "had never been",
+            "C": "was never being",
+            "D": "were never"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì quá khứ hoàn thành ('had never been') để diễn tả trải nghiệm chưa từng xảy ra tính đến một thời điểm trong quá khứ ('until Sally and I went there last summer').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-013",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-013-q1",
+          "order_in_group": 1,
+          "prompt": "I ______ along the street when I suddenly heard footsteps behind me.",
+          "options": {
+            "A": "was walking",
+            "B": "am walking",
+            "C": "walk",
+            "D": "walked"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng thì quá khứ tiếp diễn ('was walking') để diễn tả hành động đang diễn ra trong quá khứ thì có một hành động khác bất ngờ xen vào ('suddenly heard').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-014",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-014-q1",
+          "order_in_group": 1,
+          "prompt": "He occasionally ______ a headache in the morning.",
+          "options": {
+            "A": "has had",
+            "B": "has",
+            "C": "have",
+            "D": "is having"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì hiện tại đơn ('has') với trạng từ tần suất 'occasionally' và chủ ngữ ngôi thứ ba số ít 'He' để diễn tả sự việc lặp lại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-015",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-015-q1",
+          "order_in_group": 1,
+          "prompt": "I will come and see you before I ______ for America.",
+          "options": {
+            "A": "leave",
+            "B": "will leave",
+            "C": "have left",
+            "D": "left"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong mệnh đề thời gian bắt đầu bằng 'before' chỉ tương lai, động từ chia ở thì hiện tại đơn ('leave') chứ không dùng thì tương lai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-016",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-016-q1",
+          "order_in_group": 1,
+          "prompt": "When the first child was born, they ______ for three years.",
+          "options": {
+            "A": "have been married",
+            "B": "had been married",
+            "C": "will be married",
+            "D": "will have been married"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì quá khứ hoàn thành ('had been married') để diễn tả trạng thái kéo dài được ba năm tính đến một mốc thời gian trong quá khứ ('When the first child was born').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-017",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-017-q1",
+          "order_in_group": 1,
+          "prompt": "It ______ a long time since we were apart. I did not recognize her.",
+          "options": {
+            "A": "is",
+            "B": "has been",
+            "C": "was",
+            "D": "had been"
+          },
+          "correct_answer": "D",
+          "explanation": "Vì bối cảnh câu ở quá khứ ('I did not recognize her'), dùng thì quá khứ hoàn thành ('had been') để diễn tả khoảng thời gian dài đã trôi qua tính đến lúc gặp lại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-018",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-018-q1",
+          "order_in_group": 1,
+          "prompt": "Many of the people who attended Mr. David's funeral ______ him for many years.",
+          "options": {
+            "A": "didn't see",
+            "B": "wouldn't see",
+            "C": "haven't seen",
+            "D": "hadn't seen"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng thì quá khứ hoàn thành ('hadn't seen') để diễn tả việc không gặp mặt kéo dài nhiều năm trước một sự kiện trong quá khứ ('attended Mr. David's funeral').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-019",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-019-q1",
+          "order_in_group": 1,
+          "prompt": "We were both very excited about the visit, as we ______ each other for ages.",
+          "options": {
+            "A": "never saw",
+            "B": "didn't see",
+            "C": "hadn't seen",
+            "D": "haven't seen"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng thì quá khứ hoàn thành ('hadn't seen') với 'for ages' để diễn tả sự việc kéo dài trước một thời điểm trong quá khứ ('We were both very excited').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-020",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-020-q1",
+          "order_in_group": 1,
+          "prompt": "In one year's time, she ______ for this company for 15 years.",
+          "options": {
+            "A": "will be working",
+            "B": "will have been working",
+            "C": "will work",
+            "D": "has worked"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì tương lai hoàn thành tiếp diễn ('will have been working') với 'In one year's time' và 'for 15 years' để nhấn mạnh quá trình liên tục tính đến một mốc tương lai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-021",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-021-q1",
+          "order_in_group": 1,
+          "prompt": "His health has improved a lot since he ______ doing exercises regularly.",
+          "options": {
+            "A": "starts",
+            "B": "started",
+            "C": "has started",
+            "D": "had started"
+          },
+          "correct_answer": "B",
+          "explanation": "Theo cấu trúc 'Hiện tại hoàn thành + since + Quá khứ đơn', động từ sau 'since' chia ở thì quá khứ đơn ('started').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-022",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-022-q1",
+          "order_in_group": 1,
+          "prompt": "She hurt herself while she ______ hide-and-seek with her friends.",
+          "options": {
+            "A": "is playing",
+            "B": "had played",
+            "C": "played",
+            "D": "was playing"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng thì quá khứ tiếp diễn ('was playing') sau 'while' để diễn tả hành động đang diễn ra trong quá khứ thì có sự việc khác xen vào ('hurt herself').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-023",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-023-q1",
+          "order_in_group": 1,
+          "prompt": "What ______ at 9 o'clock last night? I phoned you but couldn't get through to you.",
+          "options": {
+            "A": "did you do",
+            "B": "were you doing",
+            "C": "would you do",
+            "D": "had you done"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì quá khứ tiếp diễn ('were you doing') để hỏi về hành động đang diễn ra tại một thời điểm xác định trong quá khứ ('at 9 o'clock last night').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-024",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-024-q1",
+          "order_in_group": 1,
+          "prompt": "It is raining heavily with rolls of thunder. We ______ such a terrible thunderstorm.",
+          "options": {
+            "A": "would never see",
+            "B": "had never seen",
+            "C": "have never seen",
+            "D": "never see"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng thì hiện tại hoàn thành ('have never seen') trong ngữ cảnh hiện tại ('It is raining heavily') để diễn tả trải nghiệm chưa từng có từ trước đến nay.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-025",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-025-q1",
+          "order_in_group": 1,
+          "prompt": "I ______ my old teacher last week.",
+          "options": {
+            "A": "visited",
+            "B": "visit",
+            "C": "am visiting",
+            "D": "have visited"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng thì quá khứ đơn ('visited') vì có cụm trạng từ chỉ thời gian xác định trong quá khứ ('last week').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-026",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-026-q1",
+          "order_in_group": 1,
+          "prompt": "My brother usually ______ me for help when he has any difficulties with his homework.",
+          "options": {
+            "A": "ask",
+            "B": "asks",
+            "C": "asked",
+            "D": "has asked"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì hiện tại đơn ('asks') với trạng từ tần suất 'usually' và chủ ngữ số ít 'My brother' để diễn tả thói quen ở hiện tại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-027",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-027-q1",
+          "order_in_group": 1,
+          "prompt": "I ______ all of my homework last night.",
+          "options": {
+            "A": "finish",
+            "B": "will finish",
+            "C": "have finished",
+            "D": "finished"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng thì quá khứ đơn ('finished') vì có dấu hiệu thời gian đã chấm dứt trong quá khứ ('last night').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-028",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-028-q1",
+          "order_in_group": 1,
+          "prompt": "Lan ______ learning English a few years ago.",
+          "options": {
+            "A": "starts",
+            "B": "will start",
+            "C": "started",
+            "D": "is starting"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng thì quá khứ đơn ('started') vì có cụm trạng từ chỉ thời gian quá khứ 'a few years ago'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-029",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-029-q1",
+          "order_in_group": 1,
+          "prompt": "Only after she ______ from a severe illness did she realize the importance of good health.",
+          "options": {
+            "A": "would recover",
+            "B": "has recovered",
+            "C": "had recovered",
+            "D": "was recovering"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng thì quá khứ hoàn thành ('had recovered') sau 'Only after' để diễn tả hành động đã hoàn tất trước khi sự việc quá khứ khác xảy ra ('did she realize').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-030",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-030-q1",
+          "order_in_group": 1,
+          "prompt": "Only after the bus ______ for a few miles did Jane realize she was on the wrong route.",
+          "options": {
+            "A": "was running",
+            "B": "had run",
+            "C": "has run",
+            "D": "runs"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì quá khứ hoàn thành ('had run') để diễn tả việc xe buýt đã chạy được vài dặm trước khi Jane nhận ra mình đi nhầm tuyến trong quá khứ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-031",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-031-q1",
+          "order_in_group": 1,
+          "prompt": "The children ______ to bed before their parents came home from work.",
+          "options": {
+            "A": "were all going",
+            "B": "had all gone",
+            "C": "had all been going",
+            "D": "have all gone"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì quá khứ hoàn thành ('had all gone') để diễn tả hành động đã hoàn tất trước một hành động khác trong quá khứ ('before their parents came home').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-032",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-032-q1",
+          "order_in_group": 1,
+          "prompt": "Paul noticed a job advertisement while he ______ along the street.",
+          "options": {
+            "A": "was walking",
+            "B": "would walk",
+            "C": "walked",
+            "D": "had walked"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng thì quá khứ tiếp diễn ('was walking') sau 'while' để diễn tả hành động đang diễn ra trong quá khứ thì có sự việc khác xen vào ('noticed').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-033",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-033-q1",
+          "order_in_group": 1,
+          "prompt": "I haven't met him again since we ______ school ten years ago.",
+          "options": {
+            "A": "have left",
+            "B": "leave",
+            "C": "left",
+            "D": "had left"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau liên từ 'since' chỉ mốc bắt đầu trong quá khứ (kèm 'ten years ago'), động từ chia ở thì quá khứ đơn ('left').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-034",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-034-q1",
+          "order_in_group": 1,
+          "prompt": "For the last 20 years, we ______ significant changes in the world of science and technology.",
+          "options": {
+            "A": "witness",
+            "B": "have witnessed",
+            "C": "witnessed",
+            "D": "are witnessing"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì hiện tại hoàn thành ('have witnessed') với cụm 'For the last 20 years' để diễn tả sự việc kéo dài từ quá khứ đến hiện tại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-035",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-035-q1",
+          "order_in_group": 1,
+          "prompt": "My best friend Lan ______ to England 10 years ago.",
+          "options": {
+            "A": "was moving",
+            "B": "moves",
+            "C": "moved",
+            "D": "has moved"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng thì quá khứ đơn ('moved') vì có trạng từ chỉ thời gian xác định trong quá khứ ('10 years ago').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-036",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-036-q1",
+          "order_in_group": 1,
+          "prompt": "Mr. Pike ______ for this company for more than thirty years, and he intends to stay here until he ______.",
+          "options": {
+            "A": "worked / retires",
+            "B": "works / is retiring",
+            "C": "has been working / retires",
+            "D": "is working / will retire"
+          },
+          "correct_answer": "C",
+          "explanation": "Vế đầu dùng hiện tại hoàn thành tiếp diễn ('has been working') với 'for more than thirty years' vì vẫn tiếp tục làm việc; vế sau dùng hiện tại đơn ('retires') trong mệnh đề thời gian sau 'until'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-037",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-037-q1",
+          "order_in_group": 1,
+          "prompt": "While I ______ at the bus stop, three buses went by in the opposite direction.",
+          "options": {
+            "A": "was waiting",
+            "B": "waited",
+            "C": "had waited",
+            "D": "were waiting"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng thì quá khứ tiếp diễn ('was waiting', hòa hợp với chủ ngữ 'I') sau 'while' để diễn tả hành động đang diễn ra khi hành động khác xen vào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-038",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-038-q1",
+          "order_in_group": 1,
+          "prompt": "By the end of last March, I ______ English for five years.",
+          "options": {
+            "A": "had been studied",
+            "B": "had been studying",
+            "C": "will have been studying",
+            "D": "will have studied"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì quá khứ hoàn thành tiếp diễn thể chủ động ('had been studying') với 'By the end of last March' và 'for five years' để diễn tả quá trình kéo dài tính đến một mốc quá khứ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-039",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-039-q1",
+          "order_in_group": 1,
+          "prompt": "______ Alan for hours but he hasn't answered his mobile. I hope nothing's wrong.",
+          "options": {
+            "A": "I call",
+            "B": "I've been calling",
+            "C": "I'm calling",
+            "D": "called"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng thì hiện tại hoàn thành tiếp diễn ('I've been calling') với 'for hours' để diễn tả hành động lặp đi lặp lại liên tục từ quá khứ đến hiện tại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-040",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-040-q1",
+          "order_in_group": 1,
+          "prompt": "We ______ in silence when he suddenly ______ me to help him.",
+          "options": {
+            "A": "walked - was asking",
+            "B": "were walking - asked",
+            "C": "were walking - was asking",
+            "D": "walked - asked"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng quá khứ tiếp diễn ('were walking') cho hành động đang diễn ra và quá khứ đơn ('asked') cho hành động bất ngờ xen vào ('suddenly').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-041",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-041-q1",
+          "order_in_group": 1,
+          "prompt": "By the time the software ______ on sale next month, the company ______ $2 million on developing it.",
+          "options": {
+            "A": "went - had spent",
+            "B": "will go - has spent",
+            "C": "has gone - will spend",
+            "D": "goes - will have spent"
+          },
+          "correct_answer": "D",
+          "explanation": "Với cấu trúc 'By the time + hiện tại đơn (goes), tương lai hoàn thành (will have spent)' cho mốc tương lai ('next month'), hành động chi tiền sẽ hoàn tất trước khi phần mềm mở bán.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-042",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-042-q1",
+          "order_in_group": 1,
+          "prompt": "When Carol ______ last night, I ______ my favorite show on television.",
+          "options": {
+            "A": "called / was watching",
+            "B": "had called / watched",
+            "C": "called / have watched",
+            "D": "was calling / watched"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng quá khứ đơn ('called') cho hành động xen vào và quá khứ tiếp diễn ('was watching') cho hành động đang diễn ra tối hôm qua.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-043",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-043-q1",
+          "order_in_group": 1,
+          "prompt": "Linda took great photos of butterflies while she ______ in the forest.",
+          "options": {
+            "A": "was hiking",
+            "B": "is hiking",
+            "C": "hiked",
+            "D": "had hiked"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng thì quá khứ tiếp diễn ('was hiking') sau 'while' để diễn tả hành động đang diễn ra trong quá khứ khi Linda chụp ảnh ('took').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-044",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 01: Verb Tenses",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-044-q1",
+          "order_in_group": 1,
+          "prompt": "When I ______ for my sister in front of the supermarket, a strange man came to talk with me.",
+          "options": {
+            "A": "was waiting",
+            "B": "waited",
+            "C": "had waited",
+            "D": "were waiting"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng thì quá khứ tiếp diễn ('was waiting', chia số ít theo 'I') để diễn tả hành động đang diễn ra thì có sự việc khác xen vào ('came').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-045",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-045-q1",
+          "order_in_group": 1,
+          "prompt": "You don't look well. You ______ see a doctor.",
+          "options": {
+            "A": "could",
+            "B": "need to",
+            "C": "are to",
+            "D": "should"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng động từ khuyết thiếu 'should' để đưa ra lời khuyên hợp lý ở hiện tại ('Bạn trông không khỏe, bạn nên đi khám bác sĩ').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-046",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-046-q1",
+          "order_in_group": 1,
+          "prompt": "She ______ home yesterday because her little son was sick.",
+          "options": {
+            "A": "could have stayed",
+            "B": "must have stayed",
+            "C": "had to stay",
+            "D": "should have stayed"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng 'had to + V' ('had to stay') để diễn tả sự bắt buộc phải làm gì trong quá khứ do hoàn cảnh khách quan ('yesterday because her little son was sick').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-047",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-047-q1",
+          "order_in_group": 1,
+          "prompt": "You ______ disturb him during his work!",
+          "options": {
+            "A": "should not",
+            "B": "needn't",
+            "C": "mustn't",
+            "D": "don't have to"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng 'mustn't' để diễn tả sự cấm đoán mạnh mẽ (không được phép làm phiền anh ấy trong lúc làm việc).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-048",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-048-q1",
+          "order_in_group": 1,
+          "prompt": "Though he was ill and weak, he ______ get out of the burning building.",
+          "options": {
+            "A": "was able to",
+            "B": "might",
+            "C": "could",
+            "D": "should"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng 'was able to' (thay vì 'could') để diễn tả khả năng xoay xở, làm được một việc cụ thể trong tình huống khó khăn ở quá khứ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-049",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-049-q1",
+          "order_in_group": 1,
+          "prompt": "______ lending me your CD player for a couple of days?",
+          "options": {
+            "A": "Can you",
+            "B": "Would you mind",
+            "C": "Would you",
+            "D": "Could you"
+          },
+          "correct_answer": "B",
+          "explanation": "Chỉ có cấu trúc yêu cầu lịch sự 'Would you mind + V-ing' đi với danh động từ 'lending'; các đáp án còn lại đều đi với động từ nguyên mẫu không 'to'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-050",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-050-q1",
+          "order_in_group": 1,
+          "prompt": "I don't believe it. It ______ be true.",
+          "options": {
+            "A": "can't",
+            "B": "mustn't",
+            "C": "shouldn't",
+            "D": "wouldn't"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng 'can't + V' để đưa ra suy luận phủ định mang tính chắc chắn ở hiện tại ('Điều đó chắc chắn không thể là sự thật').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-051",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-051-q1",
+          "order_in_group": 1,
+          "prompt": "Jenny's engagement ring is enormous! It ______ have cost a fortune.",
+          "options": {
+            "A": "must",
+            "B": "might",
+            "C": "will",
+            "D": "should"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng 'must have + V3' để đưa ra suy luận chắc chắn về một sự việc đã xảy ra trong quá khứ dựa trên bằng chứng rõ ràng ('nhẫn đính hôn rất to').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-052",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-052-q1",
+          "order_in_group": 1,
+          "prompt": "You ______ to write them today.",
+          "options": {
+            "A": "should",
+            "B": "must",
+            "C": "had",
+            "D": "ought"
+          },
+          "correct_answer": "D",
+          "explanation": "Chỉ có động từ khuyết thiếu 'ought' kết hợp với 'to + V' ('ought to write') để diễn tả lời khuyên hoặc bổn phận nên làm ở hiện tại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-053",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-053-q1",
+          "order_in_group": 1,
+          "prompt": "______ you hand me that pair of scissors, please?",
+          "options": {
+            "A": "May",
+            "B": "Will",
+            "C": "Shall",
+            "D": "Should"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng 'Will you ..., please?' để đưa ra một lời nhờ vả hoặc yêu cầu lịch sự.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-054",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-054-q1",
+          "order_in_group": 1,
+          "prompt": "Jeanette did very badly on the exam. She ______ harder.",
+          "options": {
+            "A": "must have studied",
+            "B": "could have studied",
+            "C": "should have studied",
+            "D": "must studied"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng 'should have + V3' ('should have studied') để diễn tả sự hối tiếc hoặc phê bình về việc lẽ ra nên làm trong quá khứ nhưng đã không làm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-055",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-055-q1",
+          "order_in_group": 1,
+          "prompt": "Marcela didn't come to class yesterday. She ______ an accident.",
+          "options": {
+            "A": "should have had",
+            "B": "must have",
+            "C": "might have",
+            "D": "may have had"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng 'may have + V3' ('may have had') để diễn tả suy đoán có khả năng đã xảy ra trong quá khứ ('yesterday').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-056",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-056-q1",
+          "order_in_group": 1,
+          "prompt": "John still hasn't come out. He ______ everything for the trip now.",
+          "options": {
+            "A": "must have been preparing",
+            "B": "must be preparing",
+            "C": "will be preparing",
+            "D": "will have prepared"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng 'must be + V-ing' ('must be preparing') để đưa ra suy luận chắc chắn về hành động đang diễn ra ngay tại thời điểm nói ('now').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-057",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-057-q1",
+          "order_in_group": 1,
+          "prompt": "Thomas received a warning for speeding. He ______ so fast.",
+          "options": {
+            "A": "shouldn't have driven",
+            "B": "should have",
+            "C": "would have driven",
+            "D": "might have driven"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng 'shouldn't have + V3' ('shouldn't have driven') để diễn tả việc lẽ ra không nên làm trong quá khứ nhưng đã làm rồi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-058",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-058-q1",
+          "order_in_group": 1,
+          "prompt": "The photos are black. The X-ray at the airport ______ them.",
+          "options": {
+            "A": "should have damaged",
+            "B": "would have damaged",
+            "C": "would damage",
+            "D": "must have damaged"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng 'must have + V3' ('must have damaged') để đưa ra suy luận chắc chắn về nguyên nhân đã xảy ra trong quá khứ dựa trên kết quả hiện tại ('The photos are black').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-059",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-059-q1",
+          "order_in_group": 1,
+          "prompt": "Tom didn't do his homework, so the teacher became very angry. He ______ his homework.",
+          "options": {
+            "A": "must have done",
+            "B": "should have done",
+            "C": "might have",
+            "D": "will have done"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng 'should have + V3' ('should have done') để diễn tả việc lẽ ra nên làm trong quá khứ nhưng đã không làm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-060",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-060-q1",
+          "order_in_group": 1,
+          "prompt": "My car stopped on the highway. It ______ out of gas.",
+          "options": {
+            "A": "may run",
+            "B": "must be",
+            "C": "may have run",
+            "D": "should have run"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng 'may have + V3' ('may have run') để diễn tả suy đoán có khả năng đã xảy ra trong quá khứ ('stopped').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-061",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 02: Modal Verbs",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-061-q1",
+          "order_in_group": 1,
+          "prompt": "______ I be here by 6 o'clock? – No, you ______.",
+          "options": {
+            "A": "Shall; mightn't",
+            "B": "Must; needn't",
+            "C": "Will; mayn't",
+            "D": "Might; won't"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu hỏi về sự bắt buộc dùng 'Must I ...?', và khi trả lời phủ định mang nghĩa không cần thiết ta dùng 'No, you needn't'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-062",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-062-q1",
+          "order_in_group": 1,
+          "prompt": "The cases of COVID-19 outside China have increased 13-fold, ______?",
+          "options": {
+            "A": "hasn't they",
+            "B": "haven't they",
+            "C": "will they",
+            "D": "don't they"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề chính khẳng định ở hiện tại hoàn thành với chủ ngữ số nhiều ('The cases') nên câu hỏi đuôi phủ định là 'haven't they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-063",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-063-q1",
+          "order_in_group": 1,
+          "prompt": "What you have said is wrong, ______?",
+          "options": {
+            "A": "isn't it",
+            "B": "haven't you",
+            "C": "is it",
+            "D": "have you"
+          },
+          "correct_answer": "A",
+          "explanation": "Chủ ngữ là mệnh đề danh từ ('What you have said') được thay bằng 'it', kết hợp động từ chính khẳng định 'is' nên câu hỏi đuôi là 'isn't it'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-064",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-064-q1",
+          "order_in_group": 1,
+          "prompt": "COVID-19 can be characterized as a pandemic, ______?",
+          "options": {
+            "A": "can it",
+            "B": "can't it",
+            "C": "isn't it",
+            "D": "can't they"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề chính khẳng định dùng động từ khuyết thiếu 'can' với chủ ngữ số ít ('COVID-19') nên câu hỏi đuôi là 'can't it'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-065",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-065-q1",
+          "order_in_group": 1,
+          "prompt": "The coronavirus had already overwhelmed China, South Korea, Iran and Italy, ______?",
+          "options": {
+            "A": "hadn't it",
+            "B": "hasn't it",
+            "C": "didn't it",
+            "D": "wasn't it"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề chính khẳng định ở thì quá khứ hoàn thành ('had overwhelmed') với chủ ngữ số ít nên câu hỏi đuôi phủ định là 'hadn't it'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-066",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-066-q1",
+          "order_in_group": 1,
+          "prompt": "Health authorities have activated their most serious response level, ______?",
+          "options": {
+            "A": "haven't it",
+            "B": "hadn't they",
+            "C": "have it",
+            "D": "haven't they"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề chính khẳng định ở hiện tại hoàn thành ('have activated') với chủ ngữ số nhiều ('Health authorities') nên câu hỏi đuôi là 'haven't they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-067",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-067-q1",
+          "order_in_group": 1,
+          "prompt": "Your mother is cooking in the kitchen, ______?",
+          "options": {
+            "A": "isn't she",
+            "B": "doesn't she",
+            "C": "won't she",
+            "D": "is she"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề chính khẳng định dùng động từ to be 'is' với chủ ngữ 'Your mother' nên câu hỏi đuôi phủ định là 'isn't she'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-068",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-068-q1",
+          "order_in_group": 1,
+          "prompt": "Chinese officials quickly shut down Wuhan market, ______?",
+          "options": {
+            "A": "doesn't it",
+            "B": "didn't they",
+            "C": "hadn't they",
+            "D": "do they"
+          },
+          "correct_answer": "B",
+          "explanation": "Động từ 'shut' chia ở thì quá khứ đơn (khẳng định) với chủ ngữ số nhiều ('Chinese officials') nên câu hỏi đuôi phủ định là 'didn't they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-069",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-069-q1",
+          "order_in_group": 1,
+          "prompt": "There are no easy ways to succeed, ______?",
+          "options": {
+            "A": "are there",
+            "B": "aren't there",
+            "C": "aren't they",
+            "D": "are they"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề chính mang nghĩa phủ định ('no') và dùng cấu trúc 'There are' nên câu hỏi đuôi khẳng định là 'are there'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-070",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-070-q1",
+          "order_in_group": 1,
+          "prompt": "No one is a better cook than my sister, ______?",
+          "options": {
+            "A": "aren't they",
+            "B": "is he",
+            "C": "are they",
+            "D": "is it"
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ ngữ phủ định 'No one' được thay bằng 'they' trong câu hỏi đuôi khẳng định, vì vậy động từ to be chia số nhiều thành 'are they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-071",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-071-q1",
+          "order_in_group": 1,
+          "prompt": "They'll buy a new apartment, ______?",
+          "options": {
+            "A": "will they",
+            "B": "won't they",
+            "C": "don't they",
+            "D": "will not they"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề chính khẳng định ở thì tương lai đơn ('They'll' = 'They will') nên câu hỏi đuôi phủ định viết tắt là 'won't they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-072",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-072-q1",
+          "order_in_group": 1,
+          "prompt": "This house is not safe, ______?",
+          "options": {
+            "A": "isn't this",
+            "B": "isn't it",
+            "C": "is it",
+            "D": "is this"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề chính phủ định ('is not') với chủ ngữ 'This house' được thay bằng 'it', nên câu hỏi đuôi khẳng định là 'is it'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-073",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-073-q1",
+          "order_in_group": 1,
+          "prompt": "Ba rarely goes out at night, ______?",
+          "options": {
+            "A": "doesn't he",
+            "B": "is he",
+            "C": "isn't he",
+            "D": "does he"
+          },
+          "correct_answer": "D",
+          "explanation": "Vì trạng từ 'rarely' mang nghĩa phủ định và động từ thường 'goes' chia hiện tại đơn với chủ ngữ 'Ba', câu hỏi đuôi khẳng định là 'does he'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-074",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-074-q1",
+          "order_in_group": 1,
+          "prompt": "Everybody looks tired, ______?",
+          "options": {
+            "A": "doesn't it",
+            "B": "don't they",
+            "C": "does it",
+            "D": "do they"
+          },
+          "correct_answer": "B",
+          "explanation": "Đại từ bất định 'Everybody' được thay bằng 'they' trong câu hỏi đuôi, kết hợp với động từ thường khẳng định ở hiện tại đơn nên dùng 'don't they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-075",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-075-q1",
+          "order_in_group": 1,
+          "prompt": "Let's turn off the lights before going out, ______?",
+          "options": {
+            "A": "shall we",
+            "B": "will you",
+            "C": "shan't we",
+            "D": "won't you"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu rủ rê, đề nghị bắt đầu bằng 'Let's' luôn dùng câu hỏi đuôi là 'shall we'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-076",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-076-q1",
+          "order_in_group": 1,
+          "prompt": "Don't be late, ______?",
+          "options": {
+            "A": "are you",
+            "B": "shall we",
+            "C": "do you",
+            "D": "will you"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu mệnh lệnh phủ định ('Don't + V') luôn dùng câu hỏi đuôi là 'will you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-077",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-077-q1",
+          "order_in_group": 1,
+          "prompt": "Someone wants a drink, ______?",
+          "options": {
+            "A": "doesn't it",
+            "B": "don't they",
+            "C": "do they",
+            "D": "doesn't he"
+          },
+          "correct_answer": "B",
+          "explanation": "Chủ ngữ bất định chỉ người 'Someone' được thay bằng 'they' trong câu hỏi đuôi phủ định, nên dùng 'don't they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-078",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-078-q1",
+          "order_in_group": 1,
+          "prompt": "Nobody phoned, ______?",
+          "options": {
+            "A": "do they",
+            "B": "didn't they",
+            "C": "will she",
+            "D": "did they"
+          },
+          "correct_answer": "D",
+          "explanation": "Chủ ngữ phủ định 'Nobody' đi với động từ quá khứ đơn ('phoned') nên câu hỏi đuôi khẳng định là 'did they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-079",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-079-q1",
+          "order_in_group": 1,
+          "prompt": "He mightn't get there in time, ______?",
+          "options": {
+            "A": "might he",
+            "B": "may he",
+            "C": "mightn't he",
+            "D": "mayn't he"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề chính ở dạng phủ định với động từ khuyết thiếu 'mightn't' nên câu hỏi đuôi khẳng định là 'might he'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-080",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-080-q1",
+          "order_in_group": 1,
+          "prompt": "Everything is fine, ______?",
+          "options": {
+            "A": "aren't they",
+            "B": "isn't it",
+            "C": "are they",
+            "D": "is it"
+          },
+          "correct_answer": "B",
+          "explanation": "Đại từ bất định chỉ vật 'Everything' được thay bằng 'it', kết hợp với động từ khẳng định 'is' nên câu hỏi đuôi là 'isn't it'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-081",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-081-q1",
+          "order_in_group": 1,
+          "prompt": "What a nice dress, ______?",
+          "options": {
+            "A": "is it",
+            "B": "isn't it",
+            "C": "doesn't it",
+            "D": "does it"
+          },
+          "correct_answer": "B",
+          "explanation": "Với câu cảm thán mang nghĩa khẳng định ('What a nice dress' tương đương 'It is a nice dress'), câu hỏi đuôi là 'isn't it'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-082",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-082-q1",
+          "order_in_group": 1,
+          "prompt": "One can be one's master, ______?",
+          "options": {
+            "A": "can't you",
+            "B": "can't one",
+            "C": "can she",
+            "D": "Both A and B"
+          },
+          "correct_answer": "D",
+          "explanation": "Với chủ ngữ khái quát 'One', câu hỏi đuôi có thể dùng lại 'one' (trang trọng) hoặc đổi sang 'you' (thông dụng), nên cả 'can't you' và 'can't one' đều đúng.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-083",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-083-q1",
+          "order_in_group": 1,
+          "prompt": "You'd better stay at home, ______?",
+          "options": {
+            "A": "hadn't you",
+            "B": "had you",
+            "C": "don't you",
+            "D": "do you"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong cấu trúc 'had better' ('d better) ở dạng khẳng định, câu hỏi đuôi mượn trợ động từ 'had' thành 'hadn't you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-084",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-084-q1",
+          "order_in_group": 1,
+          "prompt": "You'd rather learn English, ______?",
+          "options": {
+            "A": "hadn't you",
+            "B": "would you",
+            "C": "had you",
+            "D": "wouldn't you"
+          },
+          "correct_answer": "D",
+          "explanation": "Trong cấu trúc 'would rather' ('d rather) ở dạng khẳng định, câu hỏi đuôi mượn trợ động từ 'would' thành 'wouldn't you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-085",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-085-q1",
+          "order_in_group": 1,
+          "prompt": "You don't believe Peter can do it, ______?",
+          "options": {
+            "A": "do you",
+            "B": "can't he",
+            "C": "can he",
+            "D": "don't you"
+          },
+          "correct_answer": "A",
+          "explanation": "Vì chủ ngữ mệnh đề chính là 'You' (không phải 'I'), câu hỏi đuôi chia theo mệnh đề chính phủ định ('You don't believe') thành 'do you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-086",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-086-q1",
+          "order_in_group": 1,
+          "prompt": "These are 3 oranges you bought yesterday, ______?",
+          "options": {
+            "A": "aren't they",
+            "B": "are they",
+            "C": "are these",
+            "D": "aren't these"
+          },
+          "correct_answer": "A",
+          "explanation": "Chủ ngữ số nhiều 'These' được thay bằng đại từ 'they' trong câu hỏi đuôi, kết hợp với động từ khẳng định 'are' thành 'aren't they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-087",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-087-q1",
+          "order_in_group": 1,
+          "prompt": "He seldom helps her, ______?",
+          "options": {
+            "A": "doesn't he",
+            "B": "does he",
+            "C": "did he",
+            "D": "didn't he"
+          },
+          "correct_answer": "B",
+          "explanation": "Trạng từ 'seldom' mang nghĩa phủ định và động từ 'helps' chia hiện tại đơn nên câu hỏi đuôi khẳng định là 'does he'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-088",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-088-q1",
+          "order_in_group": 1,
+          "prompt": "They never go to the library with us, ______?",
+          "options": {
+            "A": "do they",
+            "B": "did they",
+            "C": "don't they",
+            "D": "didn't they"
+          },
+          "correct_answer": "A",
+          "explanation": "Trạng từ 'never' mang nghĩa phủ định và động từ 'go' chia hiện tại đơn với chủ ngữ 'They' nên câu hỏi đuôi khẳng định là 'do they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-089",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-089-q1",
+          "order_in_group": 1,
+          "prompt": "Mary and Peter don't like English, ______?",
+          "options": {
+            "A": "do they",
+            "B": "do Mary and Peter",
+            "C": "are they",
+            "D": "aren't they"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề chính phủ định ('don't like') với chủ ngữ số nhiều 'Mary and Peter' được thay bằng 'they', nên câu hỏi đuôi khẳng định là 'do they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-090",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-090-q1",
+          "order_in_group": 1,
+          "prompt": "What you have just said is not true, ______?",
+          "options": {
+            "A": "is it",
+            "B": "isn't it",
+            "C": "haven't you",
+            "D": "has it"
+          },
+          "correct_answer": "A",
+          "explanation": "Chủ ngữ mệnh đề danh từ ('What you have just said') được thay bằng 'it', đi với động từ phủ định 'is not' nên câu hỏi đuôi khẳng định là 'is it'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-091",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-091-q1",
+          "order_in_group": 1,
+          "prompt": "Lucy has been studying English for 4 years, ______?",
+          "options": {
+            "A": "has she",
+            "B": "is she",
+            "C": "hasn't she",
+            "D": "isn't she"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề chính khẳng định ở thì hiện tại hoàn thành tiếp diễn ('has been studying') nên câu hỏi đuôi dùng trợ động từ đầu tiên ở dạng phủ định là 'hasn't she'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-092",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-092-q1",
+          "order_in_group": 1,
+          "prompt": "The ticket to London doesn't cost a lot, ______?",
+          "options": {
+            "A": "does it",
+            "B": "isn't it",
+            "C": "is it",
+            "D": "doesn't it"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề chính phủ định ở hiện tại đơn ('doesn't cost') với chủ ngữ số ít 'The ticket to London' nên câu hỏi đuôi khẳng định là 'does it'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-093",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-093-q1",
+          "order_in_group": 1,
+          "prompt": "You mustn't come late, ______?",
+          "options": {
+            "A": "need you",
+            "B": "must you",
+            "C": "needn't you",
+            "D": "mustn't you"
+          },
+          "correct_answer": "B",
+          "explanation": "Khi mệnh đề chính dùng 'mustn't' diễn tả sự cấm đoán, câu hỏi đuôi ở dạng khẳng định dùng 'must you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-094",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-094-q1",
+          "order_in_group": 1,
+          "prompt": "She wishes to go to Singapore, ______?",
+          "options": {
+            "A": "may she",
+            "B": "doesn't she",
+            "C": "does she",
+            "D": "mayn't she"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề chính khẳng định với động từ thường 'wishes' chia ở hiện tại đơn cùng chủ ngữ 'She' nên câu hỏi đuôi phủ định là 'doesn't she'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-095",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-095-q1",
+          "order_in_group": 1,
+          "prompt": "Let's go for a walk, ______?",
+          "options": {
+            "A": "shall we",
+            "B": "will you",
+            "C": "shan't we",
+            "D": "won't you"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu đề nghị bắt đầu bằng 'Let's' luôn đi với câu hỏi đuôi là 'shall we'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-096",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-096-q1",
+          "order_in_group": 1,
+          "prompt": "You must have left your purse at home, ______?",
+          "options": {
+            "A": "don't he",
+            "B": "haven't you",
+            "C": "doesn't he",
+            "D": "did they"
+          },
+          "correct_answer": "B",
+          "explanation": "Khi 'must have + V3' diễn tả suy đoán hợp lý không có mốc quá khứ cụ thể, câu hỏi đuôi chia theo trợ động từ hiện tại hoàn thành với chủ ngữ 'you' là 'haven't you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-097",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-097-q1",
+          "order_in_group": 1,
+          "prompt": "She must have been very happy when you told her the news, ______?",
+          "options": {
+            "A": "need she",
+            "B": "mustn't she",
+            "C": "isn't she",
+            "D": "hasn't she"
+          },
+          "correct_answer": "D",
+          "explanation": "Với cấu trúc suy đoán 'must have + V3' ở dạng khẳng định, trong các lựa chọn đã cho ta chia câu hỏi đuôi phủ định theo trợ động từ 'has' thành 'hasn't she'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-098",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-098-q1",
+          "order_in_group": 1,
+          "prompt": "You must be tired now, ______?",
+          "options": {
+            "A": "needn't you",
+            "B": "aren't you",
+            "C": "mustn't you",
+            "D": "haven't you"
+          },
+          "correct_answer": "B",
+          "explanation": "Khi 'must' diễn tả suy đoán hợp lý ở hiện tại ('must be tired'), câu hỏi đuôi chia phủ định theo động từ chính 'be' thành 'aren't you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-099",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-099-q1",
+          "order_in_group": 1,
+          "prompt": "You've never been to Italy, ______?",
+          "options": {
+            "A": "have you",
+            "B": "were you",
+            "C": "haven't you",
+            "D": "weren't you"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề chính ở thì hiện tại hoàn thành có trạng từ phủ định 'never' nên câu hỏi đuôi ở dạng khẳng định là 'have you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-100",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-100-q1",
+          "order_in_group": 1,
+          "prompt": "This picture is yours, ______?",
+          "options": {
+            "A": "is it",
+            "B": "isn't it",
+            "C": "is this",
+            "D": "isn't this"
+          },
+          "correct_answer": "B",
+          "explanation": "Chủ ngữ 'This picture' được thay bằng 'it' trong câu hỏi đuôi, kết hợp với động từ khẳng định 'is' thành 'isn't it'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-101",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-101-q1",
+          "order_in_group": 1,
+          "prompt": "He ought to be home by seven o'clock, ______?",
+          "options": {
+            "A": "shouldn't he",
+            "B": "mayn't he",
+            "C": "needn't he",
+            "D": "mustn't he"
+          },
+          "correct_answer": "A",
+          "explanation": "Với động từ khuyết thiếu 'ought to' ở dạng khẳng định, câu hỏi đuôi thường dùng 'shouldn't' (hoặc 'oughtn't'), nên chọn 'shouldn't he'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-102",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-102-q1",
+          "order_in_group": 1,
+          "prompt": "No one is a better cook than his mother, ______?",
+          "options": {
+            "A": "is she",
+            "B": "isn't she",
+            "C": "are they",
+            "D": "aren't they"
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ ngữ phủ định 'No one' được thay bằng 'they' và động từ to be chia số nhiều ở dạng khẳng định trong câu hỏi đuôi là 'are they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-103",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-103-q1",
+          "order_in_group": 1,
+          "prompt": "Do it right now, ______?",
+          "options": {
+            "A": "will you",
+            "B": "shall you",
+            "C": "do you",
+            "D": "don't you"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu mệnh lệnh khẳng định dùng câu hỏi đuôi 'will you' để nhấn mạnh lời yêu cầu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-104",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-104-q1",
+          "order_in_group": 1,
+          "prompt": "There are no easy ways to learn a foreign language, ______?",
+          "options": {
+            "A": "are they",
+            "B": "are there",
+            "C": "aren't they",
+            "D": "aren't there"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề chính mang nghĩa phủ định ('no') và dùng cấu trúc 'There are' nên câu hỏi đuôi khẳng định là 'are there'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-105",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-105-q1",
+          "order_in_group": 1,
+          "prompt": "He seldom goes to the library, ______?",
+          "options": {
+            "A": "doesn't he",
+            "B": "is he",
+            "C": "does he",
+            "D": "isn't he"
+          },
+          "correct_answer": "C",
+          "explanation": "Vì trạng từ 'seldom' mang nghĩa phủ định và động từ thường 'goes' chia ở hiện tại đơn, câu hỏi đuôi khẳng định là 'does he'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-106",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-106-q1",
+          "order_in_group": 1,
+          "prompt": "I think he will join us, ______?",
+          "options": {
+            "A": "doesn't he",
+            "B": "won't he",
+            "C": "will he",
+            "D": "don't I"
+          },
+          "correct_answer": "B",
+          "explanation": "Với cấu trúc 'I think + mệnh đề', câu hỏi đuôi chia theo mệnh đề phụ ('he will join us') ở dạng phủ định là 'won't he'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-107",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-107-q1",
+          "order_in_group": 1,
+          "prompt": "The film is good, ______?",
+          "options": {
+            "A": "is it",
+            "B": "are they",
+            "C": "isn't it",
+            "D": "aren't they"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề chính khẳng định với động từ 'is' và chủ ngữ số ít 'The film' nên câu hỏi đuôi phủ định là 'isn't it'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-108",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-108-q1",
+          "order_in_group": 1,
+          "prompt": "You are going to the party, ______?",
+          "options": {
+            "A": "is you",
+            "B": "are you",
+            "C": "aren't you",
+            "D": "were you"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề chính khẳng định dùng động từ 'are' với chủ ngữ 'You' nên câu hỏi đuôi phủ định là 'aren't you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-109",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-109-q1",
+          "order_in_group": 1,
+          "prompt": "He can speak English, ______?",
+          "options": {
+            "A": "can he",
+            "B": "can't he",
+            "C": "can't him",
+            "D": "could he"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề chính khẳng định dùng động từ khuyết thiếu 'can' với chủ ngữ 'He' nên câu hỏi đuôi là 'can't he'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-110",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-110-q1",
+          "order_in_group": 1,
+          "prompt": "You don't know him, ______?",
+          "options": {
+            "A": "do you",
+            "B": "don't you",
+            "C": "are you",
+            "D": "aren't you"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề chính phủ định ở hiện tại đơn ('don't know') nên câu hỏi đuôi khẳng định là 'do you'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-111",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-111-q1",
+          "order_in_group": 1,
+          "prompt": "Lan speaks Chinese very well, ______?",
+          "options": {
+            "A": "does she",
+            "B": "doesn't she",
+            "C": "is she",
+            "D": "was she"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề chính khẳng định với động từ thường 'speaks' chia ở hiện tại đơn và chủ ngữ 'Lan' nên câu hỏi đuôi là 'doesn't she'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-112",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-112-q1",
+          "order_in_group": 1,
+          "prompt": "John has worked hard, ______?",
+          "options": {
+            "A": "does he",
+            "B": "did he",
+            "C": "has he",
+            "D": "hasn't he"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề chính khẳng định ở thì hiện tại hoàn thành ('has worked') với chủ ngữ 'John' nên câu hỏi đuôi là 'hasn't he'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-113",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-113-q1",
+          "order_in_group": 1,
+          "prompt": "They invited him to the party, ______?",
+          "options": {
+            "A": "do they",
+            "B": "don't they",
+            "C": "did they",
+            "D": "didn't they"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề chính khẳng định ở thì quá khứ đơn ('invited') với chủ ngữ 'They' nên câu hỏi đuôi phủ định là 'didn't they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-114",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 03: Tag Questions",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-114-q1",
+          "order_in_group": 1,
+          "prompt": "They are leaving here tomorrow, ______?",
+          "options": {
+            "A": "do they",
+            "B": "are they",
+            "C": "aren't they",
+            "D": "did they"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề chính khẳng định ở hiện tại tiếp diễn ('are leaving') với chủ ngữ 'They' nên câu hỏi đuôi phủ định là 'aren't they'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-115",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-115-q1",
+          "order_in_group": 1,
+          "prompt": "My friend won't lend me his car. I wish ______.",
+          "options": {
+            "A": "he lent me his car",
+            "B": "he didn't lend me his car",
+            "C": "he would lend me his car",
+            "D": "he will lend me his car"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng cấu trúc 'I wish + S + would + V' để diễn tả mong muốn ai đó thay đổi thái độ hoặc làm điều trái với sự từ chối hiện tại ('won't lend').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-116",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-116-q1",
+          "order_in_group": 1,
+          "prompt": "I'm sorry I haven't got any money on me. I wish ______.",
+          "options": {
+            "A": "I have got no money on me",
+            "B": "I have some money on me",
+            "C": "I had some money on me",
+            "D": "I had got no money on me"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu ước trái với thực tế ở hiện tại ('haven't got any money') dùng cấu trúc 'wish + S + V2/ed' ('I had some money on me').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-117",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-117-q1",
+          "order_in_group": 1,
+          "prompt": "My friends didn't take part in the game. I wish ______.",
+          "options": {
+            "A": "my friends took part in the game",
+            "B": "my friends had taken part in the game",
+            "C": "my friends would take part in the game",
+            "D": "my friends did take part in the game"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước trái với sự việc đã xảy ra trong quá khứ ('didn't take part') dùng cấu trúc 'I wish + S + had + V3' ('had taken part').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-118",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-118-q1",
+          "order_in_group": 1,
+          "prompt": "It wasn't fine yesterday. I wish ______.",
+          "options": {
+            "A": "it was fine yesterday",
+            "B": "it would fine yesterday",
+            "C": "it will fine yesterday",
+            "D": "it had been fine yesterday"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu ước trái với thực tế trong quá khứ ('wasn't fine yesterday') dùng thì quá khứ hoàn thành ('it had been fine yesterday').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-119",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-119-q1",
+          "order_in_group": 1,
+          "prompt": "I wish someone ______ to help me with that work tomorrow.",
+          "options": {
+            "A": "offer",
+            "B": "offered",
+            "C": "would offer",
+            "D": "had offered"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu ước cho tương lai ('tomorrow') dùng cấu trúc 'wish + S + would + V' ('would offer').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-120",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-120-q1",
+          "order_in_group": 1,
+          "prompt": "If only I ______ play the guitar as well as you!",
+          "options": {
+            "A": "would",
+            "B": "should",
+            "C": "could",
+            "D": "might"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng 'If only + S + could + V' để diễn tả ước muốn về khả năng ở hiện tại ('giá mà tôi có thể chơi đàn guitar giỏi như bạn').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-121",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-121-q1",
+          "order_in_group": 1,
+          "prompt": "When I saw Tom, he looked ______ he had been ill.",
+          "options": {
+            "A": "so",
+            "B": "such as",
+            "C": "the same",
+            "D": "as if"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng cấu trúc 'look + as if + mệnh đề' mang nghĩa 'trông cứ như thể là' để diễn tả nhận xét giả định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-122",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-122-q1",
+          "order_in_group": 1,
+          "prompt": "Mrs. White always talks to her baby as though he ______ an adult.",
+          "options": {
+            "A": "is",
+            "B": "were",
+            "C": "had been",
+            "D": "will be"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau 'as though' diễn tả điều không có thật ở hiện tại, động từ to be chia ở dạng giả định 'were' cho mọi ngôi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-123",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-123-q1",
+          "order_in_group": 1,
+          "prompt": "When he came out of the room, he looked ______ he had seen a ghost.",
+          "options": {
+            "A": "as",
+            "B": "as though",
+            "C": "when",
+            "D": "if"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng liên từ 'as though' (cứ như thể) sau động từ 'looked' để dẫn dắt mệnh đề giả định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-124",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-124-q1",
+          "order_in_group": 1,
+          "prompt": "Susan's doctor insists ______ for a few days.",
+          "options": {
+            "A": "that she is resting",
+            "B": "her resting",
+            "C": "that she rest",
+            "D": "her to rest"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau động từ 'insist that', dùng thức giả định hiện tại với động từ nguyên mẫu không 'to' ('that she rest').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-125",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-125-q1",
+          "order_in_group": 1,
+          "prompt": "The doctor suggested that his patient ______.",
+          "options": {
+            "A": "stop smoking",
+            "B": "stops smoking",
+            "C": "stopped smoking",
+            "D": "to stop smoking"
+          },
+          "correct_answer": "A",
+          "explanation": "Theo cấu trúc thức giả định 'suggest that + S + (should) + V-inf', động từ chia ở dạng nguyên mẫu không 'to' ('stop smoking').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-126",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-126-q1",
+          "order_in_group": 1,
+          "prompt": "It is necessary that he ______ the books.",
+          "options": {
+            "A": "find",
+            "B": "doesn't find",
+            "C": "don't find",
+            "D": "did not find"
+          },
+          "correct_answer": "A",
+          "explanation": "Sau cấu trúc 'It is necessary that + S', dùng thức giả định với động từ nguyên mẫu không 'to' ('find').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-127",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-127-q1",
+          "order_in_group": 1,
+          "prompt": "It has been proposed that we ______ the topic.",
+          "options": {
+            "A": "to change",
+            "B": "changed",
+            "C": "changing",
+            "D": "change"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau cấu trúc đề xuất 'It has been proposed that + S', dùng động từ nguyên mẫu không 'to' ('change') theo thức giả định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-128",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-128-q1",
+          "order_in_group": 1,
+          "prompt": "It's important that every student ______ all the lectures.",
+          "options": {
+            "A": "attends",
+            "B": "attend",
+            "C": "has attended",
+            "D": "attended"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau cấu trúc 'It's important that + S', dùng thức giả định với động từ nguyên mẫu không 'to' ('attend'), không chia theo ngôi thứ ba số ít.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-129",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-129-q1",
+          "order_in_group": 1,
+          "prompt": "It's time we all ______ now.",
+          "options": {
+            "A": "leave",
+            "B": "to leave",
+            "C": "left",
+            "D": "have left"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'It's time + S + V2/ed' ('left') diễn tả đã đến lúc ai đó phải làm gì ở hiện tại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-130",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-130-q1",
+          "order_in_group": 1,
+          "prompt": "He acts as if he ______ English perfectly.",
+          "options": {
+            "A": "know",
+            "B": "knew",
+            "C": "have known",
+            "D": "had known"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau 'as if' diễn tả điều không có thật ở hiện tại ('acts'), động từ lùi về thì quá khứ đơn ('knew').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-131",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-131-q1",
+          "order_in_group": 1,
+          "prompt": "She acted as though she ______ him before.",
+          "options": {
+            "A": "knew",
+            "B": "know",
+            "C": "had known",
+            "D": "has known"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau 'as though' diễn tả điều không có thật trước một hành động quá khứ ('acted ... before'), động từ chia ở thì quá khứ hoàn thành ('had known').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-132",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-132-q1",
+          "order_in_group": 1,
+          "prompt": "I would rather that I ______ him to my birthday party yesterday.",
+          "options": {
+            "A": "invited",
+            "B": "have invited",
+            "C": "had invited",
+            "D": "invite"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'would rather that + S + had + V3' ('had invited') dùng để diễn tả mong muốn trái với thực tế trong quá khứ ('yesterday').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-133",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-133-q1",
+          "order_in_group": 1,
+          "prompt": "She would rather Mary ______ here right now.",
+          "options": {
+            "A": "be",
+            "B": "were",
+            "C": "was",
+            "D": "were / was"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'would rather + S + V2/ed' diễn tả mong muốn trái với hiện tại ('right now'), trong đó động từ to be có thể dùng 'were' (trang trọng) hoặc 'was' (thông tục).",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-134",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 07: Quá khứ giả định",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-134-q1",
+          "order_in_group": 1,
+          "prompt": "I suggest that he ______ harder.",
+          "options": {
+            "A": "should study",
+            "B": "study",
+            "C": "studied",
+            "D": "should study / study"
+          },
+          "correct_answer": "D",
+          "explanation": "Theo cấu trúc thức giả định 'suggest that + S + (should) + V-inf', cả 'should study' và 'study' đều đúng ngữ pháp.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-135",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-135-q1",
+          "order_in_group": 1,
+          "prompt": "If you fail the GCSE examination, you ______ not be allowed to take the entrance examination to the university.",
+          "options": {
+            "A": "will",
+            "B": "would",
+            "C": "did",
+            "D": "are"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 diễn tả kết quả có thể xảy ra ở hiện tại hoặc tương lai: 'If + hiện tại đơn, S + will + V'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-136",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-136-q1",
+          "order_in_group": 1,
+          "prompt": "If you ______ 5 minutes late, you won't be able to get into the examination room.",
+          "options": {
+            "A": "will be",
+            "B": "were",
+            "C": "are",
+            "D": "would be"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính có 'won't') nên mệnh đề 'If' chia ở thì hiện tại đơn ('are').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-137",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-137-q1",
+          "order_in_group": 1,
+          "prompt": "If you ______ the application form after the deadline, you will not be able to take the entrance exam.",
+          "options": {
+            "A": "send",
+            "B": "will send",
+            "C": "would send",
+            "D": "sent"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính dùng 'will not') nên động từ ở mệnh đề 'If' chia ở thì hiện tại đơn ('send').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-138",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-138-q1",
+          "order_in_group": 1,
+          "prompt": "______ he passes the final exam, he will apply for the Ho Chi Minh Technology University.",
+          "options": {
+            "A": "Unless",
+            "B": "If",
+            "C": "As long as",
+            "D": "Both B and C"
+          },
+          "correct_answer": "D",
+          "explanation": "Cả 'If' (nếu) và 'As long as' (miễn là) đều phù hợp về ngữ nghĩa và ngữ pháp trong câu điều kiện loại 1 này.",
+          "shuffle_options": false
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-139",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-139-q1",
+          "order_in_group": 1,
+          "prompt": "If she spoke English well, she ______ that job.",
+          "options": {
+            "A": "will offer",
+            "B": "will be offered",
+            "C": "would offer",
+            "D": "would be offered"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 2 ('If she spoke') ở thể bị động (cô ấy sẽ được mời làm công việc đó) nên dùng 'would be offered'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-140",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-140-q1",
+          "order_in_group": 1,
+          "prompt": "He would get mark 10 if he ______ the paper again. He made one mistake in it.",
+          "options": {
+            "A": "read",
+            "B": "is reading",
+            "C": "reads",
+            "D": "will read"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 2 (mệnh đề chính dùng 'would get') nên động từ ở mệnh đề 'If' chia ở thì quá khứ đơn ('read' /red/).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-141",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-141-q1",
+          "order_in_group": 1,
+          "prompt": "If I ______ get carsick, I would go there with you.",
+          "options": {
+            "A": "won't",
+            "B": "don't",
+            "C": "didn't",
+            "D": "wouldn't"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 2 (mệnh đề chính có 'would go') nên mệnh đề 'If' phủ định dùng trợ động từ quá khứ đơn 'didn't'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-142",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-142-q1",
+          "order_in_group": 1,
+          "prompt": "I ______ you a letter if I had known your address.",
+          "options": {
+            "A": "would have sent",
+            "B": "would send",
+            "C": "will send",
+            "D": "sent"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 3 (mệnh đề 'If' dùng quá khứ hoàn thành 'had known') nên mệnh đề chính dùng 'would have + V3' ('would have sent').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-143",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-143-q1",
+          "order_in_group": 1,
+          "prompt": "If you ______ the front door carefully, the thieves wouldn't have broken into your house.",
+          "options": {
+            "A": "have locked",
+            "B": "locked",
+            "C": "would lock",
+            "D": "had locked"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 3 (mệnh đề chính dùng 'wouldn't have broken') nên mệnh đề 'If' chia ở thì quá khứ hoàn thành ('had locked').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-144",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-144-q1",
+          "order_in_group": 1,
+          "prompt": "If there ______ a row, I'm going to keep out of it.",
+          "options": {
+            "A": "will be",
+            "B": "is",
+            "C": "were",
+            "D": "had been"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính chỉ dự định tương lai 'I'm going to') nên động từ ở mệnh đề 'If' chia ở thì hiện tại đơn ('is').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-145",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-145-q1",
+          "order_in_group": 1,
+          "prompt": "If I ______ you, I'd call and apologise.",
+          "options": {
+            "A": "am",
+            "B": "were",
+            "C": "would be",
+            "D": "was"
+          },
+          "correct_answer": "B",
+          "explanation": "Trong cụm cố định của câu điều kiện loại 2 dùng để khuyên bảo 'If I were you', động từ to be luôn chia ở dạng giả định 'were'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-146",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-146-q1",
+          "order_in_group": 1,
+          "prompt": "Jack will win the election if he ______ harder.",
+          "options": {
+            "A": "will campaign",
+            "B": "would campaign",
+            "C": "campaigned",
+            "D": "campaigns"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính dùng 'will win') nên mệnh đề 'If' chia ở thì hiện tại đơn với chủ ngữ số ít 'he' ('campaigns').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-147",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-147-q1",
+          "order_in_group": 1,
+          "prompt": "If that hat costs much, I ______ a small one.",
+          "options": {
+            "A": "would have bought",
+            "B": "will buy",
+            "C": "bought",
+            "D": "would buy"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề 'If' chia ở thì hiện tại đơn ('costs') thuộc câu điều kiện loại 1, nên mệnh đề chính dùng 'will + V' ('will buy').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-148",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-148-q1",
+          "order_in_group": 1,
+          "prompt": "If you ______ more carefully, you wouldn't have had so many accidents.",
+          "options": {
+            "A": "drive",
+            "B": "drove",
+            "C": "had driven",
+            "D": "driven"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 3 (mệnh đề chính dùng 'wouldn't have had') nên mệnh đề 'If' chia ở thì quá khứ hoàn thành ('had driven').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-149",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-149-q1",
+          "order_in_group": 1,
+          "prompt": "If I ______ that mistake again, my teacher will get angry with me.",
+          "options": {
+            "A": "make",
+            "B": "makes",
+            "C": "made",
+            "D": "had made"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính có 'will get') nên mệnh đề 'If' chia ở thì hiện tại đơn với chủ ngữ 'I' ('make').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-150",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-150-q1",
+          "order_in_group": 1,
+          "prompt": "If I spoke English, my job ______ a lot easier.",
+          "options": {
+            "A": "was",
+            "B": "were",
+            "C": "will be",
+            "D": "would be"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 2 (mệnh đề 'If' chia quá khứ đơn 'spoke') nên mệnh đề chính dùng 'would + V' ('would be').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-151",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-151-q1",
+          "order_in_group": 1,
+          "prompt": "If he ______ to London yesterday, he ______ his old friend.",
+          "options": {
+            "A": "went / would meet",
+            "B": "go / would meet",
+            "C": "had gone / would have met",
+            "D": "went / would have met"
+          },
+          "correct_answer": "C",
+          "explanation": "Có trạng từ quá khứ 'yesterday' nên đây là câu điều kiện loại 3: mệnh đề 'If' dùng quá khứ hoàn thành ('had gone') và mệnh đề chính dùng 'would have + V3' ('would have met').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-152",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-152-q1",
+          "order_in_group": 1,
+          "prompt": "I will lend them some money if they ______ me.",
+          "options": {
+            "A": "ask",
+            "B": "will ask",
+            "C": "asked",
+            "D": "had asked"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính dùng 'will lend') nên mệnh đề 'If' chia ở thì hiện tại đơn ('ask').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-153",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-153-q1",
+          "order_in_group": 1,
+          "prompt": "If we had known who he was, we ______ him to speak at our meeting.",
+          "options": {
+            "A": "would have invited",
+            "B": "have invited",
+            "C": "will invite",
+            "D": "would invite"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 3 (mệnh đề 'If' dùng 'had known') nên mệnh đề chính dùng 'would have + V3' ('would have invited').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-154",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-154-q1",
+          "order_in_group": 1,
+          "prompt": "My dog will bark if it ______ any strange sound.",
+          "options": {
+            "A": "hear",
+            "B": "hears",
+            "C": "heard",
+            "D": "had heard"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính dùng 'will bark') nên mệnh đề 'If' chia ở thì hiện tại đơn với chủ ngữ số ít 'it' ('hears').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-155",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-155-q1",
+          "order_in_group": 1,
+          "prompt": "If I ______ enough money, I would buy a house.",
+          "options": {
+            "A": "had",
+            "B": "had had",
+            "C": "will have",
+            "D": "have"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 2 (mệnh đề chính dùng 'would buy') nên mệnh đề 'If' chia ở thì quá khứ đơn ('had').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-156",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-156-q1",
+          "order_in_group": 1,
+          "prompt": "They ______ you in if you come late.",
+          "options": {
+            "A": "won't let",
+            "B": "not let",
+            "C": "wouldn't let",
+            "D": "hadn't let"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề 'If' dùng hiện tại đơn 'come') nên mệnh đề chính dùng 'will / won't + V' ('won't let').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-157",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-157-q1",
+          "order_in_group": 1,
+          "prompt": "If you ______ away, I'll send for a policeman.",
+          "options": {
+            "A": "not go",
+            "B": "don't go",
+            "C": "hadn't gone",
+            "D": "didn't go"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính dùng 'I'll send') nên mệnh đề 'If' chia phủ định ở thì hiện tại đơn ('don't go').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-158",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-158-q1",
+          "order_in_group": 1,
+          "prompt": "If I ______ in your place, I would accept Mr. Anderson's invitation.",
+          "options": {
+            "A": "were",
+            "B": "am",
+            "C": "be",
+            "D": "was"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong câu điều kiện loại 2 (mệnh đề chính có 'would accept'), động từ to be ở mệnh đề 'If' dùng dạng giả định chuẩn là 'were'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-159",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-159-q1",
+          "order_in_group": 1,
+          "prompt": "If I ______ a big prize in a lottery, I'd give up my job.",
+          "options": {
+            "A": "win",
+            "B": "had won",
+            "C": "won",
+            "D": "winning"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 2 (mệnh đề chính dùng ''d give up' = 'would give up') nên mệnh đề 'If' chia ở thì quá khứ đơn ('won').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-160",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-160-q1",
+          "order_in_group": 1,
+          "prompt": "If I ______ you, I would tell the truth.",
+          "options": {
+            "A": "is",
+            "B": "am",
+            "C": "was",
+            "D": "were"
+          },
+          "correct_answer": "D",
+          "explanation": "Trong cấu trúc cố định của câu điều kiện loại 2 'If I were you', động từ to be luôn chia ở dạng giả định 'were'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-161",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-161-q1",
+          "order_in_group": 1,
+          "prompt": "I was busy. If I ______ free time, I ______ to the cinema with you.",
+          "options": {
+            "A": "have / would go",
+            "B": "had / will go",
+            "C": "had had / would have gone",
+            "D": "have had / go"
+          },
+          "correct_answer": "C",
+          "explanation": "Tình huống thực tế ở quá khứ ('I was busy') nên dùng câu điều kiện loại 3: 'If + quá khứ hoàn thành (had had), S + would have + V3 (would have gone)'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-162",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-162-q1",
+          "order_in_group": 1,
+          "prompt": "Why didn't you attend the meeting? – Oh, I did not know. If I ______, I ______ there.",
+          "options": {
+            "A": "know / would come",
+            "B": "had known / would have come",
+            "C": "had known / will come",
+            "D": "known / had come"
+          },
+          "correct_answer": "B",
+          "explanation": "Tình huống trái với thực tế trong quá khứ ('didn't attend', 'did not know') nên dùng câu điều kiện loại 3 ('had known / would have come').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-163",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-163-q1",
+          "order_in_group": 1,
+          "prompt": "What ______ we do if they do not come tomorrow?",
+          "options": {
+            "A": "would",
+            "B": "will",
+            "C": "did",
+            "D": "had"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề 'If' chia hiện tại đơn cho tương lai 'tomorrow') nên mệnh đề chính dùng 'will'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-164",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-164-q1",
+          "order_in_group": 1,
+          "prompt": "If I had enough time now, I ______ to my parents.",
+          "options": {
+            "A": "would write",
+            "B": "write",
+            "C": "will write",
+            "D": "wrote"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 2 giả định trái với hiện tại ('had enough time now') nên mệnh đề chính dùng 'would + V' ('would write').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-165",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-165-q1",
+          "order_in_group": 1,
+          "prompt": "It's too bad Helen isn't here. If she ______ here, she ______ what to do.",
+          "options": {
+            "A": "is / will know",
+            "B": "was / knows",
+            "C": "were / would know",
+            "D": "are / would have known"
+          },
+          "correct_answer": "C",
+          "explanation": "Tình huống trái với thực tế ở hiện tại ('Helen isn't here') nên dùng câu điều kiện loại 2 ('were / would know').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-166",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-166-q1",
+          "order_in_group": 1,
+          "prompt": "If I don't eat breakfast tomorrow morning, I ______ hungry during class.",
+          "options": {
+            "A": "will get",
+            "B": "got",
+            "C": "would get",
+            "D": "had got"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề 'If' chia hiện tại đơn 'don't eat') nên mệnh đề chính dùng 'will + V' ('will get').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-167",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-167-q1",
+          "order_in_group": 1,
+          "prompt": "If she ______ late again, she'll lose her job.",
+          "options": {
+            "A": "come",
+            "B": "comes",
+            "C": "came",
+            "D": "had come"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính có 'she'll lose') nên mệnh đề 'If' chia hiện tại đơn với chủ ngữ số ít 'she' ('comes').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-168",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-168-q1",
+          "order_in_group": 1,
+          "prompt": "I'll let you know if I ______ out what's happening.",
+          "options": {
+            "A": "find",
+            "B": "finds",
+            "C": "found",
+            "D": "had found"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính có 'I'll let') nên mệnh đề 'If' chia hiện tại đơn với chủ ngữ 'I' ('find').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-169",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-169-q1",
+          "order_in_group": 1,
+          "prompt": "If we ______ in a town, life would be better.",
+          "options": {
+            "A": "live",
+            "B": "lived",
+            "C": "would live",
+            "D": "had lived"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu điều kiện loại 2 (mệnh đề chính có 'would be') nên mệnh đề 'If' chia ở thì quá khứ đơn ('lived').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-170",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-170-q1",
+          "order_in_group": 1,
+          "prompt": "I'm sure he wouldn't mind if we ______ early.",
+          "options": {
+            "A": "arrive",
+            "B": "arriving",
+            "C": "arrived",
+            "D": "had arrived"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 2 (mệnh đề chính có 'wouldn't mind') nên mệnh đề 'If' chia ở thì quá khứ đơn ('arrived').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-171",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-171-q1",
+          "order_in_group": 1,
+          "prompt": "If I won the lottery, I ______ you half the money.",
+          "options": {
+            "A": "gave",
+            "B": "had given",
+            "C": "will give",
+            "D": "would give"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 2 (mệnh đề 'If' dùng quá khứ đơn 'won') nên mệnh đề chính dùng 'would + V' ('would give').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-172",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-172-q1",
+          "order_in_group": 1,
+          "prompt": "The kitchen will look better if we ______ red curtains.",
+          "options": {
+            "A": "have",
+            "B": "had",
+            "C": "had had",
+            "D": "would have"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề chính dùng 'will look') nên mệnh đề 'If' chia ở thì hiện tại đơn ('have').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-173",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-173-q1",
+          "order_in_group": 1,
+          "prompt": "If I knew his address, I ______ round and see him.",
+          "options": {
+            "A": "go",
+            "B": "will go",
+            "C": "would go",
+            "D": "went"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 2 (mệnh đề 'If' dùng quá khứ đơn 'knew') nên mệnh đề chính dùng 'would + V' ('would go').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-174",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-174-q1",
+          "order_in_group": 1,
+          "prompt": "If you ______ so busy, I would have shown you how to play.",
+          "options": {
+            "A": "hadn't been",
+            "B": "weren't",
+            "C": "aren't",
+            "D": "wouldn't be"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 3 (mệnh đề chính dùng 'would have shown') nên mệnh đề 'If' chia ở thì quá khứ hoàn thành ('hadn't been').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-175",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-175-q1",
+          "order_in_group": 1,
+          "prompt": "It ______ quicker if you use a computer.",
+          "options": {
+            "A": "will be",
+            "B": "would be",
+            "C": "were",
+            "D": "been"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề 'If' dùng hiện tại đơn 'use') nên mệnh đề chính dùng 'will + V' ('will be').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-176",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-176-q1",
+          "order_in_group": 1,
+          "prompt": "If we have some eggs, I ______ you a cake.",
+          "options": {
+            "A": "made",
+            "B": "makes",
+            "C": "will make",
+            "D": "would make"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 1 (mệnh đề 'If' dùng hiện tại đơn 'have') nên mệnh đề chính dùng 'will + V' ('will make').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-177",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-177-q1",
+          "order_in_group": 1,
+          "prompt": "I wish I ______ a trip to London last year.",
+          "options": {
+            "A": "took",
+            "B": "will take",
+            "C": "take",
+            "D": "had taken"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu ước trái với thực tế trong quá khứ ('last year') dùng cấu trúc 'wish + S + had + V3' ('had taken').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-178",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-178-q1",
+          "order_in_group": 1,
+          "prompt": "She wishes she ______ a lot of money now.",
+          "options": {
+            "A": "will have",
+            "B": "had",
+            "C": "had had",
+            "D": "has"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước trái với thực tế ở hiện tại ('now') dùng cấu trúc 'wish + S + V2/ed' ('had').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "gram-p1-179",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề 08: Conditional Sentences and Wish",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "gram-p1-179-q1",
+          "order_in_group": 1,
+          "prompt": "The weather was terrible. I wish it ______ warmer.",
+          "options": {
+            "A": "has been",
+            "B": "was",
+            "C": "were",
+            "D": "had been"
+          },
+          "correct_answer": "D",
+          "explanation": "Vì thời tiết tồi tệ là sự việc đã xảy ra trong quá khứ ('was terrible'), câu ước trái với quá khứ dùng thì quá khứ hoàn thành ('had been').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TH15",
+  "exam_title": "Đề Form 2025 (Tổng hợp) — Practice Test 15",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TONG_HOP_PRACTICE_TESTS_1-20.docx",
+  "groups": [
+    {
+      "id": "f25-th15-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "comp<u>o</u>se",
+            "B": "freed<u>o</u>m",
+            "C": "househ<u>o</u>ld",
+            "D": "rem<u>o</u>te"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 'o' trong 'freedom' /ˈfriːdəm/ phát âm là /ə/, còn trong 'compose', 'household', 'remote' phát âm là /əʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "nominat<u>ed</u>",
+            "B": "behav<u>ed</u>",
+            "C": "damag<u>ed</u>",
+            "D": "captur<u>ed</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Đuôi '-ed' trong 'nominated' đứng sau âm /t/ nên phát âm là /ɪd/; các từ còn lại (behaved, damaged, captured) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "solid",
+            "B": "standard",
+            "C": "typhoon",
+            "D": "creature"
+          },
+          "correct_answer": "C",
+          "explanation": "'typhoon' /taɪˈfuːn/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (solid, standard, creature) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "rivalry",
+            "B": "institute",
+            "C": "government",
+            "D": "correspond"
+          },
+          "correct_answer": "D",
+          "explanation": "'correspond' /ˌkɒrəˈspɒnd/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (rivalry, institute, government) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Shop assistant: \"Would you please wait a few minutes?\"\nCustomer: \"______\"",
+          "options": {
+            "A": "Of course, I wouldn't.",
+            "B": "Not at all. I have waited.",
+            "C": "No, thanks. I need a few minutes.",
+            "D": "No worries. I'm in no rush."
+          },
+          "correct_answer": "D",
+          "explanation": "Đáp lại lời nhờ chờ vài phút một cách lịch sự và thoải mái → 'No worries. I'm in no rush.' (Không sao đâu, tôi không vội).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "The team leader was disappointed ______ the performance of the team.",
+          "options": {
+            "A": "on",
+            "B": "at",
+            "C": "for",
+            "D": "in"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'be disappointed at sth' (thất vọng trước kết quả/màn trình diễn nào đó).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Don't ______ your old clothes, donate them to charity instead.",
+          "options": {
+            "A": "throw away",
+            "B": "give up",
+            "C": "turn off",
+            "D": "look after"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'throw away' (vứt bỏ): Đừng vứt quần áo cũ đi, hãy quyên góp từ thiện.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "______ the hand-embroidered picture was expensive, we bought it as a gift for my grandmother.",
+          "options": {
+            "A": "Despite",
+            "B": "But",
+            "C": "Although",
+            "D": "However"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau chỗ trống là một mệnh đề hoàn chỉnh chỉ sự tương phản → dùng liên từ nhượng bộ 'Although'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Tet holiday is ______ time of year for Vietnamese people.",
+          "options": {
+            "A": "more important",
+            "B": "the most important",
+            "C": "as important",
+            "D": "so important"
+          },
+          "correct_answer": "B",
+          "explanation": "So sánh nhất với phạm vi 'of year' ('the most important time of year' – thời điểm quan trọng nhất trong năm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Planet Earth, ______ is the third planet from the Sun, is known for its diverse ecosystems and abundant natural resources.",
+          "options": {
+            "A": "what",
+            "B": "who",
+            "C": "whose",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ không xác định (sau dấu phẩy) thay cho danh từ chỉ vật 'Planet Earth' → dùng 'which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Many designers have taken ______ from the beauty of nature.",
+          "options": {
+            "A": "inspiration",
+            "B": "interest",
+            "C": "excitement",
+            "D": "impression"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'take inspiration from sth' (lấy cảm hứng từ cái gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Internet users often receive a lot of spam or ______ junk mail.",
+          "options": {
+            "A": "electrical",
+            "B": "electronic",
+            "C": "electric",
+            "D": "electricity"
+          },
+          "correct_answer": "B",
+          "explanation": "'electronic junk mail' (thư rác điện tử) — tính từ 'electronic' chỉ các hệ thống/dữ liệu điện tử.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>When walking or cycling on the road, always remember these safety tips:</p><ul class='list-disc pl-5 space-y-1.5'><li>{{1}} at the road carefully before crossing.</li><li>Wear bright clothes so drivers {{2}} see you clearly.</li><li>{{3}} to traffic signals and crosswalks at all times.</li><li>If there is no sidewalk, walk on {{4}} side of the road facing traffic.</li></ul>",
+      "passage_title": "ROAD SAFETY TIPS",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "Run",
+            "B": "Look",
+            "C": "Play",
+            "D": "Stop"
+          },
+          "correct_answer": "B",
+          "explanation": "'Look at the road carefully before crossing' (Quan sát đường cẩn thận trước khi sang đường).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "can",
+            "B": "should",
+            "C": "may",
+            "D": "must"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề chỉ mục đích 'so (that) drivers can see you clearly' (để tài xế có thể nhìn thấy bạn rõ ràng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Forget",
+            "B": "Pay attention",
+            "C": "Laugh",
+            "D": "Speak"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'Pay attention to sth' (Chú ý đến tín hiệu giao thông và vạch qua đường).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "the",
+            "B": "some",
+            "C": "an",
+            "D": "every"
+          },
+          "correct_answer": "A",
+          "explanation": "Xác định rõ phía lề đường đối diện chiều xe chạy ('facing traffic') → dùng mạo từ xác định 'the'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>To maintain a balanced diet, it's important to eat a variety of foods. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Remember to drink plenty of water throughout the day.</p><p><b>b.</b> Include fruits and vegetables in your meals, as they provide essential vitamins.</p><p><b>c.</b> Avoid processed foods and try to cook at home as much as possible.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b - c - a",
+            "B": "a - c - b",
+            "C": "c - b - a",
+            "D": "b - a - c"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự hợp lý: (b) Bổ sung rau củ quả vào bữa ăn (nên ăn gì) → (c) Tránh thực phẩm chế biến sẵn và nấu tại nhà (nên tránh gì) → (a) Nhắc nhở uống đủ nước suốt cả ngày.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Additionally, eating smaller portions can help you manage your weight.",
+            "B": "Eating a balanced diet will improve your overall health and well-being.",
+            "C": "Finally, don't forget to treat yourself occasionally, but in moderation.",
+            "D": "Eating healthy doesn't have to be difficult; it just takes a bit of planning."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu B tổng kết trực tiếp chủ đề 'balanced diet' ở câu mở đầu và khẳng định lợi ích toàn diện đối với sức khỏe.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>How do you usually spend New Year's Eve? I normally just enjoy being at home with my family. At midnight, we always {{1}} the television and watch the firework display which takes place in the city centre. The display is always amazing, with hundreds of fireworks of all colours and shapes exploding in the sky.</p><p>Last December 31st, my sister and I {{2}} to go and see the display for ourselves. We had never been to the city centre {{3}} New Year's Eve before, so we were excited to see {{4}} it was like. The city centre is quite a long way from our home, but it was worth the trip. The streets were packed with people, all celebrating the new year. We found a perfect spot and watched the fireworks explode in the sky. It was one of the most magical experiences of my life.</p><p>{{5}} we were watching the fireworks, I thought about all the things I wanted to accomplish in the new year, such as travelling more, learning a new language, and making new friends. I was filled with hope and {{6}} for the future.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "take on",
+            "B": "go on",
+            "C": "switch on",
+            "D": "get on"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'switch on' (bật tivi lên để xem pháo hoa).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "decided",
+            "B": "thought",
+            "C": "considered",
+            "D": "practised"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'decide to V' (quyết định làm gì); 'consider/practise' đi với V-ing.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "at",
+            "B": "on",
+            "C": "with",
+            "D": "for"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng giới từ 'on' trước các ngày cụ thể hoặc đêm lễ có chữ Eve → 'on New Year's Eve'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "that",
+            "B": "how",
+            "C": "when",
+            "D": "what"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'what + S + be + like' (trông như thế nào / không khí ra sao) → 'what it was like'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "As",
+            "B": "So",
+            "C": "During",
+            "D": "Before"
+          },
+          "correct_answer": "A",
+          "explanation": "Liên từ 'As' (= While) đứng trước mệnh đề Quá khứ tiếp diễn diễn tả hai hành động xảy ra đồng thời ('Khi chúng tôi đang xem pháo hoa...').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "excited",
+            "B": "exciting",
+            "C": "excitement",
+            "D": "excite"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc song song với danh từ 'hope' sau 'and' cần một danh từ → 'excitement' (niềm hy vọng và sự hào hứng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Her living conditions were difficult; however, she studied very well.",
+          "options": {
+            "A": "Difficult as her living conditions, she studied very well.",
+            "B": "She studied very well because she lived in difficult conditions.",
+            "C": "She studied very well despite her difficult living conditions.",
+            "D": "Although she lived in difficult conditions, but she studied very well."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'despite + cụm danh từ' ('despite her difficult living conditions') diễn tả sự nhượng bộ; A thiếu động từ 'were', D sai vì dùng cả 'Although' và 'but'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "I haven't been here before.",
+          "options": {
+            "A": "Being here is a pleasant experience.",
+            "B": "This is the first time I have been here.",
+            "C": "I have wished to be here for long.",
+            "D": "I am here for the first time."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc chuyển đổi chuẩn: 'S + haven't/hasn't + V3 + before' = 'This is the first time + S + have/has + V3' (B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "The / easy / task / get / happy / students / become.",
+          "options": {
+            "A": "The easier the task get the happier the students become.",
+            "B": "The easier the task gets, the happier the students become.",
+            "C": "The more easy the task gets, the more happy the students become.",
+            "D": "The more easier the task gets, the happier the students become."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc so sánh kép 'The + so sánh hơn + S + V, the + so sánh hơn + S + V'; 'easy' → 'easier', 'happy' → 'happier', chủ ngữ số ít 'the task' chia 'gets' → chọn B.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I / recommend / she / use / a screen protector / her / smart phone.",
+          "options": {
+            "A": "I recommend that she uses a screen protector on her smart phone.",
+            "B": "I recommend that she use a screen protector on her smart phone.",
+            "C": "I recommend that she use a screen protector in her smart phone.",
+            "D": "I recommend that she uses a screen protector in her smart phone."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc giả định 'recommend that + S + (should) + V nguyên thể' ('she use') cùng giới từ 'on her smart phone' (miếng dán màn hình trên điện thoại) → chọn B.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": "/exam-media/f25-th-img07.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You should keep the door open unless there is a fire.",
+            "B": "You mustn't put the door on fire.",
+            "C": "You should only shut the door when it is on fire.",
+            "D": "This door must remain closed to prevent the spread of fire."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo màu xanh ghi 'Fire door — Keep shut' (Cửa chống cháy — Luôn đóng kín) nghĩa là cửa phải luôn được đóng để ngăn lửa lan rộng (D).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": "/exam-media/f25-th-img08.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "The library is not open at noon.",
+            "B": "The library closes after 1 o'clock on Saturday afternoons.",
+            "C": "People can come to the library from 9 a.m. to 5.30 p.m. every day.",
+            "D": "People cannot come to the library on the weekends."
+          },
+          "correct_answer": "B",
+          "explanation": "Bảng giờ mở cửa ghi '9:00 A.M. TILL 5:30 P.M. WEEKDAYS' và '9:00 A.M. TILL 1:00 P.M. SATURDAY' → thứ Bảy thư viện đóng cửa từ sau 1 giờ chiều (B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>I went on an exchange program to Australia for a semester and it was one of the best decisions I ever made. During my time in the exchange program, I had to face some challenges. At first, it was stressful to communicate with the locals as my English was not good enough. However, I tried to be positive and open-minded, and I gradually improved my English skills. The cultural differences were also a challenge, but I found it fascinating to learn new customs and traditions.</p><p>I lived with a host family who treated me like one of their own and showed me around the city. I had the chance to travel around Sydney on the weekends and holidays. To my surprise, I didn't have to deal with homesickness. Some of my friends were scared of being away from their family for an extended period of time, so they felt <b><u>lonely</u></b> and left out throughout the program. I was able to keep in touch with my family and friends through social media, as well as making new friends from around the world. Overall, it was definitely challenging sometimes, but it was worth it in the end.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th15-reading-q1",
+          "order_in_group": 1,
+          "prompt": "During his exchange program, he ______.",
+          "options": {
+            "A": "couldn't talk with the locals",
+            "B": "had opportunities to explore the city",
+            "C": "was taught English by the host family",
+            "D": "had problems learning new customs"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 nêu gia đình bản xứ dẫn cậu ấy đi tham quan quanh thành phố và cậu ấy có dịp du lịch quanh Sydney vào cuối tuần và ngày lễ → chọn B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The student ______.",
+          "options": {
+            "A": "didn't get on with his host family",
+            "B": "didn't have to deal with any challenges during his trip",
+            "C": "sometimes felt left out",
+            "D": "made friends with people from different countries"
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc nêu: 'as well as making new friends from around the world' → kết bạn với mọi người từ nhiều quốc gia khác nhau (D).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-reading-q3",
+          "order_in_group": 3,
+          "prompt": "How did he feel about cultural differences?",
+          "options": {
+            "A": "They were boring.",
+            "B": "They were confusing.",
+            "C": "They were challenging but fascinating.",
+            "D": "They were unnecessary."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 1 nêu rõ: 'The cultural differences were also a challenge, but I found it fascinating to learn new customs and traditions.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-reading-q4",
+          "order_in_group": 4,
+          "prompt": "What helped the author avoid homesickness?",
+          "options": {
+            "A": "Keeping in touch with family and friends through social media.",
+            "B": "Travelling a lot.",
+            "C": "Ignoring their feelings.",
+            "D": "Spending all their time alone."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 nêu: 'I was able to keep in touch with my family and friends through social media' → giữ liên lạc qua mạng xã hội giúp tránh nỗi nhớ nhà (A).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What was his attitude towards the challenges in the program?",
+          "options": {
+            "A": "Negative and upset",
+            "B": "Indifferent",
+            "C": "Positive and open-minded",
+            "D": "Frustrated"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 1 nêu rõ: 'However, I tried to be positive and open-minded, and I gradually improved my English skills.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the OPPOSITE meaning of <u>lonely</u> in the context?",
+          "options": {
+            "A": "sad",
+            "B": "alone",
+            "C": "isolated",
+            "D": "connected"
+          },
+          "correct_answer": "D",
+          "explanation": "'lonely' (cô đơn, lạc lõng) trái nghĩa với 'connected' (gắn kết, kết nối với mọi người).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th15-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Tet, or Lunar New Year, is the most important holiday in Vietnam. It is a time when families come together to celebrate the start of a new year. Before Tet, people clean their homes and decorate them with peach blossoms or kumquat trees, {{1}}. On the first day of Tet, families usually gather to make traditional dishes like banh chung, which is a square sticky rice cake. {{2}}.</p><p>People also visit relatives and friends, giving lucky money to children and wishing each other health and prosperity. {{3}}. It is a time of joy and renewal, and many people take the opportunity to reflect on the past year and set goals for the new one, {{4}}. This festive period usually lasts for several days, and it is filled with traditions, laughter, and hope.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "making it the happiest time of the year",
+        "B": "Family members often prepare the ingredients together",
+        "C": "Visiting temples to pray for good fortune is also common",
+        "D": "to welcome good luck for the new year"
+      },
+      "questions": [
+        {
+          "id": "f25-th15-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Nêu mục đích của việc dọn nhà và trang trí hoa đào, cây quất trước Tết → D ('to welcome good luck for the new year').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Nối tiếp hoạt động làm bánh chưng truyền thống → B ('Family members often prepare the ingredients together').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Bổ sung thêm một phong tục phổ biến ngày Tết sau việc thăm họ hàng, lì xì → C ('Visiting temples to pray for good fortune is also common').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th15-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Cụm phân từ rút gọn sau dấu phẩy nêu kết quả của bầu không khí vui tươi, đổi mới → A ('making it the happiest time of the year').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

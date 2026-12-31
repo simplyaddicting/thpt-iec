@@ -1,0 +1,5777 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "COLLOC-P2",
+  "exam_title": "Chuyên đề Collocations (Health) & Idioms",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "COLLOCATION AND IDIOMS",
+  "groups": [
+    {
+      "id": "colloc-p2-001",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-001-q1",
+          "order_in_group": 1,
+          "prompt": "This ______ protects against some kinds of the bacteria.",
+          "options": {
+            "A": "vaccine",
+            "B": "prescription",
+            "C": "therapy",
+            "D": "after-care"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"vaccine protects against...\": vắc-xin giúp bảo vệ cơ thể chống lại các loại vi khuẩn hoặc mầm bệnh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-002",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-002-q1",
+          "order_in_group": 1,
+          "prompt": "She was given a shot of morphine to ______ the pain.",
+          "options": {
+            "A": "calm",
+            "B": "lighten",
+            "C": "relieve",
+            "D": "rid"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"relieve the pain\": làm dịu, giảm nhẹ cơn đau.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-003",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-003-q1",
+          "order_in_group": 1,
+          "prompt": "You shouldn’t drive while taking this medication as it can cause ______ vision.",
+          "options": {
+            "A": "hazy",
+            "B": "misty",
+            "C": "vague",
+            "D": "blurred"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"blurred vision\": thị lực bị mờ, nhìn không rõ nét.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-004",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-004-q1",
+          "order_in_group": 1,
+          "prompt": "His doctor advised him not to do any ______ exercise.",
+          "options": {
+            "A": "stringent",
+            "B": "strained",
+            "C": "strenuous",
+            "D": "stern"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"strenuous exercise\": bài tập thể dục nặng, vận động gắng sức.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-005",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-005-q1",
+          "order_in_group": 1,
+          "prompt": "You're looking ______ - are you feeling well?",
+          "options": {
+            "A": "discoloured",
+            "B": "fair",
+            "C": "pale",
+            "D": "dull"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"look pale\": trông xanh xao, nhợt nhạt (dấu hiệu sức khỏe không tốt).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-006",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-006-q1",
+          "order_in_group": 1,
+          "prompt": "The medicine did nothing to ______ her discomfort.",
+          "options": {
+            "A": "remove",
+            "B": "alleviate",
+            "C": "improve",
+            "D": "remedy"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"alleviate discomfort\": làm dịu bớt, giảm nhẹ cảm giác khó chịu hoặc đau đớn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-007",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-007-q1",
+          "order_in_group": 1,
+          "prompt": "My ankle is extremely painful if I put any ______ on it.",
+          "options": {
+            "A": "compression",
+            "B": "contraction",
+            "C": "restriction",
+            "D": "pressure"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"put pressure on sth\": dồn trọng lượng hoặc tạo áp lực lên một bộ phận cơ thể.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-008",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-008-q1",
+          "order_in_group": 1,
+          "prompt": "She had a dozen or so ______ on her forehead.",
+          "options": {
+            "A": "threads",
+            "B": "links",
+            "C": "stitches",
+            "D": "joints"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"have stitches\": có các mũi khâu y tế trên vết thương.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-009",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-009-q1",
+          "order_in_group": 1,
+          "prompt": "Doctors will ______ on her tomorrow morning.",
+          "options": {
+            "A": "handle",
+            "B": "hand",
+            "C": "operate",
+            "D": "pour"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"operate on sb\": tiến hành phẫu thuật cho ai đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-010",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-010-q1",
+          "order_in_group": 1,
+          "prompt": "The doctor gave him a ______ medical examination to discover the cause of his collapse.",
+          "options": {
+            "A": "universal",
+            "B": "thorough",
+            "C": "exact",
+            "D": "whole"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"a thorough medical examination\": cuộc kiểm tra y tế kỹ lưỡng, toàn diện.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-011",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-011-q1",
+          "order_in_group": 1,
+          "prompt": "Doctors made their daily ______, visiting patients in the hospital.",
+          "options": {
+            "A": "rounds",
+            "B": "circles",
+            "C": "routes",
+            "D": "ways"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"make one’s rounds\": đi thăm khám định kỳ cho các bệnh nhân trong bệnh viện.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-012",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-012-q1",
+          "order_in_group": 1,
+          "prompt": "She managed to stop using drugs for a month, but then ______.",
+          "options": {
+            "A": "relapsed",
+            "B": "came back",
+            "C": "relaxed",
+            "D": "reversed"
+          },
+          "correct_answer": "A",
+          "explanation": "Động từ \"relapse\": tái nghiện hoặc tái phát bệnh sau một thời gian thuyên giảm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-013",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-013-q1",
+          "order_in_group": 1,
+          "prompt": "I've got a big purple ______ where I hit my leg against the corner of the table.",
+          "options": {
+            "A": "blister",
+            "B": "bruise",
+            "C": "scar",
+            "D": "sprain"
+          },
+          "correct_answer": "B",
+          "explanation": "Danh từ \"bruise\": vết bầm tím trên da do va đập.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-014",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-014-q1",
+          "order_in_group": 1,
+          "prompt": "His arm was badly ______ in the car accident.",
+          "options": {
+            "A": "smashed",
+            "B": "crushed",
+            "C": "crashed",
+            "D": "cracked"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"be badly crushed\": bị đè ép, dập nát nghiêm trọng trong tai nạn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-015",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-015-q1",
+          "order_in_group": 1,
+          "prompt": "She was ______ injured in the crash.",
+          "options": {
+            "A": "serious",
+            "B": "fatally",
+            "C": "definitely",
+            "D": "critically"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"critically injured\": bị thương nguy kịch, nghiêm trọng đến tính mạng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-016",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-016-q1",
+          "order_in_group": 1,
+          "prompt": "My doctor said I have to stay in bed and gave me a ______ for some medicine.",
+          "options": {
+            "A": "drug",
+            "B": "capsule",
+            "C": "placebo",
+            "D": "prescription"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"give sb a prescription for sth\": kê đơn thuốc cho ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-017",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-017-q1",
+          "order_in_group": 1,
+          "prompt": "When I broke a rib, I had to wear a ______ around my chest.",
+          "options": {
+            "A": "bandage",
+            "B": "plaster",
+            "C": "sleeve",
+            "D": "shade"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"wear a bandage around...\": quấn băng gạc y tế quanh vùng bị thương.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-018",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-018-q1",
+          "order_in_group": 1,
+          "prompt": "The medicine bottle said the recommended ______ was two teaspoons twice a day.",
+          "options": {
+            "A": "case",
+            "B": "dose",
+            "C": "occurrence",
+            "D": "type"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"recommended dose\": liều lượng thuốc được khuyến cáo sử dụng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-019",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-019-q1",
+          "order_in_group": 1,
+          "prompt": "The doctor walked along the ______, chatting to all the patients she passed.",
+          "options": {
+            "A": "clinic",
+            "B": "seminar",
+            "C": "ward",
+            "D": "session"
+          },
+          "correct_answer": "C",
+          "explanation": "Danh từ \"ward\": phòng bệnh hoặc khu điều trị bệnh nhân nội trú trong bệnh viện.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-020",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-020-q1",
+          "order_in_group": 1,
+          "prompt": "Eat your vegetables. They’ll ______ you good.",
+          "options": {
+            "A": "make",
+            "B": "get",
+            "C": "have",
+            "D": "do"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"do sb good\": mang lại lợi ích, tốt cho sức khỏe của ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-021",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-021-q1",
+          "order_in_group": 1,
+          "prompt": "You should try to ______ an alternative to all those candies you eat.",
+          "options": {
+            "A": "make",
+            "B": "find",
+            "C": "take",
+            "D": "do"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"find an alternative to sth\": tìm một lựa chọn hoặc giải pháp thay thế cho thứ gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-022",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-022-q1",
+          "order_in_group": 1,
+          "prompt": "My grandmother is over 90 and is ______ pretty poor health these days.",
+          "options": {
+            "A": "on",
+            "B": "to",
+            "C": "with",
+            "D": "in"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"be in poor health\": đang trong tình trạng sức khỏe yếu, kém.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-023",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-023-q1",
+          "order_in_group": 1,
+          "prompt": "Adults who have diabetes need to make some lifestyle changes, such as cutting down ______ sugar.",
+          "options": {
+            "A": "on",
+            "B": "out",
+            "C": "in",
+            "D": "up"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ \"cut down on sth\": cắt giảm lượng tiêu thụ thứ gì đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-024",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-024-q1",
+          "order_in_group": 1,
+          "prompt": "Jane didn’t have health ______, so she had to pay for the surgery herself.",
+          "options": {
+            "A": "coverage",
+            "B": "indemnity",
+            "C": "insurance",
+            "D": "money"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"health insurance\": bảo hiểm y tế.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-025",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-025-q1",
+          "order_in_group": 1,
+          "prompt": "After a series of exams, Diana was ______ with multiple sclerosis.",
+          "options": {
+            "A": "diagnosed",
+            "B": "analysed",
+            "C": "confirmed",
+            "D": "suggested"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"be diagnosed with + bệnh\": được bác sĩ chẩn đoán mắc căn bệnh nào đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-026",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-026-q1",
+          "order_in_group": 1,
+          "prompt": "After picking the flowers, I noticed I had a ______ all over my hands.",
+          "options": {
+            "A": "fever",
+            "B": "cold",
+            "C": "rash",
+            "D": "illness"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"have a rash\": bị phát ban, nổi mẩn đỏ trên da.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-027",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-027-q1",
+          "order_in_group": 1,
+          "prompt": "My arm is really ______ and I can’t move it.",
+          "options": {
+            "A": "pain",
+            "B": "hurt",
+            "C": "ache",
+            "D": "sore"
+          },
+          "correct_answer": "D",
+          "explanation": "Tính từ \"sore\": đau nhức, ê ẩm (dùng sau động từ \"be\" để mô tả bộ phận cơ thể bị đau).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-028",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-028-q1",
+          "order_in_group": 1,
+          "prompt": "My grandmother uses an old-fashioned ______ for her arthritis.",
+          "options": {
+            "A": "therapy",
+            "B": "remedy",
+            "C": "cure",
+            "D": "method"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"a remedy for sth\": phương thuốc, bài thuốc (thường mang tính dân gian) để chữa trị bệnh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-029",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-029-q1",
+          "order_in_group": 1,
+          "prompt": "I think the medicine is beginning to ______.",
+          "options": {
+            "A": "wear off",
+            "B": "come round",
+            "C": "cut down",
+            "D": "get over"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ \"wear off\": mất dần tác dụng (của thuốc hoặc cảm giác đau).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-030",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-030-q1",
+          "order_in_group": 1,
+          "prompt": "I’d like to ______ an appointment for tomorrow with Dr. Thomas, please.",
+          "options": {
+            "A": "form",
+            "B": "do",
+            "C": "break",
+            "D": "make"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"make an appointment\": đặt lịch hẹn (khám bệnh, gặp gỡ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-031",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-031-q1",
+          "order_in_group": 1,
+          "prompt": "He's not fully recovered, but he's over the ______.",
+          "options": {
+            "A": "worst",
+            "B": "poorest",
+            "C": "vilest",
+            "D": "wickedest"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"be over the worst\": đã vượt qua giai đoạn tồi tệ hoặc nguy kịch nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-032",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-032-q1",
+          "order_in_group": 1,
+          "prompt": "He had to go to hospital when he ______.",
+          "options": {
+            "A": "broke up",
+            "B": "broke his muscle",
+            "C": "pulled a muscle",
+            "D": "had a break"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"pull a muscle\": bị căng cơ, giãn cơ do vận động.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-033",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-033-q1",
+          "order_in_group": 1,
+          "prompt": "There was a slight decrease ______ his weight after a week of dieting.",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "with",
+            "D": "over"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"a decrease in sth\": sự sụt giảm về số lượng, trọng lượng hoặc mức độ của cái gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-034",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-034-q1",
+          "order_in_group": 1,
+          "prompt": "There is evidence that ______ is one of the main causes of obesity.",
+          "options": {
+            "A": "upeating",
+            "B": "oneating",
+            "C": "overeating",
+            "D": "downeating"
+          },
+          "correct_answer": "C",
+          "explanation": "Danh từ \"overeating\": thói quen ăn quá nhiều, ăn uống quá độ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-035",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-035-q1",
+          "order_in_group": 1,
+          "prompt": "______ are becoming more common, and this could be connected to diet.",
+          "options": {
+            "A": "Allergies",
+            "B": "Sensities",
+            "C": "Responses",
+            "D": "Reaction"
+          },
+          "correct_answer": "A",
+          "explanation": "Danh từ \"allergies\": các chứng dị ứng (số nhiều, phù hợp với động từ \"are\" và ngữ cảnh y tế).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-036",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-036-q1",
+          "order_in_group": 1,
+          "prompt": "We thought we were going to lose our horse when he got ill, but he managed to pull ______.",
+          "options": {
+            "A": "over",
+            "B": "out",
+            "C": "up",
+            "D": "through"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ \"pull through\": vượt qua cơn nguy kịch, bình phục sau bệnh nặng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-037",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-037-q1",
+          "order_in_group": 1,
+          "prompt": "I’m going to make a real effort to get ______ shape for the summer.",
+          "options": {
+            "A": "on",
+            "B": "to",
+            "C": "in",
+            "D": "from"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"get in shape\": lấy lại vóc dáng, rèn luyện để cơ thể khỏe mạnh cân đối.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-038",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-038-q1",
+          "order_in_group": 1,
+          "prompt": "Being ______ an injection wasn’t as painful as I thought it was going to be.",
+          "options": {
+            "A": "given",
+            "B": "done",
+            "C": "made",
+            "D": "taken"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"give sb an injection\" (tiêm cho ai), chia ở dạng bị động là \"be given an injection\" (được tiêm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-039",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-039-q1",
+          "order_in_group": 1,
+          "prompt": "It was so hot and stuffy, I nearly passed ______.",
+          "options": {
+            "A": "over",
+            "B": "out",
+            "C": "on",
+            "D": "down"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ \"pass out\": ngất xỉu, mất ý thức.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-040",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-040-q1",
+          "order_in_group": 1,
+          "prompt": "Many people feel sick when they come ______ after a general anaesthetic.",
+          "options": {
+            "A": "out",
+            "B": "round",
+            "C": "over",
+            "D": "up"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ \"come round\": tỉnh lại sau khi ngất xỉu hoặc sau khi gây mê.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-041",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-041-q1",
+          "order_in_group": 1,
+          "prompt": "The patient in room 4 is ______ ill and should be made as comfortable as possible.",
+          "options": {
+            "A": "terminally",
+            "B": "lastly",
+            "C": "finally",
+            "D": "heavily"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"terminally ill\": mắc bệnh nan y giai đoạn cuối, không thể chữa khỏi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-042",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-042-q1",
+          "order_in_group": 1,
+          "prompt": "I’m not really ill, but I have a ______ headache.",
+          "options": {
+            "A": "slight",
+            "B": "pale",
+            "C": "delicate",
+            "D": "weak"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"a slight headache\": cơn đau đầu nhẹ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-043",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-043-q1",
+          "order_in_group": 1,
+          "prompt": "Video games do not have a negative impact ______ the academic performance of adolescents.",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "up",
+            "D": "down"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"have a negative impact on sth\": gây tác động tiêu cực lên cái gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-044",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-044-q1",
+          "order_in_group": 1,
+          "prompt": "Some drugs produce bad side ______.",
+          "options": {
+            "A": "consequences",
+            "B": "products",
+            "C": "results",
+            "D": "effects"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"side effects\": tác dụng phụ không mong muốn của thuốc.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-045",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-045-q1",
+          "order_in_group": 1,
+          "prompt": "I was very sad when the vet said he’d have to ______ Gertie, our labrador.",
+          "options": {
+            "A": "put down",
+            "B": "pull through",
+            "C": "feel up to",
+            "D": "wear off"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ \"put down (an animal)\": tiêm thuốc trợ tử cho vật nuôi già yếu hoặc bệnh nặng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-046",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-046-q1",
+          "order_in_group": 1,
+          "prompt": "Diana looks terribly ______. You don’t think she’s ill, do you?",
+          "options": {
+            "A": "slim",
+            "B": "thin",
+            "C": "slender",
+            "D": "slight"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"terribly thin\": gầy gò, ốm yếu (mang sắc thái tiêu cực, khác với \"slim/slender\" mang nghĩa mảnh mai tích cực).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-047",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-047-q1",
+          "order_in_group": 1,
+          "prompt": "Mind you don’t ______ yourself! Oh, too late. Sorry.",
+          "options": {
+            "A": "ache",
+            "B": "pain",
+            "C": "injury",
+            "D": "hurt"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"hurt yourself\": tự làm bản thân bị thương hoặc bị đau.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-048",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-048-q1",
+          "order_in_group": 1,
+          "prompt": "Dr. Smith told the old man that he needed ______ on his leg.",
+          "options": {
+            "A": "help",
+            "B": "surgery",
+            "C": "medication",
+            "D": "attention"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"need surgery on sth\": cần được tiến hành phẫu thuật ở một bộ phận cơ thể.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-049",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-049-q1",
+          "order_in_group": 1,
+          "prompt": "I lifted my shirt so the doctor could ______ my chest.",
+          "options": {
+            "A": "inquire",
+            "B": "examine",
+            "C": "investigate",
+            "D": "search"
+          },
+          "correct_answer": "B",
+          "explanation": "Động từ \"examine\": khám, kiểm tra y tế (dùng cho bác sĩ khám bệnh nhân).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-050",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Collocations & Idioms: Health",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-050-q1",
+          "order_in_group": 1,
+          "prompt": "Many rock stars seem to end up in drug ______.",
+          "options": {
+            "A": "therapy",
+            "B": "recipe",
+            "C": "receipt",
+            "D": "prescription"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"drug therapy\": liệu pháp điều trị hoặc cai nghiện ma túy.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-051",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-051-q1",
+          "order_in_group": 1,
+          "prompt": "It finally ______ home to me that it was time to buy a place of my own.",
+          "options": {
+            "A": "arrived",
+            "B": "came",
+            "C": "hit",
+            "D": "reached"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"come home to sb\": khiến ai đó thấm thía, nhận thức hoàn toàn rõ ràng một sự thật.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-052",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-052-q1",
+          "order_in_group": 1,
+          "prompt": "Well, it’s 7 p.m. I’d better hit the ______ if I want to get home before it’s dark.",
+          "options": {
+            "A": "roof",
+            "B": "headlines",
+            "C": "newspaper",
+            "D": "road"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"hit the road\": lên đường, bắt đầu khởi hành.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-053",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-053-q1",
+          "order_in_group": 1,
+          "prompt": "She’s the type who can’t sit on holiday and is always ______ the move.",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "at",
+            "D": "by"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"on the move\": luôn di chuyển, bận rộn đi lại không ngừng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-054",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-054-q1",
+          "order_in_group": 1,
+          "prompt": "She had never been to Prague before, and she ______ in love with it straight away.",
+          "options": {
+            "A": "dropped",
+            "B": "fell",
+            "C": "tripped",
+            "D": "crashed"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"fall in love with sb/sth\": phải lòng, đem lòng yêu thích ngay lập tức.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-055",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-055-q1",
+          "order_in_group": 1,
+          "prompt": "He didn’t speak a word of French when he first moved to France. He had to pick up the language from ______.",
+          "options": {
+            "A": "scratch",
+            "B": "start",
+            "C": "nought",
+            "D": "nil"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"from scratch\": bắt đầu lại từ đầu, từ con số không.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-056",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-056-q1",
+          "order_in_group": 1,
+          "prompt": "Tamara has set her ______ on becoming a ballet-dancer.",
+          "options": {
+            "A": "head",
+            "B": "feet",
+            "C": "brain",
+            "D": "heart"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"set one’s heart on doing sth\": khao khát, quyết tâm đạt được điều gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-057",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-057-q1",
+          "order_in_group": 1,
+          "prompt": "Why not buy the dress on ______ then you can take it back if it doesn’t fit your mother?",
+          "options": {
+            "A": "agreement",
+            "B": "approval",
+            "C": "affirmation",
+            "D": "affection"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"buy sth on approval\": mua hàng dùng thử và có thể trả lại nếu không ưng ý.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-058",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-058-q1",
+          "order_in_group": 1,
+          "prompt": "We’re free most of the weekend, but we’ve got a few bits and ______ to do on Sunday morning.",
+          "options": {
+            "A": "things",
+            "B": "stuff",
+            "C": "pieces",
+            "D": "ends"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"bits and pieces\": những công việc lặt vặt hoặc vật dụng linh tinh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-059",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-059-q1",
+          "order_in_group": 1,
+          "prompt": "It was so exciting! I was on the ______ of my seat!",
+          "options": {
+            "A": "side",
+            "B": "edge",
+            "C": "end",
+            "D": "front"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"on the edge of one’s seat\": vô cùng hồi hộp, phấn khích dõi theo điều gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-060",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-060-q1",
+          "order_in_group": 1,
+          "prompt": "Insects and bugs ______.",
+          "options": {
+            "A": "make my skin run",
+            "B": "make my skin walk",
+            "C": "make my skin crawl",
+            "D": "make my skin march"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"make one’s skin crawl\": khiến ai nổi da gà, cảm thấy ghê rợn hoặc rùng mình.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-061",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-061-q1",
+          "order_in_group": 1,
+          "prompt": "There are about twenty ______ so people waiting in the outer office.",
+          "options": {
+            "A": "but",
+            "B": "and",
+            "C": "or",
+            "D": "so"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"or so\": khoảng chừng, xấp xỉ (đứng sau số lượng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-062",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-062-q1",
+          "order_in_group": 1,
+          "prompt": "Whether or not you like some kinds of modern furniture is a matter of ______.",
+          "options": {
+            "A": "comparison",
+            "B": "taste",
+            "C": "favor",
+            "D": "vogue"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"a matter of taste\": tùy thuộc vào gu thẩm mỹ hoặc sở thích cá nhân của mỗi người.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-063",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-063-q1",
+          "order_in_group": 1,
+          "prompt": "Clare was ______ her homework when her boyfriend called.",
+          "options": {
+            "A": "at the centre",
+            "B": "in between",
+            "C": "halfway through",
+            "D": "in the middle of"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"in the middle of sth\": đang bận rộn, đang làm dở việc gì đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-064",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-064-q1",
+          "order_in_group": 1,
+          "prompt": "I’m starving! I could eat like a ______.",
+          "options": {
+            "A": "cow",
+            "B": "horse",
+            "C": "house",
+            "D": "pig"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"eat like a horse\": ăn rất khỏe, ăn rất nhiều.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-065",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-065-q1",
+          "order_in_group": 1,
+          "prompt": "You must have your head in the ______ if you think you’re going to succeed without hard work.",
+          "options": {
+            "A": "ground",
+            "B": "clouds",
+            "C": "sky",
+            "D": "air"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"have one’s head in the clouds\": mơ mộng hão huyền, thiếu thực tế.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-066",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-066-q1",
+          "order_in_group": 1,
+          "prompt": "How much longer do we have to wait? This is starting to get on my ______.",
+          "options": {
+            "A": "mind",
+            "B": "back",
+            "C": "nerves",
+            "D": "nose"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"get on one’s nerves\": làm ai đó bực mình, khó chịu, mất kiên nhẫn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-067",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-067-q1",
+          "order_in_group": 1,
+          "prompt": "“I’m ______ to listen to your pathetic excuses,” she said.",
+          "options": {
+            "A": "sick and tired",
+            "B": "having enough",
+            "C": "in no mood",
+            "D": "sick to death"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"be in no mood to do sth\": không có tâm trạng để làm gì (khác với \"sick and tired/sick to death of + V-ing\").",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-068",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-068-q1",
+          "order_in_group": 1,
+          "prompt": "The fact of the ______ is that we have a government that will do what it wants to do for the next two years.",
+          "options": {
+            "A": "matter",
+            "B": "problem",
+            "C": "point",
+            "D": "situation"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"the fact of the matter (is that...)\": thực tế của vấn đề là...",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-069",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-069-q1",
+          "order_in_group": 1,
+          "prompt": "______! You deserved to win.",
+          "options": {
+            "A": "Unfair luck",
+            "B": "Nasty luck",
+            "C": "Hard luck",
+            "D": "Bad fortune"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"Hard luck!\": Thật không may, chia buồn nhé (dùng để an ủi ai khi họ thua cuộc hoặc gặp xui xẻo).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-070",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-070-q1",
+          "order_in_group": 1,
+          "prompt": "Mary wanted to give Nigel a present that was a little bit out of the ______.",
+          "options": {
+            "A": "normal",
+            "B": "ordinary",
+            "C": "average",
+            "D": "everyday"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"out of the ordinary\": khác thường, đặc biệt, không giống bình thường.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-071",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-071-q1",
+          "order_in_group": 1,
+          "prompt": "I know it’s early but I thought we ought to leave ______.",
+          "options": {
+            "A": "timely",
+            "B": "on time",
+            "C": "at the time",
+            "D": "in good time"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"in good time\": sớm hơn dự kiến, dư dả thời gian để tránh bị muộn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-072",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-072-q1",
+          "order_in_group": 1,
+          "prompt": "The nearest town was 80 km away, I mean really in the middle of ______.",
+          "options": {
+            "A": "everywhere",
+            "B": "somewhere",
+            "C": "anywhere",
+            "D": "nowhere"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"in the middle of nowhere\": ở nơi xa xôi hẻo lánh, cách biệt hoàn toàn với khu dân cư.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-073",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-073-q1",
+          "order_in_group": 1,
+          "prompt": "I need to get some cash. Do you think we might pass a bank ______?",
+          "options": {
+            "A": "in the way",
+            "B": "to the way",
+            "C": "on the way",
+            "D": "at the way"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"on the way\": trên đường đi, tiện đường đi qua.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-074",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-074-q1",
+          "order_in_group": 1,
+          "prompt": "I couldn’t finish the exam because I was just too ______ time.",
+          "options": {
+            "A": "run out of",
+            "B": "wasted",
+            "C": "spent",
+            "D": "short of"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"be short of time\": thiếu thời gian, không đủ thời gian.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-075",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-075-q1",
+          "order_in_group": 1,
+          "prompt": "“Did you sleep well?” “Yeah, like a ______.”",
+          "options": {
+            "A": "drunk",
+            "B": "log",
+            "C": "horse",
+            "D": "fish"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"sleep like a log\": ngủ rất say, ngủ sâu như khúc gỗ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-076",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-076-q1",
+          "order_in_group": 1,
+          "prompt": "Phillips offered Joan a ______ to cry on after her husband’s death.",
+          "options": {
+            "A": "shoulder",
+            "B": "arm",
+            "C": "hand",
+            "D": "leg"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"a shoulder to cry on\": bờ vai để nương tựa, người biết lắng nghe và an ủi khi buồn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-077",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-077-q1",
+          "order_in_group": 1,
+          "prompt": "There were a few small villages ______, but no major city for miles around.",
+          "options": {
+            "A": "on and off",
+            "B": "here and there",
+            "C": "back and forth",
+            "D": "up and down"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"here and there\": rải rác đó đây, ở nhiều nơi khác nhau.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-078",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-078-q1",
+          "order_in_group": 1,
+          "prompt": "During the match, someone ______ fire to the stadium.",
+          "options": {
+            "A": "opened",
+            "B": "put",
+            "C": "set",
+            "D": "caught"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"set fire to sth\": châm lửa đốt cháy cái gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-079",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-079-q1",
+          "order_in_group": 1,
+          "prompt": "Several angry drivers shook their ______ at me as I drove away.",
+          "options": {
+            "A": "elbows",
+            "B": "arms",
+            "C": "hands",
+            "D": "fists"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"shake one’s fist at sb\": giơ nắm đấm thể hiện sự tức giận hoặc đe dọa ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-080",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-080-q1",
+          "order_in_group": 1,
+          "prompt": "Each time I sneezed, everyone said: “______ you!”",
+          "options": {
+            "A": "Cough",
+            "B": "Bless",
+            "C": "Cold",
+            "D": "Thank"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"Bless you!\": lời chúc sức khỏe lịch sự thường nói khi có ai đó hắt hơi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-081",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-081-q1",
+          "order_in_group": 1,
+          "prompt": "Stop making that noise! You’re getting on my ______!",
+          "options": {
+            "A": "muscles",
+            "B": "brains",
+            "C": "nerves",
+            "D": "blood"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"get on one’s nerves\": chọc tức, làm ai khó chịu phát cáu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-082",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-082-q1",
+          "order_in_group": 1,
+          "prompt": "I don’t have any cash just now. I’m ______.",
+          "options": {
+            "A": "flat broken",
+            "B": "flat broke",
+            "C": "no money",
+            "D": "less money"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"be flat broke\": hoàn toàn nhẵn túi, không còn đồng nào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-083",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-083-q1",
+          "order_in_group": 1,
+          "prompt": "She’s won the lottery! She’s ______ the moon!",
+          "options": {
+            "A": "across",
+            "B": "over",
+            "C": "along",
+            "D": "through"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"over the moon\": vui sướng tột độ, hạnh phúc ngất ngây.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-084",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-084-q1",
+          "order_in_group": 1,
+          "prompt": "I know your name is Jim. When I called you Tim it was just a ______ of the tongue.",
+          "options": {
+            "A": "slip",
+            "B": "skid",
+            "C": "skim",
+            "D": "slight"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"a slip of the tongue\": sự lỡ lời, nói nhầm vô tình.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-085",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-085-q1",
+          "order_in_group": 1,
+          "prompt": "If he thinks he’s capable of building a house on his own, he’s living ______.",
+          "options": {
+            "A": "in a fantasy world",
+            "B": "in the clouds",
+            "C": "on the moon",
+            "D": "in the sky"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"live in a fantasy world\": sống trong thế giới ảo tưởng, không thực tế.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-086",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-086-q1",
+          "order_in_group": 1,
+          "prompt": "She may seem unapproachable when you first meet her, but the truth is she has a(n) ______ of gold.",
+          "options": {
+            "A": "heart",
+            "B": "soul",
+            "C": "attitude",
+            "D": "feeling"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"have a heart of gold\": có tấm lòng nhân hậu, vô cùng tốt bụng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-087",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-087-q1",
+          "order_in_group": 1,
+          "prompt": "On first coming to England, I fell ______ in love with a girl who lived in the flat below mine.",
+          "options": {
+            "A": "feet over hands",
+            "B": "elbow to toe",
+            "C": "foot in mouth",
+            "D": "head over heels"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"fall head over heels in love with sb\": yêu ai đó say đắm, mê mệt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-088",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-088-q1",
+          "order_in_group": 1,
+          "prompt": "He’s such a ______! Just when everyone is having a good time he starts moaning about being tired.",
+          "options": {
+            "A": "dry bone",
+            "B": "soft touch",
+            "C": "wet blanket",
+            "D": "drop kick"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"a wet blanket\": kẻ phá đám, người làm cụt hứng cuộc vui của người khác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-089",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-089-q1",
+          "order_in_group": 1,
+          "prompt": "The suspect was seen ______ with intent outside of the jewellery store.",
+          "options": {
+            "A": "lying",
+            "B": "loitering",
+            "C": "waiting",
+            "D": "standing"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"loitering with intent\": lảng vảng quanh quẩn ở nơi nào đó với ý đồ phạm tội.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-090",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-090-q1",
+          "order_in_group": 1,
+          "prompt": "I could tell from her face that she was on the ______ of bursting into tears.",
+          "options": {
+            "A": "limit",
+            "B": "edge",
+            "C": "verge",
+            "D": "border"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"on the verge of doing sth\": sắp sửa, suýt nữa thì làm gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-091",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-091-q1",
+          "order_in_group": 1,
+          "prompt": "“Did you enjoy the party?” “Well, kind ______.”",
+          "options": {
+            "A": "off",
+            "B": "of",
+            "C": "like",
+            "D": "or"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"kind of\": cũng tàm tạm, một phần nào đó, hơi hơi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-092",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-092-q1",
+          "order_in_group": 1,
+          "prompt": "Let’s settle this argument once and for ______.",
+          "options": {
+            "A": "all",
+            "B": "ever",
+            "C": "always",
+            "D": "once"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"once and for all\": dứt điểm một lần cho xong, giải quyết triệt để.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-093",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-093-q1",
+          "order_in_group": 1,
+          "prompt": "I ______ in love with her the first time I saw her, and we’ve just celebrated our 50th anniversary.",
+          "options": {
+            "A": "fell",
+            "B": "stumbled",
+            "C": "tripped",
+            "D": "tie the knot"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"fall in love with sb\": đem lòng yêu ai ngay từ lần gặp đầu tiên.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-094",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-094-q1",
+          "order_in_group": 1,
+          "prompt": "“Can you tell me where Portsmouth Road is?” “Sorry, I haven’t got a ______.”",
+          "options": {
+            "A": "idea",
+            "B": "faintest",
+            "C": "clue",
+            "D": "knowledge"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"haven’t got a clue\": không hề biết chút gì cả.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-095",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-095-q1",
+          "order_in_group": 1,
+          "prompt": "I don’t want to listen to any more of your half-______ ideas. Come back when you have some ideas that aren’t impractical and stupid.",
+          "options": {
+            "A": "mashed",
+            "B": "peeled",
+            "C": "rinsed",
+            "D": "baked"
+          },
+          "correct_answer": "D",
+          "explanation": "Tính từ thành ngữ \"half-baked\": nửa vời, thiếu chín chắn, không khả thi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-096",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-096-q1",
+          "order_in_group": 1,
+          "prompt": "Students sometimes support themselves by ______ of evening jobs.",
+          "options": {
+            "A": "efforts",
+            "B": "methods",
+            "C": "means",
+            "D": "ways"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"by means of sth\": bằng cách, nhờ vào phương tiện hoặc hình thức nào đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-097",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-097-q1",
+          "order_in_group": 1,
+          "prompt": "She’s a very ______ person, so her friends often ask her for advice.",
+          "options": {
+            "A": "practiced",
+            "B": "basic",
+            "C": "earthy",
+            "D": "down-to-earth"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"down-to-earth\": thực tế, chín chắn, gần gũi và không viển vông.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-098",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-098-q1",
+          "order_in_group": 1,
+          "prompt": "You should take notice of warnings which state that guard dogs are on ______.",
+          "options": {
+            "A": "alert",
+            "B": "patrol",
+            "C": "defence",
+            "D": "watch"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"on patrol\": đang làm nhiệm vụ tuần tra, canh gác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-099",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-099-q1",
+          "order_in_group": 1,
+          "prompt": "I revised my views ______ comments from colleagues.",
+          "options": {
+            "A": "against",
+            "B": "further to",
+            "C": "in the light of",
+            "D": "consequent upon"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"in the light of sth\": xét đến, căn cứ vào những thông tin hoặc nhận xét mới.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-100",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-100-q1",
+          "order_in_group": 1,
+          "prompt": "Eating a bar of chocolate from time ______ time won’t do you any harm.",
+          "options": {
+            "A": "in",
+            "B": "to",
+            "C": "at",
+            "D": "with"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"from time to time\": thỉnh thoảng, đôi khi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-101",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-101-q1",
+          "order_in_group": 1,
+          "prompt": "In most countries, driving tests are available on ______.",
+          "options": {
+            "A": "demand",
+            "B": "requesting",
+            "C": "question",
+            "D": "asking"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"on demand\": theo yêu cầu, có sẵn bất cứ khi nào cần.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-102",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-102-q1",
+          "order_in_group": 1,
+          "prompt": "What a heavy fog we have! I’m sure our flight will surely fall behind ______.",
+          "options": {
+            "A": "plan",
+            "B": "shipment",
+            "C": "time",
+            "D": "schedule"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"fall behind schedule\": bị trễ lịch trình, chậm tiến độ so với kế hoạch.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-103",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-103-q1",
+          "order_in_group": 1,
+          "prompt": "She passed the National High School Graduation Exam with ______ colours.",
+          "options": {
+            "A": "bright",
+            "B": "flying",
+            "C": "red",
+            "D": "true"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"pass with flying colours\": vượt qua kỳ thi một cách xuất sắc, đạt thành tích cao.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-104",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-104-q1",
+          "order_in_group": 1,
+          "prompt": "Taxis don’t follow any schedule; they come and go ______.",
+          "options": {
+            "A": "in sequence",
+            "B": "chronologically",
+            "C": "at random",
+            "D": "punctually"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"at random\": một cách ngẫu nhiên, không theo lịch trình hay quy luật nào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-105",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-105-q1",
+          "order_in_group": 1,
+          "prompt": "I shall do the job to the best of my ______.",
+          "options": {
+            "A": "ability",
+            "B": "knowledge",
+            "C": "talent",
+            "D": "capacity"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"to the best of one’s ability\": hết sức mình, làm tốt nhất trong khả năng có thể.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-106",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-106-q1",
+          "order_in_group": 1,
+          "prompt": "Can you deliver this letter ______ hand?",
+          "options": {
+            "A": "in",
+            "B": "with",
+            "C": "to",
+            "D": "by"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"by hand\": giao trực tiếp tận tay (không gửi qua bưu điện).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-107",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-107-q1",
+          "order_in_group": 1,
+          "prompt": "I’m opting out of the ______ race and going to live on a small farm in the countryside.",
+          "options": {
+            "A": "horse",
+            "B": "dog",
+            "C": "rat",
+            "D": "cat and mouse"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"the rat race\": cuộc đua tranh khốc liệt, guồng quay hối hả mưu sinh nơi đô thị.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-108",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-108-q1",
+          "order_in_group": 1,
+          "prompt": "You can talk to him until you are ______ in the face, but he still won’t understand.",
+          "options": {
+            "A": "white",
+            "B": "green",
+            "C": "yellow",
+            "D": "blue"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"until you are blue in the face\": nói hết hơi, cố gắng thuyết phục đến kiệt sức nhưng vô ích.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-109",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-109-q1",
+          "order_in_group": 1,
+          "prompt": "He has been caught in the rain, and has been wet ______.",
+          "options": {
+            "A": "over and over",
+            "B": "once for all",
+            "C": "to and fro",
+            "D": "through and through"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"through and through\": hoàn toàn, thấu suốt (đi với \"wet\" nghĩa là ướt sũng từ trong ra ngoài).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-110",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-110-q1",
+          "order_in_group": 1,
+          "prompt": "I’m very lazy. I only go to the gym once in a ______ moon.",
+          "options": {
+            "A": "full",
+            "B": "black",
+            "C": "new",
+            "D": "blue"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"once in a blue moon\": cực kỳ hiếm khi, năm thì mười họa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-111",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-111-q1",
+          "order_in_group": 1,
+          "prompt": "Of course an encyclopedia is not a book you read ______.",
+          "options": {
+            "A": "from cover by page",
+            "B": "from cover to cover",
+            "C": "from the start to the stop",
+            "D": "from the top to the end"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"from cover to cover\": đọc liền mạch từ trang đầu đến trang cuối của cuốn sách.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-112",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-112-q1",
+          "order_in_group": 1,
+          "prompt": "Mr. Simkins is the big ______ in the company as he has just been promoted to the position of Managing Director.",
+          "options": {
+            "A": "bread",
+            "B": "cheese",
+            "C": "meat",
+            "D": "ends and odds"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"the big cheese\": nhân vật quan trọng, người có quyền lực lớn trong tổ chức.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-113",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-113-q1",
+          "order_in_group": 1,
+          "prompt": "My English is progressing by ______.",
+          "options": {
+            "A": "odds and ends",
+            "B": "leaps and bounds",
+            "C": "bounds and leaps",
+            "D": "ends and odds"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"by leaps and bounds\": tiến bộ vượt bậc, phát triển rất nhanh chóng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-114",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-114-q1",
+          "order_in_group": 1,
+          "prompt": "When you do something, you should ______.",
+          "options": {
+            "A": "get through to",
+            "B": "turn over a new leaf",
+            "C": "weigh up the pros and cons",
+            "D": "go down well with"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"weigh up the pros and cons\": cân nhắc kỹ lưỡng giữa mặt lợi và mặt hại.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-115",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-115-q1",
+          "order_in_group": 1,
+          "prompt": "We regret to tell you that the materials you ordered are ______.",
+          "options": {
+            "A": "out of reach",
+            "B": "out of practice",
+            "C": "out of stock",
+            "D": "out of work"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"out of stock\": hết hàng trong kho, tạm thời không có sẵn để bán.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-116",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-116-q1",
+          "order_in_group": 1,
+          "prompt": "In the rush hour, the traffic ______ its way over the bridge into the city.",
+          "options": {
+            "A": "crawled",
+            "B": "inched",
+            "C": "forced",
+            "D": "wormed"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"inch one’s way\": di chuyển chậm chạp, nhích từng chút một.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-117",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-117-q1",
+          "order_in_group": 1,
+          "prompt": "He put the two letters into the wrong envelopes ______ mistake.",
+          "options": {
+            "A": "on",
+            "B": "by",
+            "C": "with",
+            "D": "in"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"by mistake\": vô tình, do nhầm lẫn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-118",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-118-q1",
+          "order_in_group": 1,
+          "prompt": "Everyone can join our club, ______ age and sex.",
+          "options": {
+            "A": "in place of",
+            "B": "regardless of",
+            "C": "in case of",
+            "D": "not mention"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"regardless of sth\": bất kể, không phân biệt yếu tố nào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-119",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-119-q1",
+          "order_in_group": 1,
+          "prompt": "When you use the Internet, you have so much information at your ______.",
+          "options": {
+            "A": "fingers",
+            "B": "hands",
+            "C": "thumbs",
+            "D": "fingertips"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"at one’s fingertips\": ngay trong tầm tay, có sẵn để dễ dàng tra cứu và tiếp cận.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-120",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-120-q1",
+          "order_in_group": 1,
+          "prompt": "Without written evidence, we don’t have a ______ on.",
+          "options": {
+            "A": "leg to stand",
+            "B": "foot to stand",
+            "C": "leg to lean",
+            "D": "foot to lean"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"not have a leg to stand on\": không có lý lẽ hay bằng chứng nào để chứng minh hoặc tự bào chữa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-121",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-121-q1",
+          "order_in_group": 1,
+          "prompt": "Human beings have driven rare animals and plants ______ of extinction in the past 100 years.",
+          "options": {
+            "A": "on the verge",
+            "B": "to the verge",
+            "C": "under the verge",
+            "D": "at the verge"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ \"drive sth to the verge of extinction\": đẩy loài động thực vật đến bờ vực tuyệt chủng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-122",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-122-q1",
+          "order_in_group": 1,
+          "prompt": "You can’t just bury your ______ in the sand and hope that this problem goes away.",
+          "options": {
+            "A": "book",
+            "B": "hand",
+            "C": "head",
+            "D": "foot"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"bury one’s head in the sand\": lẩn tránh thực tế, phớt lờ không chịu đối mặt với vấn đề.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-123",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-123-q1",
+          "order_in_group": 1,
+          "prompt": "He’s sometimes bad-tempered but he’s a good fellow ______.",
+          "options": {
+            "A": "in heart",
+            "B": "by heart",
+            "C": "at heart",
+            "D": "with heart"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"at heart\": về bản chất, tận sâu trong thâm tâm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-124",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-124-q1",
+          "order_in_group": 1,
+          "prompt": "Stop ______ about the bush, John! Just tell me exactly what the problem is.",
+          "options": {
+            "A": "rushing",
+            "B": "hiding",
+            "C": "beating",
+            "D": "moving"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"beat about the bush\": nói vòng vo tam quốc, không đi thẳng vào trọng tâm vấn đề.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-125",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-125-q1",
+          "order_in_group": 1,
+          "prompt": "The director and the producer don’t see ______ on certain aspects of products.",
+          "options": {
+            "A": "face to face",
+            "B": "heart to heart",
+            "C": "mind to mind",
+            "D": "eye to eye"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"see eye to eye (with sb on sth)\": đồng tình, nhất trí quan điểm với ai về việc gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-126",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-126-q1",
+          "order_in_group": 1,
+          "prompt": "Mary Smith decided to give up her job for the ______ of her children.",
+          "options": {
+            "A": "reason",
+            "B": "concern",
+            "C": "care",
+            "D": "sake"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"for the sake of sb/sth\": vì lợi ích của ai hoặc cái gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-127",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-127-q1",
+          "order_in_group": 1,
+          "prompt": "According to a recent survey, most people are on good ______ with their neighbours.",
+          "options": {
+            "A": "relations",
+            "B": "terms",
+            "C": "acquaintance",
+            "D": "relationships"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"be on good terms with sb\": có mối quan hệ hòa thuận, tốt đẹp với ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-128",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-128-q1",
+          "order_in_group": 1,
+          "prompt": "I just took it ______ that he’d always be available.",
+          "options": {
+            "A": "for granted",
+            "B": "into consideration",
+            "C": "easy",
+            "D": "into account"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"take it for granted that...\": coi điều gì đó là hiển nhiên, tất yếu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-129",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-129-q1",
+          "order_in_group": 1,
+          "prompt": "She clearly joined the firm with a(n) ______ to improving herself professionally.",
+          "options": {
+            "A": "view",
+            "B": "aim",
+            "C": "plan",
+            "D": "ambition"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"with a view to + V-ing\": với mục đích, nhằm hướng tới việc làm gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-130",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-130-q1",
+          "order_in_group": 1,
+          "prompt": "Stefania’s decision to give up her job came as a ______ to all her colleagues.",
+          "options": {
+            "A": "surprise",
+            "B": "delight",
+            "C": "pleasure",
+            "D": "concern"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"come as a surprise to sb\": gây bất ngờ lớn đối với ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-131",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-131-q1",
+          "order_in_group": 1,
+          "prompt": "It’s a good idea in theory, but it’s going to be hard to put it into ______.",
+          "options": {
+            "A": "practice",
+            "B": "trial",
+            "C": "test",
+            "D": "examination"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"put sth into practice\": áp dụng, đưa lý thuyết hoặc ý tưởng vào thực tiễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-132",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-132-q1",
+          "order_in_group": 1,
+          "prompt": "The opposition will be elected into government at the next election, without a ______ of a doubt.",
+          "options": {
+            "A": "shade",
+            "B": "shadow",
+            "C": "benefit",
+            "D": "hue"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"without a shadow of a doubt\": chắc chắn hoàn toàn, không còn chút nghi ngờ nào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-133",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-133-q1",
+          "order_in_group": 1,
+          "prompt": "In the ______ of security, personnel must wear their identity badges at all times.",
+          "options": {
+            "A": "interests",
+            "B": "demands",
+            "C": "assistance",
+            "D": "requirement"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"in the interests of sth\": vì lợi ích của, nhằm đảm bảo cho điều gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-134",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-134-q1",
+          "order_in_group": 1,
+          "prompt": "Vietnam’s Got Talent is the game show that has taken audiences ______.",
+          "options": {
+            "A": "by storm",
+            "B": "by wind",
+            "C": "by night",
+            "D": "by heart"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"take sb/sth by storm\": gây tiếng vang lớn, nhanh chóng chinh phục được đông đảo khán giả.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-135",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-135-q1",
+          "order_in_group": 1,
+          "prompt": "When I got my case back, it had been damaged ______ repair.",
+          "options": {
+            "A": "over",
+            "B": "further",
+            "C": "above",
+            "D": "beyond"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"beyond repair\": hư hỏng quá nặng đến mức không thể sửa chữa được nữa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-136",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-136-q1",
+          "order_in_group": 1,
+          "prompt": "We need to discuss the ______ and bolts of the proposal before going any further.",
+          "options": {
+            "A": "component",
+            "B": "nuts",
+            "C": "summary",
+            "D": "details"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"the nuts and bolts (of sth)\": những chi tiết cơ bản, thực tế và cốt lõi nhất của vấn đề.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-137",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-137-q1",
+          "order_in_group": 1,
+          "prompt": "Mr. Nixon refused to answer the questions on the ______ that the matter was confidential.",
+          "options": {
+            "A": "reasons",
+            "B": "excuses",
+            "C": "grounds",
+            "D": "foundations"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"on the grounds that...\": dựa trên cơ sở, với lý do rằng...",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-138",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-138-q1",
+          "order_in_group": 1,
+          "prompt": "Jo was shocked when I disagreed with her. She’s so used to getting her own ______.",
+          "options": {
+            "A": "mind",
+            "B": "way",
+            "C": "opinion",
+            "D": "views"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"get one’s own way\": đạt được điều mình muốn, luôn làm theo ý mình.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-139",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-139-q1",
+          "order_in_group": 1,
+          "prompt": "After listening to all arguments I am now of the ______ that there should be no new road.",
+          "options": {
+            "A": "opinion",
+            "B": "idea",
+            "C": "thought",
+            "D": "attitude"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"be of the opinion that...\": có quan điểm, giữ ý kiến rằng...",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-140",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-140-q1",
+          "order_in_group": 1,
+          "prompt": "He left the country ______ arrest if he returned.",
+          "options": {
+            "A": "with threat of",
+            "B": "in fear of",
+            "C": "with fear of",
+            "D": "under threat of"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"under threat of sth\": đứng trước nguy cơ, đối mặt với mối đe dọa bị làm gì (như bị bắt giữ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-141",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-141-q1",
+          "order_in_group": 1,
+          "prompt": "He was a natural singer with a voice that was as clear as ______.",
+          "options": {
+            "A": "a mirror",
+            "B": "a lake",
+            "C": "a bell",
+            "D": "a waterfall"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"as clear as a bell\": âm thanh hoặc giọng nói trong trẻo, vang và rõ ràng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-142",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-142-q1",
+          "order_in_group": 1,
+          "prompt": "He may be shy now, but he will soon come out of his ______ when he meets the right girl.",
+          "options": {
+            "A": "shell",
+            "B": "shoe",
+            "C": "shed",
+            "D": "hole"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"come out of one’s shell\": trở nên cởi mở, hòa đồng hơn và bớt rụt rè nhút nhát.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-143",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-143-q1",
+          "order_in_group": 1,
+          "prompt": "Luggage may be placed here ______ the owner’s risk.",
+          "options": {
+            "A": "at",
+            "B": "by",
+            "C": "under",
+            "D": "with"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"at the owner’s risk\": chủ sở hữu tự chịu rủi ro và trách nhiệm về tài sản của mình.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-144",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-144-q1",
+          "order_in_group": 1,
+          "prompt": "The police are ______ certain who the culprit is.",
+          "options": {
+            "A": "in some ways",
+            "B": "here and there",
+            "C": "more or less",
+            "D": "by and by"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"more or less\": gần như, ít nhiều, tương đối chắc chắn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-145",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-145-q1",
+          "order_in_group": 1,
+          "prompt": "Don’t quote me. What I am about to say is ______ the record.",
+          "options": {
+            "A": "on",
+            "B": "above",
+            "C": "off",
+            "D": "without"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"off the record\": mang tính không chính thức, không được phép ghi lại hay trích dẫn công khai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-146",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-146-q1",
+          "order_in_group": 1,
+          "prompt": "I’ve been doing my best to reduce the backlog, but I must admit that I’ve hardly put ______ in the problem so far.",
+          "options": {
+            "A": "a foot",
+            "B": "a dent",
+            "C": "a brave face",
+            "D": "damper"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"put/make a dent in sth\": làm giảm bớt một phần đáng kể khối lượng công việc hoặc vấn đề.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-147",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-147-q1",
+          "order_in_group": 1,
+          "prompt": "We may win, we may lose – it’s just the luck of the ______.",
+          "options": {
+            "A": "draw",
+            "B": "odd",
+            "C": "fate",
+            "D": "chance"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"the luck of the draw\": sự may rủi ngẫu nhiên, không thể kiểm soát được.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-148",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-148-q1",
+          "order_in_group": 1,
+          "prompt": "They are having serious problems. Their relationship is on the ______.",
+          "options": {
+            "A": "rocks",
+            "B": "cliffs",
+            "C": "stones",
+            "D": "grass"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"be on the rocks\": đang gặp trục trặc nghiêm trọng, trên bờ vực tan vỡ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-149",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-149-q1",
+          "order_in_group": 1,
+          "prompt": "Unemployment threat has been ______ for a while now.",
+          "options": {
+            "A": "daunting on the lookout",
+            "B": "intimidating on the air",
+            "C": "overwhelming on the wing",
+            "D": "looming on the horizon"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"loom on the horizon\": đang dần hiện rõ, sắp xảy ra trong tương lai gần (thường là điều xấu hoặc mối đe dọa).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-150",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-150-q1",
+          "order_in_group": 1,
+          "prompt": "I don’t like turning down work, but I’ll have to; I’m afraid I’ve got far too much ______ at the moment.",
+          "options": {
+            "A": "on my plate",
+            "B": "in effect",
+            "C": "on my mind",
+            "D": "up my sleeve"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"have too much on one’s plate\": có quá nhiều công việc và trách nhiệm phải xử lý cùng lúc.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-151",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-151-q1",
+          "order_in_group": 1,
+          "prompt": "William is an authority ______ medieval tapestries.",
+          "options": {
+            "A": "on",
+            "B": "with",
+            "C": "about",
+            "D": "in"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ \"an authority on sth\": chuyên gia uy tín, người am hiểu sâu sắc về một lĩnh vực cụ thể.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-152",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-152-q1",
+          "order_in_group": 1,
+          "prompt": "My grandfather can’t remember anything about his life because he has lost his ______.",
+          "options": {
+            "A": "head",
+            "B": "brain",
+            "C": "memory",
+            "D": "mind"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"lose one’s memory\": mất trí nhớ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-153",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-153-q1",
+          "order_in_group": 1,
+          "prompt": "Losing my job was a ______. I never would have found this one if it hadn’t happened.",
+          "options": {
+            "A": "bleeding heart",
+            "B": "breath of fresh air",
+            "C": "blessing in disguise",
+            "D": "bone to pick with"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"a blessing in disguise\": trong cái rủi có cái may, chuyện tưởng xấu hóa ra lại mang đến kết quả tốt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-154",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-154-q1",
+          "order_in_group": 1,
+          "prompt": "We’re ______ if we continue with genetic modification of our food.",
+          "options": {
+            "A": "playing out of our skin",
+            "B": "playing with fire",
+            "C": "playing over",
+            "D": "adding fuel to the fire"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"play with fire\": đùa với lửa, làm việc hết sức mạo hiểm dễ chuốc lấy hậu quả nghiêm trọng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-155",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-155-q1",
+          "order_in_group": 1,
+          "prompt": "After their argument, John didn’t know if Rick was a friend or a ______.",
+          "options": {
+            "A": "friend",
+            "B": "rival",
+            "C": "blood",
+            "D": "foe"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"friend or foe\": bạn hay thù.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-156",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-156-q1",
+          "order_in_group": 1,
+          "prompt": "I applied for the job ______ the off chance, but I didn’t seriously expect to get it.",
+          "options": {
+            "A": "with",
+            "B": "on",
+            "C": "by",
+            "D": "for"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"on the off chance\": cầu may, thử vận may với hy vọng mong manh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-157",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-157-q1",
+          "order_in_group": 1,
+          "prompt": "They agreed to the changes ______ that they would be introduced gradually.",
+          "options": {
+            "A": "with the conditions",
+            "B": "by the comprehension",
+            "C": "for the interpretation",
+            "D": "on the understanding"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"on the understanding that...\": với điều kiện hoặc thỏa thuận ngầm rằng...",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-158",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-158-q1",
+          "order_in_group": 1,
+          "prompt": "The police are warning the public to be on the ______ for suspicious packages.",
+          "options": {
+            "A": "guard",
+            "B": "care",
+            "C": "alert",
+            "D": "alarm"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"be on the alert for sth\": luôn đề cao cảnh giác, chú ý đề phòng điều gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-159",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-159-q1",
+          "order_in_group": 1,
+          "prompt": "The issue is still ______ discussion.",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "under",
+            "D": "for"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ \"under discussion\": đang trong quá trình được thảo luận.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-160",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-160-q1",
+          "order_in_group": 1,
+          "prompt": "Sitting uncomfortably among many people he didn’t know, Joe was like ______.",
+          "options": {
+            "A": "water off a duck’s back",
+            "B": "a fish out of water",
+            "C": "a duck to water",
+            "D": "water under the bridge"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"like a fish out of water\": như cá mắc cạn, cảm thấy lạc lõng và gượng gạo trong môi trường xa lạ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-161",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-161-q1",
+          "order_in_group": 1,
+          "prompt": "What’s wrong with you today? Did you get out of bed on the wrong ______?",
+          "options": {
+            "A": "edge",
+            "B": "foot",
+            "C": "side",
+            "D": "end"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"get out of bed on the wrong side\": thức dậy trong tâm trạng cáu kỉnh, bực bội suốt cả ngày.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-162",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-162-q1",
+          "order_in_group": 1,
+          "prompt": "This house costs an arm and a ______.",
+          "options": {
+            "A": "leg",
+            "B": "hand",
+            "C": "finger",
+            "D": "forearm"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"cost an arm and a leg\": có giá cực kỳ đắt đỏ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-163",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-163-q1",
+          "order_in_group": 1,
+          "prompt": "He longs ______ to see his family again.",
+          "options": {
+            "A": "above all",
+            "B": "all of a sudden",
+            "C": "as a rule",
+            "D": "all at once"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"above all\": trên hết, hơn tất cả mọi thứ khác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-164",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-164-q1",
+          "order_in_group": 1,
+          "prompt": "The company can’t expect me to move my home and family at the drop of ______.",
+          "options": {
+            "A": "blood",
+            "B": "a water",
+            "C": "rain",
+            "D": "a hat"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"at the drop of a hat\": ngay lập tức, không chút do dự hay báo trước.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-165",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-165-q1",
+          "order_in_group": 1,
+          "prompt": "An accident of this magnitude could easily bring the factory’s production to a ______.",
+          "options": {
+            "A": "halt",
+            "B": "quit",
+            "C": "stay",
+            "D": "block"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"bring sth to a halt\": làm cho cái gì dừng lại, đình trệ hoàn toàn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-166",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-166-q1",
+          "order_in_group": 1,
+          "prompt": "Nothing ______ the ordinary ever happens here.",
+          "options": {
+            "A": "out of",
+            "B": "within",
+            "C": "from",
+            "D": "about"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"out of the ordinary\": khác thường, lạ lùng, vượt ngoài lẽ thường.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-167",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-167-q1",
+          "order_in_group": 1,
+          "prompt": "A journalist is ______ on a politician in order to damage the politician’s image.",
+          "options": {
+            "A": "digging his own grave",
+            "B": "digging up dirt",
+            "C": "digging up out of the earth",
+            "D": "digging it out"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"dig up dirt on sb\": bới móc bê bối, tìm kiếm thông tin tiêu cực để hạ bệ uy tín của ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-168",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-168-q1",
+          "order_in_group": 1,
+          "prompt": "We were having dinner in a restaurant last night when this guy at the next table ______ because the waiter brought the wrong thing.",
+          "options": {
+            "A": "flew by the seat of his pants",
+            "B": "flushed out of some place",
+            "C": "flew into the face of danger",
+            "D": "flew off the handle"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"fly off the handle\": đột ngột mất bình tĩnh, nổi trận lôi đình.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-169",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-169-q1",
+          "order_in_group": 1,
+          "prompt": "Even if you are rich, you should save some money for a ______ day.",
+          "options": {
+            "A": "windy",
+            "B": "rainy",
+            "C": "foggy",
+            "D": "snowy"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"save money for a rainy day\": tiết kiệm tiền phòng khi gặp khó khăn, lúc túng thiếu.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-170",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-170-q1",
+          "order_in_group": 1,
+          "prompt": "Why don’t you sit down and ______?",
+          "options": {
+            "A": "make yourself at peace",
+            "B": "make it your own home",
+            "C": "make yourself at home",
+            "D": "make yourself at rest"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"make yourself at home\": cứ tự nhiên thoải mái như đang ở nhà mình.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-171",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-171-q1",
+          "order_in_group": 1,
+          "prompt": "Do I have to ______ my age?",
+          "options": {
+            "A": "do",
+            "B": "follow",
+            "C": "act",
+            "D": "see"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"act one’s age\": cư xử chững chạc cho đúng với độ tuổi của mình.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-172",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-172-q1",
+          "order_in_group": 1,
+          "prompt": "I ______ and realized that I would have made exactly the same choice.",
+          "options": {
+            "A": "place myself in Tom’s shoes",
+            "B": "put Tom in his place",
+            "C": "put myself in Tom’s shoes",
+            "D": "put Tom in place"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"put oneself in sb’s shoes\": đặt mình vào hoàn cảnh của ai (chia quá khứ \"put\" phù hợp với \"realized\").",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-173",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-173-q1",
+          "order_in_group": 1,
+          "prompt": "We still meet up for a drink and a chat once ______.",
+          "options": {
+            "A": "in a black mood",
+            "B": "at a time",
+            "C": "in a blue moon",
+            "D": "in a while"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"once in a while\": thỉnh thoảng, đôi khi (phù hợp với ngữ cảnh vẫn giữ liên lạc gặp gỡ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-174",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-174-q1",
+          "order_in_group": 1,
+          "prompt": "I called Jenna yesterday with a view ______ her about the project.",
+          "options": {
+            "A": "of asking",
+            "B": "to asking",
+            "C": "in asking",
+            "D": "for asking"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc \"with a view to + V-ing\": với mục đích làm gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-175",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-175-q1",
+          "order_in_group": 1,
+          "prompt": "We have our ______, of course, but we are still quite satisfied with our life.",
+          "options": {
+            "A": "odds and ends",
+            "B": "ups and downs",
+            "C": "safe and sound",
+            "D": "hair on his head"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"ups and downs\": những thăng trầm, lúc lên lúc xuống trong cuộc sống.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-176",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-176-q1",
+          "order_in_group": 1,
+          "prompt": "Peter was born and brought up in Hastings and knows it like the ______.",
+          "options": {
+            "A": "nose on his face",
+            "B": "tip of his tongue",
+            "C": "back of his hand",
+            "D": "hair on his head"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"know sth like the back of one’s hand\": biết rõ nơi nào hoặc điều gì như lòng bàn tay.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-177",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-177-q1",
+          "order_in_group": 1,
+          "prompt": "It rained ______ yesterday, so we could not go sailing.",
+          "options": {
+            "A": "cats and dogs",
+            "B": "chalk and cheese",
+            "C": "fast and furious",
+            "D": "ups and downs"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"rain cats and dogs\": mưa rất to, mưa như trút nước.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-178",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-178-q1",
+          "order_in_group": 1,
+          "prompt": "I’m sorry! I didn’t break that vase on ______.",
+          "options": {
+            "A": "time",
+            "B": "purpose",
+            "C": "intention",
+            "D": "my mind"
+          },
+          "correct_answer": "B",
+          "explanation": "Thành ngữ \"on purpose\": cố tình, có chủ ý từ trước.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-179",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-179-q1",
+          "order_in_group": 1,
+          "prompt": "After running up the stairs, I was ______ breath.",
+          "options": {
+            "A": "away from",
+            "B": "without",
+            "C": "no",
+            "D": "out of"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"out of breath\": hụt hơi, thở hổn hển sau khi vận động mạnh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-180",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-180-q1",
+          "order_in_group": 1,
+          "prompt": "______ wait for no man.",
+          "options": {
+            "A": "Tide and fire",
+            "B": "Time and tide",
+            "C": "Time and fire",
+            "D": "Tide and time"
+          },
+          "correct_answer": "B",
+          "explanation": "Tục ngữ \"Time and tide wait for no man\": Thời gian không chờ đợi một ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-181",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-181-q1",
+          "order_in_group": 1,
+          "prompt": "I know his name, but I can’t recall it at the moment. It’s on the tip of my ______.",
+          "options": {
+            "A": "tongue",
+            "B": "brain",
+            "C": "mind",
+            "D": "memory"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ \"on the tip of one’s tongue\": nhớ mang máng, sắp nói ra được nhưng nhất thời chưa nhớ chính xác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-182",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-182-q1",
+          "order_in_group": 1,
+          "prompt": "The worried man walked ______ in the corridor waiting for the announcement.",
+          "options": {
+            "A": "back and fro",
+            "B": "to and forth",
+            "C": "to and fro",
+            "D": "to and back"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ \"to and fro\": đi đi lại lại, qua lại liên tục.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-183",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-183-q1",
+          "order_in_group": 1,
+          "prompt": "Chris’s father could not afford to send him to school because he was ______.",
+          "options": {
+            "A": "in high spirit",
+            "B": "at loss",
+            "C": "on approval",
+            "D": "in debt"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ \"in debt\": đang mắc nợ, rơi vào cảnh nợ nần.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-184",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-184-q1",
+          "order_in_group": 1,
+          "prompt": "I am trying to ______ the sundial in the back garden.",
+          "options": {
+            "A": "make allowance for",
+            "B": "make up",
+            "C": "put up",
+            "D": "make room for"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"make room for sth\": dọn chỗ, tạo khoảng trống để đặt thứ gì đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-185",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-185-q1",
+          "order_in_group": 1,
+          "prompt": "Don’t try to bite off more than you can ______. I am afraid you are not so talented.",
+          "options": {
+            "A": "take",
+            "B": "swallow",
+            "C": "hold",
+            "D": "chew"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"bite off more than one can chew\": ôm đồm quá sức, nhận việc vượt quá khả năng của mình.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "colloc-p2-186",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Chuyên đề Idioms",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "colloc-p2-186-q1",
+          "order_in_group": 1,
+          "prompt": "Sorry, I can’t talk now. I am ______.",
+          "options": {
+            "A": "in the nick of time",
+            "B": "on approval",
+            "C": "out of reach",
+            "D": "in a hurry"
+          },
+          "correct_answer": "D",
+          "explanation": "Thành ngữ \"in a hurry\": đang vội vàng, gấp gáp.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

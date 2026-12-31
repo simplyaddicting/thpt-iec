@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT02",
+  "exam_title": "Đề luyện tập Form 2025 — Test 2",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt02-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "pl<u>ea</u>ding",
+            "B": "l<u>ea</u>kage",
+            "C": "shortbr<u>ea</u>d",
+            "D": "coll<u>ea</u>gue"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân 'ea' trong 'shortbread' /ˈʃɔːtbred/ phát âm là /e/; còn trong 'pleading' /ˈpliːdɪŋ/, 'leakage' /ˈliːkɪdʒ/ và 'colleague' /ˈkɒliːɡ/ phát âm là /iː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "repair<u>s</u>",
+            "B": "sustain<u>s</u>",
+            "C": "lack<u>s</u>",
+            "D": "fair<u>s</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-s' trong 'lacks' /læks/ phát âm là /s/ (sau âm vô thanh /k/); còn trong 'repairs', 'sustains', 'fairs' phát âm là /z/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "suburb",
+            "B": "preserve",
+            "C": "fragrance",
+            "D": "itchy"
+          },
+          "correct_answer": "B",
+          "explanation": "'preserve' /prɪˈzɜːv/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('suburb', 'fragrance', 'itchy') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "liveable",
+            "B": "accomplish",
+            "C": "minimize",
+            "D": "physical"
+          },
+          "correct_answer": "B",
+          "explanation": "'accomplish' /əˈkʌmplɪʃ/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('liveable', 'minimize', 'physical') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Famous Vietnamese ______ food includes pho, bun cha and hu tieu.",
+          "options": {
+            "A": "specialty",
+            "B": "facility",
+            "C": "community",
+            "D": "cuisine"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'specialty food' (món ăn đặc sản); không dùng 'cuisine food' vì 'cuisine' đã mang nghĩa ẩm thực.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Nowadays, to ______ the process of making com, people use machines instead of hands in several steps.",
+          "options": {
+            "A": "short",
+            "B": "shortage",
+            "C": "shorten",
+            "D": "shorter"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau 'to' chỉ mục đích cần động từ nguyên thể → 'shorten' (rút ngắn quy trình làm cốm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "My mom wondered ______ to pick up first, me or my younger brother.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "when",
+            "D": "who"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'Wh-word + to V' chỉ người ('me or my younger brother') → dùng 'who' ('wondered who to pick up first' = băn khoăn nên đón ai trước).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Our group decided to gather ______ Jim's house ______ 9 p.m. to work.",
+          "options": {
+            "A": "at - at",
+            "B": "into - at",
+            "C": "at - in",
+            "D": "to - at"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng giới từ 'at' trước địa điểm cụ thể ('at Jim's house') và trước giờ chính xác ('at 9 p.m.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "- \"Let me show you how to use that library card.\"\n- \"______\"",
+          "options": {
+            "A": "I can do it myself.",
+            "B": "The librarian is not here.",
+            "C": "That's very kind of you.",
+            "D": "No, I wouldn't."
+          },
+          "correct_answer": "C",
+          "explanation": "Đáp lại lời đề nghị giúp đỡ ('Let me show you...') một cách lịch sự → 'That's very kind of you.' (Bạn thật tốt bụng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The luggage was ______ heavy ______ the doorman couldn't lift it up.",
+          "options": {
+            "A": "so - that",
+            "B": "such - that",
+            "C": "too - that",
+            "D": "very - that"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc chỉ kết quả với tính từ: 'so + adj + that + S + V' (quá nặng đến nỗi mà...).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "My mother asked when ______ home the following week.",
+          "options": {
+            "A": "I would come",
+            "B": "would I come",
+            "C": "will I come",
+            "D": "would I came"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu hỏi Wh- tường thuật: 'asked + Wh-word + S + V (lùi thì)', không đảo trợ động từ lên trước chủ ngữ → 'I would come'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "How many times ______ you ______ that movie since its release?",
+          "options": {
+            "A": "did - watch",
+            "B": "have - watched",
+            "C": "had - watched",
+            "D": "has - watched"
+          },
+          "correct_answer": "B",
+          "explanation": "Dấu hiệu 'How many times ... since its release' và chủ ngữ 'you' → dùng thì Hiện tại hoàn thành 'have - watched'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li><b>Follow instructions:</b> Always listen to {{1}} teacher or group leader's directions and stay with your group.</li><li><b>Be aware of surroundings:</b> Pay attention to the environment and avoid wandering {{2}}.</li><li><b>Buddy system:</b> Pair up with a friend or classmate to {{3}} no one is left alone.</li><li><b>Emergency preparation:</b> Know the emergency procedures, including where to go and who to {{4}} if something happens.</li></ol>",
+      "passage_title": "How to Stay Safe in a Field Trip",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "Ø (no article)",
+            "B": "a",
+            "C": "an",
+            "D": "the"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng mạo từ xác định 'the' để chỉ giáo viên hoặc trưởng nhóm cụ thể phụ trách chuyến đi.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "by",
+            "B": "out",
+            "C": "off",
+            "D": "about"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'wander off' nghĩa là đi lạc, tách khỏi nhóm/đoàn.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "assure",
+            "B": "sure",
+            "C": "insure",
+            "D": "ensure"
+          },
+          "correct_answer": "D",
+          "explanation": "'ensure (that) + mệnh đề' (đảm bảo rằng); 'assure' cần tân ngữ chỉ người ('assure sb'), 'insure' là mua bảo hiểm, 'sure' là tính từ.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "interact",
+            "B": "contact",
+            "C": "communicate",
+            "D": "connect"
+          },
+          "correct_answer": "B",
+          "explanation": "'contact somebody' là ngoại động từ đi trực tiếp không cần giới từ ('who to contact' = cần liên hệ với ai); các động từ còn lại cần giới từ 'with/to'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Emma had always wanted to learn how to play the piano. One day, she finally signed up for lessons at the local music school. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> At first, it was difficult, and she struggled to remember the notes.</p><p><b>b.</b> Her family gathered around to listen as she performed confidently at the school recital.</p><p><b>c.</b> But with each practice session, her skills improved, and soon she could play her favorite song.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự thời gian hợp lý: (a) Ban đầu gặp khó khăn ('At first') → (c) Nhờ luyện tập nên tiến bộ ('But with each practice session') → (b) Biểu diễn tự tin trước gia đình tại buổi hòa nhạc của trường.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "By the end of the day, Emma felt so excited to share her discovery with her family.",
+            "B": "By the end of the night, she felt proud of her hard work and determination.",
+            "C": "Emma was so eager to see what other secrets the map might lead to.",
+            "D": "They laughed and took photos, ending their adventure with an unforgettable memory."
+          },
+          "correct_answer": "B",
+          "explanation": "Sau khi biểu diễn piano thành công nhờ kiên trì luyện tập, câu B ('Cuối buổi tối hôm đó, cô bé cảm thấy tự hào về sự chăm chỉ và quyết tâm của mình') kết bài khớp chủ đề nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Vietnamese conical hats appeared throughout the country. People said that they originated in the ancient capital city of Hue. As images of non la Vietnam were on several Ngoc Lu bronze kettledrums and Dao Thinh bronze jars dating back over 2,500 to 3,000 years ago, it is likely that Vietnamese people have worn non la Vietnam {{1}} millennia.</p><p>Non la, like many other traditional Vietnamese clothing items, has its own {{2}}, which links to Vietnam's rice-growing culture. The story is about a gorgeous Goddess who {{3}} the sky to save people from a massive flood. Her large hat, consisting of four round leaves sewn together with bamboo sticks, protected the people from adverse weather. Furthermore, she also taught them how to grow vegetables and trees {{4}}. {{5}}, after the Goddess vanished, the local people erected a temple to honor her as the rain-shielding goddess. They also attempted to make hats that look the same as the ones worn by the Goddess by using {{6}} and readily available materials like palm leaves and bamboo. The result is the conical hat called non la Vietnam that we know today.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "on",
+            "B": "since",
+            "C": "for",
+            "D": "in"
+          },
+          "correct_answer": "C",
+          "explanation": "Với thì Hiện tại hoàn thành ('have worn') và khoảng thời gian 'millennia' (hàng thiên niên kỷ) → dùng 'for'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "story of origin",
+            "B": "story of discovery",
+            "C": "tale of creation",
+            "D": "account of origin"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'story of origin' (câu chuyện nguồn gốc), liên kết trực tiếp với câu tiếp theo 'The story is about...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "derived from",
+            "B": "advanced to",
+            "C": "evolved into",
+            "D": "descended from"
+          },
+          "correct_answer": "D",
+          "explanation": "'descended from the sky' (giáng trần/hạ phàm từ trên trời xuống) phù hợp với truyền thuyết về nữ thần.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "for a change",
+            "B": "for fun",
+            "C": "for a living",
+            "D": "for a hobby"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'for a living' (để kiếm sống / mưu sinh): dạy người dân trồng rau và cây cối để kiếm sống.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "However",
+            "B": "Therefore",
+            "C": "Moreover",
+            "D": "Although"
+          },
+          "correct_answer": "B",
+          "explanation": "Quan hệ nguyên nhân – kết quả: vị thần che chở và dạy người dân trồng trọt, vì vậy ('Therefore') sau khi bà biến mất, người dân lập đền thờ.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "nature",
+            "B": "naturally",
+            "C": "natural",
+            "D": "naturist"
+          },
+          "correct_answer": "C",
+          "explanation": "Cần tính từ song song với 'readily available' để bổ nghĩa cho danh từ 'materials' → 'natural' (nguyên liệu tự nhiên).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"Stay in bed for a few days,\" the doctor said to me.",
+          "options": {
+            "A": "The doctor told me stay in bed for a few days.",
+            "B": "The doctor told to me to stay in bed for a few days.",
+            "C": "The doctor said me to stay in bed for a few days.",
+            "D": "The doctor told me to stay in bed for a few days."
+          },
+          "correct_answer": "D",
+          "explanation": "Tường thuật câu mệnh lệnh bằng cấu trúc 'tell + sb + to V' → 'The doctor told me to stay in bed for a few days.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "The streets are getting wider, so people build more houses there.",
+          "options": {
+            "A": "The wider the streets are, more people build houses.",
+            "B": "The wider the streets are, people build more houses.",
+            "C": "The wider are the streets, the more houses people build there.",
+            "D": "The wider the streets are, the more houses people build there."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc so sánh kép: 'The + so sánh hơn + S + V, the + so sánh hơn (+ N) + S + V' → D đúng ngữ pháp và trật tự từ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "This dish / remind / time / our family / lived / Taipei.",
+          "options": {
+            "A": "This dish reminds me of the time our family lived in Taipei.",
+            "B": "This dish remind me about the time our family lived in Taipei.",
+            "C": "This dish reminds me of the time which our family lived in Taipei.",
+            "D": "This dish reminds me about the time our family live in Taipei."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'remind somebody of something' (gợi ai nhớ về điều gì), động từ chia số ít 'reminds', mệnh đề quá khứ 'lived in Taipei' → A chuẩn xác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I / know / boy / work / tour guide / China.",
+          "options": {
+            "A": "I know a boy who works as a tour guide in China.",
+            "B": "I know a boy works as a tour guide in China.",
+            "C": "I know a boy that is working as tour guide in China.",
+            "D": "I know a boy who works as a tour guide China."
+          },
+          "correct_answer": "A",
+          "explanation": "Cần đại từ quan hệ 'who', mạo từ 'a' trước nghề nghiệp ('a tour guide') và giới từ 'in' trước tên quốc gia ('in China') → A đúng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": "/exam-media/f25-lt-img03.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You need to have the correct money when you board the bus.",
+            "B": "You need to keep your ticket ready for checking.",
+            "C": "Tickets must be bought before boarding the bus.",
+            "D": "You should not bring too much money on the bus."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo ghi 'Please have ready the exact fare for your journey' (Vui lòng chuẩn bị sẵn đúng số tiền vé cho chuyến đi) → tương đương A ('have the correct money').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": "/exam-media/f25-lt-img04.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What is true according to the sign?",
+          "options": {
+            "A": "The conference room is accessible through the escalator.",
+            "B": "The ball room is on the same floor as the conference room.",
+            "C": "You can take the elevator to get to the ball room.",
+            "D": "The stairs lead to the conference room, not the ball room."
+          },
+          "correct_answer": "B",
+          "explanation": "Bảng chỉ dẫn cho thấy cả 'Conference Room' và 'Ball Room' đều nằm ở tầng 2 ('Second Floor') → B đúng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Teenage years are a time when your young people grow and develop really quickly, and the requirement for some vitamins and minerals, like calcium and iron, is fairly high. The age at which your child will have a growth spurt will vary, but in girls the growth spurt normally peaks at 12.5 years of age, and in boys at 14 years of age.</p><p>Many lifestyle changes take place during adolescence. When children start secondary school, they often have more independence and <b><u>greater</u></b> control over the choices they make. They can often make decisions about what and when they want to eat, and how they spend their free time. Media can often be a challenge promoting the \"thin\" body ideal, as well as challenging other aspects of your family values and beliefs. This may result in difficulty for them knowing what a healthy weight and lifestyle is, and this has the potential to lead to unhealthy eating habits and beliefs.</p><p>It is important to listen to what your young people are saying, and explore with them what their views and opinions are. Accepting and understanding your child's point of view, even if you don't agree, is an <b><u>essential</u></b> part of parenting adolescents to keep lines of communication open. If you build good routines around healthy eating and exercise, they will have an understanding that people come in all different shapes and sizes, and by eating a healthy, varied diet and taking part in regular physical activity, their weight should stay healthy.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt02-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the age when the growth spurt in girls peaks?",
+          "options": {
+            "A": "Between 12.5 and 14 years of age",
+            "B": "At 12.5 years of age",
+            "C": "Before 12.5 years of age",
+            "D": "After 14 years of age"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 1 nêu rõ: 'in girls the growth spurt normally peaks at 12.5 years of age'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-reading-q2",
+          "order_in_group": 2,
+          "prompt": "Which of the following statements is TRUE about the lifestyle changes that take place during adolescence?",
+          "options": {
+            "A": "Children have more control over their decisions and act more independently.",
+            "B": "Children don't usually know how they should spend their free time and what to eat.",
+            "C": "The \"thin\" body ideal from the media makes children stop eating.",
+            "D": "Children learn about healthy weight and lifestyle from social media."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 khẳng định: 'they often have more independence and greater control over the choices they make' → A đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What should parents NOT do to help their children keep a healthy lifestyle?",
+          "options": {
+            "A": "Listening and exploring their children's opinions.",
+            "B": "Communicating frequently with their children.",
+            "C": "Letting children plan their own routines.",
+            "D": "Accepting even when parents don't agree with their children."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 3 khuyên cha mẹ cần tự xây dựng nếp sống lành mạnh cho con ('If you build good routines around healthy eating and exercise'), không phải để con tự lên lịch trình (C).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>greater</u> in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "senior",
+            "B": "little",
+            "C": "petty",
+            "D": "prime"
+          },
+          "correct_answer": "B",
+          "explanation": "'greater' (lớn hơn, nhiều hơn) trái nghĩa với 'little' (ít, nhỏ bé).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>essential</u> in paragraph 3 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "important",
+            "B": "needy",
+            "C": "massive",
+            "D": "helpful"
+          },
+          "correct_answer": "A",
+          "explanation": "'essential' (thiết yếu, tối quan trọng) gần nghĩa nhất với 'important' (quan trọng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the best title of the reading passage?",
+          "options": {
+            "A": "Nurturing a Healthy Lifestyle in Your Children",
+            "B": "Mass Media Influence on Children's Lifestyle",
+            "C": "Communicating for a Better Lifestyle",
+            "D": "Lifestyle Changes in Adolescence"
+          },
+          "correct_answer": "A",
+          "explanation": "Toàn bài hướng dẫn cha mẹ hiểu về nhu cầu phát triển, sự thay đổi ở tuổi vị thành niên và cách giao tiếp, xây dựng thói quen ăn uống, vận động lành mạnh cho con → tiêu đề A bao quát nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt02-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Starting in 2028, Sweden will have children begin school at age six, a year earlier than now, replacing the preschool year with an extra year in primary school. This move, announced by the centre-right government and supported by the Sweden Democrats, {{1}}. {{2}} However, critics argue this shift moves away from research that supports play-based learning, {{3}}. {{4}}</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "which promotes development through exploration and creativity",
+        "B": "aims to enhance early learning in reading, writing, and Math",
+        "C": "Education Minister Johan Pehrson believes this will help students develop fundamental skills.",
+        "D": "Experts caution that formalizing education too early might weaken these play-based methods and impact preschool teachers."
+      },
+      "questions": [
+        {
+          "id": "f25-lt02-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Chủ ngữ 'This move, announced by ... and supported by ...,' đang thiếu vị ngữ động từ chính → B ('aims to enhance early learning in reading, writing, and Math').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Nêu quan điểm ủng hộ chính sách của Bộ trưởng Giáo dục ngay trước câu chuyển ý đối lập 'However, critics argue...' → C.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Mệnh đề quan hệ không xác định sau dấu phẩy giải thích thêm cho 'play-based learning' → A ('which promotes development through exploration and creativity').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt02-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Triển khai tiếp ý kiến lo ngại về 'these play-based methods' vừa nhắc ở câu trước → D.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

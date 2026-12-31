@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TNR02",
+  "exam_title": "Đề Form 2025 (Times New Roman) — Đề số 2",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "Cac_de_Times_New_Roman.docx",
+  "groups": [
+    {
+      "id": "f25-tnr02-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "cr<u>ow</u>ded",
+            "B": "downt<u>ow</u>n",
+            "C": "<u>ou</u>tskirts",
+            "D": "mead<u>ow</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Phần gạch chân trong 'meadow' /ˈmedəʊ/ phát âm là /əʊ/, còn trong 'crowded' /ˈkraʊdɪd/, 'downtown' /ˌdaʊnˈtaʊn/ và 'outskirts' /ˈaʊtskɜːts/ phát âm là /aʊ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "ex<u>h</u>ilarating",
+            "B": "per<u>h</u>aps",
+            "C": "<u>h</u>abitat",
+            "D": "<u>h</u>olidaymaker"
+          },
+          "correct_answer": "A",
+          "explanation": "Chữ 'h' trong 'exhilarating' /ɪɡˈzɪləreɪtɪŋ/ là âm câm; còn trong 'perhaps', 'habitat' và 'holidaymaker' phát âm là /h/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "pursue",
+            "B": "access",
+            "C": "possess",
+            "D": "support"
+          },
+          "correct_answer": "B",
+          "explanation": "'access' /ˈækses/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('pursue', 'possess', 'support') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "bilingual",
+            "B": "permission",
+            "C": "majestic",
+            "D": "immigrant"
+          },
+          "correct_answer": "D",
+          "explanation": "'immigrant' /ˈɪmɪɡrənt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('bilingual', 'permission', 'majestic') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "With people from more than 200 nationalities living there and over 300 languages spoken across the city, London is often described as one of the most ______ cities in the world.",
+          "options": {
+            "A": "multicultural",
+            "B": "international",
+            "C": "foreign",
+            "D": "local"
+          },
+          "correct_answer": "A",
+          "explanation": "Có hơn 200 quốc tịch và hơn 300 ngôn ngữ → London là một trong những thành phố đa văn hóa ('multicultural') nhất thế giới.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "The nutritionist ______ we spoke to is giving advice on healthy eating habits for teenagers.",
+          "options": {
+            "A": "whose",
+            "B": "what",
+            "C": "Ø",
+            "D": "which"
+          },
+          "correct_answer": "C",
+          "explanation": "Trong mệnh đề quan hệ xác định, đại từ quan hệ chỉ người làm tân ngữ ('who/whom/that') đứng trước chủ ngữ 'we' có thể lược bỏ → chọn 'Ø'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "In the past, some women did not have stable work, so they had to live ______ the small amount of money they earned from weaving carpets at home to support their families.",
+          "options": {
+            "A": "in",
+            "B": "with",
+            "C": "on",
+            "D": "over"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'live on something' (sống dựa vào một nguồn thu nhập / số tiền nào đó).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "My brother promised ______ my secret to anyone, but he lied!",
+          "options": {
+            "A": "not tell",
+            "B": "not to tell",
+            "C": "not telling",
+            "D": "not to telling"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'promise (not) to + V' (hứa không làm gì) → dùng 'not to tell'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "During the science fair last week, the students ______ their project when the judges arrived.",
+          "options": {
+            "A": "were explaining",
+            "B": "explained",
+            "C": "explain",
+            "D": "are explaining"
+          },
+          "correct_answer": "A",
+          "explanation": "Hành động đang diễn ra trong quá khứ ('were explaining') thì hành động khác xen vào ('when the judges arrived') → dùng Quá khứ tiếp diễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Living in a big city can sometimes be confusing for newcomers who are not sure ______ to use public transport during rush hour.",
+          "options": {
+            "A": "what",
+            "B": "how",
+            "C": "where",
+            "D": "when"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'be not sure + how to V' (không chắc cách làm gì) → 'how to use public transport' (cách sử dụng phương tiện công cộng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "With its enormous chambers, underground rivers, and breathtaking landscapes, Son Doong Cave has become a must-see travel ______ for adventurers visiting Viet Nam.",
+          "options": {
+            "A": "diversity",
+            "B": "territory",
+            "C": "feature",
+            "D": "destination"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm danh từ 'travel destination' (điểm đến du lịch) phù hợp nhất với nghĩa của câu về hang Sơn Đoòng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "A tourist thanks a local guide after being shown around Ha Noi for a day.\n- Tourist: \"Thank you so much for showing us around Ha Noi.\"\n- Local guide: \"______\"",
+          "options": {
+            "A": "How beautiful it is!",
+            "B": "Sorry?",
+            "C": "You can say that again.",
+            "D": "You are welcome."
+          },
+          "correct_answer": "D",
+          "explanation": "Để đáp lại lời cảm ơn ('Thank you so much...'), cách nói lịch sự chuẩn là 'You are welcome.' (Không có gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "advertisement",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>Carved into pink sandstone cliffs in the desert of Jordan, Petra is one of the most {{1}} archaeological sites in the world. This ancient city has amazed travellers for centuries with its magnificent temples and mysterious history.</p><p class='font-semibold mb-1'>Things to do when visiting Petra:</p><ul class='list-disc pl-5 space-y-1.5 mb-2'><li>Walk through {{2}} narrow canyon known as The Siq to reach the famous Treasury.</li><li>Learn about the rich history and cultural {{3}} of the Nabataean civilization from experienced guides.</li><li>Enjoy wandering through the ancient city and {{4}} the impressive rock-cut temples.</li></ul><p>Don't miss the chance to explore this extraordinary city and create unforgettable memories.</p>",
+      "passage_title": "Petra — The Lost City of Stone",
+      "passage_genre": "advertisement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "ordinary",
+            "B": "breathtaking",
+            "C": "sustainable",
+            "D": "urgent"
+          },
+          "correct_answer": "B",
+          "explanation": "'breathtaking' (ngoạn mục, đẹp đến nghẹt thở) phù hợp mô tả một trong những di chỉ khảo cổ ấn tượng nhất thế giới.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "the",
+            "B": "an",
+            "C": "a",
+            "D": "Ø (no article)"
+          },
+          "correct_answer": "A",
+          "explanation": "Danh từ 'narrow canyon' đã được xác định rõ bởi cụm 'known as The Siq' (hẻm núi duy nhất dẫn vào Petra) → dùng mạo từ xác định 'the'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "significant",
+            "B": "significance",
+            "C": "significantly",
+            "D": "signify"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau tính từ 'cultural' cần danh từ → 'cultural significance' (ý nghĩa văn hóa).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "to admiring",
+            "B": "admired",
+            "C": "to admire",
+            "D": "admiring"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc song song sau 'Enjoy + V-ing': 'Enjoy wandering ... and admiring'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Many teenagers today are becoming more aware that healthy living habits play an important role in their overall well-being. One of the most important habits is eating a balanced diet, which gives the body the nutrients needed for growth and daily activities. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> With enough rest, they can feel more energetic and concentrate better the next day.</p><p><b>b.</b> Physical activities often make teenagers feel tired, helping them fall asleep more easily at night.</p><p><b>c.</b> Healthy meals provide teenagers with the energy needed to engage in regular exercise, including sports and other outdoor activities.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "c-a-b",
+            "B": "a-c-b",
+            "C": "c-b-a",
+            "D": "b-c-a"
+          },
+          "correct_answer": "C",
+          "explanation": "Mạch liên kết nhân quả: chế độ ăn cân bằng → (c) bữa ăn lành mạnh cung cấp năng lượng để tập thể dục → (b) hoạt động thể chất giúp dễ ngủ hơn → (a) ngủ đủ giấc giúp tràn đầy năng lượng và tập trung hơn ngày hôm sau.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Health experts often recommend that teenagers sleep at least eight to nine hours every night to support their physical growth.",
+            "B": "These connected habits can help teenagers study better and maintain a healthier lifestyle overall.",
+            "C": "For example, teenagers who eat oatmeal for breakfast and play badminton for 30 minutes every afternoon may sleep better at night.",
+            "D": "In addition, teenagers should also drink enough water every day to keep their bodies healthy."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu B tổng kết cả ba thói quen gắn kết nhau ('These connected habits' gồm ăn uống, vận động, giấc ngủ) giúp thanh thiếu niên học tốt hơn và sống khỏe mạnh hơn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Ji-ho, an English teacher from Daegu, Korea, embarked on a life-changing journey last year when he {{1}} the Teaching Volunteer Project in Cape Town, South Africa. This project, organized by International Volunteer HQ, empowers volunteers like Ji-ho to help local elementary schools by giving enthusiastic support to students in entry-level classes. Schools in low-income communities often have very {{2}} teachers, so volunteers like Ji-ho are very important. His days were filled {{3}} engaging activities as he assisted teachers with lesson plans, led small group sessions, and interacted with students, helping them improve their English skills. {{4}} he still had time to explore Cape Town. He tried the local cuisine and visited the city's historical landmarks and breathtaking natural landscapes. Besides, he also made new friends with fellow volunteers, creating lasting friendships and {{5}}. Ji-ho really had a memorable time in Cape Town. He gained considerable teaching experience, made a positive impact on the lives of students, and discovered a deeper appreciation for different {{6}} and ways of life. The trip made him realize how important it is to volunteer and experience the joy of connecting with others.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "included",
+            "B": "volunteered",
+            "C": "lasted",
+            "D": "joined"
+          },
+          "correct_answer": "D",
+          "explanation": "'join a project' (tham gia một dự án); 'volunteer' cần giới từ ('volunteer for/in') chứ không đi trực tiếp với tân ngữ dự án.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "a lot",
+            "B": "few",
+            "C": "many",
+            "D": "little"
+          },
+          "correct_answer": "B",
+          "explanation": "Danh từ đếm được số nhiều 'teachers' mang nghĩa rất ít (nên cần tình nguyện viên) → dùng 'very few'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "with",
+            "B": "in",
+            "C": "out",
+            "D": "on"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc cố định 'be filled with something' (tràn ngập, đầy ắp thứ gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "Otherwise",
+            "B": "Therefore",
+            "C": "However",
+            "D": "Yet"
+          },
+          "correct_answer": "D",
+          "explanation": "Hai ý mang nghĩa tương phản (lịch trình dày đặc nhưng vẫn có thời gian khám phá); sau chỗ trống không có dấu phẩy nên dùng liên từ 'Yet' (còn 'However' cần dấu phẩy đi sau).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "creating a network strong support",
+            "B": "creating network a strong support",
+            "C": "forming a strong support network",
+            "D": "forming a network support strong"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm danh từ đúng trật tự là 'a strong support network' (một mạng lưới hỗ trợ vững chắc) đi cùng động từ 'forming' song song với 'creating'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "societies",
+            "B": "activities",
+            "C": "regions",
+            "D": "cultures"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ tự nhiên 'different cultures and ways of life' (các nền văn hóa và lối sống khác nhau).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "This is the first time our family has prepared traditional Chung cakes together to celebrate Tet at our grandparents' house.",
+          "options": {
+            "A": "Our family has never prepared Chung cakes together at our grandparents' house before.",
+            "B": "Our family has already prepared Chung cakes together at our grandparents' house many times.",
+            "C": "Our family prepared Chung cakes together at our grandparents' house last Tet.",
+            "D": "Our family often prepares Chung cakes together at our grandparents' house during Tet."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'This is the first time + S + have/has + V3/ed' tương đương 'S + have/has + never + V3/ed + before'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "\"Will you choose the Grand Canyon as your topic for the speaking club next week?\" the teacher asked Alex.",
+          "options": {
+            "A": "The teacher asked Alex will he choose the Grand Canyon as his topic for the speaking club the next week.",
+            "B": "The teacher wondered whether Alex would choose the Grand Canyon as his topic for the speaking club the following week.",
+            "C": "The teacher wondered whether would Alex choose the Grand Canyon as his topic for the speaking club the following week.",
+            "D": "The teacher asked Alex which topic he would choose for the speaking club the following week."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu tường thuật dạng Yes/No: dùng 'whether + S + V' (không đảo ngữ), lùi thì 'will' → 'would', và đổi 'next week' → 'the following week'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "more / modern technology / appear / daily life / more / time / people / spend / personal devices / instead / talk with family members",
+          "options": {
+            "A": "The more modern technology appears in daily life, more time people spend on their personal devices instead of talking with family members.",
+            "B": "More modern technology appears in daily life, more time people spend on their personal devices instead of talking with family members.",
+            "C": "The more modern technology appears in daily life, the more time people spend on their personal devices instead of talking with family members.",
+            "D": "The most modern technology appears in daily life, the most time people spend on their personal devices instead of talking with family members."
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc so sánh kép chuẩn: 'The more + N + S + V, the more + N + S + V' (Càng... càng...).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "if / teenagers / develop / habit / exercise regularly / they / improve / physical health",
+          "options": {
+            "A": "If teenagers will develop the habit of exercising regularly, they can improve their physical health.",
+            "B": "If teenagers develop the habit of exercising regularly, they improve their physical health.",
+            "C": "If teenagers develop the habit of exercising regularly, they can improve their physical health.",
+            "D": "If teenagers can develop the habit of exercising regularly, they improve their physical health."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 1 với động từ khuyết thiếu: 'If + S + V (hiện tại đơn), S + can + V' cùng cụm 'the habit of + V-ing'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": "/exam-media/tnr-004.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Only residents can park here.",
+            "B": "People cannot park here between 8 a.m. and 6 p.m. unless they live here.",
+            "C": "Residents cannot park here from 8 a.m. to 6 p.m.",
+            "D": "People are not allowed to park here after 6 p.m."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo ghi 'NO PARKING 8 a.m. – 6 p.m. Except residents' nghĩa là cấm đỗ xe từ 8 giờ sáng đến 6 giờ chiều trừ cư dân sống tại đây.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": "/exam-media/tnr-003.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "The shop plans to change its usual opening times.",
+            "B": "The shop closes earlier on Mondays than Tuesdays.",
+            "C": "The shop will be open as usual from Tuesday.",
+            "D": "The shop will be closed all day tomorrow for cleaning."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo của Ken's Cakeshop ghi đóng cửa sớm hôm nay để dọn dẹp và 'Open again normal times (9 a.m.–6 p.m.) tomorrow (Tuesday)' → cửa hàng mở lại bình thường từ thứ Ba.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>English is no longer just the language of England. Today, it's spoken and understood by billions of people around the world. This widespread use can be explained by several historical and ongoing factors. The British Empire, which once spanned the globe, played a significant role in establishing English in many countries. English became the language of administration, trade, and education in these <b><u>colonies</u></b>. Even after gaining independence, many former colonies kept English as an official language or a language of business and education.</p><p>The rise of the United States as a global superpower further strengthened English's dominance. American movies, music, and technology are popular worldwide, introducing people to the language and making it relevant for various purposes. Additionally, the growth of international business has made English the preferred language of communication for companies operating across borders.</p><p>Looking ahead, the Internet and social media continue to fuel the spread of English. Online platforms connect people from different countries, and English often serves as the bridge language for communication. As technology continues to advance and the world becomes more interconnected, English is likely to maintain its position as a leading global language.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr02-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What can be the best title for the passage?",
+          "options": {
+            "A": "The History of the British Empire",
+            "B": "The Global Spread of English",
+            "C": "The Popularity of American Movies and Music",
+            "D": "The Role of Social Media in Modern Life"
+          },
+          "correct_answer": "B",
+          "explanation": "Toàn bài phân tích các nguyên nhân lịch sử và hiện đại (Đế quốc Anh, Mỹ, kinh doanh quốc tế, Internet) thúc đẩy sự lan rộng toàn cầu của tiếng Anh → B là tiêu đề phù hợp nhất.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-reading-q2",
+          "order_in_group": 2,
+          "prompt": "How many people around the world can speak or understand English today?",
+          "options": {
+            "A": "Billions of people",
+            "B": "Only a few million people",
+            "C": "About half of the world's population",
+            "D": "Only people in English-speaking countries"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu 2 đoạn 1 nêu rõ: 'Today, it's spoken and understood by billions of people around the world.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What does the word <u>colonies</u> in paragraph 1 mean?",
+          "options": {
+            "A": "independent nations",
+            "B": "trading cities",
+            "C": "territories ruled by another country",
+            "D": "groups of immigrants"
+          },
+          "correct_answer": "C",
+          "explanation": "'colonies' (thuộc địa) có nghĩa là các vùng lãnh thổ nằm dưới sự cai trị của một quốc gia khác ('territories ruled by another country').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Why is English widely used in international business today?",
+          "options": {
+            "A": "Because the British Empire required companies to use English.",
+            "B": "Because American movies and music are popular worldwide.",
+            "C": "Because social media platforms only allow communication in English.",
+            "D": "Because it has become the preferred language for companies operating across borders."
+          },
+          "correct_answer": "D",
+          "explanation": "Cuối đoạn 2 nêu rõ: 'the growth of international business has made English the preferred language of communication for companies operating across borders.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-reading-q5",
+          "order_in_group": 5,
+          "prompt": "Which of the following statements is TRUE according to the passage?",
+          "options": {
+            "A": "English replaced all local languages in former colonies.",
+            "B": "Many former colonies still use English for business and education.",
+            "C": "The Internet has reduced the use of English worldwide.",
+            "D": "English is only spoken in Western countries."
+          },
+          "correct_answer": "B",
+          "explanation": "Cuối đoạn 1 nêu: 'Even after gaining independence, many former colonies kept English as an official language or a language of business and education.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What can be inferred from the passage?",
+          "options": {
+            "A": "English will soon replace all other languages.",
+            "B": "Social media will make people stop learning English.",
+            "C": "English will probably continue to be widely used in the future.",
+            "D": "Technology will reduce communication between countries."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu cuối bài viết cho thấy tiếng Anh nhiều khả năng sẽ tiếp tục giữ vững vị thế ngôn ngữ toàn cầu hàng đầu ('is likely to maintain its position as a leading global language').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr02-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 2",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The Galapagos Islands are a chain of islands, or archipelago, in the eastern Pacific Ocean. They are part of the country of Ecuador, in South America. There are thirteen major islands and a handful of smaller islands that make up the Galapagos archipelago. The largest of the islands is called Isabela. {{1}} Repeated volcanic eruptions helped to form the rugged mountain landscape of the Galapagos Islands.</p><p>The Galapagos are best known for their wide range of plant and animal species. Many species are endemic, {{2}}. These include the giant Galapagos tortoise, the marine iguana, the flightless cormorant, and the Galapagos penguin. The Galapagos penguin is the only penguin species to live in the Northern Hemisphere.</p><p>Accommodations are available on several islands, {{3}}. However, the best way to experience the Galapagos is by boat. In addition, visitors can try different activities including bird watching, diving, snorkelling, and surfing. There is never really a bad time to visit, but part of the government's plan to protect these islands includes limiting the number of visitors to each island at any given time. Most crowding problems occur during the peak season from mid-June to September and again from mid-September to mid-January. {{4}} As water temperatures change and seasons shift, different types of wildlife become more or less plentiful, so it is worth keeping a \"must-see\" species list in mind when planning your schedule.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "From February through May the islands tend to be quieter.",
+        "B": "which means they are not found anywhere else in the world",
+        "C": "It is approximately 129 kilometres long.",
+        "D": "and public boat and plane services allow visitors to move around the archipelago"
+      },
+      "questions": [
+        {
+          "id": "f25-tnr02-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu trước giới thiệu hòn đảo lớn nhất tên là Isabela → C ('It is approximately 129 kilometres long.') mô tả tiếp kích thước của hòn đảo đó.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau dấu phẩy của 'Many species are endemic,' cần mệnh đề giải thích nghĩa của từ 'endemic' (đặc hữu) → B ('which means they are not found anywhere else in the world').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Nối tiếp ý về chỗ ở trên nhiều đảo và dẫn sang câu sau về việc di chuyển bằng thuyền → D ('and public boat and plane services allow visitors to move around the archipelago').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr02-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Câu trước nói về tình trạng đông đúc vào mùa cao điểm (giữa tháng 6 đến giữa tháng 1) → A nêu khoảng thời gian vắng vẻ hơn (từ tháng 2 đến tháng 5).",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

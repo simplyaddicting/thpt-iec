@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT20",
+  "exam_title": "Đề luyện tập Form 2025 — Test 20",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt20-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "compl<u>e</u>x",
+            "B": "th<u>e</u>me",
+            "C": "am<u>e</u>nity",
+            "D": "concr<u>e</u>te"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân trong 'complex' /ˈkɒmpleks/ phát âm là /e/, còn trong 'theme' /θiːm/, 'amenity' /əˈmiːnəti/ (Anh-Anh), 'concrete' /ˈkɒŋkriːt/ phát âm là /iː/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>h</u>our",
+            "B": "<u>h</u>ealth",
+            "C": "<u>h</u>abit",
+            "D": "a<u>h</u>ead"
+          },
+          "correct_answer": "A",
+          "explanation": "Âm 'h' trong 'hour' /ˈaʊə(r)/ là âm câm, còn trong 'health', 'habit', 'ahead' được phát âm là /h/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "career",
+            "B": "observe",
+            "C": "translate",
+            "D": "orbit"
+          },
+          "correct_answer": "D",
+          "explanation": "'orbit' /ˈɔːbɪt/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (career, observe, translate) nhấn vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "memorable",
+            "B": "experience",
+            "C": "priority",
+            "D": "variety"
+          },
+          "correct_answer": "A",
+          "explanation": "'memorable' /ˈmemərəbl/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (experience, priority, variety) nhấn vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Jodie asked me ______ I wanted to go mountain climbing with her that summer.",
+          "options": {
+            "A": "when",
+            "B": "if",
+            "C": "how",
+            "D": "what"
+          },
+          "correct_answer": "B",
+          "explanation": "Tường thuật câu hỏi Có/Không ('Do you want to go...?') dùng liên từ 'if' hoặc 'whether'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "I felt stressed ______ as I was waiting for the bus to see my mother in hospital.",
+          "options": {
+            "A": "out",
+            "B": "up",
+            "C": "about",
+            "D": "of"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm tính từ cố định: 'stressed out' (căng thẳng tột độ, lo lắng quá mức).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "I have always ______ of this job since I was a child.",
+          "options": {
+            "A": "dreamt",
+            "B": "dream",
+            "C": "dreams",
+            "D": "dreaming"
+          },
+          "correct_answer": "A",
+          "explanation": "Thì Hiện tại hoàn thành ('have always + V3/V-ed' đi với 'since I was a child') → dùng quá khứ phân từ 'dreamt'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Computer skills have become ______ must for many jobs.",
+          "options": {
+            "A": "the",
+            "B": "an",
+            "C": "Ø (no article)",
+            "D": "a"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm danh từ cố định: 'a must' (một điều bắt buộc, không thể thiếu).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "He is by far ______ intelligent man I have ever met.",
+          "options": {
+            "A": "the more",
+            "B": "more",
+            "C": "the most",
+            "D": "most"
+          },
+          "correct_answer": "C",
+          "explanation": "Dấu hiệu so sánh nhất ('by far' + 'I have ever met') với tính từ dài 'intelligent' → dùng 'the most'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "June just came home when Lan was watching the news.\n- Lan: \"The fire last night burned down all three houses in a row.\"\n- June: \"______\"",
+          "options": {
+            "A": "Great news!",
+            "B": "I wonder why.",
+            "C": "Never mind.",
+            "D": "That's horrible."
+          },
+          "correct_answer": "D",
+          "explanation": "Lan kể tin buồn về vụ cháy thiêu rụi ba ngôi nhà liên tiếp → đáp lại thể hiện sự bàng hoàng, cảm thông: 'That's horrible.' (Thật khủng khiếp.).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Many teenagers have the choice to take ______ courses instead of going to university.",
+          "options": {
+            "A": "educational",
+            "B": "vocational",
+            "C": "academic",
+            "D": "practical"
+          },
+          "correct_answer": "B",
+          "explanation": "'vocational courses' (các khóa học nghề) tương phản trực tiếp với 'going to university' (học đại học).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Advances in technology have created more jobs, ______ online teachers and KOLs.",
+          "options": {
+            "A": "example",
+            "B": "such as",
+            "C": "alike",
+            "D": "especially"
+          },
+          "correct_answer": "B",
+          "explanation": "'such as' (chẳng hạn như) dùng để liệt kê ví dụ minh họa cho 'more jobs' (giáo viên trực tuyến và KOLs).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>As you prepare for your upcoming trip to mountainous regions, please keep the following guidelines {{1}} mind to ensure a safe and enjoyable experience:</p><p class='font-semibold mt-2 mb-1'>Before You Leave</p><ul class='list-disc pl-5 space-y-1.5'><li><b>Research Your Destination:</b> Familiarize yourself with the area, including weather conditions, surface of land, and any potential hazards.</li><li><b>Check Your Gear:</b> Ensure you have the right equipment, including strong footwear, weather-appropriate clothing, and {{2}} reliable backpack.</li></ul><p class='font-semibold mt-2 mb-1'>During Your Trip</p><ul class='list-disc pl-5 space-y-1.5'><li><b>Stay Hydrated:</b> Drink plenty of water to avoid dehydration, especially at higher altitudes.</li><li><b>Take Time:</b> Allow your body time {{3}} to the altitude. Avoid stressful activities for the first 24 hours.</li><li><b>Follow Trails:</b> Stick to marked paths and trails to minimize your {{4}} on the environment and reduce the risk of getting lost.</li></ul>",
+      "passage_title": "Traveling to Mountainous Areas",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "at",
+            "D": "with"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ cố định: 'keep something in mind' (ghi nhớ điều gì trong đầu).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "an",
+            "B": "a",
+            "C": "the",
+            "D": "Ø (no article)"
+          },
+          "correct_answer": "B",
+          "explanation": "'reliable backpack' là danh từ đếm được số ít được nhắc đến chung chung và bắt đầu bằng phụ âm /r/ → dùng mạo từ 'a'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "adjust",
+            "B": "adjusting",
+            "C": "to adjust",
+            "D": "adjusted"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'allow somebody/something time to V' (cho cơ thể thời gian để thích nghi với độ cao) → chọn 'to adjust'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "danger",
+            "B": "reason",
+            "C": "cause",
+            "D": "impact"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'impact on the environment' (tác động lên môi trường) → 'minimize your impact on the environment' (giảm thiểu tác động lên môi trường).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>As Lily went through her grandmother's attic, she found a dusty, old box filled with forgotten treasures. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Tears of joy filled her eyes as she recalled the stories her grandmother had shared about its significance.</p><p><b>b.</b> With trembling hands, she carefully lifted it out; the necklace caught the light and shimmered like a forgotten memory.</p><p><b>c.</b> Her heart raced when she recognized the delicate chain in a wooden box — it was her long-lost necklace, which she thought was gone forever.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "c-b-a",
+            "C": "a-c-b",
+            "D": "a-b-c"
+          },
+          "correct_answer": "B",
+          "explanation": "Trình tự hợp lý: (c) Nhận ra sợi dây chuyền bị thất lạc lâu năm trong hộp gỗ → (b) Đôi tay run run nhấc 'it' (sợi dây chuyền) lên dưới ánh sáng → (a) Nước mắt hạnh phúc dâng trào khi nhớ lại những câu chuyện bà kể về ý nghĩa của nó.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "In that moment, Lily felt a deep connection to her past, knowing she had finally owned a piece of her family's history.",
+            "B": "She was looking for something to recycle in her family's basement.",
+            "C": "The necklace was a little old, which was understandable because of the dusty basement.",
+            "D": "Lily didn't find anything that belonged to her grandparents, but she recalled many of her childhood memories."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu A nối tiếp cảm xúc thiêng liêng của Lily khi tìm lại sợi dây chuyền kỷ vật gia đình (B và C sai địa điểm 'basement' thay vì 'attic'; D sai nội dung).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Teaching your teen time management is more about teaching your child to be responsible with the time they have and {{1}} meaningful use of it.</p><p>The key to encouraging responsible time management in your teen {{2}} helping them understand \"why\" it is important. Research has shown that teenagers who use goal-oriented time management practices tend to have better overall {{3}} achievements. Setting goals builds intrinsic motivation and helps them take responsibility and control over their time.</p><p>To create effective goals, encourage your child to follow the SMART method — specific, measurable, achievable, realistic, and time-sensitive goals. {{4}} you teach them to create goals, guide them to break down the goals, {{5}} helps create smaller actionable steps. Tracking progress along with your child can instil {{6}} responsibility and time management in your teen. Encourage them to set short-term weekly goals along with long-term goals.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "make",
+            "B": "have",
+            "C": "take",
+            "D": "get"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'make use of something' → 'make meaningful use of it' (tận dụng thời gian một cách có ý nghĩa).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "lies to",
+            "B": "lies on",
+            "C": "lies at",
+            "D": "lies in"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm động từ 'lie in + N/V-ing' nghĩa là nằm ở (chìa khóa nằm ở việc giúp con hiểu tại sao điều đó quan trọng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "academy",
+            "B": "academic",
+            "C": "academically",
+            "D": "academia"
+          },
+          "correct_answer": "B",
+          "explanation": "Cần tính từ đứng trước danh từ 'achievements' → 'academic achievements' (thành tích học tập).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "While",
+            "B": "What",
+            "C": "During",
+            "D": "Where"
+          },
+          "correct_answer": "A",
+          "explanation": "Cần liên từ đứng trước một mệnh đề ('you teach them to create goals') chỉ thời gian song song → dùng 'While' ('During' chỉ đi với danh từ).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "whom",
+            "B": "who",
+            "C": "that",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ không xác định sau dấu phẩy thay thế cho cả mệnh đề phía trước chỉ dùng đại từ quan hệ 'which' (không dùng 'that').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "sense",
+            "B": "a sense of",
+            "C": "sense of a",
+            "D": "sense of"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'a sense of responsibility' (ý thức trách nhiệm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "How can I go to the nearest bank?",
+          "options": {
+            "A": "Could you please show me the way to nearest bank?",
+            "B": "Could you please showing me how to go to the nearest bank?",
+            "C": "Could you please show me the way to the nearest bank?",
+            "D": "Could you please show me way to nearest bank?"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc hỏi đường lịch sự chuẩn ngữ pháp: 'Could you please show me the way to the nearest bank?' (có đủ 'the way' và 'the nearest', sau 'Could you' là động từ nguyên mẫu 'show').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "The new girl and I develop a friendly relationship with each other.",
+          "options": {
+            "A": "The new girl and I get over with each other.",
+            "B": "The new girl and I get on with each other.",
+            "C": "The new girl and I get with each other.",
+            "D": "The new girl and I get up with each other."
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'get on with somebody' nghĩa là hòa thuận, có mối quan hệ thân thiện với ai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Would / you / mind / show / me / how / use / this device?",
+          "options": {
+            "A": "Would you mind to show me how to use this device?",
+            "B": "Would you mind showing me how use this device?",
+            "C": "Would you mind show me how to use this device?",
+            "D": "Would you mind showing me how to use this device?"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'Would you mind + V-ing?' kết hợp 'how to + V-inf' → 'Would you mind showing me how to use this device?'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I wish / you / can / stay / us / one / day / more / see / festival.",
+          "options": {
+            "A": "I wish you can stay with us one day more see the festival.",
+            "B": "I wish you can stay with us one day more to see the festival.",
+            "C": "I wish you could stay with us one day more to see the festival.",
+            "D": "I wish you could stay with us one day more to seeing the festival."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu ước cho hiện tại/tương lai lùi 'can' thành 'could', kết hợp động từ nguyên mẫu có 'to' chỉ mục đích ('to see the festival') → chọn C.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": "/exam-media/f25-lt-img37.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Children crossing area",
+            "B": "Children ahead",
+            "C": "This area is for children only.",
+            "D": "Children mustn't come here."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo tam giác cảnh báo hình hai trẻ em nắm tay nhau là biển cảnh báo phía trước có trẻ em ('Children ahead').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": "/exam-media/f25-lt-img38.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "The road is close to the police station.",
+            "B": "The police closed the road.",
+            "C": "The police find out that this road is closed.",
+            "D": "The police inform that this road is closed."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển 'POLICE NOTICE / ROAD CLOSED' là thông báo từ phía cảnh sát rằng con đường này đã bị đóng ('The police inform that this road is closed.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>In the past four decades, Singapore has transformed itself into one of the powerhouse cities of Asia, becoming an important financial and trading centre, and offering its citizens a fantastic quality of life.</p><p>Just taking a walk around the streets of Singapore is enough to realise you are seeing a city that takes its waste disposal seriously, with not a spot of litter or discarded chewing gum in sight. It doesn't take a lot of effort to discover why this is either. Their laws for littering are probably the harshest on the planet, and the fines for doing so are notoriously high. If you are caught dropping litter, you can face a penalty of SGD $1,000 (~£600) and possibly a community work order, which usually involves picking up rubbish.</p><p>Singapore also has rules too, with a <b><u>strictly</u></b> enforced ban on importing chewing gum into the country. Used gum is one of the most commonly littered items, and costs more to remove than general waste. In the UK alone, the estimated total bill for cleaning gum is £60 million, at a pricey average of £1.50 per removal. In Singapore, the ban has been in place since 1992, where <b><u>vandalism</u></b> to the city's train network forced the government to act. People caught selling or importing gum were publicly named and shamed, and gum has disappeared from the shelves of stores.</p><p>Although these laws may seem harsh to outsiders looking in, the citizens of Singapore might disagree. The UN-commissioned World Happiness Report 2016 found that the country was the 22nd most satisfied nation in the world, one place ahead of the United Kingdom, which was in the 23rd. The result made Singapore by far and away the \"happiest\" nation in the Asia-Pacific region.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt20-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "The transformation of Singapore into a financial and trading center",
+            "B": "The cleanliness and sustainability of Singapore",
+            "C": "The strict laws against littering in Singapore",
+            "D": "The overall quality of life and happiness of Singaporeans"
+          },
+          "correct_answer": "C",
+          "explanation": "Nội dung trọng tâm của bài viết nói về các điều luật nghiêm khắc chống xả rác và cấm kẹo cao su ở Singapore cùng mức độ hài lòng của người dân đối với những quy định này → chọn C.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word \"<u>strictly</u>\" is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "gently",
+            "B": "strongly",
+            "C": "hard",
+            "D": "difficultly"
+          },
+          "correct_answer": "A",
+          "explanation": "'strictly' (nghiêm khắc, chặt chẽ) trái nghĩa với 'gently' (nhẹ nhàng, mềm mỏng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What is one of the reasons why Singapore has strict laws against littering?",
+          "options": {
+            "A": "The high cost of cleaning up chewing gum",
+            "B": "The vandalism to the city's train network",
+            "C": "The desire to be one of the cleanest cities in the world",
+            "D": "The low level of citizen satisfaction with the city's cleanliness"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu rõ lý do khiến chính phủ Singapore phải hành động: 'where vandalism to the city's train network forced the government to act.' (số liệu chi phí dọn kẹo cao su là ví dụ tại Vương quốc Anh).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-reading-q4",
+          "order_in_group": 4,
+          "prompt": "How does the passage describe Singapore's ban on importing chewing gum?",
+          "options": {
+            "A": "It has been ineffective in reducing gum litter.",
+            "B": "It has been in place since the 1980s.",
+            "C": "It has forced the government to act on vandalism.",
+            "D": "It has been strictly enforced since 1992."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 3 khẳng định: 'a strictly enforced ban on importing chewing gum' và 'the ban has been in place since 1992' → chọn D.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-reading-q5",
+          "order_in_group": 5,
+          "prompt": "According to the World Happiness Report 2016, how does Singapore's level of citizen satisfaction compare to the United Kingdom?",
+          "options": {
+            "A": "Singapore is less satisfied than the United Kingdom.",
+            "B": "Singapore is equally satisfied as the United Kingdom.",
+            "C": "Singapore is more satisfied than the United Kingdom.",
+            "D": "The passage does not provide enough information to compare the two countries."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn cuối nêu rõ Singapore xếp hạng 22 ('one place ahead of the United Kingdom, which was in the 23rd') → mức độ hài lòng của Singapore cao hơn Vương quốc Anh.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word \"<u>vandalism</u>\" is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "destruction",
+            "B": "loss",
+            "C": "injury",
+            "D": "misuse"
+          },
+          "correct_answer": "A",
+          "explanation": "'vandalism' (hành vi cố ý phá hoại tài sản công cộng) gần nghĩa nhất với 'destruction' (sự phá hủy, phá hoại).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt20-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 20",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>As I finished my last year of high school, there was one question I heard over and over: \"Which university are you going to?\" The truth is, {{1}}. I was always told that university was the best path for everyone, but I had my doubts. Don't get me wrong — I'm a firm believer in education. However, I just felt that traditional university education wasn't for me.</p><p>One of the main reasons is that I've always been more practical. I've always been more interested in doing things rather than learning about them in theory. I enjoyed hands-on projects, {{2}}. The thought of spending four years in classrooms didn't appeal to me.</p><p>Instead of university, I opted for an apprenticeship in a local IT company. {{3}} This gave me a chance to gain practical skills and experience in the real world. At the same time, I was earning a salary, which was a bonus.</p><p>Furthermore, I noticed that {{4}}. The most successful IT entrepreneurs, such as Bill Gates and Mark Zuckerberg, are university dropouts. This showed me that a university degree wasn't the only pathway to success.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "The work was challenging and exciting, and I was learning more than I ever did in a classroom.",
+        "B": "whether it was fixing a bicycle or creating a website",
+        "C": "I never planned on going to university",
+        "D": "many successful people in my field didn't necessarily have a degree"
+      },
+      "questions": [
+        {
+          "id": "f25-lt20-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Nối tiếp sau 'The truth is,' trả lời trực tiếp câu hỏi 'Which university are you going to?' → C ('tôi chưa bao giờ có ý định học đại học').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Liệt kê ví dụ cụ thể cho 'hands-on projects' (các dự án thực hành) → B ('dù là sửa xe đạp hay tạo một trang web').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Mô tả trải nghiệm khi làm thực tập sinh học việc tại công ty CNTT địa phương → A ('Công việc vừa thử thách vừa thú vị, và tôi học được nhiều hơn bao giờ hết so với trong lớp học.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt20-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Mệnh đề sau 'I noticed that' dẫn dắt sang ví dụ về Bill Gates và Mark Zuckerberg bỏ học đại học → D ('nhiều người thành công trong lĩnh vực của tôi không nhất thiết phải có bằng đại học').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

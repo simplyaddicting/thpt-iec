@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TNR07",
+  "exam_title": "Đề Form 2025 (Times New Roman) — Đề số 7",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "Cac_de_Times_New_Roman.docx",
+  "groups": [
+    {
+      "id": "f25-tnr07-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "con<u>s</u>erve",
+            "B": "land<u>s</u>cape",
+            "C": "ca<u>s</u>tle",
+            "D": "pre<u>s</u>erve"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 's' trong 'preserve' /prɪˈzɜːv/ phát âm là /z/; còn trong 'conserve', 'landscape' và 'castle' phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "ass<u>i</u>gnment",
+            "B": "memor<u>i</u>se",
+            "C": "anx<u>i</u>ety",
+            "D": "perm<u>i</u>ssion"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 'i' trong 'permission' /pəˈmɪʃn/ phát âm là /ɪ/; còn trong 'assignment', 'memorise' và 'anxiety' phát âm là /aɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "domestic",
+            "B": "paradise",
+            "C": "estimate",
+            "D": "ruinous"
+          },
+          "correct_answer": "A",
+          "explanation": "'domestic' /dəˈmestɪk/ có trọng âm rơi vào âm tiết thứ 2 (trước đuôi -ic); các từ còn lại ('paradise', 'estimate', 'ruinous') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "brochure",
+            "B": "feature",
+            "C": "ideal",
+            "D": "promise"
+          },
+          "correct_answer": "C",
+          "explanation": "'ideal' /aɪˈdɪəl/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('brochure', 'feature', 'promise') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "If people care about improving city life, they ______ follow traffic rules more strictly.",
+          "options": {
+            "A": "may",
+            "B": "should",
+            "C": "would",
+            "D": "can"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu điều kiện loại 1 đưa ra lời khuyên/khuyến nghị → dùng động từ khuyết thiếu 'should' (nên tuân thủ luật giao thông nghiêm túc hơn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Thousands of international tourists ______ the Ban Gioc Waterfall to enjoy its spectacular scenery so far.",
+          "options": {
+            "A": "are visiting",
+            "B": "have visited",
+            "C": "visited",
+            "D": "visit"
+          },
+          "correct_answer": "B",
+          "explanation": "Trạng ngữ 'so far' (cho đến nay) là dấu hiệu của thì Hiện tại hoàn thành → 'have visited'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Our tour guide, ______ speaks three foreign languages, helps international visitors explore Ha Long Bay more easily.",
+          "options": {
+            "A": "that",
+            "B": "which",
+            "C": "who",
+            "D": "whose"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ không xác định (sau dấu phẩy) thay thế cho danh từ chỉ người 'Our tour guide' làm chủ ngữ → dùng 'who'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "The travel agent emailed the final ______ to the tourists, including flight times, hotel reservations and sightseeing activities in Da Nang.",
+          "options": {
+            "A": "itinerary",
+            "B": "destination",
+            "C": "budget",
+            "D": "souvenir"
+          },
+          "correct_answer": "A",
+          "explanation": "'itinerary' (lịch trình chuyến đi) bao gồm giờ bay, đặt phòng khách sạn và các hoạt động tham quan.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "It's important to ______ the new rules before using the city's public facilities.",
+          "options": {
+            "A": "set up",
+            "B": "check out",
+            "C": "get along",
+            "D": "take up"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'check out' nghĩa là kiểm tra, tìm hiểu (các quy định mới trước khi sử dụng tiện ích công cộng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The increasing number of plastic bags left on the beaches of Vung Tau has created an ______ need for stricter environmental regulations.",
+          "options": {
+            "A": "urgent",
+            "B": "risky",
+            "C": "sustainable",
+            "D": "diverse"
+          },
+          "correct_answer": "A",
+          "explanation": "'an urgent need' (một nhu cầu cấp bách) vừa phù hợp về nghĩa vừa khớp với mạo từ 'an' đứng trước.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Nam is asking for permission to use his teacher's laptop.\nNam: \"Is it alright if I use your laptop for a few minutes?\"\nTeacher: \"______ Just remember to log out after you finish.\"",
+          "options": {
+            "A": "I'm afraid I can't",
+            "B": "That's a good idea",
+            "C": "Of course, go ahead",
+            "D": "No, I don't think so"
+          },
+          "correct_answer": "C",
+          "explanation": "Vế sau giáo viên dặn 'Just remember to log out after you finish' cho thấy giáo viên đồng ý cho mượn máy → 'Of course, go ahead.' (Tất nhiên rồi, cứ tự nhiên).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Many young Vietnamese express deep ______ for the hard-working lifestyle of their grandparents in the past.",
+          "options": {
+            "A": "admire",
+            "B": "admirable",
+            "C": "admiring",
+            "D": "admiration"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau tính từ 'deep' cần danh từ → 'express deep admiration for' (bày tỏ sự ngưỡng mộ sâu sắc đối với).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>We are pleased to announce {{1}} annual spring trip to Huong Pagoda this Sunday. This trip gives students a chance to experience traditional festivals and enjoy the beautiful scenery. As the boat travels along the Yen Stream, many visitors can't help {{2}} amazed by the peaceful atmosphere and stunning mountains.</p><p>For safety reasons, each student must {{3}} a valid student ID card during the trip and follow all instructions carefully. Please arrive {{4}} school at 5:30 a.m. so that we can leave on time.</p><p>We hope everyone will have a safe and meaningful journey.</p>",
+      "passage_title": "Spring Pilgrimage to Huong Pagoda",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "an",
+            "B": "the",
+            "C": "Ø",
+            "D": "a"
+          },
+          "correct_answer": "B",
+          "explanation": "Chuyến đi mùa xuân thường niên tới Chùa Hương vào Chủ nhật này là sự kiện đã xác định → dùng mạo từ xác định 'the'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "felt",
+            "B": "to feel",
+            "C": "to feeling",
+            "D": "feeling"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'can't help + V-ing' (không thể nhịn được / không khỏi cảm thấy...) → 'feeling'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "possess",
+            "B": "pursue",
+            "C": "access",
+            "D": "explore"
+          },
+          "correct_answer": "A",
+          "explanation": "'possess a valid student ID card' (có / mang theo thẻ học sinh hợp lệ).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "to",
+            "B": "at",
+            "C": "in",
+            "D": "on"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng 'arrive at' + địa điểm nhỏ ('school') → 'arrive at school'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>(1) ______ During the teenage years, building healthy daily routines can strongly influence long-term well-being. (2) ______ In conclusion, forming positive habits early helps teenagers become healthier and more responsible adults.</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> However, many teenagers stay up late using their phones, which negatively affects their sleep and concentration.</p><p><b>b.</b> For instance, eating nutritious food, exercising regularly, and managing time wisely are essential habits.</p><p><b>c.</b> Therefore, families and schools should work together to guide teenagers toward healthier lifestyles.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the TOPIC SENTENCE that can BEGIN the text most appropriately.",
+          "options": {
+            "A": "Some young people dislike waking up early in the morning.",
+            "B": "Developing healthy routines is necessary for teenagers' growth and future health.",
+            "C": "Parents often worry about their children's exam results.",
+            "D": "Teenagers today spend more time studying than playing sports."
+          },
+          "correct_answer": "B",
+          "explanation": "Toàn đoạn bàn về việc xây dựng thói quen sinh hoạt lành mạnh cho thanh thiếu niên → câu chủ đề B bao quát đúng trọng tâm.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Put the sentences (a–c) in the correct order to complete the text.",
+          "options": {
+            "A": "b-a-c",
+            "B": "a-b-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự mạch lạc: (b) 'For instance...' nêu ví dụ các thói quen tốt → (a) 'However...' nêu thực trạng nhiều bạn trẻ thức khuya dùng điện thoại → (c) 'Therefore...' đưa ra giải pháp phối hợp giữa gia đình và nhà trường.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Food tourism has become increasingly popular in recent years. Many travelers believe that enjoying local cuisine plays an essential role in making their journey a {{1}} trip from start to finish. Instead of only visiting famous landmarks, tourists now want to {{2}} the culture through its traditional food.</p><p>{{3}} the long distances they may have to travel, food lovers are willing to spend time and money discovering new flavors. Some even join cooking classes or street food tours {{4}} to introduce traditional recipes. These activities allow visitors to learn about the history of each dish and the ingredients used to prepare it.</p><p>In addition, many people have traveled abroad {{5}} several years to explore different culinary traditions. Social media has also played a key role in promoting food tourism, as travelers share photos and reviews online.</p><p>However, there are still {{6}} challenges that need to be addressed, such as food safety and environmental impact. With proper planning, food tourism can benefit both visitors and local communities.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "risky",
+            "B": "distant",
+            "C": "costly",
+            "D": "smooth"
+          },
+          "correct_answer": "D",
+          "explanation": "'a smooth trip' (một chuyến đi suôn sẻ, trọn vẹn) phù hợp nhất trong ngữ cảnh khen ngợi du lịch ẩm thực.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "travel",
+            "B": "found",
+            "C": "invent",
+            "D": "explore"
+          },
+          "correct_answer": "D",
+          "explanation": "'explore the culture' (khám phá nền văn hóa) thông qua ẩm thực truyền thống.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Because",
+            "B": "Despite",
+            "C": "Although",
+            "D": "Because of"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau chỗ trống là cụm danh từ 'the long distances...' mang nghĩa nhượng bộ (mặc dù quãng đường xa nhưng họ vẫn sẵn lòng đi) → dùng 'Despite'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "local chefs organize which",
+            "B": "which local chefs organize",
+            "C": "local chefs which organize",
+            "D": "who local chefs organize"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề quan hệ bổ nghĩa cho vật ('cooking classes or street food tours') → 'which local chefs organize'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "in",
+            "B": "for",
+            "C": "since",
+            "D": "from"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng 'for' + khoảng thời gian ('several years') trong câu thì Hiện tại hoàn thành ('have traveled').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "any",
+            "B": "many",
+            "C": "much",
+            "D": "a lot"
+          },
+          "correct_answer": "B",
+          "explanation": "'challenges' là danh từ đếm được số nhiều trong câu khẳng định → dùng 'many'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "The guide asked us if we were aware of the importance of preserving that cave then.",
+          "options": {
+            "A": "The guide asked us: \"Were you aware of the importance of preserving that cave then?\"",
+            "B": "The guide asked us: \"Were you aware of the importance of preserving this cave now?\"",
+            "C": "The guide asked us: \"Are you aware of the importance of preserving that cave then?\"",
+            "D": "The guide asked us: \"Are you aware of the importance of preserving this cave now?\""
+          },
+          "correct_answer": "D",
+          "explanation": "Đổi từ câu gián tiếp về câu trực tiếp: lùi ngược 'were' → 'Are', 'that cave' → 'this cave', 'then' → 'now'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "The more you practice, the better you become at playing the guitar.",
+          "options": {
+            "A": "You'll get better at playing guitar unless you practice a lot.",
+            "B": "Even if you practice, your guitar skills may not improve.",
+            "C": "You will improve your guitar skills, but you don't need to practice.",
+            "D": "Your guitar skills will improve with more practice."
+          },
+          "correct_answer": "D",
+          "explanation": "'Càng luyện tập nhiều, bạn càng chơi guitar giỏi hơn' đồng nghĩa với 'Kỹ năng chơi guitar của bạn sẽ cải thiện khi luyện tập nhiều hơn' (D).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "People / admire / artist / paintings / reflect / traditional culture",
+          "options": {
+            "A": "People admire the artist which paintings reflect traditional culture.",
+            "B": "People admire the artist whom paintings reflect traditional culture.",
+            "C": "People admire the artist whose paintings reflect traditional culture.",
+            "D": "People admire the artist who paintings reflect traditional culture."
+          },
+          "correct_answer": "C",
+          "explanation": "Trước danh từ 'paintings' chỉ sự sở hữu của 'the artist' → dùng đại từ quan hệ 'whose'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "The environmentalist / suggest / the local authorities / take / immediate action / protect / the endangered species.",
+          "options": {
+            "A": "The environmentalist suggested the local authorities to take immediate action to protect the endangered species.",
+            "B": "The environmentalist suggested that the local authorities take immediate action to protect the endangered species.",
+            "C": "The environmentalist suggested that the local authorities taking immediate action to protect the endangered species.",
+            "D": "The environmentalist suggested that the local authorities took immediate action to protect the endangered species."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc giả định với 'suggest': 'suggest + that + S + (should) + V-nguyên thể' → 'suggested that the local authorities take...'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": "/exam-media/tnr-012.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Customers have to pay to refill their own bottles.",
+            "B": "Customers can refill their own bottles at no cost.",
+            "C": "Only new bottles are free in the shop.",
+            "D": "The shop gives free plastic bottles to customers."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo ghi 'Refill your own bottles for FREE! Customers can refill their own bottles without charge.' → khách hàng có thể đổ đầy bình cá nhân miễn phí ('at no cost').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": "/exam-media/tnr-011.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "The hotel offers free rooms for online customers.",
+            "B": "Only online payments are accepted at this hotel.",
+            "C": "Guests who book online can get a discount on rooms.",
+            "D": "Guests must book online to stay at the hotel."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo ghi 'Special offer: 20% off all room bookings for guests who reserve online' → khách đặt phòng trực tuyến được giảm giá ('get a discount').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Trang An Landscape Complex is one of the most famous tourist attractions in Ninh Binh Province. Recognized as a UNESCO World Heritage Site, it is well known for its majestic limestone mountains, winding rivers, and mysterious caves formed over millions of years. The breathtaking scenery creates a peaceful feeling that attracts thousands of visitors every year, especially those who love nature and outdoor activities.</p><p>A boat tour is the most popular activity in Trang An. Small boats, rowed by local people, take tourists through narrow waterways and dark caves, allowing them to admire the natural beauty up close. Along the journey, visitors can see towering cliffs reflected in the clear water and discover ancient temples hidden among the mountains. The majestic cliffs rising from the water make the trip even more unforgettable. Many visitors describe the experience as <b><u>exhilarating</u></b> because they can enjoy both adventure and relaxation at the same time.</p><p>To protect the environment and historical relics, the local authorities strictly control tourism activities. Visitors are not <b><u>permitted</u></b> to litter or damage the landscape. In some areas, tourists must obtain special permission if <b><u>they</u></b> want to explore certain caves. In addition, guides regularly remind visitors to respect local culture and wildlife. These rules help preserve the site for future generations.</p><p>Thanks to its unique combination of natural beauty and cultural value, Trang An has become a symbol of Vietnamese heritage and sustainable tourism development. It remains one of the most impressive destinations for both domestic and international travellers.</p>",
+      "passage_title": "Trang An Scenic Landscape Complex",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr07-reading-q1",
+          "order_in_group": 1,
+          "prompt": "Which of the following best expresses the main idea of the passage?",
+          "options": {
+            "A": "Trang An allows tourists to freely explore all caves without restrictions.",
+            "B": "Trang An is a famous heritage site known for its majestic scenery and careful preservation efforts.",
+            "C": "Visitors must obtain special permission to explore certain caves in Trang An.",
+            "D": "Natural wonders around the world attract millions of visitors every year."
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc giới thiệu vẻ đẹp thiên nhiên hùng vĩ, hoạt động du thuyền và những nỗ lực bảo tồn nghiêm ngặt tại Di sản Thế giới Tràng An.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word <u>exhilarating</u> in paragraph 2 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "depressing",
+            "B": "magnificent",
+            "C": "occupied",
+            "D": "thrilling"
+          },
+          "correct_answer": "D",
+          "explanation": "'exhilarating' (đầy phấn khích, thú vị) đồng nghĩa với 'thrilling'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What does the word <u>they</u> in paragraph 3 refer to?",
+          "options": {
+            "A": "caves",
+            "B": "local authorities",
+            "C": "tourists",
+            "D": "relics"
+          },
+          "correct_answer": "C",
+          "explanation": "Trong câu 'tourists must obtain special permission if they want to explore certain caves', đại từ 'they' thay thế cho 'tourists'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>permitted</u> in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "promoted",
+            "B": "prohibited",
+            "C": "supported",
+            "D": "allowed"
+          },
+          "correct_answer": "B",
+          "explanation": "'permitted' (được cho phép) trái nghĩa với 'prohibited' (bị cấm).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-reading-q5",
+          "order_in_group": 5,
+          "prompt": "Which of the following statements is NOT TRUE according to the passage?",
+          "options": {
+            "A": "The boat tour enables visitors to see the limestone cliffs from far away.",
+            "B": "People cannot visit some caves in Trang An without permission.",
+            "C": "Local people play a role in providing boat tours for visitors.",
+            "D": "The scenery in Trang An creates a calm and relaxing feeling."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 nói đi thuyền cho phép du khách chiêm ngưỡng vẻ đẹp thiên nhiên ở cự ly gần ('up close'), không phải từ xa ('from far away') → A sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-reading-q6",
+          "order_in_group": 6,
+          "prompt": "During the boat trip, tourists can observe ______ rising from the water.",
+          "options": {
+            "A": "peaceful villages",
+            "B": "stone bridges",
+            "C": "winding rivers",
+            "D": "towering cliffs"
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 nêu rõ: 'visitors can see towering cliffs reflected in the clear water... The majestic cliffs rising from the water make the trip even more unforgettable.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr07-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>There are many kinds of ecosystems on Earth, and each ecosystem has its own special features. Some places are covered with ice all year round, while others are warm and sunny. {{1}} That is why different species choose different places to live. One example of an ecosystem is the Arctic. The Arctic is extremely cold, and {{2}}. Only a few plants can survive there. Polar bears and Arctic foxes are animals that live in this region. {{3}} Another ecosystem is the savanna. Savannas are large grasslands with only a few trees. They have a long dry season and a short rainy season. In the savanna, you can see {{4}} The mountain region is also an important ecosystem. Mountains can be very high and cold at the top. The air is thinner there, and the weather can change quickly. Mountains are home to many unique plants and animals that can adapt to harsh conditions.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "They have thick fur and a layer of fat to keep their bodies warm.",
+        "B": "Some ecosystems are very cold, while others are very hot and dry.",
+        "C": "the ground is often covered with snow and ice",
+        "D": "many wild animals such as lions, zebras, and elephants that live together in groups."
+      },
+      "questions": [
+        {
+          "id": "f25-tnr07-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Mở rộng ý về sự khác biệt khí hậu giữa các hệ sinh thái trước câu 'That is why different species choose different places to live' → B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Sau 'The Arctic is extremely cold, and' cần mệnh đề viết thường nối tiếp miêu tả Bắc Cực → C ('the ground is often covered with snow and ice').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Đại từ 'They' thay thế cho 'Polar bears and Arctic foxes' ở câu trước, giải thích cách chúng giữ ấm → A.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr07-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Sau 'In the savanna, you can see' cần cụm danh từ chỉ động vật sống ở thảo nguyên → D.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TH17",
+  "exam_title": "Đề Form 2025 (Tổng hợp) — Practice Test 17",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TONG_HOP_PRACTICE_TESTS_1-20.docx",
+  "groups": [
+    {
+      "id": "f25-th17-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "r<u>e</u>lax",
+            "B": "t<u>e</u>mple",
+            "C": "r<u>e</u>ly",
+            "D": "d<u>e</u>pend"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'temple' /ˈtempl/ phát âm là /e/; các từ còn lại ('relax', 'rely', 'depend') phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "start<u>ed</u>",
+            "B": "divid<u>ed</u>",
+            "C": "educat<u>ed</u>",
+            "D": "describ<u>ed</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-ed' trong 'described' /dɪˈskraɪbd/ phát âm là /d/; các từ còn lại ('started', 'divided', 'educated' kết thúc bằng /t/, /d/) phát âm là /ɪd/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "ancient",
+            "B": "reader",
+            "C": "abrupt",
+            "D": "joyful"
+          },
+          "correct_answer": "C",
+          "explanation": "'abrupt' /əˈbrʌpt/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('ancient', 'reader', 'joyful') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "disagree",
+            "B": "uniform",
+            "C": "practical",
+            "D": "countryside"
+          },
+          "correct_answer": "A",
+          "explanation": "'disagree' /ˌdɪsəˈɡriː/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại ('uniform', 'practical', 'countryside') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Mark: \"I'm so worried about my exam tomorrow.\"\nTina: \"______\"",
+          "options": {
+            "A": "That's all right, never mind.",
+            "B": "I'm sure you'll do well.",
+            "C": "Better luck next time.",
+            "D": "Not at all."
+          },
+          "correct_answer": "B",
+          "explanation": "Khi bạn bày tỏ sự lo lắng trước kỳ thi, lời động viên phù hợp nhất là 'I'm sure you'll do well.' (Mình chắc cậu sẽ làm tốt thôi).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Last night, I ______ a book when I heard a strange noise outside.",
+          "options": {
+            "A": "read",
+            "B": "have read",
+            "C": "had read",
+            "D": "was reading"
+          },
+          "correct_answer": "D",
+          "explanation": "Hành động đang xảy ra trong quá khứ ('was reading') thì có hành động khác xen vào ('heard') → dùng thì Quá khứ tiếp diễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Our plane arrives ______ 10:00 a.m. ______ London Heathrow Airport.",
+          "options": {
+            "A": "in / at",
+            "B": "at / at",
+            "C": "on / in",
+            "D": "at / on"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng 'at' trước giờ cụ thể ('at 10:00 a.m.') và 'arrive at' trước địa điểm cụ thể như sân bay ('at London Heathrow Airport').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Nam suggested ______ in groups to improve our understanding of the subject.",
+          "options": {
+            "A": "study",
+            "B": "studying",
+            "C": "to study",
+            "D": "studies"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'suggest + V-ing' (gợi ý làm gì) → dùng 'studying'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "I will lend you the book ______ you promise to return it on Friday.",
+          "options": {
+            "A": "as well as",
+            "B": "but",
+            "C": "if",
+            "D": "unless"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 1 chỉ điều kiện: 'Tôi sẽ cho bạn mượn sách nếu bạn hứa trả vào thứ Sáu' → dùng 'if'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "You ______ eat too much chocolate. It's not good for your health.",
+          "options": {
+            "A": "shouldn't",
+            "B": "needn't",
+            "C": "don't have to",
+            "D": "couldn't"
+          },
+          "correct_answer": "A",
+          "explanation": "Đưa ra lời khuyên không nên làm gì vì hại sức khỏe → dùng động từ khuyết thiếu 'shouldn't'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Don't forget to ______ your jacket before you go out; it's very windy outside.",
+          "options": {
+            "A": "put off",
+            "B": "put on",
+            "C": "turn on",
+            "D": "switch off"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'put on' (mặc vào) phù hợp với ngữ cảnh mặc áo khoác trước khi ra ngoài trời gió.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "On my next vacation, my family will visit Hoi An, ______ we can enjoy the local food and relax on the beautiful beaches.",
+          "options": {
+            "A": "where",
+            "B": "which",
+            "C": "that",
+            "D": "when"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề phía sau đã đủ chủ ngữ và tân ngữ, cần trạng từ quan hệ chỉ nơi chốn (= in Hoi An) → dùng 'where'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>To keep your kitchen clean and organized, follow these tips:</p><ul class='list-disc pl-5 space-y-1.5'><li>Store dry foods {{1}} airtight containers to keep them fresh.</li><li>{{2}} your pantry regularly and remove expired items.</li><li>Make sure all knives and sharp objects are {{3}} out of reach of children.</li><li>{{4}} a weekly schedule to clean the fridge and cabinets.</li></ul>",
+      "passage_title": "Kitchen Organization Tips",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "with",
+            "D": "over"
+          },
+          "correct_answer": "A",
+          "explanation": "'store sth in airtight containers' (bảo quản thực phẩm khô trong hộp kín khí).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Check",
+            "B": "Buy",
+            "C": "Make",
+            "D": "Fill"
+          },
+          "correct_answer": "A",
+          "explanation": "'Check your pantry regularly' (kiểm tra tủ đựng thức ăn thường xuyên) để loại bỏ đồ hết hạn.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "placed",
+            "B": "hidden",
+            "C": "kept",
+            "D": "found"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'keep sth out of reach of children' (để xa tầm tay trẻ em) → dạng bị động 'are kept'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "Write",
+            "B": "Create",
+            "C": "Forget",
+            "D": "Lose"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'create a weekly schedule' (lập lịch dọn dẹp hằng tuần).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Video games are a popular form of entertainment for many people. Here's some information about them. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Video games can be played on different platforms, such as computers and consoles.</p><p><b>b.</b> Playing video games can be a fun way to spend free time and challenge yourself.</p><p><b>c.</b> They come in various genres, including action, adventure, and simulation.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-c-b",
+            "B": "c-a-b",
+            "C": "b-a-c",
+            "D": "a-b-c"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự hợp lý: (a) Giới thiệu các nền tảng chơi game → (c) 'They' thay cho 'Video games' nêu các thể loại game → (b) Chuyển sang lợi ích giải trí và thử thách bản thân.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Many people enjoy playing video games with friends or family.",
+            "B": "Video games can also be educational and help with problem-solving skills.",
+            "C": "The graphics and technology used in video games have improved greatly over the years.",
+            "D": "Some games offer online multiplayer modes for a more interactive experience."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu (b) ngay trước đó nói về lợi ích giải trí ('can be a fun way...'), nên câu B dùng 'can also be educational...' để bổ sung thêm lợi ích giáo dục rất mạch lạc.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Dear student,</p><p>This term, you will do a project about a building in our local area. It can be somewhere famous, {{1}} a castle, or it can be a factory, a hotel, a shop or even a private house. You can choose anywhere, but it must be somewhere which has a long {{2}}, not something which was built in the last 50 years. You must get photographs or drawings which show the building at different times in the past. You must make notes of the different ways in which the building was used. You should also take your {{3}} photographs of the building today.</p><p>You can work by yourself if you want to, but it is probably better if you work in a small group, {{4}} you often get better ideas if you talk to other people.</p><p>At the end of the project, you must {{5}} a poster, which your teacher will put up in your classroom. You will then talk about your building to the {{6}} of the students in the class for 20 minutes and be ready to answer any questions.</p>",
+      "passage_title": "Local Area Studies",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "as",
+            "B": "like",
+            "C": "including",
+            "D": "such"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng 'like' (như là) trước danh từ 'a castle' để đưa ra ví dụ ('such' phải đi kèm 'as').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "time",
+            "B": "history",
+            "C": "age",
+            "D": "ago"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'have a long history' (có lịch sử lâu đời), phù hợp với vế sau 'không phải công trình mới xây trong 50 năm qua'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "self",
+            "B": "alone",
+            "C": "one",
+            "D": "own"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'one's own + N' → 'your own photographs' (những bức ảnh do chính bạn chụp).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "because",
+            "B": "so",
+            "C": "if",
+            "D": "when"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề sau nêu lý do vì sao nên làm việc nhóm nhỏ → dùng 'because'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "do",
+            "B": "write",
+            "C": "make",
+            "D": "give"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'make a poster' (làm một áp phích).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "other",
+            "B": "rest",
+            "C": "others",
+            "D": "whole"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'the rest of the students' (những học sinh còn lại trong lớp).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "If we want to save the environment, we need to stop using so much energy.",
+          "options": {
+            "A": "We won't save the environment unless we stop using so much energy.",
+            "B": "We want to save the environment if we need to stop using so much energy.",
+            "C": "Using so much energy, we want to save the environment.",
+            "D": "We need to stop using so much energy when we can save the environment."
+          },
+          "correct_answer": "A",
+          "explanation": "'unless' = 'if ... not' → 'Chúng ta sẽ không thể cứu môi trường trừ khi chúng ta ngừng sử dụng quá nhiều năng lượng' đồng nghĩa với câu gốc.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "\"You will like science after you read this book\", our teacher said.",
+          "options": {
+            "A": "Our teacher said we will like science after we read this book.",
+            "B": "Our teacher said we would like science after we read this book.",
+            "C": "Our teacher said we would like science after we read that book.",
+            "D": "Our teacher said you would like science after you read that book."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển sang câu tường thuật: 'you' → 'we', 'will' → 'would', 'read' (hiện tại) → 'read' (quá khứ), 'this book' → 'that book'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Feed / pigs / and / milk / cows / her / daily / activity.",
+          "options": {
+            "A": "To feed pigs and milk cows are her daily activity.",
+            "B": "Feeding pigs and milking cows are her daily activity.",
+            "C": "Feed pigs and milk cows are her daily activities.",
+            "D": "Feeding pigs and milking cows are her daily activities."
+          },
+          "correct_answer": "D",
+          "explanation": "Hai danh động từ song song làm chủ ngữ số nhiều ('Feeding pigs and milking cows') đi với động từ 'are' và danh từ số nhiều 'daily activities'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I / would like / try / shop / an / open-air market / and / learn / how / bargain.",
+          "options": {
+            "A": "I'd like to try shopping at open-air market and learn how bargain.",
+            "B": "I'd like to try to shop at an open-air market and learn how to bargain.",
+            "C": "I'd like to try shopping at an open-air market and learn how to bargain.",
+            "D": "I'd like to try to shop at open-air market and learn how bargain."
+          },
+          "correct_answer": "C",
+          "explanation": "'try + V-ing' mang nghĩa 'thử làm gì' ('try shopping'), dùng mạo từ 'an' trước 'open-air market' và cấu trúc 'learn how to V' ('learn how to bargain').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": "/exam-media/f25-th-img11.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Anyone can park their car here.",
+            "B": "You can park your car here unless you are visitors.",
+            "C": "People can only park their car here after their visit.",
+            "D": "This parking space is only for visitors."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo ghi 'VISITOR PARKING ONLY' nghĩa là chỗ đỗ xe này chỉ dành riêng cho khách đến thăm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": "/exam-media/f25-th-img12.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "People can have more apple juice at the same price.",
+            "B": "People can have free apple juice.",
+            "C": "There is 10% of extra apple in this juice.",
+            "D": "The apple juice is 10% free."
+          },
+          "correct_answer": "A",
+          "explanation": "Nhãn quảng cáo ghi 'APPLE JUICE – 10% EXTRA FREE' nghĩa là người mua được tặng thêm 10% lượng nước táo với mức giá không đổi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The capital of a country is where the government of that country is located. In most countries, the capital is the city with the biggest population. However, in 35 countries out of 195, this is not the case. In some cases, this is because another city is growing faster. But more often, it is because the capital was moved from the largest city to a smaller one due to a <b><u>political decision</u></b>.</p><p>For example, the largest city in Vietnam is Ho Chi Minh City, with one million more people than Hanoi, the capital. In 1976, Hanoi became the capital of the united North and South Vietnam.</p><p>The reason for moving has often been that there are just too many people in the capital. This was why the government of Brazil built a new capital, Brasilia, in the centre of the country, to replace Rio de Janeiro, which is on the coast, in 1960. It was also one of the reasons for moving the capital of Nigeria from Lagos to Abuja in 1991. However, in both cases, there were other reasons. The government of Brazil felt that moving the capital would encourage growth in areas away from the coast. In Nigeria, after a lot of problems between the three main ethnic groups, the government wanted the capital in an area not controlled by any one group.</p>",
+      "passage_title": "Inventing a Capital City",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th17-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is NOT true regarding Vietnam's capital?",
+          "options": {
+            "A": "Ho Chi Minh City is larger than Hanoi.",
+            "B": "Hanoi became the capital in 1976.",
+            "C": "The capital was moved for economic reasons only.",
+            "D": "The population difference between the two cities is significant."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 chỉ nêu Hà Nội trở thành thủ đô nước Việt Nam thống nhất năm 1976 (và đoạn 1 nêu nguyên nhân chính trị), không hề nói thủ đô được dời chỉ vì lý do kinh tế → C không đúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-reading-q2",
+          "order_in_group": 2,
+          "prompt": "Why was Brasilia built as Brazil's capital?",
+          "options": {
+            "A": "To replace a capital that was too small.",
+            "B": "To move the capital away from the coast and encourage growth in the interior.",
+            "C": "Because it was the largest city in the country.",
+            "D": "To reduce the population of Rio de Janeiro."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu Brazil xây Brasilia ở trung tâm đất nước để thay thế Rio de Janeiro ven biển nhằm thúc đẩy phát triển các khu vực xa bờ biển ('encourage growth in areas away from the coast').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What was one reason for moving Nigeria's capital from Lagos to Abuja?",
+          "options": {
+            "A": "To make it easier to access the coast.",
+            "B": "To ensure it was in an area not controlled by any ethnic group.",
+            "C": "To increase tourism in Lagos.",
+            "D": "To improve transportation links."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu cuối đoạn 3 nêu rõ: chính phủ Nigeria muốn đặt thủ đô ở khu vực không bị kiểm soát bởi bất kỳ nhóm sắc tộc nào ('not controlled by any one group').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The writer makes a link between Brazil and Nigeria because ______.",
+          "options": {
+            "A": "the capitals were moved for the same reasons",
+            "B": "the movement of capitals happened in the same year",
+            "C": "both original capitals are on the coast",
+            "D": "there were too many people in both capitals"
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 3 liên kết Brazil và Nigeria bằng lý do chung là thủ đô cũ quá đông dân ('there are just too many people in the capital... It was also one of the reasons for moving the capital of Nigeria').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-reading-q5",
+          "order_in_group": 5,
+          "prompt": "According to the first paragraph, why is the capital NOT the largest city in some countries?",
+          "options": {
+            "A": "Because the largest city is always located on the coast.",
+            "B": "Because another city is growing faster or the capital was moved for political reasons.",
+            "C": "Because most governments prefer to be located in rural areas.",
+            "D": "Because those countries have fewer than 35 major cities."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 1 giải thích ở 35/195 quốc gia thủ đô không phải thành phố đông dân nhất là do một thành phố khác phát triển nhanh hơn hoặc thủ đô được chuyển đi do quyết định chính trị.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-reading-q6",
+          "order_in_group": 6,
+          "prompt": "What is the CLOSEST meaning of \"<u>political decision</u>\" in the context of the passage?",
+          "options": {
+            "A": "an economic choice",
+            "B": "a personal choice",
+            "C": "a social choice",
+            "D": "a governmental choice"
+          },
+          "correct_answer": "D",
+          "explanation": "'political decision' (quyết định chính trị) trong ngữ cảnh chuyển thủ đô gần nghĩa nhất với 'a governmental choice' (lựa chọn của chính phủ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th17-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 17",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Going to the cinema is a popular way for people to relax and enjoy movies on the big screen. Many people like to watch new films as soon as they are released. {{1}}. The sound and picture quality in a cinema are better than at home. Watching a movie with a crowd can also be a fun experience {{2}}. People enjoy the snacks, such as popcorn and soft drinks, which add to the experience. However, ticket prices can be high, and it might not be affordable for everyone. {{3}}. Some people choose to wait for the movie to be available online or on DVD. Despite this, {{4}}.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "of the atmosphere and excitement",
+        "B": "cinemas remain popular nowadays",
+        "C": "This makes the movie feel more special",
+        "D": "Watching at home is a more comfortable choice"
+      },
+      "questions": [
+        {
+          "id": "f25-th17-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "'This' thay cho việc xem phim mới ngay khi vừa công chiếu ở câu trước → C ('This makes the movie feel more special').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Nối tiếp sau 'a fun experience' để bổ sung ý về bầu không khí và sự hào hứng ở rạp → A ('of the atmosphere and excitement').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Đặt giữa câu nói giá vé rạp cao và câu nói nhiều người chờ xem trực tuyến/DVD → cần một câu hoàn chỉnh viết hoa đầu câu: D ('Watching at home is a more comfortable choice').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th17-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau 'Despite this,' cần mệnh đề viết thường mang ý tương phản với việc nhiều người xem tại nhà → B ('cinemas remain popular nowadays').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

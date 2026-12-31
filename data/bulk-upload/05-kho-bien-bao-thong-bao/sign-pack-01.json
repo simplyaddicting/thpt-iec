@@ -1,0 +1,2801 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "SIGN-P1",
+  "exam_title": "Ngân hàng Biển báo & Thông báo (Phần 1)",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "DẠNG CÂU HỎI BIỂN BÁO",
+  "groups": [
+    {
+      "id": "sign-p1-001",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-001.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-001-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Anyone is allowed to enter without restrictions.",
+            "B": "Only authorized personnel are permitted to enter.",
+            "C": "No one is allowed to enter the area.",
+            "D": "You should keep your dog on a leash while in the area."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo ghi 'All pets must be on a leash', yêu cầu bạn phải xích thú cưng khi ở trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-002",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-002.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-002-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You can walk on the grass and play games there.",
+            "B": "The grass should be kept clean and free of trash.",
+            "C": "You should not walk on the grass to help keep it healthy.",
+            "D": "The grass is for sitting and relaxing only."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo ghi 'Please Keep Off The Grass', nhắc nhở không giẫm lên cỏ để bảo vệ thảm cỏ luôn xanh tốt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-003",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-003.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-003-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You can smoke anywhere, including in this area.",
+            "B": "Smoking is only allowed in specific areas that are marked for it.",
+            "C": "Smoking is not allowed at all in this area to keep it clean and safe.",
+            "D": "Smoking is encouraged and welcome in this area."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo 'NO SMOKING' kèm biểu tượng điếu thuốc gạch chéo cấm hoàn toàn việc hút thuốc trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-004",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-004.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-004-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You can use this door anytime you want to enter.",
+            "B": "This door is only for use in emergencies when you need to leave quickly.",
+            "C": "Everyone should use this door to enter the building.",
+            "D": "This door is locked and cannot be opened at all."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'EMERGENCY EXIT ONLY' cho biết cửa này chỉ được sử dụng trong trường hợp khẩn cấp để thoát hiểm nhanh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-005",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-005.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-005-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Dogs are allowed to walk on the escalator.",
+            "B": "Dogs should be carried when using the escalator.",
+            "C": "Dogs are not allowed to use the escalator at all.",
+            "D": "Dogs can ride the escalator without any restrictions."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo ghi 'Dogs must be carried on escalator', yêu cầu phải bế chó khi sử dụng thang cuốn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-006",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-006.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-006-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "The paint is dry and safe to touch.",
+            "B": "The paint is still wet, so please do not touch it.",
+            "C": "You are encouraged to touch the paint.",
+            "D": "The paint is not for public use."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'WET PAINT - DO NOT TOUCH' cảnh báo sơn vẫn còn ướt nên không được chạm vào.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-007",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-007.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-007-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "The restroom is working properly and is available for everyone to use.",
+            "B": "The restroom is open and ready for use by anyone who needs it.",
+            "C": "The restroom is being repaired or cleaned and cannot be used right now.",
+            "D": "The restroom is only for people with special permission to use."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo 'RESTROOM OUT OF SERVICE' cho biết nhà vệ sinh đang hỏng hoặc được bảo trì nên hiện không thể sử dụng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-008",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-008.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-008-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Anyone can park here without any restrictions.",
+            "B": "Only customers are allowed to park in these spaces.",
+            "C": "Parking is not allowed in this area at all.",
+            "D": "There are no rules for parking; it is open for everyone."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển thông báo 'RESERVED PARKING - Customers Only' quy định khu vực đỗ xe này chỉ dành riêng cho khách hàng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-009",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-009.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-009-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "This area is safe with no electrical problems or dangers.",
+            "B": "There is high voltage electricity in this area; be very careful.",
+            "C": "All electrical equipment is turned off and not working.",
+            "D": "The voltage here is low and it is safe to touch the equipment."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo 'DANGER - High voltage' báo hiệu khu vực có điện áp cao nguy hiểm, cần hết sức cẩn thận.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-010",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-010.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-010-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Anyone, including visitors and staff, can park here without restrictions.",
+            "B": "Only employees or staff members are allowed to park in these spaces.",
+            "C": "Parking is not allowed in this area under any circumstances.",
+            "D": "The parking area is open to all people, without any specific rules."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'STAFF PARKING ONLY' quy định bãi đỗ xe này chỉ dành riêng cho nhân viên.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-011",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-012.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-011-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Everyone can enter the area freely without needing a pass.",
+            "B": "You can only enter this area if you have a pass or permission.",
+            "C": "You do not need a pass to enter this area; it is open to all.",
+            "D": "Having a pass is not necessary; entry is allowed without one."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'No Entry Without a Pass' cho biết bạn chỉ được phép vào khu vực này khi có thẻ hoặc giấy phép.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-012",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-013.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-012-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You can make noise and talk loudly in this area.",
+            "B": "This area is for quiet and no loud noises are allowed.",
+            "C": "Making noise is encouraged and allowed in this area.",
+            "D": "The area is not watched, so noise is not controlled."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'QUIET ZONE - DO NOT DISTURB' yêu cầu giữ trật tự và không gây tiếng ồn lớn trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-013",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-015.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-013-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Dogs are welcome everywhere and can go anywhere.",
+            "B": "Dogs are not allowed to enter or be in this area.",
+            "C": "You may bring dogs here if they are on a leash.",
+            "D": "Only small dogs are allowed in this area."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO DOGS ALLOWED' kèm biểu tượng chó bị gạch chéo cấm mang chó vào khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-014",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-016.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-014-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Dogs are allowed to roam without any rules.",
+            "B": "Dogs must wear muzzles while they are in this area.",
+            "C": "Only some dogs need to wear muzzles here.",
+            "D": "Dogs do not need to wear muzzles in this area."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo minh họa chú chó đeo rọ mõm trên tàu điện ngầm, cho biết chó phải đeo rọ mõm khi ở trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-015",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-017.gif",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-015-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You should use this door if you want to enter.",
+            "B": "Please use a different door to go inside the building.",
+            "C": "This door can only be used for emergencies and is not for general use.",
+            "D": "This door cannot be opened because it is locked."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'CAUTION - USE OTHER DOOR' hướng dẫn bạn sử dụng cửa khác để đi vào tòa nhà.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-016",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-018.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-016-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You are allowed to eat and drink here without any restrictions.",
+            "B": "Eating and drinking are not permitted in this area at all times.",
+            "C": "You can bring drinks but not food into this area.",
+            "D": "Food is permitted but drinks are not allowed in this area."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO FOOD OR DRINK' cấm hoàn toàn việc ăn uống trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-017",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-019.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-017-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Restrooms are in the direction shown by this sign.",
+            "B": "The restroom is closed and you cannot use it now.",
+            "C": "There are no restrooms here or nearby.",
+            "D": "Restrooms are on the other side of this place."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển chỉ dẫn 'RESTROOMS' kèm mũi tên cho biết vị trí nhà vệ sinh nằm theo hướng mũi tên chỉ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-018",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-020.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-018-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You can park your car in any place here without rules.",
+            "B": "Do not park your car here; it is not allowed.",
+            "C": "Only customers can park in this area.",
+            "D": "You can park your car in any spot you like."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'WARNING! NO PARKING' kèm chữ P gạch chéo cấm đỗ xe tại khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-019",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-022.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-019-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Smoking is allowed inside the building whenever you want.",
+            "B": "Do not smoke inside the building at any time.",
+            "C": "Smoking is only allowed in some places inside the building.",
+            "D": "Smoking is encouraged inside the building."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO SMOKING' kèm biểu tượng điếu thuốc gạch chéo cấm hút thuốc trong tòa nhà vào mọi thời điểm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-020",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-023.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-020-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "The elevator is working well and you can use it.",
+            "B": "The elevator is not working and you cannot use it.",
+            "C": "The elevator is being repaired and will work again soon.",
+            "D": "The elevator is for special use only and not for everyone."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo 'ELEVATOR OUT OF ORDER' cho biết thang máy đang bị hỏng và không thể sử dụng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-021",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-024.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-021-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You are allowed to enter and exit through this door.",
+            "B": "This door is meant only for entering and not for exiting.",
+            "C": "This door is used for both entering and exiting purposes.",
+            "D": "This door is locked and cannot be used."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO EXIT - ENTRANCE ONLY' cho biết cửa này chỉ dùng để đi vào, không dùng làm lối ra.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-022",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-025.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-022-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "This area is designated as a place to eat food.",
+            "B": "This location is meant for storing food items only.",
+            "C": "There is no food available in this area.",
+            "D": "This area is used for legal proceedings and courts."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo 'FOOD COURT' kèm biểu tượng dao nĩa chỉ khu vực ăn uống được bố trí sẵn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-023",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-026.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-023-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You are allowed to use cell phones everywhere in this area.",
+            "B": "Using cell phones is not permitted in this area.",
+            "C": "You may use cell phones here only for emergencies.",
+            "D": "Using cell phones is encouraged and allowed here."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO CELL PHONE USE IN THIS CLASSROOM' cấm sử dụng điện thoại di động trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-024",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-027.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-024-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Security cameras are not being used in this area.",
+            "B": "Security cameras are watching and recording in this area.",
+            "C": "There are no security cameras around this building.",
+            "D": "Security cameras are only active during the night."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo 'SECURITY CAMERA IN USE' cho biết khu vực này đang được theo dõi và ghi hình bởi camera an ninh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-025",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-028.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-025-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You are allowed to take photos in this area.",
+            "B": "Photography is not allowed in this area at any time.",
+            "C": "You can take photos if you have permission.",
+            "D": "Taking photos is encouraged and permitted here."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'ATTENTION! NO PHOTOS' kèm biểu tượng máy ảnh gạch chéo cấm chụp ảnh trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-026",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-029.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-026-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You can get assistance and help at this location.",
+            "B": "This desk is closed and cannot provide any help.",
+            "C": "Help is not given at this location right now.",
+            "D": "This desk is only for the use of staff members."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo 'HELP DESK' chỉ quầy hỗ trợ nơi bạn có thể đến để nhận sự giúp đỡ và tư vấn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-027",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-030.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-027-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Dogs are always allowed to be in the pool area.",
+            "B": "Dogs are not usually allowed in the pool area, but there are exceptions.",
+            "C": "Dogs can swim in the pool whenever they like.",
+            "D": "Dogs cannot be in the pool area at any time."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'NO DOGS ALLOWED IN THE POOL' kèm hình chó gạch chéo cấm hoàn toàn việc đưa chó vào khu vực hồ bơi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-028",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-031.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-028-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "You are allowed to enter this area at any time.",
+            "B": "Do not enter this area after the designated hours.",
+            "C": "Entry is only allowed during regular working hours.",
+            "D": "You cannot enter this area, even with special permission."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO TRESPASSING AFTER BUSINESS HOURS' cấm mọi người xâm nhập vào khu vực này sau giờ làm việc quy định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-029",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-033.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-029-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Please go to the science room now.",
+            "B": "You cannot go out through this door.",
+            "C": "The science lab is being used by others today.",
+            "D": "Use this door to get to the science room now."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo ghi 'NO EXIT' và cửa này bị hỏng (phải dùng cửa đối diện để sang phòng khoa học), nghĩa là bạn không thể ra ngoài qua cửa này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-030",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-034.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-030-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "Bad students will be punished at school.",
+            "B": "Violence is not allowed at school.",
+            "C": "Classmates should not talk too much to each other.",
+            "D": "Younger students mustn't obey their monitors at school."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO BULLYING' thể hiện quy định nghiêm cấm hành vi bắt nạt và bạo lực tại trường học.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-031",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-035.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-031-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Do not touch the artwork or you may be fined.",
+            "B": "Touch the artwork if you need a closer look.",
+            "C": "Only touch the artwork that is labeled for touching.",
+            "D": "Do not touch the artwork to keep it safe and clean."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển nhắc nhở 'Please DON'T Touch the Art' yêu cầu không chạm tay vào các tác phẩm nghệ thuật để giữ chúng an toàn và sạch sẽ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-032",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-036.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-032-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign tell you?",
+          "options": {
+            "A": "Return your cart anywhere in the parking lot.",
+            "B": "Return the cart to the designated cart area.",
+            "C": "Keep the cart in your car until you get home.",
+            "D": "Return the cart at the store entrance."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo 'PLEASE RETURN YOUR SHOPPING CART HERE' yêu cầu khách hàng trả xe đẩy mua sắm đúng khu vực quy định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-033",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-038.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-033-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign instruct?",
+          "options": {
+            "A": "You can feed ducks as much as you like, with any type of food.",
+            "B": "Feeding ducks can be harmful to their health and development.",
+            "C": "You should not feed ducks because they will follow you.",
+            "D": "You can feed ducks bread or other food if you have it."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'PLEASE DO NOT FEED THE DUCKS' nhắc nhở không cho vịt ăn vì thức ăn không phù hợp có thể gây hại cho sức khỏe và sự phát triển của chúng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-034",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-039.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-034-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "The shallow water is only for children.",
+            "B": "Do not dive here because it is not safe; the water is shallow.",
+            "C": "Diving is allowed here, so you should dive into the water.",
+            "D": "Swimming is not allowed here, so you cannot enter the water."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'ATTENTION - NO DIVING' cảnh báo không được nhảy lặn tại đây vì mực nước nông gây nguy hiểm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-035",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-040.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-035-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "Only pets with short fur are allowed here.",
+            "B": "No pets are allowed here unless you have permission.",
+            "C": "Only big pets are allowed; small pets are not allowed.",
+            "D": "Pets and other animals are not allowed here."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'ATTENTION - NO PETS ALLOWED' quy định không được mang thú cưng và động vật vào khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-036",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-041.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-036-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "The door should always be open and you should never lock it unless there is no one around.",
+            "B": "You should always make sure to close the door after use and always close it.",
+            "C": "Only open the door at specific times when allowed and close it otherwise.",
+            "D": "You should leave the door open at all times and never close it."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'PLEASE KEEP THE DOOR CLOSED' yêu cầu bạn luôn đóng cửa cẩn thận sau khi sử dụng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-037",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-042.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-037-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "The gap is unsafe, but you don't need to be careful when entering.",
+            "B": "Be careful! There is a gap below, it is unsafe.",
+            "C": "You should fill the gap with your luggage to make it safer.",
+            "D": "The gap is safe to enter, so you don't need to be careful."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo 'MIND THE GAP' nhắc hành khách cẩn thận vì có khe hở nguy hiểm phía dưới.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-038",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-043.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-038-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "Running is not encouraged here, so you should run as much as you can.",
+            "B": "Running is allowed in some specific places, but not here.",
+            "C": "Only children are allowed to run here; adults should walk.",
+            "D": "Running is not allowed in this area, so you need to walk instead of running."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'ATTENTION - NO RUNNING' cấm chạy trong khu vực này, yêu cầu mọi người đi bộ để đảm bảo an toàn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-039",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-044.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-039-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "Overnight parking is not allowed, you have to pay extra.",
+            "B": "You have to leave before dark.",
+            "C": "Only employees are allowed to park here overnight.",
+            "D": "Overnight parking here is free, so you can leave your car there all night."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO OVERNIGHT PARKING' cấm đỗ xe qua đêm, đồng nghĩa với việc bạn phải rời đi trước khi trời tối.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-040",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-045.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-040-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "Camping is allowed here and you may pitch a tent and stay overnight.",
+            "B": "Camping is not allowed here, but you can pay to rent a campsite.",
+            "C": "Certain areas in this area are designated for camping, but not this area.",
+            "D": "Do not set up tents or stay overnight in this area; camping is not allowed."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'NO CAMPING' kèm biểu tượng lều và xe cắm trại gạch chéo cấm dựng lều và cắm trại qua đêm tại đây.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-041",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-046.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-041-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "Children are welcome in this area.",
+            "B": "The area is for people over 16 only.",
+            "C": "Children are not allowed to run in this area.",
+            "D": "Children can enter but must be accompanied by an adult."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'ATTENTION - NO CHILDREN' cho biết trẻ em không được phép vào khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-042",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-047.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-042-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign mean?",
+          "options": {
+            "A": "Leave pet waste as it is.",
+            "B": "Clean up any waste your pet leaves behind.",
+            "C": "Cleaning up pet waste is optional.",
+            "D": "Only some pet waste needs to be cleaned."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'PLEASE CLEAN UP AFTER YOUR PET!' nhắc chủ nuôi phải dọn sạch chất thải của thú cưng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-043",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-048.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-043-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign indicate?",
+          "options": {
+            "A": "It is safe to light a fire in this area because it is not dangerous.",
+            "B": "Do not use any open flames, such as candles, matches, or lighters, here.",
+            "C": "Only small fires, like campfires or candles, are allowed in this area.",
+            "D": "Fire can be used in this area only when the weather is very cold outside."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo 'DANGER - No open flames' nghiêm cấm sử dụng lửa trần như nến, diêm hay bật lửa tại khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-044",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-049.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-044-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign suggest?",
+          "options": {
+            "A": "You are free to eat or drink anything you like in this area whenever you want.",
+            "B": "Eating and drinking are permitted only in this specific area and not outside of it.",
+            "C": "Do not bring any food or drinks into this area at any time, as it is not allowed.",
+            "D": "Food and drink can only be consumed in this area during certain hours of the day."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo 'NO FOOD OR DRINK ALLOWED' nghiêm cấm mang đồ ăn và thức uống vào khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-045",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-050.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-045-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign suggest?",
+          "options": {
+            "A": "Leaning on the railing is dangerous because it is not safe.",
+            "B": "Do not stand near the railing.",
+            "C": "Do not touch the railing to stay safe.",
+            "D": "Only lean on the railing when you are tired."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển cảnh báo 'CAUTION - DO NOT LEAN ON THE GLASS' nhắc không tựa vào lan can kính vì có thể gây nguy hiểm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-046",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-051.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-046-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign suggest?",
+          "options": {
+            "A": "Drinking alcohol is not safe when you are driving a car or other vehicles.",
+            "B": "You can drive a car if you drink only a little alcohol and feel okay.",
+            "C": "It is good to drink water while driving so you stay awake and safe.",
+            "D": "You should only drive if you have not had any alcohol to drink."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo 'DON'T DRINK AND DRIVE' cảnh báo việc uống rượu bia khi lái xe là rất không an toàn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-047",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-052.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-047-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign suggest?",
+          "options": {
+            "A": "Smoking is allowed anywhere you like without restrictions.",
+            "B": "Smoking is not permitted in this area.",
+            "C": "Only certain types of smoking are allowed in this area.",
+            "D": "Smoking is only permitted in special rooms designed for it."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO SMOKING' kèm hình điếu thuốc bị gạch chéo cấm hút thuốc trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-048",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-053.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-048-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign suggest?",
+          "options": {
+            "A": "Leave your trash in the designated bins provided in the area.",
+            "B": "Take your trash with you when you leave this place.",
+            "C": "Only take your trash with you if it is recyclable.",
+            "D": "You can leave your trash in any area around here."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'Please Take Your Trash With You' yêu cầu bạn mang theo rác của mình khi rời khỏi địa điểm này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-049",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-054.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-049-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign suggest?",
+          "options": {
+            "A": "It is okay to block the door if it is open.",
+            "B": "Only block the door during the night if needed.",
+            "C": "You should block the door if it is too cold outside.",
+            "D": "Ensure that the door is always kept clear and not blocked."
+          },
+          "correct_answer": "D",
+          "explanation": "Thông báo 'PLEASE DO NOT BLOCK DOOR' yêu cầu luôn giữ lối cửa thông thoáng và không để vật cản chắn cửa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-050",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-055.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-050-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign suggest?",
+          "options": {
+            "A": "Loud music can be played at any time during the night.",
+            "B": "Only classical music is permitted to be loud after 9 PM.",
+            "C": "You are allowed to play loud music only before 9 PM.",
+            "D": "Make sure to keep the music quiet after 9 PM."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển thông báo 'NO LOUD MUSIC PAST 9:00 PM' yêu cầu không mở nhạc to sau 9 giờ tối.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-051",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-056.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-051-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign suggest?",
+          "options": {
+            "A": "You can sit on the furniture if you want.",
+            "B": "Only some pieces of furniture can be used for sitting.",
+            "C": "Sitting on the furniture is not allowed here.",
+            "D": "You may sit on the furniture only during designated breaks."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển thông báo 'Please Do Not Sit On Furniture' quy định không được ngồi lên đồ nội thất trưng bày tại đây.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-052",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-058.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-052-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign suggest?",
+          "options": {
+            "A": "You are allowed to bring your bicycle into the building whenever you want.",
+            "B": "All bicycles must be left outside and not brought into the building.",
+            "C": "Only smaller bicycles are not allowed in the building, larger bicycles are allowed.",
+            "D": "Bicycles can be brought inside the building only during business hours."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo 'NO BICYCLES ALLOWED IN BUILDING' yêu cầu để tất cả xe đạp bên ngoài và không mang vào trong tòa nhà.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-053",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-059.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-053-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign say?",
+          "options": {
+            "A": "School ahead.",
+            "B": "Road works ahead.",
+            "C": "Pedestrian crossing ahead.",
+            "D": "Traffic light ahead."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo hình tam giác có người đi bộ trên vạch kẻ đường báo hiệu phía trước có lối qua đường dành cho người đi bộ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-054",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-060.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-054-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign say?",
+          "options": {
+            "A": "You can have some drinks and food here.",
+            "B": "Your breakfast is done.",
+            "C": "No one helps you take food and drinks.",
+            "D": "You can't drink and eat here."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển cấm hình tròn viền đỏ gạch chéo đồ ăn và thức uống cho biết bạn không được phép ăn uống tại đây.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-055",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-061.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-055-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Be cautious as elderly people may be crossing the road.",
+            "B": "There are two old people here.",
+            "C": "Be careless as elderly people may be crossing the road.",
+            "D": "They are wearing traditional clothing."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo tam giác viền đỏ vẽ hai người lớn tuổi cảnh báo người lái xe cẩn thận vì có người già qua đường.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-056",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-063.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-056-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Trespassing is allowed.",
+            "B": "Only specific times allow trespassing.",
+            "C": "Going in without permission is not allowed.",
+            "D": "Trespassing is encouraged here."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo 'PRIVATE PROPERTY - NO TRESPASSING' cấm người không có phận sự tự ý xâm nhập khu vực riêng tư.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-057",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-065.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-057-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Flash photography is allowed.",
+            "B": "Flash photography is encouraged here.",
+            "C": "Flash use is not allowed at certain times.",
+            "D": "Taking pictures with a flash is not allowed."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển cấm hình máy ảnh có đèn flash bị gạch chéo cho biết không được phép chụp ảnh có sử dụng đèn flash.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-058",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-066.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-058-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Throwing trash on the ground is allowed.",
+            "B": "The area is clean.",
+            "C": "Littering is allowed at times.",
+            "D": "Please use the bins to keep the area clean."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'PLEASE DO NOT LITTER' kèm hình bỏ rác vào thùng nhắc nhở bỏ rác đúng nơi quy định để giữ vệ sinh chung.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-059",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-067.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-059-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "The sign means that you are not allowed to drink here.",
+            "B": "The sign means that you are allowed to drink in this area.",
+            "C": "The sign means that drinking is allowed only at certain times here.",
+            "D": "The sign means that drinking is encouraged and you are welcome to drink here."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo 'NO DRINKING' kèm biểu tượng ly rượu bị gạch chéo cho biết bạn không được phép uống đồ uống có cồn tại đây.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-060",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-068.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-060-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Skateboarding is allowed, meaning you can skateboard here.",
+            "B": "Skateboarding is not allowed, meaning you cannot skateboard here.",
+            "C": "Skateboarding is not allowed at specific times, meaning you cannot skateboard here at any time.",
+            "D": "Skateboarding is encouraged, meaning you are welcome to skateboard here."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO SKATEBOARDING' kèm hình người trượt ván gạch chéo nghiêm cấm trượt ván trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-061",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-069.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-061-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "High winds are dangerous; stay away, meaning you should avoid the area due to the high winds.",
+            "B": "High winds are not a risk, meaning they are not harmful or dangerous.",
+            "C": "High winds are decorative, meaning they are merely for show and not a real concern.",
+            "D": "High winds are not dangerous, meaning they do not pose any significant threat."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển cảnh báo 'CAUTION - STRONG WINDS' cảnh báo gió mạnh nguy hiểm và khuyến cáo nên tránh xa khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-062",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-070.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-062-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "No phone is available, meaning there is no phone here to use.",
+            "B": "Phone is out of order, meaning the phone is not working and cannot be used.",
+            "C": "Phone is for authorized use only, meaning only certain people can use this phone.",
+            "D": "Emergency phone is available, meaning there is a phone for emergencies only."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'EMERGENCY PHONE' cho biết tại đây có điện thoại chỉ dùng cho các tình huống khẩn cấp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-063",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-071.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-063-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Swimming is allowed in this area.",
+            "B": "Swimming is not suggested in this area.",
+            "C": "Swimming is not allowed at certain times.",
+            "D": "Swimming is not allowed in this area."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'NO SWIMMING' kèm hình người bơi gạch chéo cấm bơi lội trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-064",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-072.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-064-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Don't litter in the morning because the camera will record it.",
+            "B": "You are allowed to throw trash at specific times.",
+            "C": "Throw trash in the right place, don't litter here.",
+            "D": "There is a camera here."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo 'NO DUMPING' nhắc nhở không xả rác bừa bãi và phải bỏ rác đúng nơi quy định.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-065",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-073.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-065-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Be careful; rocks might fall.",
+            "B": "It is safe to climb the rocks.",
+            "C": "There are no rocks in this area.",
+            "D": "The rocks are there for decoration."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển cảnh báo 'DANGER - FALLING ROCKS' cảnh báo nguy cơ đá lở từ trên cao, cần chú ý cẩn thận.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-066",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-074.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-066-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "You can park your bike here.",
+            "B": "Bicycles are not allowed here.",
+            "C": "You must carry your bicycle.",
+            "D": "Parking bikes is not encouraged."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển chỉ dẫn 'BIKE RACK' kèm biểu tượng xe đạp cho biết đây là khu vực được phép để xe đạp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-067",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-075.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-067-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "The path is safe to walk on.",
+            "B": "Be careful; the ground may be uneven.",
+            "C": "The path is clear of obstacles.",
+            "D": "The area is being repaired."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo 'CAUTION - WATCH YOUR STEP' nhắc người đi bộ chú ý bước chân vì mặt sàn hoặc bậc thang không bằng phẳng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-068",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-077.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-068-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Vehicles can enter this area without any restriction.",
+            "B": "Vehicles are not encouraged to enter this area.",
+            "C": "Vehicles can enter this area only during certain times.",
+            "D": "Vehicles are not allowed to enter this area at all."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'NO VEHICLE ENTRY' kèm hình ô tô gạch chéo cấm hoàn toàn các phương tiện giao thông đi vào khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-069",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-078.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-069-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "You need to pull the door to open it.",
+            "B": "The door is always open and does not need to be opened.",
+            "C": "The door will open by itself.",
+            "D": "You need to push the door to open it."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển chỉ dẫn 'Push to open' hướng dẫn bạn cần đẩy cửa để mở.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-070",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-079.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-070-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "You are allowed to place objects in this area and block it off.",
+            "B": "This area must be kept clean to ensure that the area is always well ventilated.",
+            "C": "This area is not very important and can be used for storage or other purposes.",
+            "D": "This area is not currently in use and does not need to be kept clean."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo 'CAUTION - KEEP THIS AREA CLEAR AT ALL TIMES' yêu cầu luôn giữ khu vực này thông thoáng, không đặt vật cản.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-071",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-081.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-071-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Go to a different place or location.",
+            "B": "You can leave right away without waiting.",
+            "C": "There is no need to wait in this area.",
+            "D": "Stay and wait at this specific spot or location."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển thông báo 'WELCOME - PLEASE WAIT HERE' hướng dẫn khách đứng chờ tại đúng vị trí quy định này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-072",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-082.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-072-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "You are allowed to climb here.",
+            "B": "Climbing is not suggested or recommended here.",
+            "C": "Climbing is encouraged and you should do it here.",
+            "D": "Climbing is not allowed or permitted in this area."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển cảnh báo 'DANGER - NO CLIMBING' nghiêm cấm hành vi leo trèo trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-073",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-083.gif",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-073-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "Soliciting cannot be done in this area without a permit.",
+            "B": "Soliciting is only allowed in some areas.",
+            "C": "Soliciting is not allowed or permitted in this area.",
+            "D": "Soliciting is allowed and you can do it here."
+          },
+          "correct_answer": "C",
+          "explanation": "Thông báo 'NO SOLICITING' cấm các hoạt động chào mời, bán hàng rong hoặc quyên góp trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-074",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-084.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-074-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign mean?",
+          "options": {
+            "A": "You shouldn't carry a backpack when you're in this area.",
+            "B": "You cannot bring your backpacks into this area.",
+            "C": "You must pay attention when you bring a backpack.",
+            "D": "Backpacks are not allowed in this area without your attention."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO BACKPACKS ALLOWED' kèm hình ba lô gạch chéo không cho phép mang ba lô vào khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-075",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-085.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-075-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "You must recycle if there is trash.",
+            "B": "You should recycle and you should do so when you can.",
+            "C": "Recycling is not allowed in this area.",
+            "D": "Recycling is only allowed in certain areas."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'PLEASE RECYCLE' kèm biểu tượng tái chế khuyến khích mọi người phân loại và tái chế rác khi có thể.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-076",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-086.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-076-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "You must keep quiet when other people are around.",
+            "B": "You are not allowed to talk here.",
+            "C": "You should talk loudly in this area with your friends.",
+            "D": "You should not talk loudly in this area."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'NO LOUD TALKING' nhắc nhở mọi người không nói chuyện lớn tiếng trong khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-077",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-087.gif",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-077-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "Children are not allowed to run in the pool area.",
+            "B": "Swimming is not allowed in this pool.",
+            "C": "Do not approach this area.",
+            "D": "This pool area is slippery so walk slowly."
+          },
+          "correct_answer": "A",
+          "explanation": "Thông báo 'NO RUNNING ALLOWED IN POOL AREA' cấm chạy nhảy trong khu vực hồ bơi để đảm bảo an toàn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-078",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-088.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-078-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "You should turn off the light when there are few people in the room.",
+            "B": "Turn off the light when you are not using it.",
+            "C": "You are not allowed to turn off the night light.",
+            "D": "Always keep the light on when you go out."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển nhắc nhở 'PLEASE TURN OFF LIGHTS WHEN NOT IN USE' khuyên bạn tắt đèn khi không sử dụng để tiết kiệm điện.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-079",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-092.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-079-q1",
+          "order_in_group": 1,
+          "prompt": "Where might you see this notice?",
+          "options": {
+            "A": "On a highway where there are no speed limits.",
+            "B": "In a school zone or in a residential area.",
+            "C": "In a commercial district where roads are high-speed.",
+            "D": "In a parking lot."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'SLOW DOWN' nhắc người lái xe giảm tốc độ, thường được đặt tại khu vực trường học hoặc khu dân cư.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-080",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-093.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-080-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "The fastest you can drive is 55 miles per hour.",
+            "B": "You should drive at 55 kilometers per hour.",
+            "C": "You are encouraged to drive as fast as possible.",
+            "D": "You must drive at least 55 miles per hour."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo 'SPEED LIMIT 55' quy định tốc độ tối đa bạn được phép lái xe là 55 dặm/giờ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-081",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-094.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-081-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "This door leads to the exit.",
+            "B": "You must not go through without permission.",
+            "C": "You must not go through this door.",
+            "D": "This is not an exit."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo 'NOT AN EXIT' khẳng định cửa này không phải là lối thoát ra ngoài.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-082",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-095.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-082-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "U-turns are allowed here.",
+            "B": "Only straight-ahead driving is allowed here.",
+            "C": "U-turns are allowed during certain hours.",
+            "D": "U-turns are allowed with caution."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'NO U-TURN' cấm quay đầu xe, nghĩa là phương tiện chỉ được đi thẳng qua đoạn này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-083",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-096.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-083-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "This area is quiet.",
+            "B": "Expect high noise levels in this area.",
+            "C": "Noise is prohibited in this area.",
+            "D": "Noise levels are moderate."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo 'CAUTION - HIGH NOISE AREA' báo hiệu khu vực có mức độ tiếng ồn rất cao.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-084",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-097.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-084-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "No need to be cautious, the hill is not steep.",
+            "B": "Be cautious, the hill is steep.",
+            "C": "The hill is flat.",
+            "D": "The hill is closed to vehicles."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo 'SLOW - STEEP HILL AHEAD' nhắc tài xế đi chậm và cẩn thận vì phía trước có dốc cao.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-085",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-098.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-085-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "Stay on the left side.",
+            "B": "Keep to the right side.",
+            "C": "Right side is closed.",
+            "D": "Both sides are open."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển chỉ dẫn 'KEEP RIGHT' kèm mũi tên sang phải yêu cầu các phương tiện đi về phía bên phải.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-086",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-099.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-086-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "Anyone can park here.",
+            "B": "Only vehicles with a handicap permit can park here.",
+            "C": "Parking is free in this spot.",
+            "D": "This spot is reserved for electric vehicles."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'HANDICAPPED PARKING ONLY' kèm biểu tượng xe lăn quy định chỗ đỗ này chỉ dành cho xe có thẻ ưu tiên người khuyết tật.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-087",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-100.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-087-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "The restrooms are in the opposite direction.",
+            "B": "Follow the sign to find the restrooms.",
+            "C": "Restrooms are closed.",
+            "D": "The restrooms are located outside."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo 'RESTROOMS THIS WAY PLEASE' kèm mũi tên chỉ dẫn bạn đi theo hướng biển báo để đến nhà vệ sinh.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-088",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-101.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-088-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "You are allowed to litter anywhere.",
+            "B": "You cannot litter anywhere, put it in the trash.",
+            "C": "You can only throw trash in the trash.",
+            "D": "If you can't put trash in the bin, leave it where you want."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cấm hình người xả rác bị gạch chéo nhắc nhở không xả rác bừa bãi mà phải bỏ rác đúng thùng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-089",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-102.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-089-q1",
+          "order_in_group": 1,
+          "prompt": "What does this sign indicate?",
+          "options": {
+            "A": "You are allowed to write on the wall.",
+            "B": "You can only write on certain parts of the wall.",
+            "C": "You cannot write or draw on the walls here.",
+            "D": "Do not write or draw if you are not an artist."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo 'DO NOT WRITE ON THE WALLS!' nghiêm cấm viết hoặc vẽ bậy lên tường tại khu vực này.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "sign-p1-090",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "level": "thcs",
+      "scope": "both",
+      "is_free_preview": false,
+      "source_exam": "Kho Biển báo & Thông báo (Phần 1)",
+      "media_url": "/exam-media/sign-103.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "sign-p1-090-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign / picture say?",
+          "options": {
+            "A": "You mustn't use the elevator in case of fire.",
+            "B": "You should stay inside the elevator in case of fire.",
+            "C": "You mustn't use the elevator alone in case of fire.",
+            "D": "The elevator was out of order due to the fire."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển báo 'IN CASE OF FIRE DO NOT USE THE ELEVATOR' nghiêm cấm sử dụng thang máy khi xảy ra hỏa hoạn.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

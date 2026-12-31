@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT07",
+  "exam_title": "Đề luyện tập Form 2025 — Test 7",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt07-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "d<u>e</u>pendent",
+            "B": "d<u>e</u>mocratic",
+            "C": "g<u>e</u>neration",
+            "D": "ecc<u>e</u>ntric"
+          },
+          "correct_answer": "A",
+          "explanation": "Phần gạch chân 'e' trong 'dependent' /dɪˈpendənt/ phát âm là /ɪ/, còn trong 'democratic', 'generation', 'eccentric' phát âm là /e/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "establish<u>ed</u>",
+            "B": "replac<u>ed</u>",
+            "C": "breath<u>ed</u>",
+            "D": "bask<u>ed</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-ed' trong 'breathed' /briːðd/ đứng sau âm hữu thanh /ð/ nên phát âm là /d/; còn 'established', 'replaced', 'basked' đứng sau âm vô thanh (/ʃ/, /s/, /k/) nên phát âm là /t/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "permission",
+            "B": "admission",
+            "C": "precision",
+            "D": "destination"
+          },
+          "correct_answer": "D",
+          "explanation": "'destination' /ˌdestɪˈneɪʃn/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại ('permission', 'admission', 'precision') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "annual",
+            "B": "urgent",
+            "C": "comprise",
+            "D": "comment"
+          },
+          "correct_answer": "C",
+          "explanation": "'comprise' /kəmˈpraɪz/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('annual', 'urgent', 'comment') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Did you ______ a new haircut recently? You look great!",
+          "options": {
+            "A": "get",
+            "B": "got",
+            "C": "was getting",
+            "D": "have got"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong câu nghi vấn thì Quá khứ đơn có trợ động từ 'Did', động từ chính phải ở dạng nguyên thể không 'to' → 'get'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "His performance was ______ than any of his previous shows, leaving the audience speechless.",
+          "options": {
+            "A": "more better",
+            "B": "much best",
+            "C": "far better",
+            "D": "most better"
+          },
+          "correct_answer": "C",
+          "explanation": "Nhấn mạnh cho tính từ so sánh hơn 'better' dùng 'far / much / a lot' → 'far better than' (tốt hơn nhiều so với).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Were it not for my ______ helping hands, I wouldn't have been able to finish this project on time.",
+          "options": {
+            "A": "friend",
+            "B": "friends",
+            "C": "friend's",
+            "D": "friends'"
+          },
+          "correct_answer": "D",
+          "explanation": "Danh từ 'helping hands' ở dạng số nhiều (những bàn tay giúp đỡ của nhiều người bạn) → dùng sở hữu cách của danh từ số nhiều có đuôi '-s' là 'friends''.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Henrietta thought in reverence, \"For ______, for ______ was that bird singing?\"",
+          "options": {
+            "A": "who / what",
+            "B": "which / that",
+            "C": "whom / what",
+            "D": "what / which"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau giới từ 'For', đại từ nghi vấn chỉ người phải dùng dạng tân ngữ 'whom' ('For whom' – vì ai), kết hợp 'for what' (vì điều gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "- Karl: \"I'm afraid the meeting might be rescheduled.\"\n- Jim: \"______\"",
+          "options": {
+            "A": "I understand, please keep me updated.",
+            "B": "That's not going to work for me.",
+            "C": "Oh, when is the new date?",
+            "D": "Reschedule it yourself."
+          },
+          "correct_answer": "A",
+          "explanation": "Karl nói cuộc họp 'might be rescheduled' (có thể sẽ dời lịch, chưa chốt ngày mới) → câu đáp lịch sự và phù hợp ngữ cảnh nhất là A ('Tôi hiểu rồi, hãy cập nhật cho tôi nhé').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Marcus was making plans to hang out with his friends when an emergency ______ up.",
+          "options": {
+            "A": "made",
+            "B": "cropped",
+            "C": "took",
+            "D": "set"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'crop up' có nghĩa là bất ngờ xảy ra / đột ngột phát sinh (một việc khẩn cấp).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "______ of the proposals presented by the committee were accepted without any revisions.",
+          "options": {
+            "A": "Few",
+            "B": "Much",
+            "C": "Little",
+            "D": "Every"
+          },
+          "correct_answer": "A",
+          "explanation": "'proposals' là danh từ đếm được số nhiều và động từ chia số nhiều 'were' → dùng 'Few of the proposals' (Rất ít đề xuất).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Her ______ skills were crucial to solving the problem efficiently.",
+          "options": {
+            "A": "analytical",
+            "B": "analysis",
+            "C": "analyze",
+            "D": "analyzed"
+          },
+          "correct_answer": "A",
+          "explanation": "Trước danh từ 'skills' cần một tính từ → 'analytical skills' (kỹ năng phân tích).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>If the elevator has stopped, it is important to follow these steps:</p><ol class='list-decimal pl-5 space-y-1.5'><li>Remain calm and do not attempt to leave the cab without first being cleared to do so by a certified technician or the Fire Department. To request {{1}}, use the elevator's emergency button, intercom, or phone.</li><li>Keep your distance from the door {{2}} all times and do not try to force the doors open.</li><li>Remember that {{3}} elevator has air circulation openings, so there will be no limit on available air inside the cab.</li><li>Wait for qualified assistance to arrive. Only a {{4}} technician or the Fire Department should perform a rescue, if one is deemed necessary.</li></ol>",
+      "passage_title": "5 Steps to Take if Your Elevator Stops",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "assisted",
+            "B": "assistance",
+            "C": "assistant",
+            "D": "assisting"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau động từ 'request' cần danh từ chỉ sự trợ giúp → 'request assistance' (yêu cầu hỗ trợ).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "of",
+            "B": "in",
+            "C": "at",
+            "D": "during"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm giới từ cố định: 'at all times' (luôn luôn, mọi lúc).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Ø",
+            "B": "a",
+            "C": "an",
+            "D": "the"
+          },
+          "correct_answer": "D",
+          "explanation": "'elevator' đã được xác định và nhắc đến ở ngay câu mở đầu ('If the elevator has stopped') → dùng mạo từ xác định 'the'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "amplified",
+            "B": "simplified",
+            "C": "quantified",
+            "D": "qualified"
+          },
+          "correct_answer": "D",
+          "explanation": "'a qualified technician' (kỹ thuật viên có trình độ chuyên môn / đủ năng lực), tương ứng với câu trước 'qualified assistance'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Making homemade noodles with a rich sauce is a simple process. First, mix flour, salt, and water until the dough forms, then let it rest for 45 minutes. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Drain and toss them with sesame oil to prevent sticking.</p><p><b>b.</b> For the sauce, sauté garlic, chili flakes, and cumin, then add soy sauce, rice wine, sugar, and vinegar. Cook until it thickens.</p><p><b>c.</b> Knead the dough until smooth, cut it into strips, and boil until the noodles rise to the surface.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "c-a-b",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "A",
+          "explanation": "Trình tự nấu ăn hợp lý: sau khi ủ bột xong → (c) nhào bột, cắt sợi và luộc chín mì → (a) vớt ráo nước và trộn chúng ('them' = noodles) với dầu mè để không bị dính → (b) chuyển sang làm phần nước sốt.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Be sure to knead the dough thoroughly, as this step helps create a smooth texture.",
+            "B": "Try to keep them even in thickness for consistent cooking.",
+            "C": "Toss the noodles in the sauce and garnish with coriander and peanuts.",
+            "D": "After boiling, rinse the noodles with cold water to maintain their firmness."
+          },
+          "correct_answer": "C",
+          "explanation": "Sau khi hoàn thành cả mì và nước sốt, bước kết thúc hợp lý nhất là trộn mì với nước sốt và rắc rau mùi, đậu phộng lên trên (câu C).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Tropical rain forests {{1}} found in the Amazon region of South America, Central America, Africa, South and Southeast Asia. Rain forests are very important to the world's {{2}}. The Amazon rain forests alone receive about 30 to 40 percent of the total rainfall on the Earth and produce about the same {{3}} the world's oxygen. Some scientists believe that the decreased size of rainforests will affect the climate on the Earth, {{4}} uncomfortable or even dangerous for life. Saving our rain forests is an international problem. One country, or even a few countries, cannot solve the problem {{5}}. The nations of the world must work together to {{6}} a solution before it is too late.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "were",
+            "B": "have been",
+            "C": "are",
+            "D": "is"
+          },
+          "correct_answer": "C",
+          "explanation": "Diễn tả sự thật hiển nhiên ở hiện tại với chủ ngữ số nhiều 'Tropical rain forests' → dùng bị động hiện tại đơn 'are found'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "home",
+            "B": "climate",
+            "C": "habitat",
+            "D": "environment"
+          },
+          "correct_answer": "B",
+          "explanation": "Các câu sau nói về lượng mưa, oxy và ảnh hưởng trực tiếp đến khí hậu Trái Đất ('affect the climate on the Earth') → 'the world's climate' (khí hậu thế giới).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "percent in",
+            "B": "percentage at",
+            "C": "percent on",
+            "D": "percentage of"
+          },
+          "correct_answer": "D",
+          "explanation": "Sau 'the same' không có con số cụ thể đi trước → dùng 'percentage of' ('about the same percentage of the world's oxygen': cùng một tỷ lệ phần trăm lượng oxy của thế giới).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "making it",
+            "B": "making them",
+            "C": "letting living",
+            "D": "letting Earth"
+          },
+          "correct_answer": "A",
+          "explanation": "Rút gọn mệnh đề chỉ kết quả dùng V-ing và cấu trúc 'make + O + adj': 'making it uncomfortable or even dangerous' ('it' thay cho 'the climate' / 'the Earth').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "lonely",
+            "B": "alone",
+            "C": "singly",
+            "D": "together"
+          },
+          "correct_answer": "B",
+          "explanation": "'solve the problem alone' nghĩa là tự một mình giải quyết vấn đề ('lonely' là cô đơn, không dùng cho nghĩa làm một mình).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "come up with",
+            "B": "get away with",
+            "C": "figure it out",
+            "D": "make do with"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'come up with a solution' mang nghĩa nghĩ ra / tìm ra một giải pháp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Michael announced, \"I will be heading to the conference this afternoon.\"",
+          "options": {
+            "A": "Michael declared that he will be heading to the conference this afternoon.",
+            "B": "Michael stated he would head to the conference later in the day.",
+            "C": "Michael did not plan to attend the conference that afternoon.",
+            "D": "Michael informed us he will be going to the conference in the afternoon."
+          },
+          "correct_answer": "B",
+          "explanation": "Chuyển sang câu tường thuật với động từ tường thuật ở quá khứ phải lùi thì ('will' → 'would') và đổi trạng từ thời gian ('this afternoon' → 'later in the day'). A và D sai vì không lùi 'will'; C sai nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "It would have been better if he had told us he couldn't come.",
+          "options": {
+            "A": "He must have told us he couldn't come.",
+            "B": "He should have told us he couldn't come.",
+            "C": "It doesn't matter that he didn't tell us he couldn't come.",
+            "D": "He can't have told us he couldn't come."
+          },
+          "correct_answer": "B",
+          "explanation": "'It would have been better if he had + V3' (Lẽ ra đã tốt hơn nếu anh ấy làm vậy) tương đương với cấu trúc 'should have + V3' (lẽ ra nên làm gì trong quá khứ nhưng đã không làm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Please / not go out / until / rain / stop.",
+          "options": {
+            "A": "Please was not going out until the rain had stopped.",
+            "B": "Please did not go out until the rain stops.",
+            "C": "Please do not go out until the rain stops.",
+            "D": "Please do not go out until the rain is stopping."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu mệnh lệnh phủ định dùng 'Please do not + V-inf', mệnh đề thời gian sau 'until' dùng thì Hiện tại đơn ('until the rain stops').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "The noise / the traffic / prevented / me / go to sleep.",
+          "options": {
+            "A": "The noise from the traffic prevented me from going to sleep.",
+            "B": "The noise from the traffic is preventing me from go to sleep.",
+            "C": "The noise from the traffic will preventing me from going to sleep.",
+            "D": "The noise of the traffic prevents me from going to sleep."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'prevent sb from + V-ing' và đề bài cho sẵn động từ ở quá khứ đơn 'prevented' → chọn A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": "/exam-media/f25-lt-img13.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Do not walk into the exam area.",
+            "B": "Do not tell questions to the examiner.",
+            "C": "Please remain quiet during the examination.",
+            "D": "Do not talk to the other students."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo ghi 'SILENCE! exams in progress' nghĩa là hãy giữ im lặng trong lúc kỳ thi đang diễn ra.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": "/exam-media/f25-lt-img14.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "It costs at least £50 to park here for two hours.",
+            "B": "There are no parking charges after 2.00 p.m.",
+            "C": "You have to pay a fine if you park here for three hours.",
+            "D": "If you park for an hour, you have to pay £54."
+          },
+          "correct_answer": "C",
+          "explanation": "Biển đỗ xe ghi tối đa 2 giờ ('2 hours maximum'), phí £4/giờ và phạt £50 nếu vi phạm → đỗ xe 3 giờ sẽ vượt mức tối đa và phải nộp tiền phạt (chọn C).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>How much fruit do you eat every day? And how many vegetables? Food experts today think that we don't have enough of these foods in our diet and they say that we eat too much fat and sugar. This is why the World Health Organization has started a campaign to encourage us to eat more fruit and vegetables. The campaign in the UK is called Five a Day.</p><p><strong>Why eat fruit and vegetables?</strong><br/>Fruit and vegetables are full of important vitamins and minerals which our bodies need to be healthy. Scientific studies have shown that eating a lot of them can prevent some illnesses like diabetes and obesity. Also, fruit and vegetables don't contain much fat and they don't have many calories, so <b><u>they</u></b> help to keep us slim.</p><p><strong>What counts?</strong><br/>Nearly all fruit and vegetables count towards your five a day, except potatoes. The food can be fresh, frozen, or in a can, like peaches or peas. It can be raw, cooked, or even dried, like raisins or banana chips. A glass of 100% fruit juice with no added sugar also counts as one portion.</p><p><strong>How much is a portion?</strong><br/>A <b><u>portion</u></b> of fresh fruit or vegetables depends on the size of the food. In the case of small-sized fruit like plums or mandarin oranges, one portion is two pieces of fruit. A piece of medium-sized fruit like an apple, an orange, or a pear also counts as one portion. With larger fruit like melon and pineapple, one portion is a 5 cm slice. We use the same method for calculating portions with vegetables. In the case of salad vegetables, a medium-sized tomato or a 5 cm piece of cucumber counts as one portion each. For smaller, cooked vegetables like beans and carrots, one portion is three large spoonfuls of vegetables.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt07-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the best title for the passage?",
+          "options": {
+            "A": "Different Nutritional Needs for Teenagers",
+            "B": "Healthy Eating Habits for Teenagers",
+            "C": "Teens' Problems Following Healthy Diets",
+            "D": "Parents' Roles in Teens' Eating Habits"
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc khuyến khích thói quen ăn uống lành mạnh bằng việc ăn đủ 5 khẩu phần rau củ quả mỗi ngày; trong 4 lựa chọn, B là tiêu đề gần nhất với nội dung thói quen ăn uống lành mạnh (A, C, D nói về nhu cầu khác biệt, rắc rối hay vai trò cha mẹ không có trong bài).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-reading-q2",
+          "order_in_group": 2,
+          "prompt": "According to the passage, what is ONE possible effect of eating fruits?",
+          "options": {
+            "A": "They can get illnesses like diabetes and obesity.",
+            "B": "Their bodies can stay healthy.",
+            "C": "They can lose weight and keep fit.",
+            "D": "They are more prone to heart disease."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 2 khẳng định trái cây và rau củ giàu vitamin, khoáng chất giúp cơ thể khỏe mạnh ('which our bodies need to be healthy').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-reading-q3",
+          "order_in_group": 3,
+          "prompt": "According to the passage, how is a portion of large fruit such as melon or pineapple measured?",
+          "options": {
+            "A": "One whole fruit of melon or pineapple",
+            "B": "A 5-cm slice of melon or pineapple",
+            "C": "Two pieces of fruit for large fruits",
+            "D": "Three large spoonfuls of melon or pineapple"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 4 nêu rõ: 'With larger fruit like melon and pineapple, one portion is a 5 cm slice.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>they</u> in paragraph 2 refers to ______.",
+          "options": {
+            "A": "scientific studies",
+            "B": "fruits and vegetables",
+            "C": "vegetables",
+            "D": "fruits"
+          },
+          "correct_answer": "B",
+          "explanation": "Trong câu 'Also, fruit and vegetables don't contain much fat and they don't have many calories, so they help to keep us slim', đại từ 'they' thay thế cho 'fruit and vegetables'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>portion</u> in paragraph 4 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "size",
+            "B": "plate",
+            "C": "serving",
+            "D": "dish"
+          },
+          "correct_answer": "C",
+          "explanation": "'portion' (khẩu phần ăn) đồng nghĩa với 'serving' (một suất/khẩu phần).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following is NOT mentioned in the passage?",
+          "options": {
+            "A": "The portions of the fruits or vegetables depend on the size of the food.",
+            "B": "Eating a lot of fruits can prevent illnesses.",
+            "C": "Fruits and vegetables contain important nutrients to keep our bodies healthy.",
+            "D": "Teens' poor eating habits can pose a health risk during their adulthood."
+          },
+          "correct_answer": "D",
+          "explanation": "Các ý A, B, C đều được nêu rõ trong đoạn 2 và đoạn 4; bài đọc hoàn toàn không đề cập tới thói quen ăn uống kém của thanh thiếu niên gây rủi ro sức khỏe lúc trưởng thành (chọn D).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt07-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 7",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Pandan, believed to have originated from Indonesia's Maluku Islands, is a popular ingredient throughout Southeast Asia, {{1}}, with hints of rose or coconut. Fresh pandan leaves offer a grassy note similar to matcha and are widely available in Southeast Asian grocery stores; {{2}}. In recent times, pandan has gained popularity in desserts and beverages, but it has long been a staple in Indonesian and other Southeast Asian savory dishes. {{3}} In savory dishes like stir-fries, curries, and soups, pandan leaves are tied into knots and added to enhance depth and impart a creamy, vanilla-like tone. When preparing sweet dishes with milk or coconut milk, pandan is blended and strained to achieve a concentrated essence and distinctive green color. To substitute vanilla extract in baking, you can use pandan paste, which is also commonly added to enhance the vibrant green color of dishes. {{4}}</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "known for its unique aroma reminiscent of vanilla",
+        "B": "they also freeze well for later use",
+        "C": "You can keep both pandan paste and fresh leaves on hand to enjoy the fresh flavor and bright hue they bring to your cooking.",
+        "D": "For instance, it is often used to infuse coconut rice with aromatic flavors, alongside lemongrass."
+      },
+      "questions": [
+        {
+          "id": "f25-lt07-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Giữa hai dấu phẩy cần cụm phân từ bổ nghĩa cho lá dứa ('pandan') nối tiếp với cụm ', with hints of rose or coconut' → chọn A ('nổi tiếng với hương thơm độc đáo gợi nhớ mùi vani').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau dấu chấm phẩy cần một mệnh đề viết thường nối tiếp ý về 'Fresh pandan leaves' → chọn B ('they also freeze well for later use').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Câu trước vừa nhắc tới việc lá dứa là nguyên liệu quen thuộc trong các món mặn Đông Nam Á → câu D ('For instance, it is often used to infuse coconut rice...') đưa ví dụ minh họa trực tiếp.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt07-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu kết đoạn tóm gọn lời khuyên sử dụng cả tinh chất lá dứa ('pandan paste') và lá dứa tươi ('fresh leaves') đã đề cập ở trên → chọn C.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

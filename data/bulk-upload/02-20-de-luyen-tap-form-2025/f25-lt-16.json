@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT16",
+  "exam_title": "Đề luyện tập Form 2025 — Test 16",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt16-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "b<u>a</u>nter",
+            "B": "<u>a</u>ware",
+            "C": "c<u>a</u>mera",
+            "D": "<u>a</u>nalyse"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'aware' /əˈweə(r)/ phát âm là /ə/, còn các từ khác (banter, camera, analyse) phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "r<u>h</u>etoric",
+            "B": "per<u>h</u>aps",
+            "C": "<u>h</u>onest",
+            "D": "ve<u>h</u>icle"
+          },
+          "correct_answer": "B",
+          "explanation": "Âm 'h' trong 'perhaps' /pəˈhæps/ được phát âm là /h/, còn trong 'rhetoric', 'honest', 'vehicle' là âm câm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "referee",
+            "B": "employee",
+            "C": "attendee",
+            "D": "apogee"
+          },
+          "correct_answer": "D",
+          "explanation": "'apogee' /ˈæpədʒiː/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (referee, employee, attendee) có đuôi '-ee' nhấn trọng âm vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "authority",
+            "B": "complexity",
+            "C": "activity",
+            "D": "opportunity"
+          },
+          "correct_answer": "D",
+          "explanation": "'opportunity' /ˌɒpəˈtjuːnəti/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (authority, complexity, activity) nhấn vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "The new building includes advanced ______ to enhance operational efficiency.",
+          "options": {
+            "A": "decorations",
+            "B": "staff",
+            "C": "facilities",
+            "D": "furniture"
+          },
+          "correct_answer": "C",
+          "explanation": "'advanced facilities' (cơ sở vật chất / trang thiết bị hiện đại) phù hợp nhất về nghĩa với 'enhance operational efficiency' (nâng cao hiệu quả vận hành).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "If she ______ the meeting yesterday, she would have known about the changes.",
+          "options": {
+            "A": "attended",
+            "B": "attends",
+            "C": "will attend",
+            "D": "had attended"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 3 diễn tả giả thiết trái với quá khứ ('yesterday', 'would have known') → mệnh đề 'If' chia Quá khứ hoàn thành 'had attended'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Before we set off on our trip, the travel agent provided us with a fixed ______ outlining each day's activities.",
+          "options": {
+            "A": "timetable",
+            "B": "itinerary",
+            "C": "agenda",
+            "D": "diary"
+          },
+          "correct_answer": "B",
+          "explanation": "'itinerary' (lịch trình du lịch) là từ chuyên dùng cho kế hoạch chi tiết từng ngày của chuyến đi do đại lý du lịch cung cấp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "The success of the project will ______ the team's ability to meet the deadlines.",
+          "options": {
+            "A": "give in",
+            "B": "depend on",
+            "C": "hand down",
+            "D": "set out"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'depend on' (phụ thuộc vào) phù hợp về nghĩa: Sự thành công của dự án sẽ phụ thuộc vào khả năng đáp ứng thời hạn của nhóm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Two friends meet each other after a period of time.\n- Rob: \"I haven't seen you in a while, Ken. Let's grab a cup of coffee and talk!\"\n- Ken: \"______\"",
+          "options": {
+            "A": "You're welcome.",
+            "B": "Alright! Let's go.",
+            "C": "My mom doesn't want to.",
+            "D": "How dare you?"
+          },
+          "correct_answer": "B",
+          "explanation": "Rob rủ đi uống cà phê và trò chuyện ('Let's grab a cup of coffee...') → đáp lại tự nhiên và lịch sự nhất là đồng ý: 'Alright! Let's go.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The artist ______ paintings are displayed in the gallery is renowned for his innovative techniques.",
+          "options": {
+            "A": "whose",
+            "B": "whom",
+            "C": "which",
+            "D": "who"
+          },
+          "correct_answer": "A",
+          "explanation": "Cần đại từ quan hệ chỉ sở hữu đứng trước danh từ 'paintings' (những bức tranh của người họa sĩ) → dùng 'whose'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Mark said that they ______ to visit the museum the following week.",
+          "options": {
+            "A": "will plan",
+            "B": "would have planned",
+            "C": "were planning",
+            "D": "are planning"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu tường thuật với động từ tường thuật ở quá khứ ('said') cần lùi thì: hiện tại tiếp diễn ('are planning') lùi về quá khứ tiếp diễn ('were planning').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Have you ______ the manuscript? If you haven't, please do it soon.",
+          "options": {
+            "A": "memorised",
+            "B": "reminded",
+            "C": "reminisced",
+            "D": "committed"
+          },
+          "correct_answer": "A",
+          "explanation": "'memorised the manuscript' (học thuộc bản thảo/kịch bản) là lựa chọn đúng ngữ pháp và ngữ nghĩa; các từ khác cần giới từ đi kèm ('remind sb of', 'reminisce about', 'commit sth to memory').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>Here's a checklist of the things you need to prepare and plan when there's an upcoming typhoon:</p><ol class='list-decimal pl-5 space-y-1.5'><li>{{1}} you have enough food and water supply.</li><li>Keep the following items {{2}} in case of a power outage: battery-operated radio, flashlights, spare batteries, rechargeable lamps, and candles.</li><li>Check your home for anything that needs to be fixed or secured, such as {{3}} leaky roof and trees that need to be trimmed.</li><li>Make a plan for staying {{4}} touch with your family during a typhoon. Have a designated place for the family to gather in case some members get separated.</li></ol>",
+      "passage_title": "What to Do Before a Typhoon",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "Sure",
+            "B": "Insure",
+            "C": "Ensure",
+            "D": "Assure"
+          },
+          "correct_answer": "C",
+          "explanation": "Động từ 'Ensure (that) + mệnh đề' nghĩa là đảm bảo điều gì đó ('Ensure you have enough food...'). 'Insure' là mua bảo hiểm, 'Assure' đi với tân ngữ chỉ người, 'Sure' là tính từ.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "real",
+            "B": "alive",
+            "C": "distant",
+            "D": "handy"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ 'keep something handy' nghĩa là để sẵn vật gì trong tầm tay để dễ lấy khi cần.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "the",
+            "B": "a",
+            "C": "an",
+            "D": "Ø (no article)"
+          },
+          "correct_answer": "B",
+          "explanation": "'leaky roof' là danh từ đếm được số ít được nhắc đến chung chung và bắt đầu bằng phụ âm /l/ → dùng mạo từ 'a'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "in",
+            "B": "on",
+            "C": "of",
+            "D": "at"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ cố định: 'stay in touch with somebody' (giữ liên lạc với ai).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Nowadays football becomes one of the world's most popular games. Millions of people play and watch it all around the world. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Each part lasts forty-five minutes.</p><p><b>b.</b> A football match often has two parts.</p><p><b>c.</b> The first part is the first half and the second part is the second half.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "B",
+          "explanation": "Trình tự hợp lý: (b) Giới thiệu trận bóng đá thường có 2 phần → (a) Mỗi phần kéo dài 45 phút → (c) Phần thứ nhất gọi là hiệp 1 và phần thứ hai là hiệp 2.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "The second part is much longer than the first part.",
+            "B": "There is a fifteen-minute break between two parts.",
+            "C": "To begin with, football is popular with people of all ages.",
+            "D": "Finally, you should not play football for some reasons."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn văn đang mô tả cấu trúc thời gian của hai hiệp đấu → câu B ('Có 15 phút nghỉ giữa hai hiệp') kết thúc mạch ý chính xác và tự nhiên nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>If you want to learn English more quickly, lots of reading is important. When you read in English, you can improve your vocabulary, grammar, and writing {{1}}.</p><p>When you read, try to {{2}} the meaning of a new word from the words around it. Even if you are not always correct, it is good to practise thinking about what a new word might mean. You may need to learn the meaning of a word or phrase. The more words you understand, {{3}} you will be able to read. A dictionary hard copy or online version can help you find the meanings of words {{4}} are new to you. {{5}}, you should keep a list of new words, their definitions, and a sentence for each word which shows how to properly use it. You can keep this vocabulary list in a notebook you always have with you. This helps you to {{6}} what you have learnt wherever you are.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "some times",
+            "B": "at the same time",
+            "C": "sometimes",
+            "D": "at times"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm 'at the same time' (đồng thời / cùng một lúc) phù hợp về nghĩa: khi đọc tiếng Anh, bạn có thể cải thiện từ vựng, ngữ pháp và kỹ năng viết cùng lúc.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "come into",
+            "B": "work on",
+            "C": "look up",
+            "D": "figure out"
+          },
+          "correct_answer": "D",
+          "explanation": "'figure out' nghĩa là đoán ra / hiểu ra nghĩa của từ mới dựa vào ngữ cảnh xung quanh (còn 'look up' là tra từ điển).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "the best",
+            "B": "more and more",
+            "C": "the better",
+            "D": "the more"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc so sánh kép 'The + so sánh hơn ..., the + so sánh hơn ...': Càng hiểu nhiều từ, bạn càng có thể đọc tốt hơn ('the better').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "what",
+            "B": "which",
+            "C": "who",
+            "D": "whom"
+          },
+          "correct_answer": "B",
+          "explanation": "Đại từ quan hệ thay thế cho danh từ chỉ vật 'words' làm chủ ngữ trong mệnh đề quan hệ → dùng 'which'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "Therefore",
+            "B": "Nevertheless",
+            "C": "Additionally",
+            "D": "However"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu sau bổ sung thêm một lời khuyên học từ vựng (lập danh sách từ mới) → dùng trạng từ liên kết mang nghĩa bổ sung 'Additionally' (Ngoài ra).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "revise",
+            "B": "reenact",
+            "C": "consider",
+            "D": "address"
+          },
+          "correct_answer": "A",
+          "explanation": "'revise' (ôn tập lại) phù hợp với ngữ cảnh mang theo sổ tay từ vựng để ôn lại những gì đã học mọi lúc mọi nơi.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"I'll call you later in the evening to discuss the project,\" she said.",
+          "options": {
+            "A": "She said that she will call me later that evening to discuss the project.",
+            "B": "She said that she can call me later that evening to discuss the project.",
+            "C": "She said that she would call me later that evening to discuss the project.",
+            "D": "She said that she may call me later that evening to discuss the project."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển sang câu tường thuật với 'said': 'I'll' (will) lùi thì thành 'would', 'you' → 'me', 'in the evening' → 'that evening'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "The two-year case has been solved by a renowned detective.",
+          "options": {
+            "A": "A renowned detective has been solving the two-year case.",
+            "B": "A renowned detective is solving the two-year case.",
+            "C": "A renowned detective has solved the two-year case.",
+            "D": "A renowned detective will have solved the two-year case."
+          },
+          "correct_answer": "C",
+          "explanation": "Chuyển từ câu bị động thì Hiện tại hoàn thành ('has been solved') sang câu chủ động tương ứng: 'A renowned detective has solved the two-year case.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "The / busier / city / the / intense / traffic jams.",
+          "options": {
+            "A": "The busier the city is, the more intense the traffic jams are.",
+            "B": "The busier the city was, the more intense the traffic jams are.",
+            "C": "The busier the city has been, the more intense the traffic jams.",
+            "D": "The busier the city is, the more intense the traffic jams may be."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc so sánh kép diễn tả quy luật chung: 'The + so sánh hơn + S + V, the + so sánh hơn + S + V' đều chia ở Hiện tại đơn ('is' ... 'are').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "If / you / exercise / diet, you / achieve / your / goal / lose / weight.",
+          "options": {
+            "A": "If you exercise and diet, you will have achieved your goal of losing weight.",
+            "B": "If you exercised and dieted, you will achieve your goal of losing weight.",
+            "C": "If you exercised and dieted, you may achieve your goal of losing weight.",
+            "D": "If you exercise and diet, you will achieve your goal of losing weight."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu điều kiện loại 1 diễn tả khả năng có thật ở hiện tại/tương lai: 'If + S + V (hiện tại đơn), S + will + V-inf' kết hợp 'goal of + V-ing'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": "/exam-media/f25-lt-img29.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Dangerous dip",
+            "B": "Slippery road",
+            "C": "Quayside or riverbank ahead",
+            "D": "Compulsory ahead only"
+          },
+          "correct_answer": "C",
+          "explanation": "Biển báo tam giác cảnh báo hình ô tô lao xuống vực nước phía trước có nghĩa là phía trước có bến tàu hoặc bờ sông ('Quayside or riverbank ahead').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": "/exam-media/f25-lt-img30.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "The front seats are only for children.",
+            "B": "Children are not allowed to sit here.",
+            "C": "Adults have to sit at the front.",
+            "D": "There is no more seat for adults."
+          },
+          "correct_answer": "A",
+          "explanation": "Thông báo 'SEATS AT THE FRONT RESERVED FOR CHILDREN' nghĩa là các ghế ngồi phía trước được dành riêng cho trẻ em → chọn A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Are you looking for somewhere special to go this weekend? Do you want to try something new? Check out one of these hot new restaurants.</p><p><b>Last Days of the Raj</b><br/>A centrally located Indian restaurant, perfect for eating before or after the cinema or a show. In summer, enjoy your meal in the beautiful garden. The most popular dishes are lamb and chicken cooked with mild, medium or hot spices. For brave customers, <b><u>they</u></b> are extra hot!</p><p><b>A Taste of Tuscany</b><br/>Whether you'd like a great <b><u>value-for-money</u></b> lunch or a relaxed evening meal in stylish surroundings, this is the place for you. The chefs have all been trained in Italy and they make both traditional and contemporary dishes. We recommend their pasta and seafood.</p><p><b>Your Local Caff</b><br/>Remember when cafes served full English breakfasts — sausages, beans, fried bread, bacon and eggs with a strong cup of tea? Well, this place still does and you can have your breakfast at any time you like during the day while you listen to your favourite tunes from the 1980s.</p><p><b>The Lemon Tree</b><br/>This pretty restaurant serves healthy food that's tasty too. Come in for a vegetarian snack at lunchtime or a great fruit smoothie or a cappuccino and a delicious piece of cake in the afternoon. Food is bought from local producers whenever possible.</p><p><b>Cheesy Bites</b><br/>A restaurant that only serves cheese, but hundreds of cheeses from many countries and in lots of different forms. They serve reasonably priced lunches, but dinner can be <b><u>expensive</u></b>. Lovely food and a very elegant dining room, looking onto an amazing flower garden.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt16-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the best title for the passage?",
+          "options": {
+            "A": "Natural Attractions for Lovers of the Outdoors",
+            "B": "Must-read Books Selected by Avid Readers",
+            "C": "The Latest Technological Developments of This Year",
+            "D": "Places to Visit on an Empty Stomach"
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc giới thiệu 5 nhà hàng mới nổi cho dịp cuối tuần → tiêu đề phù hợp nhất là D ('Những địa điểm nên ghé khi bụng đói').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The word \"<u>they</u>\" in paragraph 2 refers to ______.",
+          "options": {
+            "A": "Indian dishes",
+            "B": "chefs",
+            "C": "customers",
+            "D": "hot spices"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu trước nói 'The most popular dishes are lamb and chicken cooked with mild, medium or hot spices' → 'they' ở câu sau ('For brave customers, they are extra hot!') chỉ các món ăn Ấn Độ đó ('Indian dishes').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-reading-q3",
+          "order_in_group": 3,
+          "prompt": "According to the passage, what is served to customers at Last Days of the Raj?",
+          "options": {
+            "A": "fish and chips",
+            "B": "pasta and seafood",
+            "C": "lamb and chicken",
+            "D": "beef steak and sausages"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn về Last Days of the Raj nêu rõ: 'The most popular dishes are lamb and chicken cooked with mild, medium or hot spices.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The phrase \"<u>value-for-money</u>\" in paragraph 3 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "cost-effective",
+            "B": "super-cheap",
+            "C": "overpriced",
+            "D": "valueless"
+          },
+          "correct_answer": "A",
+          "explanation": "'value-for-money' (đáng đồng tiền, xứng với chi phí bỏ ra) gần nghĩa nhất với 'cost-effective' (hiệu quả về chi phí, hợp túi tiền).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-reading-q5",
+          "order_in_group": 5,
+          "prompt": "Which of the following statements is TRUE according to the passage?",
+          "options": {
+            "A": "Dinner at Cheesy Bites can be on the expensive side.",
+            "B": "Meat dishes at The Lemon Tree are not only healthy but also tasty.",
+            "C": "Your Local Caff offers breakfast items for a specific time period.",
+            "D": "Dishes with spice are not served at Last Days of the Raj."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn cuối viết 'dinner can be expensive' tại Cheesy Bites → A đúng. Các câu B (chỉ nêu đồ chay), C (bữa sáng phục vụ cả ngày), D (có phục vụ món cay) đều sai.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word \"<u>expensive</u>\" in the last paragraph is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "costly",
+            "B": "exorbitant",
+            "C": "affordable",
+            "D": "pricey"
+          },
+          "correct_answer": "C",
+          "explanation": "'expensive' (đắt đỏ) trái nghĩa với 'affordable' (giá cả phải chăng). Các từ 'costly', 'exorbitant', 'pricey' đều đồng nghĩa với 'expensive'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt16-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Computers are now very useful and important for people all over the world. Computers have been in use widely in Viet Nam nowadays. {{1}}</p><p>Computers have contributed greatly to the modernization of Viet Nam. With the help of computers, we can communicate with other people thousands of kilometers away {{2}}. We can know the information on science and technology, medicine or education not only in our school but also in other countries very quickly. Accounting tasks took a person {{3}} to calculate, but now they can be accomplished in a very short time. In some universities without libraries, all information is now stored in the universities' computers. Students can send and receive messages by using computers. Computers are wonderful. {{4}}</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "in a second",
+        "B": "the whole day",
+        "C": "They can help us save time.",
+        "D": "They completely changed the face of Viet Nam."
+      },
+      "questions": [
+        {
+          "id": "f25-lt16-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Nối tiếp câu về việc máy tính được sử dụng rộng rãi ở Việt Nam → D ('Chúng đã thay đổi hoàn toàn diện mạo của Việt Nam.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Cần cụm trạng ngữ chỉ tốc độ nhanh bổ nghĩa cho 'communicate with other people thousands of kilometers away' → A ('in a second' — trong tích tắc).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'take somebody + khoảng thời gian + to V' đối lập với 'in a very short time' → B ('the whole day' — cả ngày).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt16-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu kết đoạn khẳng định lợi ích tuyệt vời của máy tính → C ('Chúng có thể giúp chúng ta tiết kiệm thời gian.').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

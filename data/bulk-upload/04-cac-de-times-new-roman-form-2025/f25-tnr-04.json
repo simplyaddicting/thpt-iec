@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TNR04",
+  "exam_title": "Đề Form 2025 (Times New Roman) — Đề số 4",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "Cac_de_Times_New_Roman.docx",
+  "groups": [
+    {
+      "id": "f25-tnr04-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "pl<u>a</u>tform",
+            "B": "p<u>a</u>ckage",
+            "C": "tr<u>a</u>vel",
+            "D": "b<u>a</u>sic"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 'a' trong 'basic' /ˈbeɪsɪk/ phát âm là /eɪ/, còn trong 'platform' /ˈplætfɔːm/, 'package' /ˈpækɪdʒ/ và 'travel' /ˈtrævl/ phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "rank<u>ed</u>",
+            "B": "laugh<u>ed</u>",
+            "C": "crook<u>ed</u>",
+            "D": "practic<u>ed</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Tính từ ngoại lệ 'crooked' /ˈkrʊkɪd/ có đuôi '-ed' phát âm là /ɪd/, còn 'ranked' /ræŋkt/, 'laughed' /lɑːft/ và 'practiced' /ˈpræktɪst/ phát âm là /t/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "police",
+            "B": "coral",
+            "C": "access",
+            "D": "feature"
+          },
+          "correct_answer": "A",
+          "explanation": "'police' /pəˈliːs/ có trọng âm rơi vào âm tiết thứ 2; các danh từ 2 âm tiết còn lại ('coral', 'access', 'feature') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "operation",
+            "B": "academic",
+            "C": "itinerary",
+            "D": "intonation"
+          },
+          "correct_answer": "C",
+          "explanation": "'itinerary' /aɪˈtɪnərəri/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('operation', 'academic', 'intonation') rơi vào âm tiết thứ 3.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "My sister and I are trying to ______ sweet food and soft drinks to stay healthy.",
+          "options": {
+            "A": "pick up",
+            "B": "cut down on",
+            "C": "go over",
+            "D": "come down with"
+          },
+          "correct_answer": "B",
+          "explanation": "'cut down on' nghĩa là cắt giảm (đồ ngọt và nước ngọt) để giữ gìn sức khỏe.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "The more crowded the town is, ______ it is to find a job.",
+          "options": {
+            "A": "harder",
+            "B": "the harder",
+            "C": "the hardest",
+            "D": "the more hard"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc so sánh kép: 'The + so sánh hơn + S + V, the + so sánh hơn + S + V' → tính từ ngắn 'hard' biến thành 'the harder'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "I wish I ______ all the natural and man-made wonders of Viet Nam.",
+          "options": {
+            "A": "will visit",
+            "B": "could visit",
+            "C": "visit",
+            "D": "can visit"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước cho hiện tại/tương lai: 'S + wish + S + V2/ed / could + V' → chọn 'could visit'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "My brother fell on the ice while he ______ on the street.",
+          "options": {
+            "A": "had skated",
+            "B": "skated",
+            "C": "skate",
+            "D": "was skating"
+          },
+          "correct_answer": "D",
+          "explanation": "Hành động đang diễn ra trong quá khứ ('while he was skating') thì hành động khác xen vào ('fell') → dùng thì Quá khứ tiếp diễn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "David and Tony are talking on the way home after school.\n- David: \"Why don't we go swimming?\"\n- Tony: \"______ It's too hot here.\"",
+          "options": {
+            "A": "I'm glad you like it.",
+            "B": "You're welcome.",
+            "C": "Don't mention it.",
+            "D": "That's a good idea."
+          },
+          "correct_answer": "D",
+          "explanation": "Để đồng tình với lời rủ/đề nghị ('Why don't we go swimming?'), câu đáp phù hợp là 'That's a good idea.' (Ý kiến hay đấy).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "I prefer to go to ______ places to enjoy tranquility rather than to a noisy place.",
+          "options": {
+            "A": "urban",
+            "B": "central",
+            "C": "off the beaten track",
+            "D": "on the beaten track"
+          },
+          "correct_answer": "C",
+          "explanation": "Thành ngữ 'off the beaten track' nghĩa là hẻo lánh, ít người biết đến, phù hợp để tận hưởng sự yên bình ('tranquility').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "His brother didn't ______ eat chips when he was younger.",
+          "options": {
+            "A": "used to",
+            "B": "use to",
+            "C": "got used to",
+            "D": "not use to"
+          },
+          "correct_answer": "B",
+          "explanation": "Thể phủ định của 'used to + V' là 'didn't use to + V' (trước đây từng không làm gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "If everyone ______ wastepaper, we will save a lot of trees.",
+          "options": {
+            "A": "will recycle",
+            "B": "recycle",
+            "C": "recycles",
+            "D": "recycled"
+          },
+          "correct_answer": "C",
+          "explanation": "Câu điều kiện loại 1 dùng hiện tại đơn trong mệnh đề 'If', và đại từ bất định 'everyone' đi với động từ chia số ít → 'recycles'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>This is a reminder that the English exam will take place {{1}} Monday, March 5th, at 9:00 AM in the main auditorium. Please ensure you arrive at least 15 minutes {{2}} to find your seats and settle in. You are allowed to bring a pen, pencil, and an eraser. Please do not bring any {{3}} devices or notes.</p><p>Good luck with your preparations, and we look forward {{4}} you on exam day!</p><p>Thank you.</p>",
+      "passage_title": "Attention, Students!",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "on",
+            "B": "from",
+            "C": "at",
+            "D": "in"
+          },
+          "correct_answer": "A",
+          "explanation": "Trước thứ trong tuần và ngày cụ thể ('Monday, March 5th') dùng giới từ 'on'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "early",
+            "B": "in time",
+            "C": "fast",
+            "D": "late"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'at least 15 minutes early' (sớm ít nhất 15 phút) để tìm chỗ ngồi và ổn định trước giờ thi.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "electronic",
+            "B": "electricity",
+            "C": "electrical",
+            "D": "electric"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm danh từ cố định 'electronic devices' (các thiết bị điện tử như điện thoại, máy tính bảng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "to seeing",
+            "B": "to see",
+            "C": "see",
+            "D": "seeing"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'look forward to + V-ing' (mong chờ làm gì) → 'look forward to seeing'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Smartphones have become an essential part of our daily lives. They help us communicate, work, and entertain ourselves. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Additionally, we can use them to access the Internet, check emails, and use various apps.</p><p><b>b.</b> Firstly, making calls and sending messages are very convenient with a smartphone.</p><p><b>c.</b> However, we should be careful not to spend too much time on them to avoid negative effects.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "a-b-c",
+            "C": "b-a-c",
+            "D": "c-a-b"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự theo từ nối: (b) 'Firstly' nêu lợi ích gọi điện, nhắn tin → (a) 'Additionally' bổ sung lợi ích truy cập Internet, email, ứng dụng → (c) 'However' đưa ra lưu ý mặt trái.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Therefore, smartphones are tools that should be used wisely and in moderation.",
+            "B": "Finally, we decided to stop using smartphones because they are unnecessary.",
+            "C": "So, people should spend all their time using smartphones every day.",
+            "D": "However, smartphones have no benefits and should be avoided completely."
+          },
+          "correct_answer": "A",
+          "explanation": "Sau khi nêu cả lợi ích và lưu ý tránh dùng quá nhiều, câu kết hợp lý nhất là A ('Vì vậy, điện thoại thông minh cần được sử dụng khôn ngoan và điều độ').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The world is full of incredible natural wonders, each showcasing {{1}} beauty and uniqueness. The Grand Canyon in the United States is one of the most famous natural wonders. It is known for its vastness, with layers of rock that tell the story of Earth's history. The Canyon attracts millions of tourists every year, eager to witness the breathtaking views.</p><p>Another remarkable wonder is the Amazon Rainforest, {{2}} is considered the \"lungs of the Earth\" because of its role in producing oxygen. It's home to countless species of plants and animals, many of which have never been discovered. {{3}} the rainforest is beautiful, it is also facing major threats due to deforestation and climate change.</p><p>It is important for us to {{4}} these natural wonders, not just for their beauty, but also for the critical environmental services they provide. And, there are places like the Great Barrier Reef in Australia, which is known for its incredible marine life and vibrant coral reefs. These reefs are {{5}} threatened by rising ocean temperatures and pollution. Therefore, it is essential that we take action to protect these incredible ecosystems {{6}} it's too late.</p>",
+      "passage_title": "Natural Wonders of the World",
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "a",
+            "B": "the",
+            "C": "an",
+            "D": "Ø (no article)"
+          },
+          "correct_answer": "D",
+          "explanation": "'beauty and uniqueness' là các danh từ trừu tượng không đếm được dùng theo nghĩa chung → không dùng mạo từ ('Ø').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "where",
+            "B": "which",
+            "C": "who",
+            "D": "that"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề quan hệ không xác định (sau dấu phẩy) thay cho danh từ chỉ vật/địa điểm ('the Amazon Rainforest') làm chủ ngữ → dùng 'which'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Because",
+            "B": "Although",
+            "C": "So",
+            "D": "But"
+          },
+          "correct_answer": "B",
+          "explanation": "Hai mệnh đề tương phản (đẹp nhưng đang đối mặt với mối đe dọa lớn) → dùng liên từ nhượng bộ 'Although'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "protect",
+            "B": "destroy",
+            "C": "damage",
+            "D": "balance"
+          },
+          "correct_answer": "A",
+          "explanation": "Chúng ta cần bảo vệ ('protect') các kỳ quan thiên nhiên vì vẻ đẹp và giá trị môi trường của chúng.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "seriously",
+            "B": "serious",
+            "C": "more serious",
+            "D": "seriousness"
+          },
+          "correct_answer": "A",
+          "explanation": "Cần trạng từ bổ nghĩa cho phân từ 'threatened' → 'seriously threatened' (bị đe dọa nghiêm trọng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "before",
+            "B": "after",
+            "C": "unless",
+            "D": "during"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'before it's too late' (trước khi quá muộn) nối mệnh đề chỉ thời gian phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "He works late every day. He does not have time to exercise.",
+          "options": {
+            "A": "Because he works late every day, he does not have time to exercise.",
+            "B": "If he works late every day, he will have time to exercise.",
+            "C": "He does not have time to exercise, so he works late every day.",
+            "D": "Although he works late every day, he has time to exercise."
+          },
+          "correct_answer": "A",
+          "explanation": "Hai câu có quan hệ nguyên nhân – kết quả (làm việc muộn mỗi ngày → không có thời gian tập thể dục) → dùng liên từ 'Because' ở câu A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "\"Do people grow a lot of tangerines on Jeju Island this year?\" Mary asked her Korean friend.",
+          "options": {
+            "A": "Mary asked her Korean friend when people grow a lot of tangerines on Jeju Island that year.",
+            "B": "Mary asked her Korean friend if people grew a lot of tangerines on Jeju Island that year.",
+            "C": "Mary asked her Korean friend that people grow a lot of tangerines on Jeju Island this year.",
+            "D": "Mary asked her Korean friend whether people grow a lot of tangerines on Jeju Island this year."
+          },
+          "correct_answer": "B",
+          "explanation": "Câu tường thuật dạng Yes/No: dùng 'if/whether', lùi thì hiện tại đơn 'grow' → quá khứ đơn 'grew', và đổi 'this year' → 'that year'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Maria / incredibly talented / play / piano / sing.",
+          "options": {
+            "A": "Maria who is incredibly talented, plays only piano but also sings.",
+            "B": "Maria, who is incredibly talented, not only plays the piano but also sings.",
+            "C": "Maria who is incredibly talented, not only plays piano and sings.",
+            "D": "Maria, who is incredibly talented, does not only plays piano but also sings."
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề quan hệ không xác định sau tên riêng 'Maria' cần hai dấu phẩy, kết hợp cấu trúc 'not only ... but also ...' và mạo từ 'the' trước nhạc cụ ('plays the piano').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "I / become / tourist guide / so that / visit / beautiful places / the country.",
+          "options": {
+            "A": "I will become a tourist guide so that I could visit beautiful places in the country.",
+            "B": "I will become a tourist guide so that I can visit beautiful places in the country.",
+            "C": "I will become a tourist guide so as to I can visit beautiful places in country.",
+            "D": "I will become a tourist guide in order to I could visit beautiful places in the country."
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề chính ở tương lai ('will become') nên mệnh đề chỉ mục đích sau 'so that' dùng 'can + V' ('so that I can visit').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": "/exam-media/tnr-006.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "You see this sign on a rocky cliff. What does it warn tourists about?",
+          "options": {
+            "A": "This is a must-go destination for adventurers and holidaymakers.",
+            "B": "It is dangerous to explore alone because of the steep and slippery rocks.",
+            "C": "Tourists must ask for permission to take photos of the cliff.",
+            "D": "The area is a well-known natural wonder for ecotourism."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển cảnh báo ghi 'WARNING! STEEP AND SLIPPERY ROCKY CLIFF AHEAD. It is highly risky to explore this area on your own' → rất nguy hiểm nếu khám phá một mình vì vách đá dốc và trơn trượt.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": "/exam-media/tnr-005.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "You must have permission to use the phone in this area.",
+            "B": "Cell phones are only for emergency use here.",
+            "C": "You may not turn off your phone if you are not using it.",
+            "D": "Cell phones must be turned off or silenced in this area."
+          },
+          "correct_answer": "D",
+          "explanation": "Thông báo ghi 'No cell phones allowed in this area. Please turn off your phone or put it on silent' → điện thoại phải được tắt nguồn hoặc để chế độ im lặng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>When Lydia Machova gave a TED Talk about learning languages, she did not speak her first language, Slovakian. Instead, she spoke fluent English and shared that she can speak seven other languages. She learns a new one every two years. To many people, this seems impossible. However, Lydia says she is not particularly intelligent, and she believes anyone can learn a new language. Through her own experience and from meeting other successful learners, she has <b><u>found out</u></b> some helpful methods.</p><p>Lydia believes there are many different ways to learn a language. You can study <b><u>common</u></b> words, practice grammar, use phrase books or listen to podcasts. Almost any method is fine — the most important thing is that you enjoy the learning process. For example, when learning German, she watched Friends in German. At first, she did not understand anything, but over time, she could follow the story. She did something similar with Spanish, reading Harry Potter books that she had loved as a child.</p><p>Another tip is about learning vocabulary. It is easy to forget new words, so she suggests reviewing them every day, one week and one month. This helps you keep them in your memory.</p><p>Finally, she says that speaking is very important. Don't be afraid of making mistakes because <b><u>they</u></b> help you learn. And with the Internet, you can practise speaking with people around the world without leaving home.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr04-reading-q1",
+          "order_in_group": 1,
+          "prompt": "The word <u>common</u> in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "familiar",
+            "B": "similar",
+            "C": "popular",
+            "D": "rare"
+          },
+          "correct_answer": "D",
+          "explanation": "'common' (phổ biến, thông dụng) trái nghĩa với 'rare' (hiếm gặp).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-reading-q2",
+          "order_in_group": 2,
+          "prompt": "The phrase <u>found out</u> in paragraph 1 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "observed",
+            "B": "displayed",
+            "C": "revised",
+            "D": "discovered"
+          },
+          "correct_answer": "D",
+          "explanation": "'find out' (tìm ra, khám phá ra) đồng nghĩa với 'discover'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-reading-q3",
+          "order_in_group": 3,
+          "prompt": "Lydia seems to believe that ______.",
+          "options": {
+            "A": "some people are better at language learning than she is",
+            "B": "only talented people can learn several languages",
+            "C": "everyone can learn languages in the same way",
+            "D": "when you learn a new language, make sure you enjoy it"
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 khẳng định: 'Almost any method is fine — the most important thing is that you enjoy the learning process.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Which of the following can be the best title for the passage?",
+          "options": {
+            "A": "Young Girl's Love for Harry Potter",
+            "B": "An Amazing Language Learner",
+            "C": "Benefits of Speaking Many Languages",
+            "D": "Learning Activities for Beginners"
+          },
+          "correct_answer": "B",
+          "explanation": "Bài đọc kể về Lydia Machova — một người học ngoại ngữ xuất sắc nói được nhiều thứ tiếng — cùng những bí quyết học ngoại ngữ của cô ấy → tiêu đề B phù hợp nhất.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>they</u> in paragraph 4 refers to ______.",
+          "options": {
+            "A": "methods",
+            "B": "words",
+            "C": "mistakes",
+            "D": "people"
+          },
+          "correct_answer": "C",
+          "explanation": "Trong câu 'Don't be afraid of making mistakes because they help you learn', đại từ 'they' thay thế cho 'mistakes'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following is NOT true according to the passage?",
+          "options": {
+            "A": "Lydia says people must travel abroad to practise a new language.",
+            "B": "Lydia believes reviewing new words over time helps you remember them.",
+            "C": "Lydia used TV shows and books as learning tools.",
+            "D": "Lydia learns one new language every two years."
+          },
+          "correct_answer": "A",
+          "explanation": "Câu cuối bài đọc nêu rõ nhờ Internet bạn có thể luyện nói với người khắp thế giới 'without leaving home' (không cần rời khỏi nhà) → A sai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr04-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 4",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Living a healthy life is important for teenagers, especially for students who have a lot of schoolwork. Good health helps students feel better and do well in school. To stay healthy, teens should eat a balanced diet that includes fruits, vegetables, whole grains, and proteins. {{1}} Avoiding junk food and sugary drinks can help students have more energy and focus during classes.</p><p>In addition to eating well, {{2}}. Physical activity can be fun and can help reduce stress from schoolwork. Students can play sports, go for a walk, or dance to their favourite music. Even a short workout every day can make a big difference in how they feel. Exercise also helps improve concentration, {{3}}. Finally, getting enough sleep is crucial for healthy living. Teens should aim for 8 to 10 hours of sleep each night. {{4}} Creating a bedtime routine, like reading a book or listening to calm music, can help them sleep better. By focusing on healthy eating, regular exercise, and enough sleep, teenagers can enjoy their school life and succeed in their studies.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "which is important for studying and completing homework",
+        "B": "Drinking enough water is also essential.",
+        "C": "getting regular exercise is vital for teenagers",
+        "D": "A good night's sleep helps students feel refreshed and ready to learn."
+      },
+      "questions": [
+        {
+          "id": "f25-tnr04-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Đoạn 1 nói về chế độ ăn uống lành mạnh → B ('Drinking enough water is also essential.') bổ sung trực tiếp cho chủ đề ăn uống.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Sau 'In addition to eating well,' cần mệnh đề chính mở đầu ý về tập thể dục → C ('getting regular exercise is vital for teenagers').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau dấu phẩy của 'Exercise also helps improve concentration,' cần mệnh đề quan hệ không xác định bổ sung ý nghĩa cho sự tập trung → A ('which is important for studying and completing homework').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr04-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Câu trước nói về việc ngủ đủ 8 đến 10 tiếng mỗi đêm → D nêu lợi ích của một giấc ngủ ngon ('A good night's sleep helps students feel refreshed and ready to learn.').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

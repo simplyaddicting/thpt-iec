@@ -1,0 +1,881 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT10",
+  "exam_title": "Đề luyện tập Form 2025 — Test 10",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt10-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "c<u>o</u>mmunal",
+            "B": "c<u>o</u>mplex",
+            "C": "c<u>o</u>nsider",
+            "D": "rec<u>o</u>gnize"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân 'o' trong 'complex' /ˈkɒmpleks/ phát âm là /ɒ/, còn trong 'communal' /kəˈmjuːnl/, 'consider' /kənˈsɪdə(r)/ và 'recognize' /ˈrekəɡnaɪz/ đều phát âm là /ə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "cook<u>s</u>",
+            "B": "stop<u>s</u>",
+            "C": "laugh<u>s</u>",
+            "D": "rug<u>s</u>"
+          },
+          "correct_answer": "D",
+          "explanation": "Đuôi '-s' trong 'rugs' /rʌɡz/ đứng sau âm hữu thanh /ɡ/ nên phát âm là /z/; còn 'cooks', 'stops', 'laughs' đứng sau âm vô thanh (/k/, /p/, /f/) nên phát âm là /s/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "international",
+            "B": "internal",
+            "C": "traditional",
+            "D": "approval"
+          },
+          "correct_answer": "A",
+          "explanation": "'international' /ˌɪntəˈnæʃnəl/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại ('internal', 'traditional', 'approval') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "necessary",
+            "B": "historic",
+            "C": "privacy",
+            "D": "memorise"
+          },
+          "correct_answer": "B",
+          "explanation": "'historic' /hɪˈstɒrɪk/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('necessary', 'privacy', 'memorise') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Lara ______ out a lot more as of late, ______? She's already gone again!",
+          "options": {
+            "A": "was going / was she not",
+            "B": "has gone / hasn't she",
+            "C": "has been going / hasn't she",
+            "D": "is going / isn't she"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm 'a lot more as of late' (gần đây ra ngoài nhiều hơn hẳn) diễn tả thói quen lặp lại liên tục kéo dài tới hiện tại → dùng Hiện tại hoàn thành tiếp diễn 'has been going' và câu hỏi đuôi 'hasn't she'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "As Martha got ______ to leave, she suddenly felt a surge ______ bad pain in her chest.",
+          "options": {
+            "A": "in / of",
+            "B": "up / in",
+            "C": "up / of",
+            "D": "down / in"
+          },
+          "correct_answer": "C",
+          "explanation": "'get up to leave' (đứng dậy định rời đi) và cụm danh từ 'a surge of pain' (một cơn đau dữ dội ập đến).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Lola ______ it ______ herself to finish the housework that her sisters didn't bother to do.",
+          "options": {
+            "A": "took / upon",
+            "B": "took / onto",
+            "C": "set / up",
+            "D": "set / off"
+          },
+          "correct_answer": "A",
+          "explanation": "Thành ngữ 'take it upon oneself to do sth' có nghĩa là tự đứng ra nhận trách nhiệm làm việc gì.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Kendrick muttered as he strolled down the narrow street, \"Did I just see Larry, the one ______ was announced dead just last month?\"",
+          "options": {
+            "A": "who",
+            "B": "whose",
+            "C": "whom",
+            "D": "Ø"
+          },
+          "correct_answer": "A",
+          "explanation": "Cần đại từ quan hệ làm chủ ngữ cho động từ 'was announced' và thay thế cho người ('the one' = Larry) → dùng 'who' (không thể lược bỏ đại từ quan hệ làm chủ ngữ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "- Mark: \"What's the best place to eat lunch?\"\n- Bob: \"______\"",
+          "options": {
+            "A": "I'll have soup, please.",
+            "B": "There's a great restaurant at the corner of the street.",
+            "C": "I usually eat lunch at twelve.",
+            "D": "Twelve would be convenient."
+          },
+          "correct_answer": "B",
+          "explanation": "Mark hỏi địa điểm tốt nhất để ăn trưa ('What's the best place...?') → Bob gợi ý một nhà hàng ở góc phố (chọn B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Michael ______ took the assistant job after being unemployed for so long.",
+          "options": {
+            "A": "unhappy",
+            "B": "unhappily",
+            "C": "happy",
+            "D": "happily"
+          },
+          "correct_answer": "D",
+          "explanation": "Cần trạng từ bổ nghĩa cho động từ 'took', và sau thời gian dài thất nghiệp anh ấy vui vẻ nhận việc → 'happily'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Her illness was ______ we thought at first.",
+          "options": {
+            "A": "much seriouser than",
+            "B": "much more serious than",
+            "C": "much as serious than",
+            "D": "much serious than"
+          },
+          "correct_answer": "B",
+          "explanation": "'serious' là tính từ dài nên so sánh hơn là 'more serious than', có thể thêm 'much' để nhấn mạnh → 'much more serious than'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "I think he was not at home. If he ______ in, he ______ the phone.",
+          "options": {
+            "A": "was / answered",
+            "B": "were / would answer",
+            "C": "were / would have answered",
+            "D": "had been / would have answered"
+          },
+          "correct_answer": "D",
+          "explanation": "Giả thiết trái với sự thật trong quá khứ ('he was not at home') → câu điều kiện loại 3: If + S + had + V3/ed, S + would have + V3/ed ('had been / would have answered').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Check your local news or radio station for weather updates and official advice. If you are advised to evacuate, {{1}} your emergency kit and ID papers and do so immediately. If you have not been advised to evacuate, stay calm, stay indoors and away from windows.</li><li>If asked to evacuate and you can do so safely before leaving, unplug appliances and turn off any utilities like {{2}}, gas and water.</li><li>Go {{3}} your emergency plan with your children and let them know your family is ready and prepared. Explain cyclones to them in an age-appropriate way and encourage them to ask any questions. Let them know that they are safe, and you are there to support them.</li><li>As soon as you are somewhere safe and {{4}} communication channels are available, make sure to inform your other family members or those close to you.</li></ol>",
+      "passage_title": "What to Do During a Cyclone",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "seize",
+            "B": "grip",
+            "C": "grab",
+            "D": "hold"
+          },
+          "correct_answer": "C",
+          "explanation": "'grab your emergency kit and ID papers' nghĩa là nhanh chóng vơ/lấy bộ đồ khẩn cấp và giấy tờ tùy thân khi sơ tán.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "electrify",
+            "B": "electrician",
+            "C": "electricity",
+            "D": "electric"
+          },
+          "correct_answer": "C",
+          "explanation": "Liệt kê song song các danh từ chỉ tiện ích ('utilities like electricity, gas and water') → dùng danh từ 'electricity' (điện).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "below",
+            "B": "over",
+            "C": "above",
+            "D": "beyond"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'go over sth' nghĩa là xem lại, rà soát lại (kế hoạch ứng phó khẩn cấp).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "Ø",
+            "B": "the",
+            "C": "an",
+            "D": "a"
+          },
+          "correct_answer": "A",
+          "explanation": "'communication channels' là danh từ đếm được số nhiều nói chung chung, chưa xác định cụ thể → không dùng mạo từ ('Ø').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Tommy lost his favorite toy car in the backyard one afternoon. He searched everywhere but couldn't find it. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Just as he was about to give up, his dog Max ran over with something in his mouth.</p><p><b>b.</b> Tommy was so happy that he cleaned it off right away.</p><p><b>c.</b> It was the toy car, muddy but still intact.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "C",
+          "explanation": "Trình tự sự việc hợp lý: (a) Đúng lúc Tommy định bỏ cuộc, chú chó Max chạy tới ngậm thứ gì đó trong miệng → (c) Hóa ra đó chính là chiếc xe đồ chơi dính bùn nhưng vẫn còn nguyên vẹn → (b) Tommy mừng rỡ lau sạch nó ('cleaned it off') ngay lập tức.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Tommy felt a bit sad, thinking he might never see his toy car again.",
+            "B": "The toy car was a little dirty, but Tommy didn't mind at all.",
+            "C": "Max, always full of energy, had been digging near the bushes when he found the car.",
+            "D": "Tommy gave Max a big hug to thank him for finding the toy."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu D ('Tommy ôm chầm lấy Max để cảm ơn chú vì đã tìm lại món đồ chơi') là cái kết ấm áp, hợp logic nhất sau khi Tommy tìm lại và lau sạch chiếc xe.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>I have several good friends, but I {{1}} that my best friend is Ellen. We {{2}} friends with each other since we were very young because she {{3}} next door to me. We have always been in the same class at school, although she has always been much cleverer than me. I don't mind {{4}}, because she often helps me with my homework! Anyway, I've always been better at sport than she is. I always {{5}} her at tennis and she doesn't like that. In fact, she hates losing at anything and gets very annoyed if she does. That's the only thing that I don't like about her. Otherwise, she has {{6}} humour and she's always making me laugh. We get on very well together, although occasionally we've had arguments — usually about silly little things. Despite our small disagreements, I know we'll always remain close friends.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "expect",
+            "B": "consider",
+            "C": "suppose",
+            "D": "hope"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm 'I suppose that...' mang nghĩa 'tôi cho rằng / chắc là' tự nhiên trong văn kể chuyện về bạn bè.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "were",
+            "B": "have been",
+            "C": "had been",
+            "D": "are"
+          },
+          "correct_answer": "B",
+          "explanation": "Có mệnh đề 'since we were very young' (từ khi chúng tôi còn rất nhỏ) → dùng thì Hiện tại hoàn thành 'have been'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "used to live",
+            "B": "were used to living",
+            "C": "used to living",
+            "D": "got used to living"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'used to + V-inf' diễn tả trạng thái/thói quen từng có trong quá khứ ('she used to live next door to me': cô ấy từng sống ngay cạnh nhà tôi).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "though",
+            "B": "although",
+            "C": "however",
+            "D": "but"
+          },
+          "correct_answer": "A",
+          "explanation": "Trạng từ 'though' có thể đứng ở cuối mệnh đề với nghĩa 'tuy nhiên / dù sao đi nữa' ('I don't mind though, ...'); 'although' và 'but' không đứng cuối mệnh đề.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "win",
+            "B": "beat",
+            "C": "fail",
+            "D": "bit"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'beat sb at sth' nghĩa là đánh bại ai đó trong một môn thể thao/trò chơi (không dùng 'win sb').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "great sense of",
+            "B": "a great ability of",
+            "C": "good gift of",
+            "D": "a great sense of"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ cố định: 'have a great sense of humour' (có khiếu hài hước tuyệt vời; danh từ 'sense' cần mạo từ 'a').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "I advise you against rejecting such a sincere request.",
+          "options": {
+            "A": "It was such sincere a request for me to reject.",
+            "B": "Were I you, I wouldn't reject such a sincere request.",
+            "C": "It doesn't matter that the request was sincere.",
+            "D": "Such sincere a request was it that I couldn't reject."
+          },
+          "correct_answer": "B",
+          "explanation": "Đảo ngữ câu điều kiện loại 2 dùng để đưa lời khuyên: 'Were I you, I wouldn't...' (= If I were you, I wouldn't...: Nếu tôi là bạn, tôi sẽ không từ chối lời đề nghị chân thành như vậy).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "\"Have you ever heard of this story, Garfield?\" asked Vanessa.",
+          "options": {
+            "A": "Vanessa asked Garfield if he had ever heard of that story.",
+            "B": "Vanessa asks Garfield whether or not he has heard of that story.",
+            "C": "Vanessa asked Garfield if he has ever heard of this story.",
+            "D": "Vanessa asked Garfield if he has ever heard of that story."
+          },
+          "correct_answer": "A",
+          "explanation": "Tường thuật câu hỏi Yes/No ở quá khứ: dùng 'asked ... if/whether', lùi Hiện tại hoàn thành ('Have ... heard') thành Quá khứ hoàn thành ('had ... heard') và đổi 'this' thành 'that' → chọn A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "I / look forward / see / you / soon.",
+          "options": {
+            "A": "I look forward to see you soon.",
+            "B": "I look forward to seeing you soon.",
+            "C": "I'm looking forward to see you soon.",
+            "D": "I look forward seeing you soon."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'look forward to + V-ing' (mong đợi làm gì) → 'I look forward to seeing you soon.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Jeanette / not write / me / since / leave / my farm.",
+          "options": {
+            "A": "Jeanette has not written to me since she left my farm.",
+            "B": "Jeanette has not wrote to me since she left my farm.",
+            "C": "Jeanette is not writing to me since she left my farm.",
+            "D": "Jeanette has not written to me since she leaves my farm."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc với 'since': S + have/has + V3/ed ('written') + since + S + V2/ed ('left') → chọn A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": {
+        "title": "NOTICE",
+        "body": "Allow at least two hours for your visit to the castle."
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Each tour of the castle lasts less than two hours.",
+            "B": "Two hours is the minimum time recommended for a visit to the castle.",
+            "C": "Visitors are only allowed to spend two hours inside the castle.",
+            "D": "You are not allowed to leave the castle before two hours."
+          },
+          "correct_answer": "B",
+          "explanation": "'Allow at least two hours for your visit to the castle' nghĩa là bạn nên dành ít nhất 2 tiếng cho chuyến tham quan → 2 giờ là thời gian tối thiểu được khuyến nghị (chọn B).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": "/exam-media/f25-lt-img18.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Buy three films for the price of two.",
+            "B": "Buy films here and get them printed free.",
+            "C": "Get a free camera for buying two films.",
+            "D": "Get a film with every one you buy."
+          },
+          "correct_answer": "A",
+          "explanation": "Thông báo của Regency Cameras ghi 'Buy two films and get one FREE' (Mua 2 cuộn phim tặng 1 cuộn miễn phí) → tức là mua 3 cuộn phim với giá của 2 cuộn (chọn A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Every time you're online, you are bombarded by pictures, articles, links and videos trying to tell their story. Unfortunately, not all of these stories are true. Sometimes they want you to click on another story or advertisement at their own site, other times they want to <b><u>upset</u></b> people for political reasons. These days it's so easy to share information. These stories circulate quickly, and the result is fake news.</p><p>There is a range of fake news: from crazy stories which people easily recognise to more subtle types of misinformation. Experts in media studies and online psychology have been examining the fake news phenomenon. Read these tips, and don't get fooled!</p><p><strong>1. Check the source</strong><br/>Look at the website where the story comes from. Does <b><u>it</u></b> look real? Is the text well written? Are there a variety of other stories or is it just one story? Fake news websites often use addresses that sound like real newspapers, but don't have many real stories about other topics. If you aren't sure, click on the 'About' page and look for a clear description of the organisation.</p><p><strong>2. Watch out for fake photos</strong><br/>Many fake news stories use images that are Photoshopped or taken from an unrelated site. Sometimes, if you just look closely at an image, you can see if it has been changed. Or use a tool like Google Reverse Image Search. It will show you if the same image has been used in other <b><u>contexts</u></b>.</p><p><strong>3. Check the story is in other places</strong><br/>Look to see if the story you are reading is on other news sites that you know and trust. If you do find it on many other sites, then it probably isn't fake (although there are some exceptions), as many big news organisations try to check their sources before they publish a story.</p><p><strong>4. Look for other signs</strong><br/>There are other techniques that fake news uses. These include using ALL CAPS and lots of ads that pop up when you click on a link. Also, think about how the story makes you feel. If the news story makes you angry, it's probably designed to make you angry.</p><p>If you know these things about online news, and can apply them in your everyday life, then you have control over what to read, what to believe and most importantly what to share. If you find a news story that you know is fake, the most important advice is: don't share it!</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt10-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the best title for the passage?",
+          "options": {
+            "A": "How to get real information on the Internet",
+            "B": "Advice for new Internet users",
+            "C": "Social media tips",
+            "D": "How to spot fake news online"
+          },
+          "correct_answer": "D",
+          "explanation": "Bài đọc đưa ra 4 mẹo cụ thể giúp người dùng nhận diện tin giả trên mạng ('Read these tips, and don't get fooled!') → tiêu đề phù hợp nhất là D ('Cách nhận biết tin giả trực tuyến').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-reading-q2",
+          "order_in_group": 2,
+          "prompt": "How do fake news websites trick users?",
+          "options": {
+            "A": "They share and circulate real news.",
+            "B": "They use addresses that sound real.",
+            "C": "They use real images.",
+            "D": "They use addresses that look like fake newspapers."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu rõ: 'Fake news websites often use addresses that sound like real newspapers' (dùng địa chỉ trang web nghe giống các tờ báo thật).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>it</u> in paragraph 3 refers to ______.",
+          "options": {
+            "A": "story",
+            "B": "users",
+            "C": "website",
+            "D": "texts"
+          },
+          "correct_answer": "C",
+          "explanation": "Trong câu 'Look at the website where the story comes from. Does it look real?', đại từ 'it' thay thế cho 'the website'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>upset</u> in paragraph 1 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "crazy",
+            "B": "happy",
+            "C": "relaxed",
+            "D": "soothe"
+          },
+          "correct_answer": "D",
+          "explanation": "Trong ngữ cảnh 'want to upset people', 'upset' là động từ mang nghĩa làm ai đó buồn bực/kích động, trái nghĩa với động từ 'soothe' (làm dịu, xoa dịu).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>contexts</u> in paragraph 4 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "settings",
+            "B": "contrast",
+            "C": "front",
+            "D": "likeness"
+          },
+          "correct_answer": "A",
+          "explanation": "'contexts' (ngữ cảnh, bối cảnh) đồng nghĩa với 'settings' (bối cảnh).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following is NOT mentioned in the passage?",
+          "options": {
+            "A": "Users should watch out for fake photos when browsing online.",
+            "B": "Fake news is sometimes used to upset people for political reasons.",
+            "C": "There is only one type of fake news.",
+            "D": "People shouldn't share the fake news that they come across."
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 2 nói rõ có nhiều dạng tin giả khác nhau ('There is a range of fake news...'), nên câu C ('chỉ có một loại tin giả') không được nhắc đến và sai so với bài.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt10-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The US Coast Guard recently revealed the first picture of the Titan submersible wreckage, showing the broken tail cone and debris on the Atlantic Ocean floor. This disclosure came during a public hearing investigating the Titan's implosion, {{1}}: British explorer Hamish Harding, businessman Shahzada Dawood and his son Suleman, OceanGate CEO Stockton Rush, and French diver Paul-Henri Nargeolet. {{2}} The crew's last messages indicated the submersible had shed weight in an attempt to return to the surface. Testimonies revealed concerns about the Titan's construction; former OceanGate engineering director Tony Nissen felt rushed to complete the vessel, {{3}}. {{4}}</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "which resulted in the deaths of five individuals",
+        "B": "while contractor Tym Catterson doubted the use of carbon fiber and titanium in its design",
+        "C": "The hearing provided new insights, including text messages from the Titan's crew to the nearby Polar Prince support ship.",
+        "D": "The hearing will continue for two weeks to determine the facts surrounding the tragedy."
+      },
+      "questions": [
+        {
+          "id": "f25-lt10-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Mệnh đề quan hệ không xác định đứng trước dấu hai chấm liệt kê tên 5 nạn nhân → chọn A ('which resulted in the deaths of five individuals').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Cần câu giới thiệu các tin nhắn văn bản từ thủy thủ đoàn tàu Titan để dẫn sang câu kế tiếp nói 'The crew's last messages indicated...' → chọn C.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau dấu phẩy nối tiếp lời khai của Tony Nissen về cấu trúc tàu Titan, cần mệnh đề phụ với 'while' nêu thêm lời khai của nhà thầu Tym Catterson → chọn B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt10-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Câu kết đoạn nói về việc phiên điều trần sẽ tiếp tục kéo dài trong hai tuần để xác định sự thật quanh thảm kịch → chọn D.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

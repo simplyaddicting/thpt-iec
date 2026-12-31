@@ -1,0 +1,881 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TH01",
+  "exam_title": "Đề Form 2025 (Tổng hợp) — Practice Test 1",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TONG_HOP_PRACTICE_TESTS_1-20.docx",
+  "groups": [
+    {
+      "id": "f25-th01-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "sol<u>a</u>r",
+            "B": "garb<u>a</u>ge",
+            "C": "clim<u>a</u>te",
+            "D": "lun<u>a</u>r"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần gạch chân trong 'garbage' /ˈɡɑːbɪdʒ/ phát âm là /ɪ/, còn trong 'solar' /ˈsəʊlə(r)/, 'climate' /ˈklaɪmət/ và 'lunar' /ˈluːnə(r)/ phát âm là /ə/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "conserv<u>ed</u>",
+            "B": "captur<u>ed</u>",
+            "C": "predict<u>ed</u>",
+            "D": "destroy<u>ed</u>"
+          },
+          "correct_answer": "C",
+          "explanation": "Đuôi '-ed' trong 'predicted' đứng sau âm /t/ nên phát âm là /ɪd/; các từ còn lại (conserved, captured, destroyed) phát âm là /d/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "suggest",
+            "B": "reduce",
+            "C": "pollute",
+            "D": "purpose"
+          },
+          "correct_answer": "D",
+          "explanation": "'purpose' /ˈpɜːpəs/ có trọng âm rơi vào âm tiết thứ 1; các động từ còn lại (suggest, reduce, pollute) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "disappear",
+            "B": "mineral",
+            "C": "hurricane",
+            "D": "energy"
+          },
+          "correct_answer": "A",
+          "explanation": "'disappear' /ˌdɪsəˈpɪə(r)/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại (mineral, hurricane, energy) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "If you want to improve your vocabulary, you should learn ______ heart all the new words in the lessons.",
+          "options": {
+            "A": "with",
+            "B": "for",
+            "C": "by",
+            "D": "in"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'learn by heart' (học thuộc lòng).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "Simona ______ in France when she was a child.",
+          "options": {
+            "A": "has lived",
+            "B": "lived",
+            "C": "had lived",
+            "D": "used to living"
+          },
+          "correct_answer": "B",
+          "explanation": "Mệnh đề 'when she was a child' chỉ thời gian đã chấm dứt trong quá khứ → dùng thì Quá khứ đơn 'lived'. ('used to' phải đi với V nguyên thể, không phải V-ing).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "The song Auld Lang Syne, ______ was written by Robert Burns, is often sung at New Year.",
+          "options": {
+            "A": "that",
+            "B": "who",
+            "C": "whom",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ không xác định (có dấu phẩy) thay thế cho danh từ chỉ vật ('The song Auld Lang Syne') → dùng 'which' (không dùng 'that' sau dấu phẩy).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "______ he is inexperienced, I believe he can achieve great success in his career.",
+          "options": {
+            "A": "Although",
+            "B": "Despite",
+            "C": "Because",
+            "D": "But"
+          },
+          "correct_answer": "A",
+          "explanation": "Hai mệnh đề mang nghĩa tương phản và sau chỗ trống là một mệnh đề ('he is inexperienced') → dùng liên từ nhượng bộ 'Although'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "Students often spend a great ______ of time studying for exams.",
+          "options": {
+            "A": "number",
+            "B": "plenty",
+            "C": "variety",
+            "D": "amount"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ 'a great amount of + danh từ không đếm được' ('time' là danh từ không đếm được).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Children hang up stockings ______ Christmas Eve and expect Santa Claus to fill them with presents.",
+          "options": {
+            "A": "in",
+            "B": "at",
+            "C": "on",
+            "D": "for"
+          },
+          "correct_answer": "C",
+          "explanation": "Dùng giới từ 'on' trước các ngày lễ cụ thể có chữ Day/Eve → 'on Christmas Eve'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Alicia: \"Look, I have passed the exam.\"\nFred: \"______\"",
+          "options": {
+            "A": "Congratulations! You did great.",
+            "B": "It's nice of you to say so.",
+            "C": "It's my pleasure.",
+            "D": "You must pass it."
+          },
+          "correct_answer": "A",
+          "explanation": "Khi bạn báo tin vui đã đỗ kỳ thi, lời đáp lịch sự và phù hợp nhất là chúc mừng: 'Congratulations! You did great.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Farmers use ______ to control harmful insects and protect their crops.",
+          "options": {
+            "A": "fertilizers",
+            "B": "dynamite",
+            "C": "dung",
+            "D": "pesticides"
+          },
+          "correct_answer": "D",
+          "explanation": "'pesticides' (thuốc trừ sâu) được dùng để diệt côn trùng có hại và bảo vệ mùa màng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p><b>To: all employees</b></p><p>There will be a blackout each Saturday during this month. {{1}}, we will use the generator {{2}} the electric source. So, please do not use air conditioners {{3}} Saturdays.</p><p>Please don't forget to turn {{4}} the lights, computers, printers during the break as usual.</p>",
+      "passage_title": "Blackout Notice",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "However",
+            "B": "Therefore",
+            "C": "Although",
+            "D": "Otherwise"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu sau nêu kết quả của việc mất điện (dùng máy phát điện) → dùng trạng từ liên kết 'Therefore' (Vì vậy).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "like",
+            "B": "such as",
+            "C": "as",
+            "D": "alike"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'use sth as sth' (sử dụng cái gì làm/như là cái gì) → 'use the generator as the electric source'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "on",
+            "B": "in",
+            "C": "at",
+            "D": "for"
+          },
+          "correct_answer": "A",
+          "explanation": "Dùng giới từ 'on' trước các thứ trong tuần → 'on Saturdays' (vào các ngày thứ Bảy).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "out",
+            "B": "on",
+            "C": "off",
+            "D": "in"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'turn off' (tắt các thiết bị điện như đèn, máy tính, máy in).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>A new shopping mall has just been opened in the city. Here's a brief report. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> The mall includes a wide range of shops, restaurants, and a cinema.</p><p><b>b.</b> The grand opening was a huge success, attracting many visitors.</p><p><b>c.</b> Located in the heart of the city, the mall aims to provide a modern shopping experience.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a - c - b",
+            "B": "b - c - a",
+            "C": "b - a - c",
+            "D": "c - a - b"
+          },
+          "correct_answer": "D",
+          "explanation": "Trình tự hợp lý: (c) Giới thiệu vị trí và mục tiêu của trung tâm thương mại → (a) Mô tả các tiện ích bên trong → (b) Kể về sự kiện khai trương thành công vang dội.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "The mall will have special offers and events in the coming weeks.",
+            "B": "Visitors can enjoy free parking during the first month of opening.",
+            "C": "The mall is expected to become a central hub for shopping and entertainment.",
+            "D": "Many local businesses have already set up shops in the new mall."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu C mang tính tổng kết và dự báo vai trò tương lai của trung tâm thương mại, kết thúc bản tin ngắn một cách trọn vẹn nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>{{1}} abroad is a big challenge for anyone to face, so it's natural to feel anxious. But that doesn't mean you shouldn't give it a go. There are some tips to make the most out of your study abroad experience. First of all, you should learn {{2}} about the country before you go. It really helps if you can find out about the culture and the {{3}} people behave. You can find lots of information in books and on websites.</p><p>Secondly, don't be afraid to try new things, even if it seems strange or scary. {{4}} it's learning a new language or trying a food you've never had before, there are plenty of opportunities for you to learn and grow during your time abroad. {{5}}, it's advisable to keep a journal. Make yourself write something every day. Journaling can help you figure out what your favourite parts are. It also {{6}} you to reflect on what you've learned, and it can be a great way to connect with people who have been in similar situations as you.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "Studied",
+            "B": "Studying",
+            "C": "Studies",
+            "D": "To study"
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng danh động từ (V-ing) làm chủ ngữ chỉ một hoạt động chung: 'Studying abroad is a big challenge' (Đi du học là một thử thách lớn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "anything",
+            "B": "nothing",
+            "C": "a thing",
+            "D": "something"
+          },
+          "correct_answer": "D",
+          "explanation": "Trong câu khẳng định, dùng 'something' ('learn something about the country' – tìm hiểu đôi điều về đất nước đó).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "way",
+            "B": "type",
+            "C": "rule",
+            "D": "manner"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'the way + S + V' (cách mà mọi người cư xử: 'the way people behave').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "Between",
+            "B": "Both",
+            "C": "If",
+            "D": "Whether"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'Whether ... or ...' (Dù là học ngôn ngữ mới hay thử món ăn lạ...).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "However",
+            "B": "Although",
+            "C": "Besides",
+            "D": "Because"
+          },
+          "correct_answer": "C",
+          "explanation": "Đang liệt kê thêm lời khuyên (First of all... Secondly...) → dùng 'Besides' (Bên cạnh đó).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "suggests",
+            "B": "allows",
+            "C": "makes",
+            "D": "has"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'allow sb to V' (cho phép bạn suy ngẫm về những gì đã học); 'make/have' đi với V nguyên thể không 'to', 'suggest' không đi với 'sb to V'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "Ella was so tired that she couldn't finish her performance.",
+          "options": {
+            "A": "Ella was too exhausted to finish her performance.",
+            "B": "Ella finished her performance despite being tired.",
+            "C": "Ella was tired, but she managed to finish her performance.",
+            "D": "Ella was very energetic and completed her performance."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'so + adj + that + S + couldn't + V' tương đương với 'too + adj + to V' (quá kiệt sức đến nỗi không thể hoàn thành màn trình diễn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "Stop eating junk food or you will gain weight.",
+          "options": {
+            "A": "Avoid junk food to prevent weight gain.",
+            "B": "If you keep eating junk food, you will lose weight.",
+            "C": "Eating junk food is fine if you want to gain weight.",
+            "D": "You can eat junk food without any consequences."
+          },
+          "correct_answer": "A",
+          "explanation": "'Ngừng ăn đồ ăn vặt nếu không bạn sẽ tăng cân' đồng nghĩa với 'Tránh đồ ăn vặt để ngăn ngừa tăng cân' (A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "By / make / small changes / our energy use / we / can / make / big / difference / the environment.",
+          "options": {
+            "A": "By to make small changes on our energy use, we can make big difference for the environment.",
+            "B": "By making small changes in our energy use, we can make a big difference for the environment.",
+            "C": "By making small changes on our energy use, we can make big difference for the environment.",
+            "D": "By to make small changes on our energy use, we can make a big difference for the environment."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc chuẩn: 'By + V-ing' (By making), 'changes in sth', và cụm từ cố định 'make a big difference for sth'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Last year, we / visit / Son Doong Cave / which / one / of / largest / natural caves / the world.",
+          "options": {
+            "A": "Last year, we visited Son Doong Cave, which is one of the largest natural caves in the world.",
+            "B": "Last year, we visited Son Doong Cave, which is one of the most large natural caves in the world.",
+            "C": "Last year, we visited Son Doong Cave, which is one of the most largest natural caves in the world.",
+            "D": "Last year, we visited Son Doong Cave, which is one of the largest natural caves of the world."
+          },
+          "correct_answer": "A",
+          "explanation": "So sánh nhất của tính từ ngắn 'large' là 'the largest', đi với giới từ 'in the world' → chọn A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": "/exam-media/f25-th-img01.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "There is careful construction.",
+            "B": "Construction must be carefully done in progress.",
+            "C": "You have to construct buildings with caution.",
+            "D": "Be careful because building work is happening."
+          },
+          "correct_answer": "D",
+          "explanation": "Biển báo ghi 'CAUTION — CONSTRUCTION IN PROGRESS' nghĩa là hãy cẩn thận vì công trình xây dựng đang được thi công ('Be careful because building work is happening').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": {
+        "title": "NOTICE",
+        "body": "If you take this journey regularly, you can save money with our Super Weekly Saver Ticket."
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Cheaper tickets are available for people who travel often.",
+            "B": "You need a special type of ticket if you travel regularly.",
+            "C": "The Super Weekly Saver ticket can help all travellers to save money.",
+            "D": "The notice advises you to take this journey less often to save money."
+          },
+          "correct_answer": "A",
+          "explanation": "Thông báo cho biết nếu bạn đi tuyến này thường xuyên ('take this journey regularly'), bạn có thể tiết kiệm tiền bằng vé Super Weekly Saver → vé rẻ hơn có sẵn cho người đi lại thường xuyên (A).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Fast fashion is <b><u>inexpensive</u></b> clothing which is produced rapidly in response to the latest trend. It is estimated that 100 billion items of clothing are made every year. This number is expected to grow by 60 percent by 2030. However, the downside of this fashion industry is its negative impact on the environment.</p><p>First of all, the production of textiles requires a lot of water. For example, it takes about 2,000 gallons of water to <b><u>produce</u></b> one pair of jeans. This water is often polluted with poisonous chemicals which are used in the dyeing and finishing process. The manufacturing process also produces a lot of air pollution which is caused by the burning of fossil fuels to power factories and the release of chemicals into the air.</p><p>Moreover, fast fashion creates a vast amount of waste. Many of the clothes that are produced are not worn very often, and are thrown away after a few wears. Clothing and textiles currently make up at least 7% of the total amount of waste in global landfill space. Only 15 percent of them are recycled or donated, 19 percent are burnt, and the rest ends up in landfills.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th01-reading-q1",
+          "order_in_group": 1,
+          "prompt": "In what way does the fashion industry cause water pollution?",
+          "options": {
+            "A": "It pollutes the water with toxic dyes.",
+            "B": "It uses a lot of water to make clothing items.",
+            "C": "It uses lots of fossil fuels.",
+            "D": "It creates waste in landfill space."
+          },
+          "correct_answer": "A",
+          "explanation": "Bài đọc nêu rõ: 'This water is often polluted with poisonous chemicals which are used in the dyeing and finishing process' → làm ô nhiễm nước bằng thuốc nhuộm độc hại (A).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-reading-q2",
+          "order_in_group": 2,
+          "prompt": "What percentage of clothing is collected for reuse and recycling?",
+          "options": {
+            "A": "7%",
+            "B": "15%",
+            "C": "19%",
+            "D": "60%"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu cuối bài đọc nêu: 'Only 15 percent of them are recycled or donated' → 15% (B).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "Fast fashion is a new trend in the fashion industry.",
+            "B": "Fast fashion has a negative impact on the environment.",
+            "C": "Fast fashion is expensive clothing.",
+            "D": "Fast fashion helps save water."
+          },
+          "correct_answer": "B",
+          "explanation": "Toàn bài tập trung phân tích các tác hại của thời trang nhanh đối với môi trường (ô nhiễm nước, ô nhiễm không khí, lượng rác thải khổng lồ).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>inexpensive</u> in the passage is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "exclusive",
+            "B": "expensive",
+            "C": "valuable",
+            "D": "affordable"
+          },
+          "correct_answer": "D",
+          "explanation": "'inexpensive' (không đắt, giá rẻ) gần nghĩa nhất với 'affordable' (giá cả phải chăng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What is one of the negative impacts of fast fashion?",
+          "options": {
+            "A": "Enhanced creativity",
+            "B": "Creation of a lot of waste",
+            "C": "Reduced product prices",
+            "D": "Increased job opportunities"
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn cuối nêu: 'Moreover, fast fashion creates a vast amount of waste' → tạo ra rất nhiều rác thải (B).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-reading-q6",
+          "order_in_group": 6,
+          "prompt": "The word <u>produce</u> in the passage is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "create",
+            "B": "destroy",
+            "C": "manufacture",
+            "D": "generate"
+          },
+          "correct_answer": "B",
+          "explanation": "'produce' (sản xuất, tạo ra) trái nghĩa với 'destroy' (phá hủy).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th01-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 1",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Vietnam is a beautiful country with many diverse landscapes, from mountains to beaches. Tourists from around the world come to explore its natural beauty and rich culture. {{1}}. Popular destinations like Ha Long Bay, Hoi An, and Sa Pa attract millions of visitors each year.</p><p>Each region in Vietnam offers unique experiences. {{2}}. Visitors can enjoy traditional Vietnamese food, explore ancient temples, or take part in local festivals. However, with the increasing number of tourists, {{3}}. It is important to develop sustainable tourism practices to protect these beautiful sites. Local communities also benefit from tourism, {{4}} by selling local products and offering homestay experiences.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "there is a need to manage tourism carefully",
+        "B": "Many travellers choose to visit Vietnam for its unique charm",
+        "C": "as it provides income and supports their culture",
+        "D": "Some prefer to visit rural areas to experience local life"
+      },
+      "questions": [
+        {
+          "id": "f25-th01-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Đứng giữa câu giới thiệu vẻ đẹp/văn hóa Việt Nam và câu nêu các điểm đến nổi tiếng, cần một câu hoàn chỉnh viết hoa đầu dòng → B ('Many travellers choose to visit Vietnam for its unique charm').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Nối tiếp câu nói về trải nghiệm độc đáo của từng vùng miền và dẫn vào ẩm thực/lễ hội địa phương → D ('Some prefer to visit rural areas to experience local life').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau cụm trạng ngữ 'However, with the increasing number of tourists,' cần một mệnh đề chính → A ('there is a need to manage tourism carefully').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th01-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Giải thích lý do cộng đồng địa phương hưởng lợi từ du lịch → C ('as it provides income and supports their culture').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

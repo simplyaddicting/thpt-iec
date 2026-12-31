@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TH16",
+  "exam_title": "Đề Form 2025 (Tổng hợp) — Practice Test 16",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "TONG_HOP_PRACTICE_TESTS_1-20.docx",
+  "groups": [
+    {
+      "id": "f25-th16-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "basket<u>s</u>",
+            "B": "machine<u>s</u>",
+            "C": "comb<u>s</u>",
+            "D": "game<u>s</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Đuôi '-s' trong 'baskets' /ˈbɑːskɪts/ (sau âm vô thanh /t/) phát âm là /s/; các từ còn lại ('machines', 'combs', 'games') phát âm là /z/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>i</u>sland",
+            "B": "l<u>i</u>ne",
+            "C": "d<u>i</u>sease",
+            "D": "str<u>i</u>pe"
+          },
+          "correct_answer": "C",
+          "explanation": "Phần gạch chân trong 'disease' /dɪˈziːz/ phát âm là /ɪ/; các từ còn lại ('island', 'line', 'stripe') phát âm là /aɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "category",
+            "B": "necessity",
+            "C": "complicated",
+            "D": "ceremony"
+          },
+          "correct_answer": "B",
+          "explanation": "'necessity' /nəˈsesəti/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại ('category', 'complicated', 'ceremony') rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "behave",
+            "B": "collapse",
+            "C": "abrupt",
+            "D": "promise"
+          },
+          "correct_answer": "D",
+          "explanation": "'promise' /ˈprɒmɪs/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('behave', 'collapse', 'abrupt') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Ethan: \"Give my best regards to your parents.\"\nJohn: \"______\"",
+          "options": {
+            "A": "My parents are the best.",
+            "B": "It's nice of you to say so.",
+            "C": "Thanks, I will.",
+            "D": "You don't have to do that."
+          },
+          "correct_answer": "C",
+          "explanation": "Đáp lại lời nhờ gửi lời hỏi thăm tới bố mẹ ('Give my best regards to your parents'), cách trả lời lịch sự và tự nhiên nhất là 'Thanks, I will.' (Cảm ơn, tôi sẽ chuyển lời).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "France has several wonderful public parks and ______ of the best art museums in the world.",
+          "options": {
+            "A": "any",
+            "B": "some",
+            "C": "much",
+            "D": "few"
+          },
+          "correct_answer": "B",
+          "explanation": "Trong câu khẳng định đi với danh từ đếm được số nhiều ('of the best art museums'), dùng 'some' (một số trong những bảo tàng nghệ thuật đẹp nhất thế giới).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "When I was young, I ______ in the park with my friends after school.",
+          "options": {
+            "A": "used to playing",
+            "B": "was playing",
+            "C": "used to play",
+            "D": "have played"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'used to + V nguyên thể' diễn tả thói quen trong quá khứ nay không còn nữa → 'used to play'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Jack's parents won't let him ______ out late at night.",
+          "options": {
+            "A": "staying",
+            "B": "to stay",
+            "C": "stayed",
+            "D": "stay"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'let + sb + V nguyên thể' (cho phép ai làm gì) → dùng 'stay'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "I love wearing baggy pants ______ they're so comfortable and stylish.",
+          "options": {
+            "A": "due to",
+            "B": "so",
+            "C": "because",
+            "D": "although"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau chỗ trống là mệnh đề chỉ nguyên nhân ('they're so comfortable and stylish') → dùng liên từ 'because'. ('due to' chỉ đi với cụm danh từ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Ao Dai, ______ is a traditional Vietnamese dress, can be made from a variety of materials.",
+          "options": {
+            "A": "which",
+            "B": "that",
+            "C": "whom",
+            "D": "whose"
+          },
+          "correct_answer": "A",
+          "explanation": "Trong mệnh đề quan hệ không xác định (sau dấu phẩy) thay thế cho danh từ chỉ vật ('Ao Dai'), dùng 'which' (không dùng 'that').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "You need to ______ your homework before watching TV.",
+          "options": {
+            "A": "take",
+            "B": "get",
+            "C": "give",
+            "D": "finish"
+          },
+          "correct_answer": "D",
+          "explanation": "'finish your homework' (hoàn thành bài tập về nhà) phù hợp nhất về nghĩa và cách kết hợp từ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "The Trung Sơn Hydropower Plant provides electricity ______ about 180,000 homes.",
+          "options": {
+            "A": "with",
+            "B": "from",
+            "C": "for",
+            "D": "by"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'provide something for somebody/something' (cung cấp cái gì cho ai/cái gì) → dùng giới từ 'for'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-2'>Taking good care of your pet is important. Here are some basic guidelines:</p><ul class='list-disc pl-5 space-y-1.5'><li>Always {{1}} your pet enough food and water.</li><li>Take your pet for a walk {{2}} day to keep them active.</li><li>If your pet is sick, {{3}} them to the vet as soon as possible.</li><li>{{4}} time to play with your pet to keep them happy.</li></ul>",
+      "passage_title": "Pet Care Guidelines",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "show",
+            "B": "hide",
+            "C": "give",
+            "D": "throw"
+          },
+          "correct_answer": "C",
+          "explanation": "'give your pet enough food and water' (cho thú cưng đủ thức ăn và nước uống) phù hợp nhất về nghĩa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "each",
+            "B": "every",
+            "C": "another",
+            "D": "that"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ chỉ thói quen hằng ngày: 'every day' (mỗi ngày).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "take",
+            "B": "send",
+            "C": "carry",
+            "D": "bring"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ 'take sb/sth to the vet' (đưa thú cưng đến bác sĩ thú y).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "Make",
+            "B": "Spend",
+            "C": "Lose",
+            "D": "Delay"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'make time to do something' (thu xếp/dành thời gian để làm gì) đi với 'to play'; còn 'spend time' phải đi với V-ing ('spend time playing').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>To prepare for an important exam, follow these steps. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Make sure to review all your notes and practice with sample questions.</p><p><b>b.</b> Create a study schedule that includes regular breaks to avoid burnout.</p><p><b>c.</b> Start studying well in advance to give yourself enough time to understand the material.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-c-b",
+            "B": "c-a-b",
+            "C": "b-c-a",
+            "D": "a-b-c"
+          },
+          "correct_answer": "B",
+          "explanation": "Trình tự hợp lý: (c) Bắt đầu học từ sớm để có đủ thời gian hiểu bài → (a) Ôn lại toàn bộ ghi chú và luyện đề mẫu → (b) Lập thời khóa biểu học kèm nghỉ ngơi đều đặn để tránh kiệt sức.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "A good night's sleep before the exam is also important for success.",
+            "B": "You should use different study techniques to find what works best for you.",
+            "C": "Joining a study group can be helpful for discussing difficult topics.",
+            "D": "Remember to stay positive and confident in your abilities."
+          },
+          "correct_answer": "A",
+          "explanation": "Sau các bước chuẩn bị ôn tập và nghỉ ngơi hợp lý, bước cuối cùng ngay trước kỳ thi là ngủ đủ giấc ('A good night's sleep before the exam is also important for success') giúp khép lại quy trình tự nhiên nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>The story of the English language is amazing. The language did not exist two thousand years ago. By 500 CE, there was a language called Englisc, {{1}} only about thirty thousand people spoke it. Nearly one thousand years later, at the time of Shakespeare, English was the language of about six million people. Most of them lived in Britain, {{2}} is the countries of England, Scotland and Wales. But English did not even reach the edges of Britain, because many people spoke other languages in Scotland and Wales.</p><p>From 1600 to now, people from Britain travelled all around the world and took their language with them. Today, about 375 million people speak English as {{3}} first language. Another billion people have English as a second language, and perhaps two billion use it in some way, for example, to buy or {{4}} things or to communicate on the internet.</p><p>The internet is, perhaps, the main {{5}} for the increase in the use of English in the last 20 years. Now, 80% of all communication through the internet is in English, and 95% {{6}} all articles for science magazines are in English. In most cases, the writers of the articles do not speak English as their first language.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "and",
+            "B": "but",
+            "C": "because",
+            "D": "so"
+          },
+          "correct_answer": "B",
+          "explanation": "Hai vế tương phản (đã tồn tại ngôn ngữ Englisc, nhưng chỉ khoảng 30.000 người nói) → dùng 'but'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "which",
+            "B": "what",
+            "C": "that",
+            "D": "where"
+          },
+          "correct_answer": "A",
+          "explanation": "Mệnh đề quan hệ không xác định sau dấu phẩy làm chủ ngữ cho động từ 'is' thay cho 'Britain' → dùng 'which'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "a",
+            "B": "some",
+            "C": "its",
+            "D": "their"
+          },
+          "correct_answer": "D",
+          "explanation": "Tính từ sở hữu tương ứng với chủ ngữ số nhiều 'about 375 million people' → 'their first language'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "use",
+            "B": "get",
+            "C": "sell",
+            "D": "have"
+          },
+          "correct_answer": "C",
+          "explanation": "Cặp động từ đối xứng quen thuộc: 'to buy or sell things' (mua hoặc bán đồ).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "why",
+            "B": "reason",
+            "C": "way",
+            "D": "result"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm danh từ 'the main reason for something' (lý do chính cho việc gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "of",
+            "B": "from",
+            "C": "for",
+            "D": "with"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc phần trăm + 'of' + danh từ: '95% of all articles' (95% tổng số bài báo).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "The man is my neighbour; he has three dogs.",
+          "options": {
+            "A": "The man whose dogs is he my neighbour.",
+            "B": "The man who has three dogs is my neighbour.",
+            "C": "The man who have three dogs is my neighbour.",
+            "D": "The man, that has three dogs is my neighbour."
+          },
+          "correct_answer": "B",
+          "explanation": "Dùng mệnh đề quan hệ xác định với 'who' thay cho 'The man' (số ít) nên động từ chia là 'has': 'The man who has three dogs is my neighbour.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "We must remember what happened in the past so that it will never happen again.",
+          "options": {
+            "A": "If we could remember the past, it would not happen again.",
+            "B": "Because we all tend to forget what happened in the past we do the same mistakes again.",
+            "C": "We couldn't remember what happened in the past so we did it again.",
+            "D": "In order not to repeat the past, we should certainly not forget what happened then."
+          },
+          "correct_answer": "D",
+          "explanation": "'so that it will never happen again' = 'In order not to repeat the past' (để không lặp lại quá khứ); 'must remember' = 'should certainly not forget'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Lan / fond / message / friends / because / it / more convenient / calling.",
+          "options": {
+            "A": "Lan is fond in messaging friends because it is more convenient than calling.",
+            "B": "Lan is fond of messaging friends because it is more convenient than calling.",
+            "C": "Lan is fond of message friends because it is the more convenient than calling.",
+            "D": "Lan is fond on messaging friends because it is more convenient than calling."
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'be fond of + V-ing' (thích làm gì) và so sánh hơn với tính từ dài 'more convenient than' → câu B đúng ngữ pháp.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Difficult / test / is, / students / should / try.",
+          "options": {
+            "A": "The more difficult the test is, the more students should try.",
+            "B": "The difficulter the test is, the more students should try.",
+            "C": "The most difficult the test is, the more students should try.",
+            "D": "More difficult the test is, the more students should try."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc so sánh kép 'The + so sánh hơn + S + V, the + so sánh hơn + S + V' với tính từ dài 'difficult' → 'The more difficult the test is, the more students should try.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": "/exam-media/f25-th-img09.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "Pedestrians should walk slowly.",
+            "B": "You should slow your speed and pay attention to pedestrians.",
+            "C": "Pedestrians will slow down the traffic.",
+            "D": "You should drive carefully because of slow pedestrians."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo ghi 'CAUTION – SLOW DOWN – PEDESTRIAN TRAFFIC' (Cảnh báo: Giảm tốc độ – có người đi bộ qua lại), nghĩa là người lái xe cần giảm tốc độ và chú ý người đi bộ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": "/exam-media/f25-th-img10.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Ms. Georgia's class will be on a different day.",
+            "B": "There is a new location for Ms. Georgia's class.",
+            "C": "Ms. Georgia will repair her room on Friday.",
+            "D": "Ms. Georgia isn't coming to school until Friday."
+          },
+          "correct_answer": "B",
+          "explanation": "Thông báo ghi phòng 3.1 đóng cửa để sửa chữa và các buổi học với cô Georgia chuyển sang phòng 4.1 cho đến thứ Sáu → lớp của cô Georgia có địa điểm mới.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Something exciting has happened in teenager Annika's life. She has changed how she spends her free time, and her story contains an important lesson for many young people.</p><p>Before Annika made the change, when she wasn't doing schoolwork or chores around the home, she went on social media, but she started feeling unhappy when she was doing this. Although she was talking to people most of the time she was online, she started to feel alone. She decided she had to do something about it.</p><p>Annika didn't call the people she met online her friends, and she didn't have any friends in the real world either. She spoke to some of the girls at her school, but she wasn't interested in their free-time activities. She felt that this was part of the problem, so she looked around for a club she could join after school. Finally, she joined an art club with people in her local area and also got a weekend job at a place which looked after pets when their owners were on holiday. The art club helped to bring out her creative side. And she not only got paid for her job, but it also led to her making the first real friend of her life, Carmen, another girl who helped out at the weekends.</p><p>Annika still goes online sometimes to visit the same sites as before, but she is usually too busy in her free time preparing a painting for the next meeting of the art club or looking after the dogs and cats.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-th16-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What change did Annika make in her free time?",
+          "options": {
+            "A": "She started playing video games.",
+            "B": "She joined an art club and got a weekend job.",
+            "C": "She went on social media more often.",
+            "D": "She stopped doing schoolwork."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu rõ: 'Finally, she joined an art club with people in her local area and also got a weekend job at a place which looked after pets...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-reading-q2",
+          "order_in_group": 2,
+          "prompt": "Why did Annika decide to change her free-time activities?",
+          "options": {
+            "A": "She wanted to make some real friends.",
+            "B": "The people she talked to online made her unhappy.",
+            "C": "She needed to earn some money at the weekends.",
+            "D": "The reason is not clear in the article."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2–3 cho thấy Annika cảm thấy cô đơn dù trò chuyện trực tuyến và không có bạn thực sự ngoài đời nên cô quyết định thay đổi để kết bạn thật sự.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What did Annika do to find new friends?",
+          "options": {
+            "A": "She started a social media group.",
+            "B": "She looked for a club to join.",
+            "C": "She ignored her classmates.",
+            "D": "She spent more time online."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu: 'so she looked around for a club she could join after school.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Who is Carmen in Annika's life?",
+          "options": {
+            "A": "A girl from her school",
+            "B": "Her online friend",
+            "C": "The first real friend she made",
+            "D": "Her art teacher"
+          },
+          "correct_answer": "C",
+          "explanation": "Đoạn 3 cho biết công việc cuối tuần đã giúp cô có 'the first real friend of her life, Carmen'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-reading-q5",
+          "order_in_group": 5,
+          "prompt": "What is the important lesson which the writer is talking about in this text?",
+          "options": {
+            "A": "It is not good to spend time on social media.",
+            "B": "People you meet online can never really be friends.",
+            "C": "Free-time activities should make you feel good.",
+            "D": "It's good to change your free-time activities regularly."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu chuyện của Annika nhấn mạnh rằng hoạt động lúc rảnh rỗi nên mang lại niềm vui và cảm xúc tích cực (cô vẫn thỉnh thoảng lên mạng, nhưng nay hạnh phúc hơn nhờ CLB mỹ thuật và công việc chăm sóc thú cưng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which statement is true according to the passage?",
+          "options": {
+            "A": "Annika used to spend a lot of time talking to friends on social media.",
+            "B": "Annika knew what some of the girls at school did in their free time.",
+            "C": "Annika met Carmen through the art club.",
+            "D": "Annika has stopped using social media."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nói Annika 'spoke to some of the girls at her school, but she wasn't interested in their free-time activities' → cô biết một số bạn nữ ở trường làm gì lúc rảnh (B đúng). A sai vì cô không coi người trên mạng là bạn; C sai vì gặp Carmen ở chỗ làm thêm cuối tuần; D sai vì cô vẫn thỉnh thoảng lên mạng.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-th16-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TH — Test 16",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Convenience stores are small shops that sell a variety of products and are usually open 24/7. People like to go to these stores because they are easy to find and quick to shop at. {{1}}. They sell snacks, drinks, basic groceries, and sometimes even toiletries. These stores are great for people who need to buy something quickly. {{2}}. For example, if someone runs out of milk or bread, they can just walk to the nearest convenience store. However, the prices in these stores can be a bit higher than in supermarkets. They are {{3}}. The convenience factor makes them popular, especially in busy cities. It's important for shoppers to remember that {{4}}.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "people pay more money because it is easy to get access",
+        "B": "They offer many essential items",
+        "C": "Many people use them for quick purchases",
+        "D": "not always the cheapest option"
+      },
+      "questions": [
+        {
+          "id": "f25-th16-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Câu sau liệt kê đồ ăn vặt, đồ uống, thực phẩm cơ bản, đồ dùng vệ sinh cá nhân → câu dẫn phù hợp là B ('They offer many essential items').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu trước nói về việc mua sắm nhanh, câu sau nêu ví dụ hết sữa/bánh mì thì đi bộ ra cửa hàng gần nhất → C ('Many people use them for quick purchases').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Sau 'They are' và câu trước nói giá cao hơn siêu thị → cụm bổ ngữ phù hợp là D ('not always the cheapest option').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-th16-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Sau 'remember that' cần một mệnh đề hoàn chỉnh tóm ý về sự tiện lợi đi kèm giá cao hơn → A ('people pay more money because it is easy to get access').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-TNR10",
+  "exam_title": "Đề Form 2025 (Times New Roman) — Đề số 10",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "Cac_de_Times_New_Roman.docx",
+  "groups": [
+    {
+      "id": "f25-tnr10-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "cloth<u>es</u>",
+            "B": "packag<u>es</u>",
+            "C": "experienc<u>es</u>",
+            "D": "recogniz<u>es</u>"
+          },
+          "correct_answer": "A",
+          "explanation": "Đuôi '-es' trong 'clothes' /kləʊðz/ phát âm là /z/; các từ còn lại ('packages', 'experiences', 'recognizes') phát âm là /ɪz/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "prof<u>i</u>cient",
+            "B": "b<u>i</u>lingual",
+            "C": "off<u>i</u>cial",
+            "D": "concentr<u>i</u>c"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 'i' gạch chân trong 'bilingual' /ˌbaɪˈlɪŋɡwəl/ phát âm là /aɪ/; còn trong 'proficient', 'official' và 'concentric' phát âm là /ɪ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "dictionary",
+            "B": "hilarious",
+            "C": "variety",
+            "D": "historical"
+          },
+          "correct_answer": "A",
+          "explanation": "'dictionary' /ˈdɪkʃənri/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('hilarious', 'variety', 'historical') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "clarity",
+            "B": "position",
+            "C": "domestic",
+            "D": "bilingual"
+          },
+          "correct_answer": "A",
+          "explanation": "'clarity' /ˈklærəti/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('position', 'domestic', 'bilingual') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "If you are ______ in English, you can speak it very well.",
+          "options": {
+            "A": "foreign",
+            "B": "complicated",
+            "C": "bilingual",
+            "D": "fluent"
+          },
+          "correct_answer": "D",
+          "explanation": "Cụm từ 'be fluent in + ngôn ngữ' nghĩa là nói trôi chảy, lưu loát ngôn ngữ nào đó.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "People in our city strongly support the ______ development of the government to protect the environment.",
+          "options": {
+            "A": "concentric",
+            "B": "sustainable",
+            "C": "domestic",
+            "D": "majestic"
+          },
+          "correct_answer": "B",
+          "explanation": "'sustainable development' (phát triển bền vững) phù hợp với mục tiêu bảo vệ môi trường.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "The village ______ we visited last summer was really impressive.",
+          "options": {
+            "A": "which",
+            "B": "where",
+            "C": "whose",
+            "D": "what"
+          },
+          "correct_answer": "A",
+          "explanation": "Ngoại động từ 'visited' cần tân ngữ trực tiếp chỉ vật ('The village') → dùng đại từ quan hệ 'which' (không dùng trạng từ 'where').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "Nam is asking Hoa for permission.\nNam: \"Can I use your bilingual dictionary?\"\nHoa: \"______\"",
+          "options": {
+            "A": "I don't think so.",
+            "B": "Don't mention it.",
+            "C": "You are welcome.",
+            "D": "Sure, go ahead."
+          },
+          "correct_answer": "D",
+          "explanation": "Đáp lại lời xin phép mượn từ điển ('Can I use...?') một cách lịch sự → 'Sure, go ahead.' (Chắc chắn rồi, cứ dùng đi).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "The teacher asked me ______ I had finished my homework.",
+          "options": {
+            "A": "if",
+            "B": "what",
+            "C": "for",
+            "D": "unless"
+          },
+          "correct_answer": "A",
+          "explanation": "Câu hỏi tường thuật dạng Yes/No dùng liên từ 'if' hoặc 'whether' → 'asked me if I had finished...'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "Son Doong Cave is famous for its magnificence. I wish I ______ it.",
+          "options": {
+            "A": "could came and explored",
+            "B": "can come and explore",
+            "C": "will come and explore",
+            "D": "could come and explore"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu ước cho hiện tại/tương lai: 'I wish I + could + V-nguyên thể' → 'could come and explore'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "Our students wanted to know whether ______ AI for their assignments.",
+          "options": {
+            "A": "could they use",
+            "B": "can they use",
+            "C": "they can use",
+            "D": "they could use"
+          },
+          "correct_answer": "D",
+          "explanation": "Câu hỏi gián tiếp sau 'wanted to know whether' phải giữ trật tự câu khẳng định (S + V) và lùi thì quá khứ ('can' → 'could') → 'they could use'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "They need ______ to enter the restricted area.",
+          "options": {
+            "A": "prohibition",
+            "B": "contribution",
+            "C": "permission",
+            "D": "occurrence"
+          },
+          "correct_answer": "C",
+          "explanation": "'need permission to enter the restricted area' (cần sự cho phép để đi vào khu vực hạn chế).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "announcement",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>We are excited to open our new English Language Center!</p><p>We offer courses for all levels, from beginners to advanced learners. Our friendly teachers will help you {{1}} speaking, listening, reading and writing.</p><p>{{2}} us now to enjoy special discounts and free trial classes. For more details, visit our website or call us at 0963499933. We are looking forward {{3}} you.</p><p>Let's start learning {{4}} in our new center!</p>",
+      "passage_title": "English Center Opening",
+      "passage_genre": "announcement",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "of",
+            "B": "at",
+            "C": "to",
+            "D": "with"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'help sb with sth' (giúp ai đó về kỹ năng/vấn đề gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Join",
+            "B": "Be involved",
+            "C": "Take part",
+            "D": "Participate"
+          },
+          "correct_answer": "A",
+          "explanation": "Chỉ có động từ 'Join' đi trực tiếp với tân ngữ 'us' mà không cần giới từ 'in' ('Join us now').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "meeting",
+            "B": "to meeting",
+            "C": "meet",
+            "D": "to meet"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'look forward to + V-ing' (mong đợi làm gì) → 'to meeting'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "each other",
+            "B": "one another",
+            "C": "together",
+            "D": "every another"
+          },
+          "correct_answer": "C",
+          "explanation": "'start learning together' (bắt đầu học cùng nhau); 'each other' và 'one another' cần giới từ 'with' đi kèm.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>Tourism has some negative impacts on the environment as well as our life. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> Furthermore, irresponsible tourism often disrupts local ecosystems and wildlife.</p><p><b>b.</b> One major issue is the littering of waste, which negatively affects the environment.</p><p><b>c.</b> Eventually, overcrowding in popular destinations strains local infrastructure and resources.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "a-b-c",
+            "B": "c-b-a",
+            "C": "c-a-b",
+            "D": "b-a-c"
+          },
+          "correct_answer": "D",
+          "explanation": "Trình tự liệt kê hợp lý theo từ nối: (b) 'One major issue is...' (vấn đề lớn đầu tiên) → (a) 'Furthermore...' (hơn nữa) → (c) 'Eventually...' (cuối cùng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "Therefore, sustainable tourism practices can help reduce these harmful effects.",
+            "B": "Finally, local governments should ban tourism in vulnerable areas.",
+            "C": "Last but not least, tourism is still an important economic driver despite its drawbacks.",
+            "D": "Last but not least, tourists must take responsibility for minimizing their environmental footprint."
+          },
+          "correct_answer": "A",
+          "explanation": "Sau khi liệt kê các tác động tiêu cực của du lịch (b–a–c), câu A dùng 'Therefore' đề xuất giải pháp du lịch bền vững để giảm thiểu 'these harmful effects' là câu kết mạch lạc nhất.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Adventure tours are great for people who like new experiences. They're {{1}} young, active people who want to do something different on their holidays. One of the main advantages is that you can see amazing places that are difficult to get to in other ways. {{2}}, if you go on a trekking tour in Nepal, you can visit remote villages that are only accessible on foot. If you travel with a small group of people and a guide, you can also learn a lot about the local culture. However, these tours aren't suitable for everyone. Some people might {{3}} and stressful.</p><p>In contrast, leisure tourism is perfect for people who just want to rest and relax on their holidays. You can {{4}} your days lying on the beach, swimming in the sea, or reading a book by the pool. It's also a good option if you have young children because there are often activities for kids. Leisure tourism is also {{5}} about different cultures and explore new places. However, it can be expensive as people want to choose luxury accommodations for {{6}}.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "ideally with",
+            "B": "ideality for",
+            "C": "ideal to",
+            "D": "ideal for"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'be ideal for sb' (lý tưởng cho ai đó).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "For example",
+            "B": "In instance",
+            "C": "In example",
+            "D": "With instance"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm từ đúng dùng để đưa ra ví dụ là 'For example' (hoặc 'For instance').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "find it tiring",
+            "B": "think it tired",
+            "C": "think it tiring",
+            "D": "find it tired"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'find + sth + adj' (thấy điều gì đó như thế nào); dùng tính từ đuôi '-ing' ('tiring') để miêu tả tính chất gây mệt mỏi của chuyến đi.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "get",
+            "B": "take",
+            "C": "use",
+            "D": "spend"
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc 'spend + thời gian + V-ing' → 'spend your days lying on the beach...'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "a great way to learn",
+            "B": "a great way to learning",
+            "C": "a way great to learn",
+            "D": "a way to learn great"
+          },
+          "correct_answer": "A",
+          "explanation": "Trật tự tính từ đứng trước danh từ + cấu trúc 'a way to V' → 'a great way to learn'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "relax",
+            "B": "to relax",
+            "C": "relaxation",
+            "D": "relaxed"
+          },
+          "correct_answer": "C",
+          "explanation": "Sau giới từ 'for' cần danh từ → 'for relaxation' (để thư giãn).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "\"Let's go for a walk. We've been working all day,\" said Joanna.",
+          "options": {
+            "A": "Joanna suggested going for a walk because they had been working all day.",
+            "B": "Joanna suggested going for a walk because she had been working all day.",
+            "C": "Joanna suggested on going for a walk although they had been working all day.",
+            "D": "Joanna suggested going for a walk because they have been working all day."
+          },
+          "correct_answer": "A",
+          "explanation": "'Let's + V' tường thuật bằng 'suggested + V-ing' ('going for a walk'); đổi 'We' → 'they' và lùi thì 'have been working' → 'had been working'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "We stayed at a hotel with a rooftop pool. Its view was incredible.",
+          "options": {
+            "A": "The incredible view from the pool made the hotel we stayed at unforgettable.",
+            "B": "The view from the pool, which was incredible, was the hotel we stayed at.",
+            "C": "With an incredible view, the rooftop pool was located at the hotel where we stayed at.",
+            "D": "We stayed at a hotel with a rooftop pool whose view was incredible."
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng đại từ quan hệ sở hữu 'whose' thay cho 'Its' để nối hai câu chính xác về ngữ pháp và nghĩa → D.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "other language / English / always / change / but / change / slowly",
+          "options": {
+            "A": "Like other languages, English is always changing, but it changes very slowly.",
+            "B": "Other languages like English is always changing, but it changes slowly.",
+            "C": "As other languages, English is always changing, but it change very slowly.",
+            "D": "Like other language, English is always changing, but it will change very slowly."
+          },
+          "correct_answer": "A",
+          "explanation": "'Like other languages' (Giống như các ngôn ngữ khác — sau 'other' là danh từ số nhiều), chủ ngữ số ít 'English' đi với 'is always changing' và 'it changes'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "You / shouldn't / look / the meaning / all the words / when reading / text.",
+          "options": {
+            "A": "You shouldn't look over the meaning all the words when reading a text.",
+            "B": "You shouldn't look into the meaning of all the word when reading a text.",
+            "C": "You shouldn't look up the meaning of all the words when reading a text.",
+            "D": "You shouldn't look after the meaning all the words while reading a text."
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm động từ 'look up' nghĩa là tra cứu từ điển; đi với giới từ 'of' và danh từ số nhiều 'all the words' → C.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": "/exam-media/tnr-017.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the message say?",
+          "options": {
+            "A": "Annie cooked a great meal last night.",
+            "B": "Annie went to her friend's house last night.",
+            "C": "Annie went to a restaurant last night.",
+            "D": "Annie invited her friends to her house last night."
+          },
+          "correct_answer": "B",
+          "explanation": "Annie nhắn cảm ơn vì bữa ăn tuyệt vời tối qua và nói 'Next time, you'll have to come over to my place!' → tối qua Annie đã đến ăn ở nhà bạn ('Annie went to her friend's house last night.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": "/exam-media/tnr-018.jpg",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What should the club members do?",
+          "options": {
+            "A": "Bring drinks for the picnic.",
+            "B": "Bring food to cook at the picnic.",
+            "C": "Take lots of photos at the picnic.",
+            "D": "Tell Tom if they want to go on the picnic."
+          },
+          "correct_answer": "B",
+          "explanation": "Email của Tom viết 'Bring something for the barbecue – drinks provided' → các thành viên câu lạc bộ cần mang đồ ăn để nướng BBQ ('Bring food to cook at the picnic.').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>People often talk about English as a global language or lingua franca. With more than 350 million people around the world speaking English as a first language and more than 430 million speaking it as a second language, there are English speakers in most countries around the world. Why is English so popular, though? And why has it become a global language?</p><p>People often call English the international language of business, and it's increasingly true as international trade and communication <b><u>expand</u></b> every year, bringing new countries into contact. Most multinational companies require a certain degree of English proficiency from potential employees so in order to get a position with a top company, more and more people are learning English.</p><p>If your ambitions lie in science or medicine, you can't neglect English either. Much of the technical terminology is based on English words, and if you want to learn about the latest developments and discoveries from around the world, you'll read about them in journals and research reports published in English, no matter whether the scientists who wrote them are from China or Norway.</p><p>If you want a career in travel, English is absolutely essential. As the international language of aviation, pilots and cabin crew all need to speak English. Even if you're not up in the air, speaking English <b><u>accurately</u></b> will ensure you are able to communicate with clients and suppliers all over the world.</p><p>So, what's stopping you from learning this global language? With all the English resources available on the internet and so many other English speakers around the world to practice with, there's never been a better time to start learning English. Pick up a book, learn a few words, or even start a course today and take your first steps towards becoming one of nearly 800 million English speakers in the world.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-tnr10-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the passage?",
+          "options": {
+            "A": "How the English language has developed.",
+            "B": "How many people speak English worldwide.",
+            "C": "Why English is a global language and its importance in various fields.",
+            "D": "The challenges learners face when learning English as a second language."
+          },
+          "correct_answer": "C",
+          "explanation": "Bài đọc giải thích vì sao tiếng Anh là ngôn ngữ toàn cầu và nêu vai trò quan trọng của nó trong nhiều lĩnh vực (kinh doanh, khoa học, y học, du lịch).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-reading-q2",
+          "order_in_group": 2,
+          "prompt": "Why are more and more people learning English?",
+          "options": {
+            "A": "To be hired by a top company.",
+            "B": "To make contact with foreigners.",
+            "C": "To study overseas and settle in a foreign country.",
+            "D": "To expand international trade."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 2 nêu rõ: 'in order to get a position with a top company, more and more people are learning English.'",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-reading-q3",
+          "order_in_group": 3,
+          "prompt": "The word <u>expand</u> is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "broaden",
+            "B": "widen",
+            "C": "weaken",
+            "D": "narrow"
+          },
+          "correct_answer": "D",
+          "explanation": "'expand' (mở rộng) trái nghĩa với 'narrow' (thu hẹp lại).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-reading-q4",
+          "order_in_group": 4,
+          "prompt": "Why is English important if you want to pursue a medical career?",
+          "options": {
+            "A": "Because all journals of the world are published in English.",
+            "B": "Because many medical terms are English.",
+            "C": "Because most medical research is written by English scientists.",
+            "D": "Because medicine conferences are often held in English."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 3 nêu: 'Much of the technical terminology is based on English words' → nhiều thuật ngữ chuyên ngành y học bắt nguồn từ tiếng Anh.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>accurately</u> is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "incorrectly",
+            "B": "untruthfully",
+            "C": "usefully",
+            "D": "exactly"
+          },
+          "correct_answer": "D",
+          "explanation": "'accurately' (một cách chính xác) đồng nghĩa với 'exactly'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following statements is NOT TRUE in the passage?",
+          "options": {
+            "A": "Speaking English fluently is necessary even if you are on the ground staff.",
+            "B": "There are nearly 800 million English speakers, both as first and second language.",
+            "C": "It's better to take online English classes than physical classes.",
+            "D": "You can learn English from online resources or other English speakers."
+          },
+          "correct_answer": "C",
+          "explanation": "Bài đọc chỉ nhắc đến việc có nhiều tài nguyên học tiếng Anh trên internet, không hề so sánh rằng lớp học trực tuyến tốt hơn lớp học trực tiếp → C không đúng theo bài.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-tnr10-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 TNR — Đề 10",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>When people speak different languages, {{1}}. They might not understand each other's words. This can make them feel confused or upset. For example, if one person says something, {{2}}, they might have a problem. {{3}} At the doctor's office, if a person cannot explain how they feel, the doctor might not know what is wrong. At work, if people do not understand each other, they might not do their job correctly.</p><p>However, there are ways to help. {{4}} Using apps to translate or asking someone to help can also make it easier to talk. Being patient and using easy words can help everyone understand better and have fewer problems.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "but the other person does not understand",
+        "B": "it can be hard to talk to each other",
+        "C": "Learning a few simple words in another language can make a big difference.",
+        "D": "These problems can happen in many places."
+      },
+      "questions": [
+        {
+          "id": "f25-tnr10-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau mệnh đề 'When people speak different languages,' cần mệnh đề chính nêu hậu quả → B ('it can be hard to talk to each other').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Nối vế điều kiện 'if one person says something,' tương phản với việc người kia không hiểu → A ('but the other person does not understand').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Hai câu liền sau nêu ví dụ ở phòng khám bác sĩ ('At the doctor's office') và nơi làm việc ('At work') → khớp với câu mở ý D ('These problems can happen in many places.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-tnr10-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Sau câu 'However, there are ways to help.' và trước câu 'Using apps ... can also make it easier' cần giải pháp đầu tiên → C ('Learning a few simple words in another language can make a big difference.').",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

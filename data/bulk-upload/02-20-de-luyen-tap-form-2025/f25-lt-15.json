@@ -1,0 +1,878 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT15",
+  "exam_title": "Đề luyện tập Form 2025 — Test 15",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt15-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "request<u>ed</u>",
+            "B": "perform<u>ed</u>",
+            "C": "intend<u>ed</u>",
+            "D": "upload<u>ed</u>"
+          },
+          "correct_answer": "B",
+          "explanation": "Đuôi '-ed' trong 'performed' phát âm là /d/, còn các từ khác (requested, intended, uploaded) phát âm là /ɪd/ (kết thúc bằng /t/ hoặc /d/).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "s<u>u</u>burb",
+            "B": "f<u>u</u>nction",
+            "C": "prod<u>u</u>ct",
+            "D": "foc<u>u</u>s"
+          },
+          "correct_answer": "D",
+          "explanation": "Chữ 'u' trong 'focus' /ˈfəʊkəs/ phát âm là /ə/, còn các từ khác (suburb, function, product) phát âm là /ʌ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "mature",
+            "B": "common",
+            "C": "social",
+            "D": "famous"
+          },
+          "correct_answer": "A",
+          "explanation": "'mature' /məˈtʃʊə(r)/ có trọng âm rơi vào âm tiết thứ 2; các từ còn lại (common, social, famous) rơi vào âm tiết thứ 1.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "quality",
+            "B": "explosion",
+            "C": "departure",
+            "D": "arrival"
+          },
+          "correct_answer": "A",
+          "explanation": "'quality' /ˈkwɒləti/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại (explosion, departure, arrival) rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "It's important for students to keep a ______ plan to revise for their exams effectively.",
+          "options": {
+            "A": "sensibly",
+            "B": "sensible",
+            "C": "sensitive",
+            "D": "sensitively"
+          },
+          "correct_answer": "B",
+          "explanation": "Cần tính từ bổ nghĩa cho 'plan': 'sensible' nghĩa là hợp lý, khôn ngoan (khác với 'sensitive' là nhạy cảm).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "By the time Jane ______ at the cinema yesterday, the film ______.",
+          "options": {
+            "A": "arrived / had started",
+            "B": "arrived / was started",
+            "C": "had arrived / started",
+            "D": "were arriving / started"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'By the time + S + V2/V-ed (quá khứ), S + had + V3/V-ed' diễn tả một sự việc đã xảy ra trước một thời điểm trong quá khứ.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "Nikola Tesla is renowned ______ his pioneering contributions to alternating current (AC) electricity and wireless communication.",
+          "options": {
+            "A": "in",
+            "B": "for",
+            "C": "to",
+            "D": "of"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc cố định: 'be renowned for sth' (nổi tiếng về điều gì).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "The noise from construction sites, ______ occurs during late hours, disturbs the residents in the area.",
+          "options": {
+            "A": "when",
+            "B": "where",
+            "C": "what",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ không xác định thay cho danh từ chỉ vật ('The noise from construction sites') làm chủ ngữ cho động từ 'occurs' → dùng 'which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "What a terrible trip! My luggage ______, so I had to spend more money than I expected.",
+          "options": {
+            "A": "was being lost",
+            "B": "had lost",
+            "C": "was lost",
+            "D": "lost"
+          },
+          "correct_answer": "C",
+          "explanation": "Chủ ngữ 'My luggage' chịu tác động (bị thất lạc) trong quá khứ → dùng bị động Quá khứ đơn 'was lost'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The Grand Suite Hotel is by far ______ hotel in Los Angeles.",
+          "options": {
+            "A": "the most expensive",
+            "B": "the expensive",
+            "C": "the more expensive",
+            "D": "most expensive"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm 'by far' đi kèm so sánh nhất ('the most + tính từ dài') → 'the most expensive'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "There aren't any airports near ______ hotel. ______ nearest one is 70 kilometers away.",
+          "options": {
+            "A": "the — A",
+            "B": "a — A",
+            "C": "a — The",
+            "D": "the — The"
+          },
+          "correct_answer": "D",
+          "explanation": "Vế 1 dùng 'the hotel' để chỉ khách sạn xác định đang ở; vế 2 dùng 'The' trước so sánh nhất 'nearest'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "Mike wishes that he ______ a career as a surgeon when he was 18.",
+          "options": {
+            "A": "would pursue",
+            "B": "had pursued",
+            "C": "pursued",
+            "D": "could pursue"
+          },
+          "correct_answer": "B",
+          "explanation": "Câu ước trái với sự thật trong quá khứ ('when he was 18'): 'S + wish(es) + S + had + V3/V-ed' → chọn 'had pursued'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ol class='list-decimal pl-5 space-y-1.5'><li>Stay calm and check if the outage {{1}} only your home or {{2}} entire area. Stay informed using a battery-powered radio for updates.</li><li>Turn {{3}} all electrical appliances to prevent power surges when power returns. Keep refrigerators and freezers closed to preserve food.</li><li>Use flashlights instead of candles to avoid fire risks. Avoid downed power lines and report them to the power company.</li><li>Take {{4}} to regulate body temperature in extreme weather conditions. Limit opening doors and windows.</li></ol>",
+      "passage_title": "WHAT TO DO DURING A POWER OUTAGE",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "effects",
+            "B": "affects",
+            "C": "effective",
+            "D": "effectively"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau chủ ngữ 'the outage' cần động từ mang nghĩa ảnh hưởng đến → 'affects'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "Ø",
+            "B": "a",
+            "C": "an",
+            "D": "the"
+          },
+          "correct_answer": "D",
+          "explanation": "Dùng mạo từ xác định 'the' trong cụm 'the entire area' (toàn bộ khu vực đó).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "off",
+            "B": "up",
+            "C": "on",
+            "D": "down"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm động từ 'turn off' (tắt tất cả thiết bị điện để tránh sốc điện khi có điện lại).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "safeguards",
+            "B": "defences",
+            "C": "precautions",
+            "D": "protections"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ cố định: 'take precautions' (thực hiện các biện pháp phòng ngừa).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>The morning sky was painted in soft shades of pink and orange as the sun began to rise. Maria sipped her coffee on the porch, enjoying the peaceful start to the day. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> After finishing her breakfast, she headed out for a walk in the nearby park.</p><p><b>b.</b> She had a long list of tasks ahead, but for now, everything felt calm and manageable.</p><p><b>c.</b> The fresh air and the sound of birds chirping helped her focus on her to-do list.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "B",
+          "explanation": "Trình tự hợp lý: Đang nhâm nhi cà phê tận hưởng buổi sáng yên bình → (b) dù có nhiều việc nhưng hiện tại mọi thứ thật bình yên → (a) ăn sáng xong thì ra công viên gần đó đi dạo → (c) không khí trong lành và tiếng chim ở công viên giúp cô tập trung vào danh sách việc cần làm.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "The trees swayed gently in the breeze, their leaves rustling softly like whispers in the quiet morning.",
+            "B": "She smiled as she passed by a group of children playing, their laughter echoing through the park.",
+            "C": "By the time she returned home, she was ready to tackle her to-do list with a positive attitude.",
+            "D": "Maria made a mental note to appreciate the simple joys in life as she looked at the sky."
+          },
+          "correct_answer": "C",
+          "explanation": "Câu C ('Khi trở về nhà, cô đã sẵn sàng giải quyết danh sách việc cần làm với thái độ tích cực') khép lại chuyến đi dạo và nối liền với 'her to-do list' ở câu c.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Nowadays, career choices and education for teenagers are major concerns for many parents; {{1}}, discussing the choices with their children should be done as soon as possible to keep communication open and honest. If your teens haven't figured things {{2}} yet, one thing that you should never do is panicking and putting too much pressure on them. You should remind them that there are many available options for the future. Feeling unsure what to do in the future doesn't mean that they can laze around as they'll never get back the wasted time. Teenagers must do something to get inspired to do more, {{3}} can help them find themselves on the way.</p><p>Teenagers can also find a career that suits their interest just by asking around. By interviewing or having {{4}} with distinct individuals about their careers, teenagers may find out interesting things that surprise them. Therefore, parents can {{5}} their children connect with their friends in professions that {{6}} with their children's interests. Sometimes it is better to hear from someone else than always from parents.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "however",
+            "B": "in spite of",
+            "C": "though",
+            "D": "thus"
+          },
+          "correct_answer": "D",
+          "explanation": "Trạng từ liên kết chỉ kết quả đứng giữa dấu chấm phẩy và dấu phẩy: lựa chọn nghề nghiệp là mối quan tâm lớn, vì vậy ('thus') cha mẹ nên sớm trao đổi với con.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "in",
+            "B": "out",
+            "C": "to",
+            "D": "of"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'figure out' có nghĩa là tìm ra, xác định rõ hướng đi / câu trả lời.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "who",
+            "B": "when",
+            "C": "which",
+            "D": "where"
+          },
+          "correct_answer": "C",
+          "explanation": "Mệnh đề quan hệ nối tiếp sau dấu phẩy thay thế cho cả mệnh đề phía trước → dùng 'which'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "ideas",
+            "B": "meals",
+            "C": "conversations",
+            "D": "problems"
+          },
+          "correct_answer": "C",
+          "explanation": "Cụm từ 'have conversations with sb about sth' (trò chuyện với ai về điều gì), song song với 'interviewing'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "help",
+            "B": "invite",
+            "C": "support",
+            "D": "encourage"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'help sb + V nguyên thể' ('help their children connect'); các động từ 'invite', 'encourage' phải đi với 'to-V'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "associate",
+            "B": "align",
+            "C": "compare",
+            "D": "liken"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm động từ 'align with sth' nghĩa là phù hợp với, khớp với (sở thích của con cái).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "People say that the old town was much quieter before the Industrial Revolution.",
+          "options": {
+            "A": "The old town was said to be much quieter before the Industrial Revolution.",
+            "B": "The old town is said to have been much quieter before the Industrial Revolution.",
+            "C": "The old town was said to having been much quieter before the Industrial Revolution.",
+            "D": "The old town is said to being much quieter before the Industrial Revolution."
+          },
+          "correct_answer": "B",
+          "explanation": "Bị động khách quan khi động từ tường thuật ở hiện tại ('say' → 'is said') và hành động được tường thuật ở quá khứ ('was' → 'to have been').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "\"Would you like to go out for dinner with me tonight, Jenny?\" Michael said.",
+          "options": {
+            "A": "Michael invited Jenny to go out for dinner with him that night.",
+            "B": "Michael warned Jenny to go out for dinner with him tonight.",
+            "C": "Michael reminded Jenny to go out for dinner with him that night.",
+            "D": "Michael advised Jenny to go out for dinner with him tonight."
+          },
+          "correct_answer": "A",
+          "explanation": "'Would you like to...?' là lời mời → tường thuật bằng 'invite sb to V' và đổi 'tonight' → 'that night'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "If / it / not be / for their support, we / not be able / complete the project on time.",
+          "options": {
+            "A": "If it wasn't for their support, we wouldn't be able to complete the project on time.",
+            "B": "If it wasn't for their support, we weren't able to complete the project on time.",
+            "C": "If it hadn't been for their support, we haven't been able to complete the project on time.",
+            "D": "If it hadn't been for their support, we wouldn't have been able to complete the project on time."
+          },
+          "correct_answer": "D",
+          "explanation": "Cấu trúc chuẩn câu điều kiện loại 3: 'If it hadn't been for + N, S + wouldn't have + V3/V-ed' (câu A dùng 'wasn't' thay vì 'weren't' theo chuẩn ngữ pháp).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "Hong Kong / often describe / concrete jungle / due to / dense population.",
+          "options": {
+            "A": "Hong Kong is often described as a concrete jungle due to its dense population.",
+            "B": "Hong Kong often describes to a concrete jungle due to its dense population.",
+            "C": "Hong Kong is often described to a concrete jungle due to it's dense population.",
+            "D": "Hong Kong often describes as a concrete jungle due to it's dense population."
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc bị động 'be described as + N' (được mô tả là...) và tính từ sở hữu 'its' (không viết nhầm thành 'it's').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": "/exam-media/f25-lt-img27.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "We leave some toys at the back of this room for children.",
+            "B": "Please don't leave any toys outside this room when you go.",
+            "C": "Remember to take your children's toys with you when you leave.",
+            "D": "You shouldn't leave this room without bringing any toys with you."
+          },
+          "correct_answer": "B",
+          "explanation": "Biển báo 'HOSPITAL WAITING ROOM — PLEASE PUT ALL CHILDREN'S TOYS BACK IN THIS ROOM BEFORE YOU LEAVE' yêu cầu đặt hết đồ chơi trở lại phòng này trước khi rời đi, tức là không để đồ chơi ở ngoài phòng khi ra về.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": "/exam-media/f25-lt-img28.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "To avoid being late, Ed should use a different route.",
+            "B": "Dennis suggests that it's quicker to go on the main road.",
+            "C": "If there's enough time, Lynn would like to see the match.",
+            "D": "Dennis says that there is no other route better than Drayton."
+          },
+          "correct_answer": "A",
+          "explanation": "Tin nhắn của Lynn báo lại lời Dennis khuyên Ed đừng đi đường chính đến Madingley vì có tai nạn sẽ trễ trận đấu, mà hãy đi qua Drayton thay thế → để tránh trễ giờ, Ed nên chọn tuyến đường khác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>People have lived in caves since the dawn of time. But if you're picturing a cold, damp and cramped space, you'll need to think again. In Spain, thousands of modern-day cave-dwellers call a hole in the ground their home and it's a better home than you thought. There are a large number of luxurious houses carved into the Andalucian mountains which offer more comfort than you might imagine.</p><p>Why do they choose to live in a cave? To begin with, cave houses are affordable, easy to heat in the winter and stay cool in the summer. Being carved into stone, their temperature does not fluctuate much and it is about 20 degrees Celsius throughout the year. Each home is unique. If you purchase a property which is allowed to be modified, it's easy to carve an extra shelf in the wall or even a whole new room.</p><p>However, you don't need such a spacious cave to feel the charm of a cave home. You can't feel that you are underground or feel locked up, even in some of the small-sized houses. Cave houses bring warmth and coziness, which is a unique selling point for many buyers. Most cave homes face the south to allow natural light to enter through the windows cut into the rock face. But due to the <b><u>ingenious</u></b> layout of many homes and the white walls, light is easily transmitted throughout. In areas further back, modern builders often use a system of normal mirrors to reflect natural light inside the house.</p><p>Cave houses are also surprisingly safe. They are not prone to fires or earthquakes and they do not tend to collapse. However, while deciding to choose this accommodation, you have to take into consideration a few factors. Ventilation is important for a cave home to breathe and prevent excess moisture which can lead to asthma attacks. Electricity is generally preferred over gas, but when gas fittings are provided, these tend to be closer to the front of the cave for safety reasons. As cave communities tend to be in small villages, a car is essential for getting around and nightlife is hard to find. Such homes are for those who prefer a quiet rural lifestyle, quaint cobbled backstreets and <b><u>breathtaking</u></b> views.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt15-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "Some reasons why the Spanish people live in caves",
+            "B": "An overview of modern cave houses in Spain",
+            "C": "Ways to ensure the safety of cave houses in Spain",
+            "D": "The differences between ancient and modern cave houses"
+          },
+          "correct_answer": "B",
+          "explanation": "Toàn bài cung cấp cái nhìn tổng quan về những ngôi nhà hang hiện đại ở Tây Ban Nha: tiện nghi, chi phí, nhiệt độ, thiết kế ánh sáng, độ an toàn và những điều cần cân nhắc khi sống ở đó.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-reading-q2",
+          "order_in_group": 2,
+          "prompt": "According to the passage, which of the following can be a benefit of living in a cave house in Spain?",
+          "options": {
+            "A": "Limited repairs to the design",
+            "B": "Frequent temperature fluctuations",
+            "C": "The feeling of being locked up",
+            "D": "Reasonable cost of living"
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 nêu rõ nhà hang có giá phải chăng ('affordable'), dễ sưởi ấm mùa đông và mát mẻ mùa hè → chi phí sinh hoạt hợp lý.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-reading-q3",
+          "order_in_group": 3,
+          "prompt": "According to the passage, what is the role of ventilation in cave houses in Spain?",
+          "options": {
+            "A": "To maintain a stable temperature throughout the year.",
+            "B": "To prevent excess moisture that can lead to health issues.",
+            "C": "To enhance natural light reflection inside cave houses.",
+            "D": "To ensure the amount of fresh air inside cave houses."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 4 nêu rõ: 'Ventilation is important for a cave home to breathe and prevent excess moisture which can lead to asthma attacks' (ngăn ẩm thừa gây hen suyễn).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The word <u>ingenious</u> in paragraph 3 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "clever",
+            "B": "creative",
+            "C": "dull",
+            "D": "resourceful"
+          },
+          "correct_answer": "C",
+          "explanation": "'ingenious' (thông minh, khéo léo, sáng tạo) trái nghĩa với 'dull' (tẻ nhạt, kém thông minh, đơn điệu).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>breathtaking</u> in paragraph 4 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "extremely beautiful",
+            "B": "surprisingly ordinary",
+            "C": "fairly simple",
+            "D": "slightly impressive"
+          },
+          "correct_answer": "A",
+          "explanation": "'breathtaking' (đẹp đến nghẹt thở, ngoạn mục) gần nghĩa nhất với 'extremely beautiful'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following statements is NOT true about modern cave houses?",
+          "options": {
+            "A": "They can offer a unique and cozy living environment.",
+            "B": "This accommodation is for those who want to live in city centers.",
+            "C": "Cave houses are generally safe from fires and earthquakes.",
+            "D": "Mirrors are often used to reflect natural light inside."
+          },
+          "correct_answer": "B",
+          "explanation": "Đoạn 4 khẳng định cộng đồng nhà hang thường ở các ngôi làng nhỏ, dành cho người thích lối sống nông thôn yên tĩnh ('quiet rural lifestyle'), nên câu B sai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt15-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 15",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Recent studies reveal that rising sea temperatures are severely damaging coral reefs worldwide. Research conducted by marine biologists at the Australian Institute of Marine Science indicates that coral bleaching events have increased in frequency and severity due to global warming. This phenomenon occurs when corals expel the symbiotic algae living in their tissues, {{1}}. {{2}} To mitigate this issue, scientists recommend reducing greenhouse gas emissions through policy changes and adopting sustainable practices, {{3}}. {{4}}. Addressing climate change proactively is crucial to preserving these vital ecosystems for future generations.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "such as reducing plastic use and supporting marine conservation efforts",
+        "B": "leading to a loss of color and vital nutrients",
+        "C": "The implications are dire: coral reefs, which support diverse marine ecosystems and protect coastlines, are at risk of collapse.",
+        "D": "Additionally, researchers advocate for the development of heat-resistant coral species to bolster reef resilience"
+      },
+      "questions": [
+        {
+          "id": "f25-lt15-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Cụm phân từ chỉ kết quả nối tiếp sau dấu phẩy khi san hô đẩy tảo cộng sinh ra ngoài → B ('leading to a loss of color and vital nutrients').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu hoàn chỉnh nêu hậu quả nghiêm trọng ngay trước 'To mitigate this issue...' → C ('The implications are dire: coral reefs, which support diverse marine ecosystems and protect coastlines, are at risk of collapse.').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Liệt kê ví dụ cho 'sustainable practices' → A ('such as reducing plastic use and supporting marine conservation efforts').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt15-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "Bổ sung thêm một giải pháp nghiên cứu ('Additionally, researchers advocate...') sau giải pháp giảm khí thải và lối sống bền vững → D.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}

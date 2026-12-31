@@ -1,0 +1,881 @@
+{
+  "schema_version": "1.0",
+  "content_type": "exam",
+  "exam_code": "F25-LT08",
+  "exam_title": "Đề luyện tập Form 2025 — Test 8",
+  "level": "thcs",
+  "scope": "both",
+  "source_file": "20_de_luyen_tap.docx",
+  "groups": [
+    {
+      "id": "f25-lt08-pron-1",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-pron-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "ve<u>h</u>icle",
+            "B": "<u>h</u>oliday",
+            "C": "be<u>h</u>avior",
+            "D": "<u>h</u>orror"
+          },
+          "correct_answer": "A",
+          "explanation": "Chữ 'h' trong 'vehicle' /ˈviːəkl/ là âm câm, còn trong 'holiday', 'behavior', 'horror' đều phát âm là /h/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-pron-2",
+      "section_type": "pronunciation",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-pron-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word whose underlined part differs from the other three in pronunciation.",
+          "options": {
+            "A": "<u>a</u>ctor",
+            "B": "p<u>a</u>rty",
+            "C": "b<u>a</u>ckpack",
+            "D": "p<u>a</u>ssage"
+          },
+          "correct_answer": "B",
+          "explanation": "Chữ 'a' trong 'party' /ˈpɑːti/ phát âm là /ɑː/, còn trong 'actor', 'backpack', 'passage' phát âm là /æ/.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-stress-1",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-stress-1-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "relative",
+            "B": "historic",
+            "C": "organic",
+            "D": "creative"
+          },
+          "correct_answer": "A",
+          "explanation": "'relative' /ˈrelətɪv/ có trọng âm rơi vào âm tiết thứ 1; các từ còn lại ('historic', 'organic', 'creative') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-stress-2",
+      "section_type": "stress",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-stress-2-q1",
+          "order_in_group": 1,
+          "prompt": "Choose the word that differs from the other three in the position of primary stress.",
+          "options": {
+            "A": "community",
+            "B": "development",
+            "C": "education",
+            "D": "activity"
+          },
+          "correct_answer": "C",
+          "explanation": "'education' /ˌedʒuˈkeɪʃn/ có trọng âm rơi vào âm tiết thứ 3; các từ còn lại ('community', 'development', 'activity') rơi vào âm tiết thứ 2.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-lf-1",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-lf-1-q1",
+          "order_in_group": 1,
+          "prompt": "Environmentalists all over the world ______ the rich and diverse wildlife of national parks for decades.",
+          "options": {
+            "A": "protected",
+            "B": "have protected",
+            "C": "will protect",
+            "D": "protects"
+          },
+          "correct_answer": "B",
+          "explanation": "Dấu hiệu 'for decades' (trong nhiều thập kỷ qua) chỉ hành động kéo dài từ quá khứ tới hiện tại → dùng thì Hiện tại hoàn thành 'have protected'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-lf-2",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-lf-2-q1",
+          "order_in_group": 1,
+          "prompt": "I wish I ______ trilingual in Vietnamese, English and Japanese ten years from now.",
+          "options": {
+            "A": "were",
+            "B": "am",
+            "C": "will be",
+            "D": "would be"
+          },
+          "correct_answer": "D",
+          "explanation": "Trạng ngữ 'ten years from now' diễn tả mong ước cho tương lai → câu ước loại tương lai dùng cấu trúc S + wish + S + would + V-inf ('would be').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-lf-3",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-lf-3-q1",
+          "order_in_group": 1,
+          "prompt": "In 1950, Alan Turing published his work, ______ eventually became The Turing Test, a tool to measure computer intelligence.",
+          "options": {
+            "A": "what",
+            "B": "who",
+            "C": "when",
+            "D": "which"
+          },
+          "correct_answer": "D",
+          "explanation": "Mệnh đề quan hệ không xác định (sau dấu phẩy) thay thế cho danh từ chỉ vật 'his work' làm chủ ngữ → dùng đại từ quan hệ 'which'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-lf-4",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-lf-4-q1",
+          "order_in_group": 1,
+          "prompt": "She was ______ at the number of extracurricular activities available at her high school.",
+          "options": {
+            "A": "surprising",
+            "B": "surprise",
+            "C": "surprised",
+            "D": "surprisingly"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc 'be surprised at sth' dùng tính từ đuôi '-ed' để diễn tả cảm xúc ngạc nhiên của con người ('She').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-lf-5",
+      "section_type": "language_focus",
+      "sub_type": "communication",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-lf-5-q1",
+          "order_in_group": 1,
+          "prompt": "- \"What's the matter? You're not listening to me.\"\n- \"______\"",
+          "options": {
+            "A": "Excuse me. I'm thinking of something else.",
+            "B": "I'm sorry. I have been thinking about something else.",
+            "C": "Excuse me. I'm still listening to you.",
+            "D": "I'm sorry. I have still been listening to you."
+          },
+          "correct_answer": "B",
+          "explanation": "Khi xin lỗi vì thiếu tập trung lắng nghe, ta dùng 'I'm sorry' (không dùng 'Excuse me') kèm lời giải thích tự nhiên 'I have been thinking about something else.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-lf-6",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-lf-6-q1",
+          "order_in_group": 1,
+          "prompt": "The more you donate to orphaned children, ______ support they receive for their basic needs and education.",
+          "options": {
+            "A": "more",
+            "B": "the most",
+            "C": "the more",
+            "D": "most"
+          },
+          "correct_answer": "C",
+          "explanation": "Cấu trúc so sánh kép: 'The more + S + V, the more + N + S + V' (Càng quyên góp nhiều, các em càng nhận được nhiều sự hỗ trợ).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-lf-7",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-lf-7-q1",
+          "order_in_group": 1,
+          "prompt": "______ her experiences and English skills, she was suitable for the job.",
+          "options": {
+            "A": "Although",
+            "B": "Due to",
+            "C": "Despite",
+            "D": "Because"
+          },
+          "correct_answer": "B",
+          "explanation": "Sau chỗ trống là cụm danh từ ('her experiences and English skills') chỉ nguyên nhân → dùng 'Due to' (Nhờ vào / Do).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-lf-8",
+      "section_type": "language_focus",
+      "sub_type": "grammar_vocab",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-lf-8-q1",
+          "order_in_group": 1,
+          "prompt": "She regrets not ______ more when she had the chance.",
+          "options": {
+            "A": "to travel",
+            "B": "travelling",
+            "C": "travel",
+            "D": "travelled"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc 'regret (not) + V-ing' diễn tả sự hối tiếc vì đã (không) làm việc gì trong quá khứ → 'travelling'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-short-cloze",
+      "section_type": "short_cloze",
+      "sub_type": "instructions",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<ul class='list-disc pl-5 space-y-1.5'><li><strong>Keep cool:</strong> use air conditioning or a fan, wear light and loose-fitting clothing, and keep skin wet, using a spray bottle or damp sponge and by {{1}} cool showers.</li><li><strong>Stay hydrated:</strong> during days {{2}} extreme heat, keep drinking water before you feel thirsty, especially if outdoors or performing physical activity.</li><li><strong>Check in with others:</strong> let family, friends and neighbours know you are OK or check in with those at {{3}} risk or who may need your support during days of extreme heat.</li><li><strong>Monitor</strong> the weather forecast and {{4}} Bureau of Meteorology Heatwave warnings online.</li></ul>",
+      "passage_title": "How to Cope and Stay Safe in Extreme Heat",
+      "passage_genre": "instructions",
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-short-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "making",
+            "B": "taking",
+            "C": "getting",
+            "D": "using"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ cố định: 'take a shower / take cool showers' (tắm nước mát).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-short-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "of",
+            "B": "in",
+            "C": "on",
+            "D": "at"
+          },
+          "correct_answer": "A",
+          "explanation": "Cụm danh từ 'days of extreme heat' (những ngày nắng nóng khắc nghiệt), cũng xuất hiện tương tự ở gạch đầu dòng thứ 3.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-short-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "lowered",
+            "B": "increased",
+            "C": "decreased",
+            "D": "enlarged"
+          },
+          "correct_answer": "B",
+          "explanation": "Cụm từ 'at increased risk' mang nghĩa có nguy cơ cao hơn (cần hỏi thăm những người dễ bị tổn thương khi nắng nóng).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-short-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "Ø",
+            "B": "a",
+            "C": "an",
+            "D": "the"
+          },
+          "correct_answer": "D",
+          "explanation": "Trước tên cơ quan/tổ chức chính thức có chữ 'of' ('Bureau of Meteorology') dùng mạo từ xác định 'the'.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-ordering",
+      "section_type": "ordering_pair",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p class='mb-3'>On a sunny afternoon, Jake decided to visit the local park. He brought his favorite book and found a quiet spot under a big oak tree. ______</p><div class='space-y-1.5 pl-3 border-l-2 border-indigo-200 text-slate-700'><p><b>a.</b> The squirrel quickly grabbed it and ran up the tree.</p><p><b>b.</b> Jake smiled and tossed a small piece of his sandwich to the squirrel.</p><p><b>c.</b> As he read, a curious squirrel came close, watching him from a distance.</p></div>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-ordering-q1",
+          "order_in_group": 1,
+          "prompt": "Put the sentences (a–c) in the correct order, then fill in the blank to make a logical text.",
+          "options": {
+            "A": "b-c-a",
+            "B": "b-a-c",
+            "C": "a-c-b",
+            "D": "c-b-a"
+          },
+          "correct_answer": "D",
+          "explanation": "Trình tự diễn biến hợp lý: (c) Trong lúc đọc sách, một chú sóc tò mò ('a curious squirrel') lại gần → (b) Jake mỉm cười ném mẩu bánh mì cho chú sóc ('the squirrel') → (a) Chú sóc chộp lấy mẩu bánh ('it') rồi chạy tót lên cây.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-ordering-q2",
+          "order_in_group": 2,
+          "prompt": "Choose the sentence that can end the text above most appropriately.",
+          "options": {
+            "A": "At the end, he went back home with a feeling of disappointment.",
+            "B": "After that, the squirrel came back down for another bite.",
+            "C": "Closing his book, Jake stood up and decided to go for a long walk.",
+            "D": "Laughing to himself, Jake continued reading, enjoying the peaceful day."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu D ('Cười thầm một mình, Jake tiếp tục đọc sách, tận hưởng ngày bình yên') khép lại câu chuyện một cách nhẹ nhàng và nhất quán với không khí vui vẻ của đoạn văn.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-long-cloze",
+      "section_type": "long_cloze",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Are some languages harder than others? To answer the question, the first thing we have to do is to {{1}} between babies learning their first language and adults learning a second language. For babies {{2}} their first language, no language is harder than the other. Babies all learn their first language in about the same period of time because learning a language is natural for all babies, like learning to walk. {{3}}, that changes if you already speak a language and are learning a second one. A language {{4}} is different to the one you already know is going to be harder than one that's quite similar {{5}} your first language.</p><p>Another reason why babies are so good at learning languages is that they have more time to do it. A teenager's brain or a grown-up's brain may still be {{6}} enough to learn another language, but as people get older, they're busy with school, work and friends. When babies are learning their first language or languages, they're spending hours every day practising.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-long-cloze-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": {
+            "A": "distinguish",
+            "B": "decide",
+            "C": "connect",
+            "D": "neglect"
+          },
+          "correct_answer": "A",
+          "explanation": "Cấu trúc 'distinguish between A and B' nghĩa là phân biệt giữa A và B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-long-cloze-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": {
+            "A": "which learn",
+            "B": "are learning",
+            "C": "learn",
+            "D": "who learn"
+          },
+          "correct_answer": "D",
+          "explanation": "Cần mệnh đề quan hệ bổ nghĩa cho danh từ chỉ người 'babies' → dùng 'who learn'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-long-cloze-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": {
+            "A": "Although",
+            "B": "Even though",
+            "C": "However",
+            "D": "In spite of"
+          },
+          "correct_answer": "C",
+          "explanation": "Đứng đầu câu, ngăn cách bởi dấu phẩy và biểu thị sự tương phản → dùng trạng từ liên kết 'However' (Tuy nhiên).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-long-cloze-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": {
+            "A": "who",
+            "B": "that",
+            "C": "where",
+            "D": "why"
+          },
+          "correct_answer": "B",
+          "explanation": "Đại từ quan hệ thay cho danh từ chỉ vật 'A language' làm chủ ngữ của mệnh đề quan hệ xác định → dùng 'that'.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-long-cloze-q5",
+          "order_in_group": 5,
+          "prompt": "Blank {{5}}",
+          "options": {
+            "A": "with",
+            "B": "to",
+            "C": "for",
+            "D": "from"
+          },
+          "correct_answer": "B",
+          "explanation": "Cấu trúc cố định: 'similar to sth' (tương tự với cái gì).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-long-cloze-q6",
+          "order_in_group": 6,
+          "prompt": "Blank {{6}}",
+          "options": {
+            "A": "stubborn",
+            "B": "resistant",
+            "C": "gentle",
+            "D": "flexible"
+          },
+          "correct_answer": "D",
+          "explanation": "'flexible enough to learn another language' nghĩa là não bộ vẫn đủ linh hoạt để học thêm một ngôn ngữ khác.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-trans-1",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-trans-1-q1",
+          "order_in_group": 1,
+          "prompt": "The government will install solar panels to generate additional electricity for the city.",
+          "options": {
+            "A": "Solar panels will installed to generate additional electricity to the city.",
+            "B": "Additional electricity will be installed with solar panels for the city.",
+            "C": "Additional electricity will generated to the city by solar panels.",
+            "D": "Solar panels will be installed to generate additional electricity for the city."
+          },
+          "correct_answer": "D",
+          "explanation": "Câu bị động thì Tương lai đơn: S + will + be + V3/ed → 'Solar panels will be installed to generate additional electricity for the city.'",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-trans-2",
+      "section_type": "sentence_transform",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-trans-2-q1",
+          "order_in_group": 1,
+          "prompt": "\"Has Jack ever gone hiking before?\" Helen asked.",
+          "options": {
+            "A": "Helen asked Jack if he has ever gone hiking before.",
+            "B": "Helen asked whether Jack ever went hiking before.",
+            "C": "Helen asked whether Jack had ever gone hiking before.",
+            "D": "Helen asked Jack if he had ever gone hiking before."
+          },
+          "correct_answer": "C",
+          "explanation": "Helen hỏi người khác về Jack (ngôi thứ ba: 'Has Jack...'), không phải hỏi trực tiếp Jack (nên D sai); lùi thì Hiện tại hoàn thành ('Has ... gone') sang Quá khứ hoàn thành ('had ... gone') → chọn C.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-build-1",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-build-1-q1",
+          "order_in_group": 1,
+          "prompt": "Mars / rocky planet / Earth / have mountains and canyons / its surface.",
+          "options": {
+            "A": "The Mars, a rocky planet as the Earth, has had mountains and canyons in its surface.",
+            "B": "Mars, a rocky planet like Earth, has mountains and canyons on its surface.",
+            "C": "Mars, a rocky planet as Earth, had mountains and canyons below its surface.",
+            "D": "The Mars, a rocky planet like Earth, will have mountains and canyons to its surface."
+          },
+          "correct_answer": "B",
+          "explanation": "Tên hành tinh 'Mars' và 'Earth' không dùng 'the'; dùng 'like Earth' (giống như Trái Đất), thì Hiện tại đơn 'has' cho sự thật khoa học, và giới từ 'on its surface' (trên bề mặt).",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-build-2",
+      "section_type": "sentence_building",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-build-2-q1",
+          "order_in_group": 1,
+          "prompt": "English / become / universal means of communication / numerous varieties.",
+          "options": {
+            "A": "English became an universal means of communication with numerous varieties.",
+            "B": "English becomes the universal means of communication with numerous varieties.",
+            "C": "English has become a universal means of communication with numerous varieties.",
+            "D": "English has became universal means of communication with numerous varieties."
+          },
+          "correct_answer": "C",
+          "explanation": "Thì Hiện tại hoàn thành 'has become' diễn tả sự phát triển đến nay; trước 'universal' /ˌjuːnɪˈvɜːsl/ (bắt đầu bằng phụ âm /j/) dùng mạo từ 'a' (không dùng 'an').",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-sign-1",
+      "section_type": "sign_notice",
+      "sub_type": "sign",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": {
+        "title": "SPECIAL OFFER!",
+        "body": "If you use the swimming pool ten times in one month, you can attend one Water Fitness Class free of charge!"
+      },
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-sign-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the sign say?",
+          "options": {
+            "A": "The water fitness classes are free to people who swim ten times in a month.",
+            "B": "The swimming pool is free to people who go to the Water Fitness Classes.",
+            "C": "This month, you can use the swimming pool ten times without paying.",
+            "D": "You can go freely to Water Fitness Classes if you use the swimming pool for ten months."
+          },
+          "correct_answer": "A",
+          "explanation": "Biển ưu đãi thông báo nếu bạn sử dụng hồ bơi 10 lần trong 1 tháng thì được tham dự lớp Water Fitness miễn phí → khớp với phương án A.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-notice-1",
+      "section_type": "sign_notice",
+      "sub_type": "notice",
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": "/exam-media/f25-lt-img15.png",
+      "notice_box": null,
+      "passage_html": null,
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-notice-1-q1",
+          "order_in_group": 1,
+          "prompt": "What does the notice say?",
+          "options": {
+            "A": "Customers must go to the bar after paying.",
+            "B": "Customers have to go to the bar first.",
+            "C": "Customers must pay before choosing a table.",
+            "D": "Customers have to find a table first."
+          },
+          "correct_answer": "D",
+          "explanation": "Thông báo ghi 'Please choose a table number before ordering at the bar' nghĩa là khách hàng phải chọn/tìm bàn trước khi đến quầy bar gọi món và thanh toán.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-reading",
+      "section_type": "reading_comp",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Cruises are becoming more and more popular, with around 20 million passengers per year now enjoying holidays on luxury ships. Many people see a cruise as the perfect way to sit back, do nothing, and enjoy time off work. Everything you could possibly need is within easy reach. On board, there are shops, theatres, cinemas, swimming pools and leisure centres. There are more facilities, in fact, than most towns offer their residents. Therefore, it's easy to see why they are so popular. But what is the effect of this trend?</p><p>Cruise ships are often huge, with the biggest ones carrying up to 6,000 passengers. Moving such large vehicles requires enormous engines, which burn as much as 300,000 litres of fuel a day. One scientist has calculated that cruise ships create as much pollution as 5 million cars going over the same distance. Because they are out at sea, they also burn fuel that isn't allowed on land. Unfortunately, no government has control over the amount of air pollution out at sea. Cruises also produce huge amounts of rubbish, and cruise ships aren't usually good at recycling. Waste water from showers and toilets is usually poured directly into the sea — as much per day as from a small town. Waste food from restaurants isn't put into the sea, but still causes problems when it is <b><u>brought back</u></b> to land.</p><p>Cruise ships also cause difficulties in the cities where they stop. Popular destinations can get five or six ships per day, with thousands of tourists at a time. It appears to be a benefit for restaurants; however, restaurant owners complain that the visitors look around for a few hours and then return to their ship to eat. What's more, the crowds can put off other tourists, who complain that the streets are too busy. Some towns have <b><u>banned</u></b> cruise ships or put a limit on the number that can stop at the same time. People who care about the environment worry that as the cruise industry continues to grow, the issues for our planet will, too.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": null,
+      "questions": [
+        {
+          "id": "f25-lt08-reading-q1",
+          "order_in_group": 1,
+          "prompt": "What is the main idea of the reading passage?",
+          "options": {
+            "A": "Benefits of cruise ships on local people",
+            "B": "Negative impacts of cruise ships",
+            "C": "Services that cruise ships often offer",
+            "D": "Reasons why cruise ships are popular"
+          },
+          "correct_answer": "B",
+          "explanation": "Phần lớn bài đọc tập trung phân tích những tác động tiêu cực của tàu du lịch hạng sang đối với môi trường (nhiên liệu, ô nhiễm không khí, rác thải, nước thải) và các thành phố điểm đến → chọn B.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-reading-q2",
+          "order_in_group": 2,
+          "prompt": "According to the passage, which of the following can be an activity for passengers on cruise ships?",
+          "options": {
+            "A": "Recycling a huge amount of rubbish",
+            "B": "Visiting some historical landmarks",
+            "C": "Putting waste food into the sea",
+            "D": "Using the facilities on board"
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 1 nêu trên tàu có đầy đủ cửa hàng, nhà hát, rạp chiếu phim, hồ bơi, trung tâm giải trí để hành khách sử dụng ('Using the facilities on board').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-reading-q3",
+          "order_in_group": 3,
+          "prompt": "What happens with the waste products on cruise ships?",
+          "options": {
+            "A": "Leftover food is frequently thrown into the ocean.",
+            "B": "Most cruise ships recycle their own waste products.",
+            "C": "The waste products are transported back to shore.",
+            "D": "A huge amount of the wastewater won't be recycled."
+          },
+          "correct_answer": "D",
+          "explanation": "Đoạn 2 cho biết các tàu du lịch không giỏi tái chế và lượng nước thải khổng lồ (tương đương một thị trấn nhỏ mỗi ngày) thường bị đổ thẳng ra biển mà không được tái chế → chọn D.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-reading-q4",
+          "order_in_group": 4,
+          "prompt": "The phrase <u>brought back</u> in paragraph 2 is OPPOSITE in meaning to ______.",
+          "options": {
+            "A": "removed",
+            "B": "detached",
+            "C": "returned",
+            "D": "restored"
+          },
+          "correct_answer": "A",
+          "explanation": "'brought back' (mang trở lại / đưa về) trái nghĩa với 'removed' (lấy đi / loại bỏ); còn 'returned' và 'restored' đều gần nghĩa.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-reading-q5",
+          "order_in_group": 5,
+          "prompt": "The word <u>banned</u> in paragraph 3 is CLOSEST in meaning to ______.",
+          "options": {
+            "A": "convinced",
+            "B": "allowed",
+            "C": "proposed",
+            "D": "forbidden"
+          },
+          "correct_answer": "D",
+          "explanation": "'banned' (bị cấm) đồng nghĩa với 'forbidden' (nghiêm cấm).",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-reading-q6",
+          "order_in_group": 6,
+          "prompt": "Which of the following statements is NOT true about large cruise ships?",
+          "options": {
+            "A": "They can supply facilities for both town's residents and its passengers.",
+            "B": "Only a number of cruise ships can visit certain towns at the same time.",
+            "C": "The amount of pollution from this vehicle is equal to that of five million cars.",
+            "D": "Their engines can consume about 300,000 liters of fuel daily."
+          },
+          "correct_answer": "A",
+          "explanation": "Đoạn 1 chỉ so sánh tiện ích trên tàu nhiều hơn phần lớn các thị trấn cung cấp cho cư dân, chứ tàu du lịch KHÔNG cung cấp tiện ích cho cư dân thị trấn → câu A sai.",
+          "shuffle_options": true
+        }
+      ]
+    },
+    {
+      "id": "f25-lt08-removed",
+      "section_type": "removed_phrases",
+      "sub_type": null,
+      "source_exam": "Form 2025 LT — Test 8",
+      "media_url": null,
+      "notice_box": null,
+      "passage_html": "<p>Research shows that long-term exposure to air pollution significantly harms human health. Studies have found that pollutants like fine particulate matter (PM2.5) can enter the lungs and bloodstream, {{1}}. The World Health Organization (WHO) reports that millions of deaths each year are linked to air pollution, {{2}}. {{3}} Governments can implement stricter air quality regulations and promote the use of cleaner energy alternatives. {{4}} By taking collective action, we can lower pollution levels and improve public health globally.</p>",
+      "passage_title": null,
+      "passage_genre": null,
+      "shared_options": {
+        "A": "with vulnerable groups like children and the elderly at higher risk",
+        "B": "leading to respiratory and cardiovascular diseases",
+        "C": "Additionally, individuals can contribute by using public transport, reducing car use, and supporting green initiatives.",
+        "D": "This data highlights the need for urgent action to reduce emissions from vehicles, factories, and other sources."
+      },
+      "questions": [
+        {
+          "id": "f25-lt08-removed-q1",
+          "order_in_group": 1,
+          "prompt": "Blank {{1}}",
+          "options": null,
+          "correct_answer": "B",
+          "explanation": "Sau dấu phẩy cần cụm phân từ chỉ hệ quả của việc bụi mịn PM2.5 xâm nhập vào phổi và máu → chọn B ('dẫn đến các bệnh hô hấp và tim mạch').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-removed-q2",
+          "order_in_group": 2,
+          "prompt": "Blank {{2}}",
+          "options": null,
+          "correct_answer": "A",
+          "explanation": "Bổ sung thông tin sau báo cáo của WHO về hàng triệu ca tử vong do ô nhiễm không khí → chọn A ('với các nhóm dễ tổn thương như trẻ em và người cao tuổi có nguy cơ cao hơn').",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-removed-q3",
+          "order_in_group": 3,
+          "prompt": "Blank {{3}}",
+          "options": null,
+          "correct_answer": "D",
+          "explanation": "'This data' nối trực tiếp với số liệu WHO vừa nêu ở câu trước và mở ý cho các giải pháp hành động khẩn cấp tiếp theo → chọn D.",
+          "shuffle_options": true
+        },
+        {
+          "id": "f25-lt08-removed-q4",
+          "order_in_group": 4,
+          "prompt": "Blank {{4}}",
+          "options": null,
+          "correct_answer": "C",
+          "explanation": "Câu trước nói về giải pháp của chính phủ ('Governments can...'), câu tiếp theo bổ sung vai trò của mỗi cá nhân ('Additionally, individuals can contribute...') để dẫn tới 'collective action' → chọn C.",
+          "shuffle_options": true
+        }
+      ]
+    }
+  ]
+}
