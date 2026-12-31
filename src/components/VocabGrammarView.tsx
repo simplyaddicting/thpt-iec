@@ -672,32 +672,6 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
     },
   ];
 
-  // Illuminate each whole row proportionally as the pointer approaches it
-  const handleProximityMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    const rows = e.currentTarget.querySelectorAll<HTMLElement>('.prox-row');
-    const { clientX, clientY } = e;
-    const radius = 150;
-    for (let i = 0; i < rows.length; i += 1) {
-      const row = rows[i];
-      const rect = row.getBoundingClientRect();
-      const dx =
-        clientX < rect.left ? rect.left - clientX : clientX > rect.right ? clientX - rect.right : 0;
-      const dy =
-        clientY < rect.top ? rect.top - clientY : clientY > rect.bottom ? clientY - rect.bottom : 0;
-      const dist = Math.hypot(dx, dy);
-      const t = Math.max(0, 1 - dist / radius);
-      const intensity = t * t;
-      row.style.setProperty('--prox', intensity.toFixed(3));
-    }
-  };
-
-  const handleProximityLeave = (e: React.MouseEvent<HTMLDivElement>) => {
-    const rows = e.currentTarget.querySelectorAll<HTMLElement>('.prox-row');
-    for (let i = 0; i < rows.length; i += 1) {
-      rows[i].style.removeProperty('--prox');
-    }
-  };
-
   return (
     <div className="space-y-6 animate-enter">
       {/* Header & Progress Banner */}
@@ -806,11 +780,7 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
         <>
           {/* TAB 1: VOCAB FLASHCARD DECKS */}
           {subTab === 'vocab' && (
-            <div
-              className="prox-list flex flex-col gap-2.5"
-              onMouseMove={handleProximityMove}
-              onMouseLeave={handleProximityLeave}
-            >
+            <div className="prox-list flex flex-col gap-2.5">
               {decks.length === 0 ? (
                 <div className="p-8 rounded-3xl bg-paper-card border border-hairline text-center text-sm text-ink-muted">
                   Chưa có chủ đề từ vựng nào. Quản trị viên có thể đăng hàng loạt trong mục Quản trị &amp; Bulk Upload.
@@ -828,7 +798,7 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
                       className="prox-row group rounded-2xl bg-paper-card border border-hairline px-4 sm:px-5 py-3.5 flex items-center justify-between gap-4"
                     >
                       <div className="min-w-0 flex items-center gap-3">
-                        <span className="font-mono text-xs font-bold text-ink-muted w-6 shrink-0 tabular-nums">
+                        <span className="font-mono text-xs font-bold text-ink-muted group-hover:text-accent transition-colors w-6 shrink-0 tabular-nums">
                           {String(idx + 1).padStart(2, '0')}
                         </span>
                         <h3
@@ -878,11 +848,7 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
 
           {/* TAB 2: INTERACTIVE GRAMMAR POSTS */}
           {subTab === 'grammar' && (
-            <div
-              className="prox-list flex flex-col gap-2.5"
-              onMouseMove={handleProximityMove}
-              onMouseLeave={handleProximityLeave}
-            >
+            <div className="prox-list flex flex-col gap-2.5">
               {lessons.length === 0 ? (
                 <div className="p-8 rounded-3xl bg-paper-card border border-hairline text-center text-sm text-ink-muted">
                   Chưa có bài học ngữ pháp nào. Quản trị viên có thể đăng hàng loạt bằng JSON chuẩn hóa.
@@ -898,7 +864,7 @@ export const VocabGrammarView: React.FC<VocabGrammarViewProps> = ({
                       className="prox-row group rounded-2xl bg-paper-card border border-hairline px-4 sm:px-5 py-3.5 flex items-center justify-between gap-4"
                     >
                       <div className="min-w-0 flex items-center gap-3">
-                        <span className="font-mono text-xs font-bold text-ink-muted w-6 shrink-0 tabular-nums">
+                        <span className="font-mono text-xs font-bold text-ink-muted group-hover:text-accent transition-colors w-6 shrink-0 tabular-nums">
                           {String(idx + 1).padStart(2, '0')}
                         </span>
                         <h3

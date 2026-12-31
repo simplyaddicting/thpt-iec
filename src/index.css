@@ -341,40 +341,55 @@ html.dark {
 }
 
 /* ============================================================================
-   Whole-Row Proximity Illumination (Vocab Flashcard & Interactive Grammar)
-   The entire item lights up smoothly as the cursor approaches it (no cursor spot).
+   Single-Row Focus Glow + Rotating Border Wheel (Vocab & Interactive Grammar)
+   Only the hovered/focused item lights up so it stands out unmistakably.
    ============================================================================ */
+@property --beam-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes proxBeamSpin {
+  from {
+    --beam-angle: 0deg;
+  }
+  to {
+    --beam-angle: 360deg;
+  }
+}
+
 .prox-row {
   position: relative;
   transition:
-    transform 200ms var(--ease-out),
-    box-shadow 220ms var(--ease-out),
+    opacity 200ms var(--ease-out),
+    transform 220ms var(--ease-out),
+    box-shadow 240ms var(--ease-out),
     border-color 220ms var(--ease-out);
-  box-shadow: 0 6px 22px -6px rgb(var(--c-accent) / calc(var(--prox, 0) * 0.24));
 }
 
-html.dark .prox-row {
-  box-shadow: 0 0 24px -4px rgb(var(--c-accent) / calc(var(--prox, 0) * 0.34));
+.prox-list:hover .prox-row:not(:hover):not(:focus-within) {
+  opacity: 0.72;
 }
 
 .prox-row::before,
 .prox-row::after {
   content: '';
   position: absolute;
-  inset: 0;
   border-radius: inherit;
   pointer-events: none;
-  opacity: var(--prox, 0);
+  opacity: 0;
   transition: opacity 220ms var(--ease-out);
 }
 
-/* Uniform whole-item surface illumination */
+/* Soft illuminated fill on hovered row only */
 .prox-row::before {
+  inset: 0;
   background: linear-gradient(
     90deg,
-    rgb(var(--c-accent) / 0.12) 0%,
-    rgb(var(--c-accent) / 0.06) 65%,
-    rgb(var(--c-pop) / 0.08) 100%
+    rgb(var(--c-accent) / 0.1) 0%,
+    rgb(var(--c-accent) / 0.04) 65%,
+    rgb(var(--c-pop) / 0.07) 100%
   );
   z-index: 0;
 }
@@ -382,30 +397,73 @@ html.dark .prox-row {
 html.dark .prox-row::before {
   background: linear-gradient(
     90deg,
-    rgb(var(--c-accent) / 0.24) 0%,
-    rgb(var(--c-accent) / 0.13) 65%,
-    rgb(var(--c-pop) / 0.13) 100%
+    rgb(var(--c-accent) / 0.2) 0%,
+    rgb(var(--c-accent) / 0.1) 65%,
+    rgb(var(--c-pop) / 0.12) 100%
   );
 }
 
-/* Uniform whole-item luminous border ring */
+/* Luminous rotating border wheel around hovered row only */
 .prox-row::after {
-  box-shadow:
-    inset 0 0 0 1.5px rgb(var(--c-accent) / 0.62),
-    inset 0 1px 0 rgb(255 255 255 / 0.45);
+  inset: -1px;
+  padding: 2px;
+  background: conic-gradient(
+    from var(--beam-angle),
+    rgb(var(--c-accent) / 0.35) 0deg,
+    rgb(var(--c-accent) / 0.95) 45deg,
+    rgb(var(--c-pop) / 0.95) 85deg,
+    rgb(var(--c-accent) / 0.95) 125deg,
+    rgb(var(--c-accent) / 0.35) 180deg,
+    rgb(var(--c-accent) / 0.3) 360deg
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
   z-index: 1;
 }
 
 html.dark .prox-row::after {
-  box-shadow:
-    inset 0 0 0 1.5px rgb(var(--c-accent) / 0.8),
-    inset 0 1px 0 rgb(255 255 255 / 0.16);
+  background: conic-gradient(
+    from var(--beam-angle),
+    rgb(var(--c-accent) / 0.42) 0deg,
+    rgb(var(--c-accent) / 1) 42deg,
+    rgb(224 242 254 / 0.98) 72deg,
+    rgb(var(--c-pop) / 0.95) 102deg,
+    rgb(var(--c-accent) / 0.42) 155deg,
+    rgb(var(--c-accent) / 0.36) 360deg
+  );
 }
 
 .prox-row:hover,
 .prox-row:focus-within {
-  --prox: 1;
+  opacity: 1;
+  border-color: transparent;
   transform: translateY(-1px);
+  box-shadow: 0 8px 24px -6px rgb(var(--c-accent) / 0.28);
+}
+
+html.dark .prox-row:hover,
+html.dark .prox-row:focus-within {
+  box-shadow:
+    0 0 26px -4px rgb(var(--c-accent) / 0.44),
+    0 8px 20px -8px rgb(0 0 0 / 0.5);
+}
+
+.prox-row:hover::before,
+.prox-row:focus-within::before,
+.prox-row:hover::after,
+.prox-row:focus-within::after {
+  opacity: 1;
+}
+
+.prox-row:hover::after,
+.prox-row:focus-within::after {
+  animation: proxBeamSpin 2.6s linear infinite;
 }
 
 .prox-row > * {
@@ -420,7 +478,8 @@ html.dark .prox-row::after {
   .lp-orbit-slow,
   .lp-mascot-float,
   .lp-satellite-float,
-  .fc-swap {
+  .fc-swap,
+  .prox-row::after {
     animation: none !important;
   }
   .lp-reveal,
@@ -432,11 +491,11 @@ html.dark .prox-row::after {
   .prox-row::after {
     transition: none !important;
     transform: none !important;
-    opacity: 1 !important;
   }
-  .prox-row::before,
-  .prox-row::after {
-    display: none;
+  .lp-reveal,
+  .lp-collapse,
+  .lp-card {
+    opacity: 1 !important;
   }
   .fc-card[data-flipped='true'] .fc-face-front {
     display: none;
