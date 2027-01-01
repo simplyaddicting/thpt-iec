@@ -2,14 +2,11 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
-  BookOpen,
   CheckCircle2,
-  Clock,
   Compass,
   Crown,
   FileText,
   Lock,
-  Play,
   Sparkles,
 } from 'lucide-react';
 import { api } from '../api/client';
@@ -45,10 +42,7 @@ const READING_SECTIONS: Array<{
   { type: 'sign_notice', label: 'Biển báo & Thông báo (29–30)', badge: 'Biển báo' },
 ];
 
-function stripHtml(html: string | null): string {
-  if (!html) return '';
-  return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-}
+const PAGE_SIZE = 40;
 
 export const ReadingHubView: React.FC<ReadingHubViewProps> = ({
   user,
@@ -61,6 +55,7 @@ export const ReadingHubView: React.FC<ReadingHubViewProps> = ({
   const [subTab, setSubTab] = useState<'passages' | 'strategies'>('passages');
   const [sectionFilter, setSectionFilter] = useState<SectionType | 'ALL'>('ALL');
   const [doneFilter, setDoneFilter] = useState<'all' | 'todo' | 'done'>('all');
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   const [lessons, setLessons] = useState<InteractiveLesson[]>([]);
   const [lessonProgress, setLessonProgress] = useState<Record<string, LessonProgressRecord>>({});
@@ -112,6 +107,15 @@ export const ReadingHubView: React.FC<ReadingHubViewProps> = ({
       return true;
     });
   }, [allReadingGroups, sectionFilter, doneFilter, doneGroupIds]);
+
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [sectionFilter, doneFilter]);
+
+  const visibleGroups = useMemo(
+    () => filteredGroups.slice(0, visibleCount),
+    [filteredGroups, visibleCount]
+  );
 
   const doneCount = useMemo(
     () => allReadingGroups.filter((g) => doneGroupIds.has(g.id)).length,
@@ -257,67 +261,60 @@ export const ReadingHubView: React.FC<ReadingHubViewProps> = ({
 
       {/* TAB 1: READING STRATEGY LESSONS */}
       {subTab === 'strategies' && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="prox-list flex flex-col gap-2.5">
           {loading ? (
-            <div className="col-span-full p-8 text-center text-sm text-ink-muted">
+            <div className="p-8 text-center text-sm text-ink-muted">
               Đang tải bài học chiến thuật...
             </div>
           ) : lessons.length === 0 ? (
-            <div className="col-span-full p-8 rounded-3xl bg-paper-card border border-hairline text-center text-sm text-ink-muted">
+            <div className="p-8 rounded-3xl bg-paper-card border border-hairline text-center text-sm text-ink-muted">
               Chưa có bài chiến thuật đọc hiểu nào.
             </div>
           ) : (
-            lessons.map((les) => {
+            lessons.map((les, idx) => {
               const unlocked = hasAccess || les.is_free_preview;
               const prog = lessonProgress[les.id];
-              const qcCount = les.blocks.filter((b) => b.type === 'quick_check').length;
 
               return (
                 <div
                   key={les.id}
-                  className="rounded-3xl bg-paper-card border border-hairline p-6 shadow-paper flex flex-col justify-between gap-4"
+                  className="prox-row group rounded-2xl bg-paper-card border border-hairline px-4 sm:px-5 py-3.5 flex items-center justify-between gap-4"
                 >
-                  <div className="space-y-2.5">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-paper-raised text-ink-secondary text-xs font-semibold">
-                        <Clock size={12} /> {les.estimated_minutes} phút · {qcCount} câu tương tác
-                      </span>
-                      {prog?.completed ? (
-                        <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-semantic-correct-soft text-semantic-correct text-xs font-bold">
-                          <CheckCircle2 size={13} /> Đã hoàn thành
-                        </span>
-                      ) : unlocked && les.is_free_preview && !hasAccess ? (
-                        <span className="px-2.5 py-0.5 rounded-full bg-semantic-correct-soft text-semantic-correct text-[11px] font-bold">
-                          Học thử miễn phí
-                        </span>
-                      ) : !unlocked ? (
-                        <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-paper-raised text-ink-muted text-xs font-semibold">
-                          <Lock size={12} /> Cần mở gói
-                        </span>
-                      ) : null}
-                    </div>
-                    <h3 className="font-display text-lg font-extrabold text-ink">{les.title}</h3>
-                    <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">
-                      {les.subtitle}
-                    </p>
+                  <div className="min-w-0 flex items-center gap-3">
+                    <span className="font-mono text-xs font-bold text-ink-muted group-hover:text-accent transition-colors min-w-[1.75rem] shrink-0 tabular-nums">
+                      {String(idx + 1).padStart(2, '0')}
+                    </span>
+                    <h3
+                      className="font-display text-sm sm:text-base font-bold text-ink truncate group-hover:text-accent transition-colors"
+                      title={les.title}
+                    >
+                      {les.title}
+                    </h3>
+                    {prog?.completed && (
+                      <CheckCircle2
+                        size={16}
+                        className="text-semantic-correct shrink-0"
+                        aria-label="Đã hoàn thành bài chiến thuật"
+                      />
+                    )}
                   </div>
 
                   {unlocked ? (
                     <button
                       type="button"
                       onClick={() => setActiveLessonId(les.id)}
-                      className="w-full h-11 rounded-2xl bg-semantic-correct hover:opacity-95 text-white text-sm font-bold inline-flex items-center justify-center gap-2"
+                      className="h-9 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 transition-colors shrink-0"
                     >
-                      <BookOpen size={15} />
-                      <span>{prog?.completed ? 'Xem lại chiến thuật' : 'Đọc bài chiến thuật'}</span>
+                      <span>{prog?.completed ? 'Ôn lại' : 'Học ngay'}</span>
+                      <ArrowRight size={14} />
                     </button>
                   ) : (
                     <Link
                       to="/goi-hoc?pkg=reading"
-                      className="w-full h-11 rounded-2xl bg-pop-soft text-pop text-sm font-bold inline-flex items-center justify-center gap-2 border border-pop/25"
+                      className="h-9 px-3.5 rounded-xl bg-pop-soft hover:bg-pop/15 text-pop text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 border border-pop/25 transition-colors shrink-0"
                     >
-                      <Lock size={15} />
-                      <span>Mở khóa gói Đọc hiểu</span>
+                      <Lock size={13} />
+                      <span>Mở khóa</span>
                     </Link>
                   )}
                 </div>
@@ -376,87 +373,94 @@ export const ReadingHubView: React.FC<ReadingHubViewProps> = ({
             </div>
           </div>
 
-          {/* Passage Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {filteredGroups.map((g) => {
-              const unlocked = hasAccess || Boolean(g.is_free_preview);
-              const isDone = doneGroupIds.has(g.id);
-              const secInfo = READING_SECTIONS.find((s) => s.type === g.section_type);
-              const title =
-                g.passage_title ||
-                g.notice_box?.title ||
-                (g.section_type === 'sign_notice'
-                  ? `Biển báo / Thông báo — ${g.source_exam}`
-                  : `${secInfo?.badge || 'Bài đọc'} — ${g.source_exam}`);
-              const snippet = stripHtml(
-                g.passage_html || g.notice_box?.body || g.questions[0]?.prompt || ''
-              ).slice(0, 140);
+          {/* Single-row Passage List with Rotating Border Wheel */}
+          {filteredGroups.length === 0 ? (
+            <div className="p-8 rounded-3xl bg-paper-card border border-hairline text-center text-sm text-ink-muted">
+              Không có bài đọc nào phù hợp bộ lọc hiện tại.
+            </div>
+          ) : (
+            <>
+              <div className="prox-list flex flex-col gap-2.5">
+                {visibleGroups.map((g, idx) => {
+                  const unlocked = hasAccess || Boolean(g.is_free_preview);
+                  const isDone = doneGroupIds.has(g.id);
+                  const secInfo = READING_SECTIONS.find((s) => s.type === g.section_type);
+                  const title =
+                    g.passage_title ||
+                    g.notice_box?.title ||
+                    (g.section_type === 'sign_notice'
+                      ? `Biển báo / Thông báo — ${g.source_exam}`
+                      : `${secInfo?.badge || 'Bài đọc'} — ${g.source_exam}`);
 
-              return (
-                <div
-                  key={g.id}
-                  className="rounded-3xl bg-paper-card border border-hairline p-5 shadow-paper flex flex-col justify-between gap-4"
-                >
-                  <div className="space-y-2">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <span className="px-2.5 py-0.5 rounded-full bg-accent-soft text-accent text-[11px] font-bold">
-                        {secInfo?.badge} · {g.questions.length} câu
-                      </span>
-
-                      <div className="flex items-center gap-1.5">
+                  return (
+                    <div
+                      key={g.id}
+                      className="prox-row group rounded-2xl bg-paper-card border border-hairline px-4 sm:px-5 py-3.5 flex items-center justify-between gap-4"
+                    >
+                      <div className="min-w-0 flex items-center gap-3">
+                        <span className="font-mono text-xs font-bold text-ink-muted group-hover:text-accent transition-colors min-w-[1.75rem] shrink-0 tabular-nums">
+                          {String(idx + 1).padStart(2, '0')}
+                        </span>
+                        <h3
+                          className="font-display text-sm sm:text-base font-bold text-ink truncate group-hover:text-accent transition-colors"
+                          title={title}
+                        >
+                          {title}
+                        </h3>
                         {isDone && (
-                          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-semantic-correct-soft text-semantic-correct text-[11px] font-bold">
-                            <CheckCircle2 size={12} /> Đã làm
-                          </span>
-                        )}
-                        {!hasAccess && g.is_free_preview && (
-                          <span className="px-2 py-0.5 rounded-full bg-pop-soft text-pop text-[11px] font-bold">
-                            Miễn phí
-                          </span>
-                        )}
-                        {!unlocked && (
-                          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-paper-raised text-ink-muted text-[11px] font-semibold">
-                            <Lock size={11} /> Khóa
-                          </span>
+                          <CheckCircle2
+                            size={16}
+                            className="text-semantic-correct shrink-0"
+                            aria-label="Đã làm bài đọc này"
+                          />
                         )}
                       </div>
+
+                      {unlocked ? (
+                        <button
+                          type="button"
+                          disabled={generating}
+                          onClick={() => onStartGroupPractice(g.id)}
+                          className="h-9 px-4 rounded-xl bg-accent hover:bg-accent-hover text-accent-fg text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 transition-colors shrink-0 disabled:opacity-60"
+                        >
+                          <span>{isDone ? 'Làm lại' : 'Học ngay'}</span>
+                          <ArrowRight size={14} />
+                        </button>
+                      ) : (
+                        <Link
+                          to="/goi-hoc?pkg=reading"
+                          className="h-9 px-3.5 rounded-xl bg-pop-soft hover:bg-pop/15 text-pop text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 border border-pop/25 transition-colors shrink-0"
+                        >
+                          <Lock size={13} />
+                          <span>Mở khóa</span>
+                        </Link>
+                      )}
                     </div>
+                  );
+                })}
+              </div>
 
-                    <h3 className="font-display text-base font-extrabold text-ink leading-snug">
-                      {title}
-                    </h3>
-                    <div className="text-[11px] font-mono text-ink-muted">{g.source_exam}</div>
-                    {snippet && (
-                      <p className="text-xs text-ink-secondary line-clamp-2 leading-relaxed">
-                        {snippet}...
-                      </p>
-                    )}
-                  </div>
-
-                  {unlocked ? (
-                    <button
-                      type="button"
-                      disabled={generating}
-                      onClick={() => onStartGroupPractice(g.id)}
-                      className="w-full h-10 rounded-2xl bg-accent hover:bg-accent-hover text-accent-fg text-xs sm:text-sm font-bold inline-flex items-center justify-center gap-1.5 transition-colors disabled:opacity-60"
-                    >
-                      <Play size={14} />
-                      <span>{isDone ? 'Làm lại bài đọc này' : 'Làm bài đọc ngay'}</span>
-                      <ArrowRight size={14} />
-                    </button>
-                  ) : (
-                    <Link
-                      to="/goi-hoc?pkg=reading"
-                      className="w-full h-10 rounded-2xl bg-paper-raised hover:bg-pop-soft text-ink-secondary hover:text-pop text-xs font-bold inline-flex items-center justify-center gap-1.5 transition-colors"
-                    >
-                      <Lock size={13} />
-                      <span>Mở khóa gói Đọc hiểu để làm bài này</span>
-                    </Link>
-                  )}
+              {filteredGroups.length > visibleCount && (
+                <div className="flex flex-wrap items-center justify-center gap-2.5 pt-2">
+                  <button
+                    type="button"
+                    onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
+                    className="h-10 px-5 rounded-xl bg-paper-card border border-hairline hover:border-accent text-xs sm:text-sm font-bold text-ink transition-colors"
+                  >
+                    Xem thêm {Math.min(PAGE_SIZE, filteredGroups.length - visibleCount)} bài (còn{' '}
+                    {filteredGroups.length - visibleCount} bài)
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setVisibleCount(filteredGroups.length)}
+                    className="h-10 px-4 rounded-xl bg-paper-raised hover:bg-paper-hover text-xs font-semibold text-ink-secondary transition-colors"
+                  >
+                    Hiện tất cả ({filteredGroups.length})
+                  </button>
                 </div>
-              );
-            })}
-          </div>
+              )}
+            </>
+          )}
         </div>
       )}
     </div>
